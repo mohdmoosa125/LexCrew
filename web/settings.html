@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LexCrew · Settings</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 48 48">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+      <path stroke="#3b2416" d="M24 8v31M15 40h18M10 14h28"/>
+      <path stroke="#b0862f" d="M10 14L4 27a6 5 0 0 0 12 0zM38 14l-6 13a6 5 0 0 0 12 0z"/>
+    </g>
+  </symbol>
+</svg>
+
+<div class="app">
+  <header class="top-bar">
+    <nav class="links left" aria-label="Pages">
+      <a class="link" href="/" target="_blank" rel="noopener">Person's chat</a>
+      <a class="link" href="/lawyer" target="lawyer-desk">Lawyer desk</a>
+      <a class="link" href="/agents" target="agents-3d">Agents in 3D</a>
+      <a class="link on" href="/settings">Settings</a>
+    </nav>
+    <a class="mark" href="/settings"><svg><use href="#logo"/></svg><span>LexCrew</span><small>Settings</small></a>
+    <div class="links right">
+      <a class="ghost" href="/" target="_blank" rel="noopener">Open chat</a>
+    </div>
+  </header>
+  <main class="main">
+    <div class="scroll">
+      <div class="settings">
+        <h1 class="page-title">Settings</h1>
+        <p class="fine desk-note">No login: anyone using this computer can change these. For the demo only.</p>
+
+        <h2>AI model for each agent</h2>
+        <p class="fine">Every agent runs on this computer with Ollama (qwen2.5:7b by default). Nothing is sent
+          outside. A change applies from the next question. Press <b>Test</b> before relying on a new model.</p>
+        <div id="agents"></div>
+
+        <div class="box">
+          <h3>Use one model for every agent</h3>
+          <div class="agent-row" id="everyone"></div>
+        </div>
+
+        <p class="fine">These do not use an AI model: LexScan (search models on this computer), Outline (plain code)
+          and Lawyer Review (a real person).</p>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="/common.js"></script>
+<script src="/settings.js"></script>
+</body>
+</html>

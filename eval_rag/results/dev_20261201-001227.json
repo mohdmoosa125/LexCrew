@@ -1,0 +1,1808 @@
+[
+ {
+  "id": "D01",
+  "q": "When can a court give the death penalty for murder?",
+  "seconds": 24,
+  "asked_back": [],
+  "understood": "When can a court give the death penalty for murder?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 3,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 104 [0.338]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.337]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.113]"
+  ],
+  "case_hits": [
+   "MUKESH & ANR. v. STATE FOR NCT OF DELHI & ORS. | 2017 INSC 448 | para 10 [0.937]",
+   "SHANKAR KISANRAO KHADE v. STATE OF MAHARASHTRA | 2013 INSC 281 | para 3 [0.882]",
+   "STATE OF U.P. v. SATISH | 2005 INSC 68 | para None [0.81]",
+   "BABLU @ MUBARIK HUSSAIN v. STATE OF RAJASTHAN | 2006 INSC 998 | para None [0.793]",
+   "ISHWARI LAL YADAV v. STATE OF CHHATTISGARH | 2019 INSC 1115 | para 5 [0.735]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "MUKESH & ANR. v. STATE FOR NCT OF DELHI & ORS. (2017 INSC 448), paragraph 10",
+    "summary": "The court can impose the death penalty only if there are special reasons, which must be recorded in writing.",
+    "quote": "The court can depart from that rule and impose the sentence of death only ifthere are special reasons for doing so. Such reasons must be recorded in writing E before imposing the death sentence",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "SHANKAR KISANRAO KHADE v. STATE OF MAHARASHTRA (2013 INSC 281), paragraph 3",
+    "summary": "The court can impose the death penalty only if there are special reasons, which must be recorded in writing.",
+    "quote": "The court can depart from that rule and impose the sentence of death only if there are special reasons for doing so. Such reasons must be recorded in writing before imposing the D death sentence",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "STATE OF U.P. v. SATISH (2005 INSC 68), unnumbered text",
+    "summary": "The death sentence should be imposed only when life imprisonment is deemed inadequate and cannot be conscientiously exercised.",
+    "quote": "Death sentence must be imposed only when life imprisonment appears to be an altogether inadequate punishment B having regard to the relevant circumstance of the crime, and provided, and only provided, the option to impose sentence of imprisonment for life cannot be conscientiously exercised having r",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C4",
+    "point": "The death sentence can be awarded in rarest of rare cases when the community's collective conscience is shocked.",
+    "why": "the source does not support it: The statement omits the specific conditions under which the death sentence can be awarded."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe court can impose the death penalty only if there are special reasons, which must be recorded in writing.\n\nDETAILS\n1. The death sentence should be imposed only when life imprisonment is deemed inadequate and cannot be conscientiously exercised.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D02",
+  "q": "Police arrested my son yesterday and did not tell him why. Is that allowed?",
+  "seconds": 15,
+  "asked_back": [
+   "I understood: Police arrested my son yesterday and did not tell him why. Is that allowed?\nPlease tell me: in which state or city did this happen?"
+  ],
+  "understood": "Police arrested my son yesterday and did not tell him why. Is that allowed?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 40 [0.529]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 47 [0.464]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 55 [0.457]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 36 [0.371]"
+  ],
+  "case_hits": [
+   "KASIREDDY UPENDER REDDY v. STATE OF ANDHRA PRADESH AND ORS. | 2025 INSC 768 | para 5 [0.903]",
+   "KASIREDDY UPENDER REDDY v. STATE OF ANDHRA PRADESH AND ORS. | 2025 INSC 768 | para 36 [0.891]",
+   "IN THE MATTER OF MADHU LIMAYE & ORS. v. NO RESPONDENT | 1968 INSC 343 | para None [0.89]",
+   "IN THE MATTER OF MADHU LIMAYE & ORS. v. NO RESPONDENT | 1968 INSC 343 | para None [0.873]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 9 [0.846]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 47",
+    "summary": null,
+    "quote": "Every police officer or other person arresting any person without warrant shall forthwith communicate to him full particulars of the offence for which he is arrested or other grounds for such arrest."
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "The police are required to inform the person being arrested of the grounds for the arrest immediately upon making the arrest without a warrant.",
+    "why": "the source does not support it: No mention of immediate notification."
+   },
+   {
+    "source": "C1",
+    "point": "The person must be informed of the specific acts that constitute the alleged offence for which they are being arrested.",
+    "why": "the source does not support it: The source requires informing of precise acts, not just the law."
+   },
+   {
+    "source": "C2",
+    "point": "The police cannot arrest someone without providing a reason, as it infringes on the individual's right to personal liberty.",
+    "why": "the source does not support it: The source states 'must inform the person arrested of the true ground of arrest,' not 'cannot arrest without a reason.'"
+   },
+   {
+    "source": "C3",
+    "point": "The arrested person must be informed of the grounds for their arrest as soon as possible after the arrest.",
+    "why": "the source does not support it: The source states 'may be', not 'must'."
+   },
+   {
+    "source": "not_answered",
+    "point": "The sources do not address the specific situation of an arrest by a private person or the procedure for an arrest made by a police officer in the absence of a w",
+    "why": "it names a source that was not given"
+   }
+  ],
+  "written": "SHORT ANSWER\nNo, that is not allowed; the police must tell the person being arrested the reason immediately.\n\nDETAILS\n1. Arrest Notification: Any police officer or other person arresting someone without a warrant must tell the person the reason for the arrest right away.\n\nIMPORTANT\n- This may not answer every part of your question.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D03",
+  "q": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "seconds": 38,
+  "asked_back": [
+   "I understood: My wife filed a dowry harassment case against me. Will the police arrest me straight away?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35 [0.553]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 55 [0.416]"
+  ],
+  "case_hits": [
+   "‘R’ v. ‘E’ & Anr | 2026 INSC 1049 | para 53 [0.782]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 7 [0.647]",
+   "SATENDER KUMAR ANTIL v. CENTRAL BUREAU OF INVESTIGATION | 2026 INSC 115 | para 17 [0.596]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 8 [0.56]",
+   "RAJESH SHARMA & ORS. v. STATE OF U.P. & ANR. | 2017 INSC 683 | para 8 [0.547]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The police can arrest without a warrant if there is a reasonable complaint, credible information, or reasonable suspicion that a cognizable offence has been com",
+    "why": "the source does not support it: The source requires additional conditions (i)-(v) for arrests based on reasonable suspicion. The statement omits these conditions. }"
+   },
+   {
+    "source": "C2",
+    "point": "The police have discretion to decide whether to arrest based on the specific circumstances of the case, as provided in Section 35 of the Bharatiya Nagarik Surak",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "It is prudent for a police officer to ensure the genuineness of the allegation before making an arrest to avoid misuse of the law, especially in cases like dowr",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "L1",
+    "point": "If the police decide not to arrest, they must record the reasons in writing.",
+    "why": "the source does not support it: The source requires recording reasons only when not making an arrest, not when deciding not to. "
+   },
+   {
+    "source": "C3",
+    "point": "The primary objective of the legal system is to ensure that guilty individuals are punished and innocent individuals are protected.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D04",
+  "q": "I fear I will be arrested in a cheating case. Can I get anticipatory bail and how long does it last?",
+  "seconds": 23,
+  "asked_back": [],
+  "understood": "I fear I will be arrested in a cheating case. Can I get anticipatory bail and how long does it last?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 482 [0.901]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 483 [0.138]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 480 [0.122]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 478 [0.11]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 47 [0.106]"
+  ],
+  "case_hits": [
+   "SUSHILA AGGARWAL AND OTHERS v. STATE (NCT OF DELHI) AND ANOTHER | 2020 INSC 106 | para 11 [0.953]",
+   "DHANRAJ ASWANI v. AMAR S. MULCHANDANI & ANR. | 2024 INSC 669 | para 32 [0.948]",
+   "SERIOUS FRAUD INVESTIGATION OFFICE v. ADITYA SARDA | 2025 INSC 477 | para 15 [0.943]",
+   "PARVINDERJIT SINGH AND ANR. v. STATE (U.T. CHANDIGARH) AND ANR. | 2008 INSC 1232 | para 9 [0.939]",
+   "RASHMI REKHA THATOI & ANR. v. STATE OF ORISSA & ORS. | 2012 INSC 202 | para 8 [0.939]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 482",
+    "summary": "A person can apply to the High Court or the Court of Session for a direction to be released on bail if they believe they may be arrested for a non-bailable offense.",
+    "quote": "When any person has reason to believe that he may be arrested on an accusation of having committed a non-bailable offence, he may apply to the High Court or the Court of Session for a direction under this section;"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "PARVINDERJIT SINGH AND ANR. v. STATE (U.T. CHANDIGARH) AND ANR. (2008 INSC 1232), paragraph 9",
+    "summary": "The duration of anticipatory bail should be limited and determined based on the facts of the case, allowing the accused sufficient time to apply for regular bail.",
+    "quote": "The limited duration must be determined having regard to the facts of the case and the need to give the accused the regular court sufficient time to determine the bail c sufficient time to move the regular court for bail and to give application",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "If a person has already been arrested, they cannot use Section 438 to seek anticipatory bail. They should use Sections 437 or 439 instead.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "The High Court or the Court of Sessions can issue a direction for the release on bail in the event of arrest, which is essentially the same as anticipatory bail",
+    "why": "the source does not support it: The source does not explicitly equate the direction for release on bail with anticipatory bail."
+   },
+   {
+    "source": "L1",
+    "point": "If a person is arrested without a warrant and is prepared to give bail, they will be released on bail.",
+    "why": "the source does not support it: The statement omits the condition that the arrest must be on an accusation of a non-bailable offence."
+   }
+  ],
+  "written": "SHORT ANSWER\nYou may apply to the High Court or the Court of Session for anticipatory bail if you believe you may be arrested for a non-bailable offense. The duration of anticipatory bail is limited and determined based on the facts of the case, allowing you sufficient time to apply for regular bail.\n\nDETAILS\n1. Application for Bail Direction} Any person who may: may apply to the High Court or the Court of Session for a direction to be released on bail if they believe they may be arrested for a non-bailable offense.\n2. The duration of anticipatory bail should be limited and determined based on the facts of the case, allowing the accused sufficient time to apply for regular bail.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D05",
+  "q": "My brother was arrested 100 days ago and the police still have not filed the chargesheet. Can he get bail?",
+  "seconds": 21,
+  "asked_back": [
+   "I understood: My brother was arrested 100 days ago and the police still have not filed the chargesheet. Can he get bail?\nPlease tell me: in which state or city did this happen?"
+  ],
+  "understood": "My brother was arrested 100 days ago and the police still have not filed the chargesheet. Can he get bail?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 47 [0.198]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 482 [0.15]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 478 [0.109]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 57 [0.106]"
+  ],
+  "case_hits": [
+   "THE STATE OF MAHARASHTRA & ANR v. MOMIN MOIUDDIN GULAM HASAN @ MOIN MISTRI & ANR | 2026 INSC 1021 | para 3 [0.939]",
+   "BIKRAMJIT SINGH v. THE STATE OF PUNJAB | 2020 INSC 589 | para 9 [0.916]",
+   "SARAVANAN v. STATE REP. BY THE INSPECTOR OF POLICE | 2020 INSC 600 | para 5 [0.894]",
+   "M. RAVINDRAN v. THE INTELLIGENCE OFFICER, DIRECTORATE OF REVENUE INTELLIGENCE | 2020 INSC 608 | para 6 [0.893]",
+   "SHAURYA SUNIL KUMAR SINGH v. CENTRAL BUREAU OF INVESTIGATION | 2026 INSC 666 | para 14 [0.891]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The accused is entitled to default bail if 60/90 days have passed without a chargesheet being filed and they are willing to furnish bail.",
+    "why": "the source does not support it: The source does not state that the accused must be willing to furnish bail; it only mentions they may offer. "
+   },
+   {
+    "source": "C1",
+    "point": "If the prosecution fails to file the chargesheet within the stipulated time and the case does not fall under the Unlawful Activities (Prevention) Act, the accus",
+    "why": "the source does not support it: The source does not explicitly state the condition about the Unlawful Activities (Prevention) Act."
+   },
+   {
+    "source": "C2",
+    "point": "The application for default bail must be made before the Magistrate, not the Special Court.",
+    "why": "the source does not support it: The source states that in cases under the Prevention of Corruption Act or other Acts, the application must be made before the Special Court, not the Magistrate."
+   },
+   {
+    "source": "C3",
+    "point": "The accused cannot be denied bail on account of delay in deciding or erroneous rejection of a default bail application, even if they are willing to furnish bail",
+    "why": "the source does not support it: The source does not mention 'default bail application'; it refers to a timely bail application."
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D06",
+  "q": "A cheque I gave to a supplier bounced. What punishment can I face and can the court order compensation?",
+  "seconds": 44,
+  "asked_back": [],
+  "understood": "A cheque I gave to a supplier bounced. What punishment can I face and can the court order compensation?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Negotiable Instruments Act, 1881, section 143A [0.864]",
+   "The Negotiable Instruments Act, 1881, section 138 [0.78]",
+   "The Negotiable Instruments Act, 1881, section 146 [0.589]"
+  ],
+  "case_hits": [
+   "DINESHCHAND SURANA v. UCO BANK | 2026 INSC 579 | para 88 [0.981]",
+   "R. VIJAYAN v. BABY AND ANR. | 2011 INSC 745 | para 7 [0.968]",
+   "DINESHCHAND SURANA v. UCO BANK | 2026 INSC 579 | para 91 [0.954]",
+   "DAMODAR S. PRABHU v. SAYED BABALAL H. | 2010 INSC 260 | para 3 [0.929]",
+   "M/S. METERS AND INSTRUMENTS PRIVATE LIMITED & ANR. v. KANCHAN MEHTA | 2017 INSC 1009 | para 5 [0.919]"
+  ],
+  "law_points": [
+   {
+    "source": "The Negotiable Instruments Act, 1881, section 138",
+    "summary": null,
+    "quote": "138. Dishonour of cheque for insufficiency, etc., of funds in the account.—Where any cheque drawn by a person on an account maintained by him with a banker for payment of any amount of money to another person from out of that account for the discharge, in whole or in part, of any debt or other liabi"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "The person who issues a bounced cheque can be punished with imprisonment for up to two years, a fine twice the amount of the cheque, or both.",
+    "why": "the source does not support it: The statement omits the conditions (a), (b), and (c) required for the offense, turning 'may' into 'can' which is misleading."
+   },
+   {
+    "source": "L1",
+    "point": "The court can order interim compensation to the complainant if the cheque is dishonoured and the drawer pleads not guilty or the case is not in a summary trial.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C1",
+    "point": "The court can impose a fine of up to twice the amount of the cheque as punishment for dishonouring a cheque.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C2",
+    "point": "The court can order compensation to the complainant if the fine is insufficient to cover the loss caused by the dishonour of the cheque.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C3",
+    "point": "The court has the discretion to order compensation to the complainant if it deems it fit to do so, even if the fine is insufficient to cover the loss.",
+    "why": "it could not be checked: the language model is not running"
+   }
+  ],
+  "written": "SHORT ANSWER\nIf a person writes a cheque that the bank cannot honour because there is not enough money in the account, they may be punished with up to two years in prison, a fine that can be twice the cheque's amount, or both.\n\nDETAILS\n1. Cheque Dishonour: If a person writes a cheque that the bank cannot honour because there is not enough money in the account, they may be punished with up to two years in prison, a fine that can be twice the cheque's amount, or both.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D07",
+  "q": "My manager keeps sexually harassing me at the office. What can I do?",
+  "seconds": 24,
+  "asked_back": [
+   "I understood: My manager keeps sexually harassing me at the office. What can I do?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My manager keeps sexually harassing me at the office. What can I do?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 9 [0.952]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 [0.928]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 3 [0.871]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 19 [0.793]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 25 [0.72]"
+  ],
+  "case_hits": [
+   "DR. SOHAIL MALIK v. UNION OF INDIA & ANR. | 2025 INSC 1415 | para 20 [0.917]",
+   "VISHAKA AND ORS. v. STATE OF RAJASTHAN AND ORS. | 1997 INSC 604 | para 5 [0.897]",
+   "MEDHA KOTWAL LELE AND OTHERS v. UNION OF INDIA | 2012 INSC 488 | para 3 [0.877]",
+   "DR. SOHAIL MALIK v. UNION OF INDIA & ANR. | 2025 INSC 1415 | para 52 [0.862]",
+   "PUNJAB AND SIND BANK AND ORS. v. MRS. DURGESH KUWAR | 2020 INSC 225 | para 7 [0.823]"
+  ],
+  "law_points": [
+   {
+    "source": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 9",
+    "summary": "You can make a written complaint to the Internal Committee or the Local Committee within three months from the date of the incident or the last incident.",
+    "quote": "Any aggrieved woman may make, in writing, a complaint of sexual harassment at workplace to the Internal Committee if so constituted, or the Local Committee, in case it is not so constituted, within a period of three months from the date of incident and in case of a series of incidents, within a peri"
+   },
+   {
+    "source": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 9",
+    "summary": "The Internal or Local Committee can extend the time limit for filing a complaint if there are valid reasons for not filing within the initial three-month period.",
+    "quote": "Provided further that the Internal Committee or, as the case may be, the Local Committee may, for the reasons to be recorded in writing, extend the time limit not exceeding three months, if it is satisfied that the circumstances were such which prevented the woman from filing a complaint within the "
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "If you are unable to make a written complaint, the Presiding Officer or members of the Internal or Local Committee can assist you in making the complaint. The t",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "Sexual harassment includes unwelcome physical, verbal, or non-verbal conduct of a sexual nature that creates a hostile work environment or can disadvantage the ",
+    "why": "the source does not support it: The source includes additional conditions (e.g., reasonable apprehension, health and safety issues) not present in the statement."
+   },
+   {
+    "source": "L3",
+    "point": "No woman should be subjected to sexual harassment at any workplace, which includes unwelcome conduct of a sexual nature.",
+    "why": "the source does not support it: Includes 'unwelcome conduct of a sexual nature' not in the source."
+   }
+  ],
+  "written": "SHORT ANSWER\nYou can make a written complaint to the Internal Committee or the Local Committee within three months from the date of the incident or the last incident.\n\nDETAILS\n1. Complaint of sexual harassment: You can make a written complaint to the Internal Committee or the Local Committee within three months from the date of the incident or the last incident.\n2. Time Extension for Filing Complaint: The Internal or Local Committee may extend the time limit for filing a complaint up to three months if there are valid reasons for not filing within the initial three-month period.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D08",
+  "q": "My husband said talaq three times on the phone. Is our marriage over?",
+  "seconds": 14,
+  "asked_back": [
+   "I understood: My husband said talaq three times on the phone. Is our marriage over?\nPlease tell me: in which state or city did this happen?"
+  ],
+  "understood": "My husband said talaq three times on the phone. Is our marriage over?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 1,
+  "law_hits": [
+   "The Muslim Women (Protection of Rights on Marriage) Act,, 2019 [0.565]",
+   "The Muslim Women (Protection of Rights on Marriage) Act,, 2019, section 4 [0.33]",
+   "The Muslim Women (Protection of Rights on Marriage) Act,, 2019, section 3 [0.259]",
+   "The Muslim Women (Protection of Rights on Marriage) Act,, 2019, section 5 [0.111]"
+  ],
+  "case_hits": [
+   "SHAYARA BANO v. UNION OF INDIA AND OTHERS | 2017 INSC 785 | para 51 [0.937]",
+   "SHAYARA BANO v. UNION OF INDIA AND OTHERS | 2017 INSC 785 | para 14 [0.924]",
+   "RAHNA JALAL v. STATE OF KERALA AND ANOTHER | 2020 INSC 707 | para 4 [0.796]",
+   "IQBALBANO v. STATE OF U.P. AND ANR. | 2007 INSC 685 | para 6 [0.749]",
+   "SUPRIYO @ SUPRIYA CHAKRABORTY & ANR v. UNION OF INDIA | 2023 INSC 920 | para 122 [0.736]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "SHAYARA BANO v. UNION OF INDIA AND OTHERS (2017 INSC 785), paragraph 51",
+    "summary": "Three pronouncements of talaq are not sufficient to divorce the wife unless there is a failure of mediation.",
+    "quote": "The mere B pronouncement oftalag three times even in the presence of the wife is not sufficient to effect a divorce under Mohammadan Law. As held by the Supreme Court in Shamim Ara s case [2002 (3) KLT 537 (SC)]. there should be an attempt of mediation by two mediators; one on the side of the husban",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The talaq must be pronounced three times in succession, not just three times in total.",
+    "why": "the source does not support it: The source allows three successive pronouncements, not just three in total."
+   },
+   {
+    "source": "C2",
+    "point": "The third pronouncement of talaq becomes effective, but the source does not specify the outcome.",
+    "why": "the source does not support it: The source states the third pronouncement becomes ineffective, not effective."
+   },
+   {
+    "source": "L1",
+    "point": "The pronouncement of talaq is void and illegal under the Muslim Women (Protection of Rights on Marriage) Act, 2019.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C4",
+    "point": "Three pronouncements of talaq are not sufficient to constitute a valid divorce unless there is evidence of such pronouncements.",
+    "why": "the source does not support it: The source does not discuss evidence of pronouncements, only the form of pronouncement. The statement adds an important condition not present in the source."
+   }
+  ],
+  "written": "SHORT ANSWER\nThree pronouncements of talaq are not sufficient to divorce the wife unless there is a failure of mediation.\n\nDETAILS\n1. Talaq: Three pronouncements of talaq are not sufficient to divorce the wife unless there is a failure of mediation.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D09",
+  "q": "I am a divorced Muslim woman. Can I claim maintenance from my former husband?",
+  "seconds": 27,
+  "asked_back": [
+   "I understood: I am a divorced Muslim woman. Can I claim maintenance from my former husband?\nPlease tell me: in which state or city did this happen?"
+  ],
+  "understood": "I am a divorced Muslim woman. Can I claim maintenance from my former husband?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 3,
+  "law_hits": [
+   "The Muslim Women (Protection of Rights On Divorce) Act, 1986, section 3 [0.984]",
+   "The Muslim Women (Protection of Rights On Divorce) Act, 1986, section 4 [0.93]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 146 [0.646]",
+   "The Muslim Women (Protection of Rights On Divorce) Act, 1986 [0.577]"
+  ],
+  "case_hits": [
+   "RANA NAHID @ RESHMA @ SANA & ANR. v. SAHIDUL HAQ CHISTI | 2020 INSC 432 | para 56 [1.0]",
+   "RANA NAHID @ RESHMA @ SANA & ANR. v. SAHIDUL HAQ CHISTI | 2020 INSC 432 | para 12 [0.999]",
+   "MOHD. ABDUL SAMAD v. THE STATE OF TELANGANA & ANR. | 2024 INSC 506 | para 22 [0.997]",
+   "SUPRIYO @ SUPRIYA CHAKRABORTY & ANR v. UNION OF INDIA | 2023 INSC 920 | para 19 [0.997]",
+   "MOHD. ABDUL SAMAD v. THE STATE OF TELANGANA & ANR. | 2024 INSC 506 | para 40 [0.997]"
+  ],
+  "law_points": [
+   {
+    "source": "The Muslim Women (Protection of Rights On Divorce) Act, 1986, section 3",
+    "summary": null,
+    "quote": "mahr or dower or the delivery of properties, as the case may be. (3) Where an application has been made under sub-section (2) by a divorced woman, the Magistrate may, if he is satisfied that— (a) her husband having sufficient means, has failed or neglected to make or pay her within the iddat period "
+   },
+   {
+    "source": "The Muslim Women (Protection of Rights On Divorce) Act, 1986, section 4",
+    "summary": "A Magistrate can order the relatives of a divorced Muslim woman to provide maintenance if she is unable to maintain herself after the iddat period and has not remarried.",
+    "quote": "4. Order for payment of maintenance.—(1) Notwithstanding anything contained in the foregoing provisions of this Act or in any other law for the time being in force, where a Magistrate is satisfied that a divorced woman has not re-married and is not able to maintain herself after the iddat period, he"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "RANA NAHID @ RESHMA @ SANA & ANR. v. SAHIDUL HAQ CHISTI (2020 INSC 432), paragraph 12",
+    "summary": "A divorced Muslim woman is entitled to receive reasonable and fair provision and maintenance from her former husband within the iddat period.",
+    "quote": "3. Mahr or other properties of Muslim woman to be given to her at the time of divorce.—(1) Notwithstanding anything contained in any other law for the time being in force, a divorced woman shall be entitled to— (a) a reasonable and fair provision and maintenance to be made D and paid to her within t",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "If a former husband fails to provide reasonable and fair maintenance or mahr, a divorced Muslim woman can apply to a Magistrate for an order to compel payment.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "L1",
+    "point": "If a former husband fails to provide reasonable and fair maintenance or mahr, a Magistrate can order him to pay such maintenance or deliver the properties withi",
+    "why": "the source does not support it: The statement omits the condition that the husband must have sufficient means and fails to provide the 1-month timeframe for the Magistrate's order."
+   }
+  ],
+  "written": "SHORT ANSWER\nIf a divorced woman applies and the Magistrate is satisfied that her husband has not provided reasonable maintenance or has not paid the mahr or dower, the Magistrate may order the husband to pay maintenance or deliver the mahr or dower within one month of the application.\n\nDETAILS\n1. Maintenance Order for Divorced Muslim Women: A Magistrate may order the relatives of a divorced Muslim woman to provide maintenance if she is unable to maintain herself after the iddat period and has not remarried.\n2. Maintenance during Iddat period: A divorced Muslim woman may receive reasonable and fair provision and maintenance from her former husband during the iddat period.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D10",
+  "q": "My father died in 2010. Do I, as a daughter, get a share in our Hindu joint family property?",
+  "seconds": 22,
+  "asked_back": [
+   "I understood: My father died in 2010. Do I, as a daughter, get a share in our Hindu joint family property?\nPlease tell me: in which state or city did this happen?"
+  ],
+  "understood": "My father died in 2010. Do I, as a daughter, get a share in our Hindu joint family property?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 3,
+  "law_hits": [
+   "The Hindu Succession Act, 1956, section 10 [0.369]",
+   "The Hindu Succession Act, 1956, section 16 [0.358]",
+   "The Hindu Succession Act, 1956, section 15 [0.3]",
+   "The Hindu Minority and Guardianship Act, 1956, section 6 [0.296]"
+  ],
+  "case_hits": [
+   "ARUNACHALA GOUNDER (DEAD) BY LRS. v. PONNUSAMY AND ORS. | 2022 INSC 74 | para 3 [0.977]",
+   "VINEETA SHARMA v. RAKESH SHARMA & ORS. | 2020 INSC 487 | para 90 [0.937]",
+   "RADHA BAI v. RAM NARAYAN & ORS. | 2019 INSC 1273 | para 16 [0.927]",
+   "SHEELA DEVI AND ORS. v. LAL CHAND AND ANR. | 2006 INSC 680 | para None [0.923]",
+   "PRASANTA KUMAR SAHOO & ORS. v. CHARULATA SAHU & ORS. | 2023 INSC 319 | para 73 [0.923]"
+  ],
+  "law_points": [
+   {
+    "source": "The Hindu Succession Act, 1956, section 10",
+    "summary": "As your father died intestate, you, being a daughter, are entitled to a share in the joint family property according to the Hindu Succession Act, 1956.",
+    "quote": "The surviving sons and daughters and the mother of the intestate shall each take one share."
+   },
+   {
+    "source": "The Hindu Succession Act, 1956, section 10",
+    "summary": null,
+    "quote": "Rule 2.―The surviving sons and daughters and the mother of the intestate shall each take one share."
+   },
+   {
+    "source": "The Hindu Succession Act, 1956, section 15",
+    "summary": null,
+    "quote": "The property of a female Hindu dying intestate shall devolve according to the rules set out in section 16,― (a) firstly, upon the sons and daughters (including the children of any pre-deceased son or daughter) and the husband;"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The property will be divided among your father’s widow, if any, and you, as a surviving daughter, each taking one share.",
+    "why": "the source does not support it: The statement omits other heirs and specific rules for pre-deceased children."
+   },
+   {
+    "source": "L3",
+    "point": "Your father’s property will devolve upon his daughters, including you, and his husband, if any, as the first order of succession.",
+    "why": "the source does not support it: The statement omits the order of succession for other heirs if daughters and husband are absent."
+   },
+   {
+    "source": "L1",
+    "point": "If your father had any pre-deceased sons or daughters, their children would take a share, but you, as a surviving daughter, would still be entitled to a share.",
+    "why": "the source does not support it: The statement correctly reflects the rules but incorrectly implies surviving daughters always get a share."
+   },
+   {
+    "source": "L1",
+    "point": "You, as a surviving daughter, are entitled to an equal share in the property with your father’s surviving sons and his mother, if any.",
+    "why": "the source does not support it: The statement omits the condition about pre-deceased siblings and their branches."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe surviving sons and daughters and the mother of the intestate shall each take one share.\n\nDETAILS\n1. Inheritance of Property: The property of a female Hindu who dies without a will shall first go to her sons, daughters, the children of any deceased son or daughter, and her husband.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D11",
+  "q": "I lived with my partner for five years without marriage and he beats me. Can I get protection under the law?",
+  "seconds": 22,
+  "asked_back": [
+   "If you or someone else is in danger now, call 112 (emergency) or 181 (women's helpline).\nI understood: I lived with my partner for five years without marriage and he beats me. Can I get protection under the law?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "I lived with my partner for five years without marriage and he beats me. Can I get protection under the law?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 4,
+  "law_hits": [
+   "The Protection of Women from Domestic Violence Act, 2005, section 18 [0.663]",
+   "The Protection of Women from Domestic Violence Act, 2005, section 2 [0.249]"
+  ],
+  "case_hits": [
+   "INDRA SARMA v. V.K.V. SARMA | 2013 INSC 786 | para 10 [0.74]",
+   "SHAURABH KUMAR TRIPATHI v. VIDHI RAWAL | 2025 INSC 734 | para 14 [0.708]",
+   "HIRAL P. HARSORA AND ORS. v. KUSUM NAROTTAMDAS HARSORA AND ORS. | 2016 INSC 955 | para 15 [0.63]",
+   "SARASWATHY v. BABU | 2013 INSC 782 | para 14 [0.561]",
+   "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR | 2026 INSC 784 | para 14 [0.517]"
+  ],
+  "law_points": [
+   {
+    "source": "The Protection of Women from Domestic Violence Act, 2005, section 18",
+    "summary": "The Magistrate can issue a protection order to prevent the respondent from committing acts of domestic violence, such as entering the aggrieved person's workplace or attempting to communicate with her.",
+    "quote": "18. Protection orders.—The Magistrate may, after giving the aggrieved person and the respondent an opportunity of being heard and on being prima facie satisfied that domestic violence has taken place or is likely to take place, pass a protection order in favour of the aggrieved person and prohibit t"
+   },
+   {
+    "source": "The Protection of Women from Domestic Violence Act, 2005, section 18",
+    "summary": "The Magistrate can issue a protection order to prevent the respondent from committing acts of domestic violence, such as entering the aggrieved person's workplace or attempting to communicate with her.",
+    "quote": "18. Protection orders.—The Magistrate may, after giving the aggrieved person and the respondent an opportunity of being heard and on being prima facie satisfied that domestic violence has taken place or is likely to take place, pass a protection order in favour of the aggrieved person and prohibit t"
+   },
+   {
+    "source": "The Protection of Women from Domestic Violence Act, 2005, section 18",
+    "summary": null,
+    "quote": "The Magistrate may, after giving the aggrieved person and the respondent an opportunity of being heard and on being prima facie satisfied that domestic violence has taken place or is likely to take place, pass a protection order in favour of the aggrieved person and prohibit the respondent from—"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "SHAURABH KUMAR TRIPATHI v. VIDHI RAWAL (2025 INSC 734), paragraph 14",
+    "summary": "The aggrieved person has the right to reside in the shared household, and the respondent cannot evict or exclude her without following legal procedures.",
+    "quote": "17. Right to reside in a shared household.—(1) Notwithstanding anything contained in any other law for the time being in force, every woman in a domestic relationship shall have the right to reside in the shared household, whether or not she has any right, title or beneficial interest in the same. (",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The Magistrate can issue a protection order if domestic violence is established or likely to occur, prohibiting the respondent from committing acts of domestic ",
+    "why": "the source does not support it: No additional information, but misses condition about hearing both parties."
+   },
+   {
+    "source": "C2",
+    "point": "The Magistrate can issue a protection order to prevent the respondent from committing acts of domestic violence, such as entering the aggrieved person's workpla",
+    "why": "the source does not support it: The source does not specify the workplace or communication as prohibited acts."
+   }
+  ],
+  "written": "SHORT ANSWER\nYou may get protection under the law, as the Magistrate can issue a protection order if they believe domestic violence has occurred or is likely to occur.\n\nDETAILS\n1. Protection Order: The Magistrate can issue a protection order to prevent the respondent from committing acts of domestic violence, such as entering the aggrieved person's workplace or attempting to communicate with her.\n2. The Magistrate may, after hearing both parties, issue a protection order if they believe domestic violence has occurred or is likely to occur, and can also order the respondent to stop certain actions.\n3. Residence in Shared Household: Every woman in a domestic relationship has the right to reside in the shared household, and the respondent may not evict or exclude her without following legal procedures.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D12",
+  "q": "Can a person be convicted only on the basis of a dying declaration?",
+  "seconds": 18,
+  "asked_back": [],
+  "understood": "Can a person be convicted only on the basis of a dying declaration?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 84 [0.429]",
+   "The Bharatiya Sakshya Adhiniyam, 2023, section 26 [0.312]",
+   "The Bharatiya Sakshya Adhiniyam, 2023, section 6 [0.295]",
+   "The Bharatiya Sakshya Adhiniyam, 2023, section 107 [0.168]"
+  ],
+  "case_hits": [
+   "SANJAY KUMAR SHARMA v. STATE OF BIHAR & ORS. | 2026 INSC 223 | para 10 [1.0]",
+   "Sanjay Kumar Sharma v. State of Bihar & Ors | 2026 INSC 223 | para 10 [1.0]",
+   "TARUN SHARMA v. STATE OF HARYANA | 2025 INSC 1139 | para 62 [0.999]",
+   "NAEEM v. STATE OF UTTAR PRADESH | 2024 INSC 169 | para 6 [0.999]",
+   "KRISHAN v. STATE OF HARYANA | 2012 INSC 605 | para 8 [0.999]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "Sanjay Kumar Sharma v. State of Bihar & Ors (2026 INSC 223), paragraph 10",
+    "summary": "A dying declaration can be the sole basis of conviction if it inspires the full confidence of the court.",
+    "quote": "22. The analysis of the above decisions clearly shows that: (i) Dying declaration can be the sole basis of conviction if it inspires the full confidence of the court.",
+    "notes": []
+   },
+   {
+    "source": "TARUN SHARMA v. STATE OF HARYANA (2025 INSC 1139), paragraph 62",
+    "summary": "A dying declaration can be the sole basis of conviction if it inspires the full confidence of the court.",
+    "quote": "22. The analysis of the above decisions clearly shows that: (i) Dying declaration can be the sole basis of conviction if it inspires the full confidence of the court.",
+    "notes": [
+     "This wording is a quotation inside the judgment; it may not be that court's own view."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "A dying declaration can be the sole basis of conviction if it inspires the full confidence of the court.",
+    "why": "the source does not support it: The statement accurately reflects the source but omits other important conditions."
+   },
+   {
+    "source": "C4",
+    "point": "A dying declaration can be the sole basis of conviction if it inspires the full confidence of the court.",
+    "why": "the source does not support it: The statement accurately reflects one of the factors laid down but omits other important conditions."
+   },
+   {
+    "source": "L2",
+    "point": "A dying declaration is relevant when made by a person as to the cause of his death or the circumstances of the transaction that resulted in his death, regardles",
+    "why": "the source does not support it: The statement omits the condition that the declaration must come into question regarding the cause of death."
+   }
+  ],
+  "written": "SHORT ANSWER\nA dying declaration can be enough to convict someone if the court fully believes it.\n\nDETAILS\n1. Dying Declaration: A dying declaration can be used to convict a person if it inspires the full confidence of the court.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D13",
+  "q": "The police refused to register my FIR for theft of my bike. What can I do?",
+  "seconds": 22,
+  "asked_back": [
+   "I understood: The police refused to register my FIR for theft of my bike. What can I do?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "The police refused to register my FIR for theft of my bike. What can I do?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 173 [0.954]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 174 [0.758]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 175 [0.584]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 176 [0.42]",
+   "*The Central Excise Act, 1944, section 20 [0.405]"
+  ],
+  "case_hits": [
+   "ANURAG BHATNAGAR & ANR. v. STATE (NCT OF DELHI) & ANR. | 2025 INSC 895 | para 22 [0.983]",
+   "None | 2026 INSC 442 | para 8 [0.981]",
+   "LALITA KUMARI v. GOVERNMENT OF U.P. & OTHERS | 2012 INSC 108 | para 4 [0.959]",
+   "ANURAG BHATNAGAR & ANR. v. STATE (NCT OF DELHI) & ANR. | 2025 INSC 895 | para 40 [0.944]",
+   "None | 2026 INSC 442 | para 6 [0.941]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "ANURAG BHATNAGAR & ANR. v. STATE (NCT OF DELHI) & ANR. (2025 INSC 895), paragraph 22",
+    "summary": "The informant must first approach the officer-in-charge of the police station to lodge an FIR. If the police refuse, the informant can approach the Superintendent of Police.",
+    "quote": "A plain and simple reading of Section 154 CrPC as a whole makes it imperative upon the informant to first approach the officer-in- charge of the police station for the purposes of lodging an FIR in respect of a cognizable offence and where the Police refuses to record such information, the remedy is",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The informant should first approach the officer-in-charge of the police station to register the FIR. If the police refuse, the informant can approach the Superi",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "L1",
+    "point": "If the police refuse to register the FIR, the aggrieved person can send the information to the Superintendent of Police. If the Superintendent of Police is sati",
+    "why": "the section does not govern this situation: Section discusses FIR registration, not refusal to register."
+   },
+   {
+    "source": "C1",
+    "point": "If the Superintendent of Police does not take any action, the informant can approach the Magistrate to get the FIR registered and lodged.",
+    "why": "the source does not support it: The source specifies the informant can only approach the Magistrate if no action is taken by both the officer-in-charge and the Superintendent of Police."
+   },
+   {
+    "source": "L1",
+    "point": "For certain offenses involving women, the information must be recorded by a woman police officer or any woman officer. This is a specific provision and not dire",
+    "why": "the source does not support it: The statement adds 'must' and broadens the context to theft of a bike."
+   }
+  ],
+  "written": "SHORT ANSWER\nAn informant must first go to the police station and approach the officer-in-charge to lodge an FIR. If the police refuse, the informant can go to the Superintendent of Police.\n\nDETAILS\n1. Lodging an FIR: An informant must first go to the police station and approach the officer-in-charge to lodge an FIR. If the police refuse, the informant can go to the Superintendent of Police.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D14",
+  "q": "Is privacy a fundamental right in India?",
+  "seconds": 16,
+  "asked_back": [],
+  "understood": "Is privacy a fundamental right in India?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [],
+  "case_hits": [
+   "JUSTICE K S PUTTASWAMY (RETD.), AND ANR. v. UNION OF INDIA AND ORS. | 2017 INSC 801 | para None [0.997]",
+   "JUSTICE K S PUTTASWAMY (RETD.), AND ANR. v. UNION OF INDIA AND ORS. | 2017 INSC 801 | para 5 [0.996]",
+   "JUSTICE K. S. PUTTASWAMY (RETD.) v. UNION OF INDIA & ORS. | 2018 INSC 880 | para None [0.996]",
+   "JUSTICE K. S. PUTTASWAMY (RETD.) v. UNION OF INDIA & ORS. | 2018 INSC 880 | para None [0.994]",
+   "CENTRAL PUBLIC INFORMATION OFFICER, v. SUBHASH CHANDRA AGARWAL | 2019 INSC 1233 | para 2 [0.992]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "JUSTICE K S PUTTASWAMY (RETD.), AND ANR. v. UNION OF INDIA AND ORS. (2017 INSC 801), unnumbered text",
+    "summary": "The Supreme Court in Puttaswamy (Retd.) v. Union of India recognized privacy as a fundamental right under Part III of the Indian Constitution, viewing it as a primal and inherent right to an individual.",
+    "quote": "Privacy is not just a common law right, but a fundamental right falling in Part III of the Constitution of India as privacy is a primal, natural right which is inherent to an individual.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The Court emphasized that privacy is an inherent and existing right, which should be respected and not ignored without a compelling reason.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "The Court highlighted the importance of privacy in a diverse country like India, emphasizing its need to be recognized as a fundamental right against both state",
+    "why": "the source does not support it: No mention of non-state actors in the source."
+   },
+   {
+    "source": "C3",
+    "point": "The Court explicitly stated that privacy is integral to the fundamental rights recognized by Part III of the Constitution and must be regarded as a fundamental ",
+    "why": "the source does not support it: The source states privacy must be regarded as a fundamental right, not that the Court explicitly stated it.}"
+   },
+   {
+    "source": "C4",
+    "point": "The Court outlined three aspects of the fundamental right to privacy: physical privacy, informational privacy, and privacy of choice, each of which is protected",
+    "why": "the quote is not in the source word for word"
+   }
+  ],
+  "written": "SHORT ANSWER\nPrivacy is a fundamental right in India, specifically recognized as a primal, natural right inherent to an individual under Part III of the Constitution.\n\nDETAILS\n1. Privacy is not just a common law right, but a fundamental right falling in Part III of the Constitution of India as privacy is a primal, natural right which is inherent to an individual.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D15",
+  "q": "Is adultery still a crime in India?",
+  "seconds": 22,
+  "asked_back": [],
+  "understood": "Is adultery still a crime in India?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 58 [0.996]",
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 67 [0.97]",
+   "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR | 2026 INSC 784 | para 19 [0.635]",
+   "VIJAYAKUMAR v. STATE OF TAMIL NADU, REPRESENTED BY THE INSPECTOR OF POLICE | 2026 INSC 525 | para 33 [0.273]",
+   "SALIL DHAWAN v. PRIYANSHI GHAI | 2026 INSC 577 | para 7 [0.116]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "According to the Supreme Court judgment in Joseph Shine v. Union of India (2018), international trends show that very few countries continue to treat adultery a",
+    "why": "the source does not support it: The source mentions that few nations continue to treat adultery as a crime, but does not specify that most retain it only for divorce.}"
+   },
+   {
+    "source": "C4",
+    "point": "In the Supreme Court judgment in Joseph Shine v. Union of India (2019), the Constitution Bench declared Section 497 of the IPC unconstitutional, as it treats th",
+    "why": "the source does not support it: Correct, but omits the part about sexual freedom of the wife depending on husband's consent."
+   },
+   {
+    "source": "C2",
+    "point": "The right of a husband to claim damages from his wife’s paramour was abolished by the Law Reform (Miscellaneous Provisions) Act of 1970 on January 1, 1971.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "According to the Supreme Court judgment in Joseph Shine v. Union of India (2018), international trends show that very few countries continue to treat adultery a",
+    "why": "the source does not support it: The source mentions that few nations continue to treat adultery as a crime, but does not specify that most retain it only for divorce.}"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D16",
+  "q": "Is a consensual relationship between two adult men a crime in India?",
+  "seconds": 17,
+  "asked_back": [],
+  "understood": "Is a consensual relationship between two adult men a crime in India?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 1,
+  "law_hits": [],
+  "case_hits": [
+   "NAVTEJ SINGH JOHAR & ORS. v. UNION OF INDIA THR. SECRETARY MINISTRY OF LAW AND JUSTICE | 2018 INSC 790 | para 156 [0.987]",
+   "NAVTEJ SINGH JOHAR & ORS. v. UNION OF INDIA THR. SECRETARY MINISTRY OF LAW AND JUSTICE | 2018 INSC 790 | para 136 [0.986]",
+   "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR | 2026 INSC 784 | para 19 [0.872]",
+   "SAKSHI v. UNION OF INDIA | 2004 INSC 383 | para 7 [0.844]",
+   "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR | 2026 INSC 784 | para 11 [0.828]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "NAVTEJ SINGH JOHAR & ORS. v. UNION OF INDIA THR. SECRETARY MINISTRY OF LAW AND JUSTICE (2018 INSC 790), paragraph 156",
+    "summary": "Section 377, as it criminalizes consensual sexual relations between LGBT persons of the same sex in private, discriminates against them based on their sexual orientation, which violates their fundamental rights under the Constitution.",
+    "quote": "Section 377 insofar as it criminalises voluntary sexual relations between LGBT persons of the same sex in private, discriminates against them on the basis of their “sexual orientation” which is violative of their fundamental rights guaranteed by Articles 14, 19, and 21 of the Constitution.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "Consensual relationships between adults, including those of the same sex, cannot be classified as criminal offenses in the same category as non-consensual acts ",
+    "why": "the source does not support it: The source supports the statement but does not explicitly mention non-consensual acts or bestiality in the same category. }"
+   },
+   {
+    "source": "C2",
+    "point": "Consensual sexual activities between adults are considered private and do not pose a threat to society or cause injury to others.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "Section 377 criminalizes consensual sexual conduct between adults, which should not be considered a crime, and stigmatizes LGBTQ individuals in society.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "There must be a distinction made between consensual relationships of adults in private, whether they are heterosexual or homosexual in nature.",
+    "why": "the source does not support it: The source uses 'may be' instead of 'must be', altering the statement's mandatory tone."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe relevant provisions of this law insofar as it criminalises voluntary sexual relations between LGBT persons of the same sex in private, discriminates against them on the basis of their “sexual orientation” which is violative of their fundamental rights guaranteed by Articles 14, 19, and 21 of the Constitution.\n\nDETAILS\n1. The relevant provisions of this law insofar as it criminalises voluntary sexual relations between LGBT persons of the same sex in private, discriminates against them on the basis of their “sexual orientation” which is violative of their fundamental rights guaranteed by Articles 14, 19, and 21 of the Constitution.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D17",
+  "q": "Can a terminally ill person make a living will to refuse life support?",
+  "seconds": 30,
+  "asked_back": [],
+  "understood": "Can a terminally ill person make a living will to refuse life support?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "COMMON CAUSE (A REGD. SOCIETY) v. UNION OF INDIA & ANOTHER | 2018 INSC 223 | para 4 [0.953]",
+   "COMMON CAUSE (A REGD. SOCIETY) v. UNION OF INDIA & ANOTHER | 2018 INSC 223 | para 50 [0.95]",
+   "HARISH RANA …APPLICANT v. UNION OF INDIA & ORS | 2026 INSC 222 | para None [0.885]",
+   "HARISH RANA …APPLICANT v. UNION OF INDIA & ORS | 2026 INSC 222 | para None [0.827]",
+   "PYARE LAL v. STATE OF HARYANA | 2020 INSC 457 | para 4 [0.117]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The Supreme Court in acknowledges that terminally ill individuals can make a living will to express their wishes in advance, which can help avoid prolonged pain",
+    "why": "the source does not support it: The source does not explicitly state that terminally ill individuals can make a living will, only that they may express wishes in such a scenario."
+   },
+   {
+    "source": "C2",
+    "point": "The Supreme Court in states that a terminally ill, conscious, and competent patient has the right to refuse medical treatment that merely prolongs life, which c",
+    "why": "the source does not support it: The source does not mention a living will."
+   },
+   {
+    "source": "C3",
+    "point": "The Supreme Court in recognizes the complexity of determining when continued medical treatment for an unconscious or incompetent patient infringes on their dign",
+    "why": "the source does not support it: The source does not mention living wills or explicitly link the decision to refuse life support to them."
+   },
+   {
+    "source": "C4",
+    "point": "The Supreme Court in acknowledges that in cases of irreversible conditions, the continued provision of life support may not be in the best interests of the pati",
+    "why": "the quote reads as a party's argument, not the court's view"
+   },
+   {
+    "source": "not_answered",
+    "point": "The sources do not explicitly state that a terminally ill person can make a living will to refuse life support, but they discuss the rights and wishes of termin",
+    "why": "it names a source that was not given"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D18",
+  "q": "My brother died in police custody. Can our family get compensation?",
+  "seconds": 35,
+  "asked_back": [
+   "I understood: My brother died in police custody. Can our family get compensation?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My brother died in police custody. Can our family get compensation?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [
+   "The Fatal Accidents Act, 1855, section 1A",
+   "The Fatal Accidents Act, 1855, section 1A"
+  ],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Fatal Accidents Act, 1855, section 1A [0.36]",
+   "The Delhi Police Act, 1978, section 44 [0.2]"
+  ],
+  "case_hits": [
+   "RE-INHUMAN CONDITIONS IN 1382 PRISONS v. I.A. NO. 68248 OF 2017 | 2017 INSC 955 | para 47 [0.911]",
+   "D.K. BASU v. STATE OF WEST BENGAL | 1996 INSC 1508 | para None [0.87]",
+   "LAHRA BAI TAMRE & ORS v. STATE OF CHATTISGARH | 2026 INSC 840 | para 2 [0.813]",
+   "SMT. NILABATI BEHERA ALIAS LAUT BEHERA (THROUGH THE SUPREME COURT LEGAL AID COMMITTEE) v. STATE OF ORISSA AND ORS. | 1993 INSC 113 | para None [0.788]",
+   "SUBE SINGH v. STATE OF HARYANA AND ORS. | 2006 INSC 67 | para 14 [0.724]"
+  ],
+  "law_points": [
+   {
+    "source": "The Fatal Accidents Act, 1855, section 1A",
+    "summary": "The compensation awarded in such cases will be distributed among the wife, husband, parent, and child of the deceased, if any, in shares determined by the court.",
+    "quote": "Every such action or suit shall be for the benefit of the wife, husband, parent and child, if any, of the person whose death shall have been so caused, and shall be brought by and in the name of the executor, administrator or representative of the person deceased; and in every such action, the Court"
+   },
+   {
+    "source": "The Fatal Accidents Act, 1855, section 1A",
+    "summary": null,
+    "quote": "Whenever the death of a person shall be caused by wrongful act, neglect or default, and the act, neglect or default is such as would (if death had not ensured) have entitled the party injured to maintain an action and recover damages in respect thereof, the party who would have been liable if death "
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The family can sue for compensation if the death was caused by a wrongful act, neglect, or default of the police, even if the death occurred under circumstances",
+    "why": "the source does not support it: The source does not specify that the police are the party causing wrongful acts. It only states that any person can be liable."
+   },
+   {
+    "source": "C1",
+    "point": "High Courts have awarded compensation in cases where deaths occurred in police custody due to wrongful acts, neglect, or default. The compensation is given to t",
+    "why": "the source does not support it: The source does not specify that compensation is always given to the next of kin, and it does not mention 'wrongful acts' specifically."
+   },
+   {
+    "source": "C2",
+    "point": "The Supreme Court has recognized the issue of custodial violence and the need for compensation for victims and their families. This underscores the importance o",
+    "why": "the source does not support it: The source does not mention compensation for victims and families, nor does it discuss legal remedies."
+   },
+   {
+    "source": "C3",
+    "point": "The Supreme Court has directed the grant of compensation in cases of custodial deaths, indicating that such compensation is a recognized remedy for the family o",
+    "why": "the source does not support it: The source is about a High Court petition, not the Supreme Court making a directive."
+   }
+  ],
+  "written": "SHORT ANSWER\nYour family may get compensation, but the amount will be decided by the court.\n\nDETAILS\n1. Compensation Distribution: Compensation awarded in these cases will be given to the wife, husband, parent, and child of the deceased, if any, in shares decided by the court.\n2. Death Causing Liability: If someone's death is caused by another person's wrongful act, and that act would have allowed the injured party to sue for damages if they hadn't died, the person responsible may be sued for those damages, even if the death was due to a felony.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D19",
+  "q": "My uncle is accused in a criminal case and cannot afford a lawyer. Must the State give him one?",
+  "seconds": 23,
+  "asked_back": [
+   "I understood: My uncle is accused in a criminal case and cannot afford a lawyer. Must the State give him one?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My uncle is accused in a criminal case and cannot afford a lawyer. Must the State give him one?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 341 [0.442]",
+   "The Gram Nyayalayas Act, 2008, section 21 [0.209]",
+   "The Code of Civil Procedure, 1908 [0.174]",
+   "The Code of Civil Procedure, 1908 [0.101]"
+  ],
+  "case_hits": [
+   "SUHAS CHAKMA v. UNION OF INDIA & ORS. | 2024 INSC 813 | para 6 [0.953]",
+   "MOHD. HUSSAIN @ JULFIKAR ALI v. THE STATE (GOVT. OF NCT) DELHI | 2012 INSC 16 | para None [0.929]",
+   "ANOKHILAL v. STATE OF MADHYA PRADESH | 2019 INSC 1399 | para 7 [0.913]",
+   "MOHD. HUSSAIN @ JULFIKAR ALI v. THE STATE (GOVT. OF NCT) DELHI | 2012 INSC 16 | para None [0.911]",
+   "SUNITA DEVI v. THE STATE OF BIHAR & ANR | 2024 INSC 448 | para 20 [0.899]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 341",
+    "summary": "The State is required to assign an advocate for the defence of an accused who cannot afford one, at the expense of the State.",
+    "quote": "Where, in a trial or appeal before a Court, the accused is not represented by an advocate, and where it appears to the Court that the accused has not sufficient means to engage an advocate, the Court shall assign an advocate for his defence at the expense of the State."
+   }
+  ],
+  "case_points": [
+   {
+    "source": "MOHD. HUSSAIN @ JULFIKAR ALI v. THE STATE (GOVT. OF NCT) DELHI (2012 INSC 16), unnumbered text",
+    "summary": "The State is constitutionally mandated to provide free legal services to an accused person who is unable to secure legal services due to indigence.",
+    "quote": "A We may point out to the State of Bihar that it cannot avoid its constitutional obligation to provide free legal services to a poor accused by pleading financial or administrative inability.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The Supreme Court has held that a trial without legal representation for an indigent accused is not reasonable, fair, or just.",
+    "why": "the source does not support it: The source emphasizes the necessity of legal services but does not explicitly state that a trial without representation is not reasonable, fair, or just.}"
+   },
+   {
+    "source": "C2",
+    "point": "The Supreme Court has emphasized that the right to be heard in a criminal trial includes the right to be heard through counsel, which is essential for a fair tr",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "The Magistrate or Sessions Judge must inform the accused of their right to free legal services if they are unable to afford a lawyer due to poverty or indigence",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\ncannot afford an advocate may be provided with one at the State's expense.\n\nDETAILS\n1. The State is constitutionally mandated to provide free legal services to an accused person who is unable to secure legal services due to indigence.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D20",
+  "q": "Can the police handcuff an undertrial prisoner while taking him to court?",
+  "seconds": 19,
+  "asked_back": [],
+  "understood": "Can the police handcuff an undertrial prisoner while taking him to court?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43 [0.718]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 305 [0.101]"
+  ],
+  "case_hits": [
+   "IN RE M.P. DWIVEDI AND ORS. v. . | 1996 INSC 48 | para 3 [0.998]",
+   "CITIZENS FOR DEMOCRACY v. THE STATE OF ASSAM AND ORS. | 1995 INSC 320 | para None [0.996]",
+   "IN RE M.P. DWIVEDI AND ORS. v. . | 1996 INSC 48 | para 3 [0.992]",
+   "PREM SHANKAR SHUKLA v. DELHI ADMINISTRATION | 1980 INSC 96 | para 6 [0.99]",
+   "PREM SHANKAR SHUKLA v. DELHI ADMINISTRATION | 1980 INSC 96 | para 6 [0.987]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "CITIZENS FOR DEMOCRACY v. THE STATE OF ASSAM AND ORS. (1995 INSC 320), unnumbered text",
+    "summary": "The police and jail authorities cannot handcuff prisoners on their own initiative while transporting them from jail to court.",
+    "quote": "The police and the jail authorities, on their own, shall have no authority to dire~t the hand- D cuffing of any inmate of a jail in the country or during transport from one jail to another or from jail to court and back",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "Handcuffing can be permitted by a Magistrate if there is a well-grounded inference that a prisoner is likely to escape or if there is concrete proof of the pris",
+    "why": "the source does not support it: The source specifies 'Save in rare cases of concrete proof' instead of 'if there is concrete proof'."
+   },
+   {
+    "source": "C1",
+    "point": "Extra armed guards can be deployed to prevent escape attempts, but this does not justify handcuffing prisoners as a routine practice.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "L1",
+    "point": "The use of force, including handcuffing, cannot result in the death of a person who is not accused of an offence punishable with death or life imprisonment.",
+    "why": "the section does not govern this situation: Section discusses death, not handcuffing for transportation."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe police cannot handcuff an undertrial prisoner while taking him to court on their own initiative.\n\nDETAILS\n1. The police and jail authorities cannot handcuff prisoners on their own initiative while transporting them from jail to court.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D21",
+  "q": "My father died in a road accident. How is compensation calculated for his family?",
+  "seconds": 16,
+  "asked_back": [
+   "I understood: My father died in a road accident. How is compensation calculated for his family?\nPlease tell me: in which state or city did this happen?"
+  ],
+  "understood": "My father died in a road accident. How is compensation calculated for his family?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Code on Social Security, 2020, section 76 [0.128]",
+   "The Code on Social Security, 2020, section 32 [0.124]"
+  ],
+  "case_hits": [
+   "BIJOY KUMAR DUGAR v. BIDYADHAR DUTT AND ORS. | 2006 INSC 131 | para None [0.992]",
+   "SMT. SARLA VERMA & ORS. v. DELHI TRANSPORT CORPORATION & ANR. | 2009 INSC 506 | para 9 [0.943]",
+   "P. S. SOMANATHAN AND ORS. v. DISTRICT INSURANCE OFFICER AND ANR. | 2011 INSC 131 | para 12 [0.942]",
+   "MG. DIR., BANGALORE METROPOLITAN TPT. CORP. v. SAROJAMMA & ANR. | 2008 INSC 510 | para 8 [0.931]",
+   "THE MANAGING DIRECTOR, TNSTC v. SRIPRIYAND ORS. | 2007 INSC 264 | para 5 [0.924]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "BIJOY KUMAR DUGAR v. BIDYADHAR DUTT AND ORS. (2006 INSC 131), unnumbered text",
+    "summary": "The compensation is calculated based on the deceased's annual earnings and the amount spent on dependants, then multiplied by a factor considering various imponderables.",
+    "quote": "While calculating the compensation, annual dependency of the dependants should be determined in terms of the annual loss, according to them, due to the abrupt termination of life. To determine the quantum of compensation, the earnings of the deceased B at the time of the accident and the amount, whi",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The compensation is determined by the deceased's age, income, and the number of dependents.",
+    "why": "the source does not support it: The statement omits the detailed steps and conditions for determining the compensation."
+   },
+   {
+    "source": "C3",
+    "point": "The compensation is determined by the deceased's age, income, and the number of dependents.",
+    "why": "the source does not support it: The statement omits the detailed steps for determining the multiplicand and multiplier."
+   },
+   {
+    "source": "C2",
+    "point": "The compensation calculation involves adjustments to the income, deduction of personal living expenses, and application of a multiplier based on the deceased's ",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nCompensation is calculated based on the deceased's annual earnings, the amount spent on dependants, and a factor considering various imponderables.\n\nDETAILS\n1. Compensation Calculation: Compensation is calculated based on the deceased's annual earnings, the amount spent on dependants, and a factor considering various imponderables.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- This may not answer every part of your question.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D22",
+  "q": "When is a doctor criminally liable if a patient dies because of negligence?",
+  "seconds": 17,
+  "asked_back": [],
+  "understood": "When is a doctor criminally liable if a patient dies because of negligence?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 106 [0.575]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.303]"
+  ],
+  "case_hits": [
+   "DR. SURESH GUPTA v. GOVT. OF N.C.T. OF DELHI AND ANR. | 2004 INSC 418 | para 3 [0.996]",
+   "DR. SURESH GUPTA v. GOVT. OF N.C.T. OF DELHI AND ANR. | 2004 INSC 418 | para 3 [0.994]",
+   "JACOB MATHEW v. STATE OF PUNJAB AND ANR. | 2005 INSC 334 | para 5 [0.977]",
+   "KUSUM SHARMA & OTHERS v. BATRA HOSPITAL & MEDICAL RESEARCH CENTRE & OTHERS | 2010 INSC 95 | para 10 [0.958]",
+   "MRS. KALYANI RAJAN v. INDRAPRASTHA APOLLO HOSPITAL & ORS. | 2023 INSC 921 | para 29 [0.912]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "DR. SURESH GUPTA v. GOVT. OF N.C.T. OF DELHI AND ANR. (2004 INSC 418), paragraph 3",
+    "summary": "Criminal liability for a doctor's negligence requires a high standard of negligence, such as gross negligence or recklessness, not just a lack of care.",
+    "quote": "G For fixing criminal liability on a doctor or surgeon, the standard of negligence required to be proved should be so high as can be described as \"gross negligence\" or recklessness\". It is not merely lack of necessary care, attention and skill",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "A registered medical practitioner can be criminally liable for causing a patient's death due to negligence, with a maximum sentence of two years' imprisonment.",
+    "why": "the source does not support it: The source specifies a maximum sentence of up to five years, not two years."
+   },
+   {
+    "source": "C2",
+    "point": "A doctor can be convicted of manslaughter or reckless and negligent act, but such convictions can be quashed if the degree of negligence is not gross and does n",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C3",
+    "point": "A doctor is not criminally responsible for a patient's death unless the negligence or incompetence shows such disregard for life and safety as to amount to a cr",
+    "why": "the source does not support it: The source specifies 'disregard for life and safety of others', not 'life and safety'."
+   },
+   {
+    "source": "C4",
+    "point": "The Indian Penal Code provides protection to medical professionals, ensuring that they are not criminally liable for mere negligence that would only result in c",
+    "why": "the source does not support it: The source specifies 'gross negligence' for criminal liability, not mere negligence."
+   }
+  ],
+  "written": "SHORT ANSWER\nA doctor is criminally liable if the negligence is of a high standard, such as gross negligence or recklessness, not just a lack of care.\n\nDETAILS\n1. Negligence by Doctors: For a doctor to be criminally liable, the negligence must be of a high standard, such as gross negligence or recklessness, and not just a lack of care.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D23",
+  "q": "Two FIRs were registered against me for the same incident. Is that allowed?",
+  "seconds": 15,
+  "asked_back": [
+   "I understood: Two FIRs were registered against me for the same incident. Is that allowed?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "Two FIRs were registered against me for the same incident. Is that allowed?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [],
+  "case_hits": [
+   "Rahul Gupta v. Station House Officer and others | 2026 INSC 374 | para 19 [0.998]",
+   "ANJU CHAUDHARY v. STATE OF U.P. & ANR. | 2012 INSC 606 | para None [0.997]",
+   "RUTVIJ BHAGAT SINGH WAKHARE v. THE STATE OF MAHARASHTRA & ORS | 2026 INSC 740 | para 14 [0.997]",
+   "RUTVIJ BHAGAT SINGH WAKHARE v. THE STATE OF MAHARASHTRA & ORS | 2026 INSC 740 | para 14 [0.997]",
+   "SHIV SHANKAR SINGH v. STATE OF BIHAR & ANR. | 2011 INSC 812 | para 6 [0.996]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "RUTVIJ BHAGAT SINGH WAKHARE v. THE STATE OF MAHARASHTRA & ORS (2026 INSC 740), paragraph 14",
+    "summary": "A second FIR cannot be registered for the same incident or occurrence or incidents forming part of the same transaction.",
+    "quote": "This Court has consistently held that there cannot be a second FIR in respect of the same incident or occurrence or in respect of the incidents which form a part of the same transaction.",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "A second FIR can be registered if it presents a rival version or counter claim to the first FIR.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "A second FIR can be registered if it is a counter-complaint or presents a rival version of the facts already covered in the first FIR.",
+    "why": "the source does not support it: The statement accurately reflects one of the principles but omits other valid reasons for registering a second FIR."
+   },
+   {
+    "source": "C2",
+    "point": "A second FIR is permissible if the version presented is different and the incidents or crimes are distinct from the first FIR.",
+    "why": "the source does not support it: The source does not explicitly state that the version must be different; it focuses on whether the incidents are distinct."
+   },
+   {
+    "source": "C4",
+    "point": "A second FIR can be registered if the incident is separate, the offences are similar or different, or the subsequent crime is of such magnitude that it does not",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nNo, that is not allowed as any person may not register a second FIR for the same incident or incidents that are part of the same transaction.\n\nDETAILS\n1. Duplicate FIRs Not Allowed: Any person may not register a second FIR for the same incident or incidents that are part of the same transaction.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D24",
+  "q": "When can a High Court quash an FIR?",
+  "seconds": 15,
+  "asked_back": [],
+  "understood": "When can a High Court quash an FIR?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 173 [0.699]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 174 [0.688]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.686]",
+   "*The Central Excise Act, 1944, section 20 [0.438]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 175 [0.412]"
+  ],
+  "case_hits": [
+   "SATVINDER KAUR v. STATE (GOVT. OF N.C.T. OF DELHI) AND ANR. | 1999 INSC 455 | para None [0.987]",
+   "VARINDER SINGH v. STATE OF PUNJAB & ANR. | 2014 INSC 33 | para 11 [0.986]",
+   "STATE OF JHARKHAND v. DR. NISHKANT DUBEY & ORS. | 2025 INSC 94 | para 30 [0.976]",
+   "M.NARAYANDAS v. STATE OF KARNATAKA AND ORS. | 2003 INSC 499 | para None [0.974]",
+   "MUKESH SINGH v. STATE (NARCOTIC BRANCH OF DELHI) | 2020 INSC 524 | para 8 [0.973]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "SATVINDER KAUR v. STATE (GOVT. OF N.C.T. OF DELHI) AND ANR. (1999 INSC 455), unnumbered text",
+    "summary": "The High Court cannot quash an FIR based on territorial jurisdiction of the Investigating Officer, as the officer has statutory authority to investigate cognizable cases.",
+    "quote": "1.1. The S.H.O. has statutory authority under Sec. 156 of A the Criminal Procedure Code to investigate any cognizable case for which an FIR is lodged. Thus, High Court committed grave error in quashing the FIR on the ground that Investigating Officer has no territorial juris- diction to investigate ",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The High Court has the power to quash an FIR under Section 482 of the Code of Criminal Procedure.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "The High Court can quash an FIR if the allegations in the FIR do not prima facie constitute any offence or make out a case against the accused.",
+    "why": "the source does not support it: The source includes additional conditions (e.g., allegations must be uncontroverted, and no cognizable offence). "
+   },
+   {
+    "source": "C3",
+    "point": "The High Court can quash an FIR if the allegations do not constitute any offence or if there is an express legal bar to the institution and continuance of the p",
+    "why": "the source does not support it: The statement omits 'prima facie' and 'in their entirety', altering the precise conditions. "
+   }
+  ],
+  "written": "SHORT ANSWER\nThe High Court cannot quash an FIR based on the territorial jurisdiction of the Investigating Officer, as the officer has statutory authority to investigate cognizable cases.\n\nDETAILS\n1. FIR Jurisdiction: The High Court cannot quash an FIR based on the territorial jurisdiction of the Investigating Officer, as the officer has statutory authority to investigate cognizable cases.\n\nIMPORTANT\n- This may not answer every part of your question.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D25",
+  "q": "Can a criminal case be closed if both sides settle, even if the offence is not compoundable?",
+  "seconds": 28,
+  "asked_back": [],
+  "understood": "Can a criminal case be closed if both sides settle, even if the offence is not compoundable?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Coinage Act, 2011, section 19 [0.821]",
+   "The Dowry Prohibition Act, 1961, section 8 [0.62]",
+   "The Surrogacy (Regulation) Act, 2021, section 43 [0.575]",
+   "The Companies Act, 2013, section 441 [0.569]",
+   "The Recycling of Ships Act, 2019, section 35 [0.394]",
+   "The Drugs and Cosmetics Act, 1940, section 32B [0.374]"
+  ],
+  "case_hits": [
+   "MANOJ SHARMA v. STATE & ORS. | 2008 INSC 1166 | para 1 [0.994]",
+   "NARINDER SINGH & ORS. v. STATE OF PUNJAB & ANR. | 2014 INSC 217 | para 14 [0.994]",
+   "RAMJI LAL BAIRWA & ANR. v. STATE OF RAJASTHAN & ORS. | 2024 INSC 846 | para 24 [0.991]",
+   "RAMGOPAL & ANR. v. THE STATE OF MADHYA PRADESH | 2021 INSC 568 | para 10 [0.99]",
+   "NAUSHEY ALI & ORS. v. STATE OF U.P. & ANR. | 2025 INSC 182 | para 6 [0.989]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "NARINDER SINGH & ORS. v. STATE OF PUNJAB & ANR. (2014 INSC 217), paragraph 14",
+    "summary": "The High Court can quash criminal proceedings for non-compoundable offences if the dispute between the offender and the victim has been settled, and the continuation of the proceedings would be futile, with the ultimate goal of restoring peace and securing justice.",
+    "quote": "As to under what circumstances the criminal proceedings in a non-compoundable case be quashed when C there is a settlement between the parties, the Court provided the following guidelines: \"Where the High Court quashes a criminal proceeding having regard to the facts that the dispute between the off",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "Cases under Section 302 IPC or other serious offences cannot be compounded and cannot be quashed by the High Court on the basis of a compromise.",
+    "why": "the source does not support it: The source states that such cases cannot be compounded but proceedings cannot be quashed by the High Court on the basis of a compromise."
+   },
+   {
+    "source": "C3",
+    "point": "The High Court can quash criminal proceedings for non-compoundable offences if the dispute between the offender and the victim has been settled, and the continu",
+    "why": "the source does not support it: The source specifies that such quashing applies only when offences are not compoundable, not all non-compoundable offences."
+   },
+   {
+    "source": "C4",
+    "point": "The High Court can quash criminal proceedings for non-compoundable offences if the parties have amicably settled their dispute and the victim consents to the nu",
+    "why": "the source does not support it: The source specifies 'in exercise of its inherent powers under Section 482 Cr.P.C.', which is not mentioned in the statement."
+   },
+   {
+    "source": "L1",
+    "point": "Offences under the Coinage Act, 2011, are cognizable, bailable, but not compoundable.",
+    "why": "the section does not govern this situation: Different Act, not Indian Act."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe High Court may quash criminal proceedings for non-compoundable offences if the offender and the victim have settled their dispute and continuing the proceedings would be futile, to restore peace and secure justice.\n\nDETAILS\n1. Quashing Criminal Proceedings: The High Court may quash criminal proceedings for non-compoundable offences if the offender and the victim have settled their dispute and continuing the proceedings would be futile, to restore peace and secure justice.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D26",
+  "q": "Can the Supreme Court grant a divorce when the marriage has irretrievably broken down?",
+  "seconds": 22,
+  "asked_back": [],
+  "understood": "Can the Supreme Court grant a divorce when the marriage has irretrievably broken down?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 3,
+  "law_hits": [
+   "The Special Marriage Act, 1954, section 23 [0.293]"
+  ],
+  "case_hits": [
+   "DR. NIRMAL SINGH PANESAR v. MRS. PARAMJIT KAUR PANESAR @ AJINDER KAUR PANESAR | 2023 INSC 896 | para 16 [0.999]",
+   "PRAKASHCHANDRA JOSHI v. KUNTAL PRAKASHCHANDRA JOSHI @ KUNTAL VISANJI SHAH | 2024 INSC 55 | para 14 [0.999]",
+   "AMUTHA v. A.R. SUBRAMANIAN | [2024] 12 S.C.R. 755 | para 32 [0.999]",
+   "NEHA LAL v. ABHISHEK KUMAR | 2026 INSC 73 | para 11 [0.999]",
+   "DHANANJAY RATHI v. RUCHIKA RATHI | 2026 INSC 360 | para 45 [0.998]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "DR. NIRMAL SINGH PANESAR v. MRS. PARAMJIT KAUR PANESAR @ AJINDER KAUR PANESAR (2023 INSC 896), paragraph 16",
+    "summary": "The Supreme Court can grant a divorce based on the irretrievable breakdown of marriage, but it is not a matter of right. The court must exercise this discretion carefully, considering various factors to ensure complete justice for both parties.",
+    "quote": "grant of divorce on the ground of irretrievable breakdown of marriage by this Court is not a matter of right, but a discretion which is to be exercised with great care and caution, keeping in mind several factors ensuring that ‘complete justice’ is done to both parties.",
+    "notes": []
+   },
+   {
+    "source": "PRAKASHCHANDRA JOSHI v. KUNTAL PRAKASHCHANDRA JOSHI @ KUNTAL VISANJI SHAH (2024 INSC 55), paragraph 14",
+    "summary": "The Supreme Court can grant a divorce based on the irretrievable breakdown of marriage, but it is not a matter of right. The court must exercise this discretion carefully, considering various factors to ensure complete justice for both parties.",
+    "quote": "grant of divorce on the ground of irretrievable breakdown of marriage by this Court is not a matter of right, but a discretion which is to be exercised with great care and caution, keeping in mind several factors ensuring that ‘complete justice’ is done to both parties.",
+    "notes": [
+     "This wording is a quotation inside the judgment; it may not be that court's own view."
+    ]
+   },
+   {
+    "source": "NEHA LAL v. ABHISHEK KUMAR (2026 INSC 73), paragraph 11",
+    "summary": "While the 1955 Act does not recognize irretrievable breakdown as a ground for divorce, the Supreme Court can still dissolve a marriage that has irretrievably broken down under its powers under Article 142 of the Constitution.",
+    "quote": "irretrievable breakdown of marriage is not a ground for divorce under the 1955 Act, however, the same does not debar this Court to exercise the power to dissolve a broken and shattered marriage in exercise of its power under Article 142 of the Constitution of India.",
+    "notes": []
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C3",
+    "point": "The Supreme Court can grant a divorce based on the irretrievable breakdown of marriage, even though it is not a statutory ground for divorce under the Hindu Mar",
+    "why": "the source does not support it: The statement accurately reflects the source but adds 'dissolve a marriage,' which is not in the original."
+   },
+   {
+    "source": "L1",
+    "point": "The grounds for judicial separation include those that might also be grounds for divorce, such as irretrievable breakdown of marriage. This suggests that the Su",
+    "why": "the source does not support it: The source only lists grounds for judicial separation and does not mention the Supreme Court's role."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe Supreme Court may grant a divorce based on the irretrievable breakdown of marriage, but it is not a matter of right. The court must consider various factors carefully to ensure complete justice for both parties.\n\nDETAILS\n1. Divorce Discretion: The Supreme Court may grant a divorce based on the irretrievable breakdown of marriage, but it is not a matter of right. The court must consider various factors carefully to ensure complete justice for both parties.\n2. While the 1955 Act does not recognize irretrievable breakdown as a ground for divorce, the Supreme Court can still dissolve a marriage that has irretrievably broken down under its powers under Article 142 of the Constitution.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D27",
+  "q": "Is the sedition law still in force in India?",
+  "seconds": 14,
+  "asked_back": [],
+  "understood": "Is the sedition law still in force in India?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [],
+  "case_hits": [
+   "VINOD DUA v. UNION OF INDIA & ORS. | 2021 INSC 304 | para 15 [0.675]",
+   "VINOD DUA v. UNION OF INDIA & ORS. | 2021 INSC 304 | para 15 [0.577]",
+   "THE STATE OF HARYANA v. KRISHAN KUMAR & ORS | 2026 INSC 63 | para 27 [0.506]",
+   "BRIJ BHUSHAN AND ANOTHER v. THE STATE OF DELHI. | 1950 INSC 15 | para None [0.479]",
+   "KEDAR NATH SINGH v. STATE OF BIHAR | 1962 INSC 17 | para None [0.474]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "THE STATE OF HARYANA v. KRISHAN KUMAR & ORS (2026 INSC 63), paragraph 27",
+    "summary": "The sedition law, which was in force at the commencement of the Constitution of India, continues to be in force unless repealed or amended by the Legislature.",
+    "quote": "“repeals” of the laws which were in force in the territory of India immediately on the commencement of the Constitution of India, shall continue to be in force until altered, repealed or amended by the Legislature or other competent authority.",
+    "notes": []
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The sedition law in India has not changed since the 19th century, as evidenced by a statement from 1867-71.",
+    "why": "it states a number that is not in the source: [19]"
+   },
+   {
+    "source": "C2",
+    "point": "The sedition law in India is considered to be within the limits laid down in clause (2) of Article 19 of the Constitution of India.",
+    "why": "the source does not support it: The source states that the law will be within limits if context is considered, not that it is within limits by default."
+   },
+   {
+    "source": "C4",
+    "point": "The sedition law in India aims to check sedition, but it does not consider isolated, mildly seditious acts as a threat to the security of the State.",
+    "why": "the source does not support it: The source does not explicitly state that isolated, mildly seditious acts are not considered a threat."
+   },
+   {
+    "source": "C1",
+    "point": "Sedition is defined as a comprehensive term that includes practices calculated to disturb the tranquillity of the State and subvert the Government and laws of t",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe sedition law is still in effect in India unless the Indian Legislature decides to repeal or amend it.\n\nDETAILS\n1. Sedition Law Continues: The sedition law is still in effect unless the Indian Legislature decides to repeal or amend it.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D28",
+  "q": "My cousin was caught with a commercial quantity of ganja. Can he get bail?",
+  "seconds": 25,
+  "asked_back": [
+   "I understood: My cousin was caught with a commercial quantity of ganja. Can he get bail?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My cousin was caught with a commercial quantity of ganja. Can he get bail?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 37 [0.961]",
+   "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 30 [0.794]"
+  ],
+  "case_hits": [
+   "STATE BY THE INSPECTOR OF POLICE v. B. RAMU | 2024 INSC 114 | para 8 [0.984]",
+   "NIKESH TARACHAND SHAH v. UNION OF INDIA & ANR. | 2017 INSC 1137 | para 10 [0.96]",
+   "THE STATE OF MEGHALAYA v. LALRINTLUANGA SAILO & ANR. | 2024 INSC 537 | para None [0.954]",
+   "STATE OF PUNJAB v. BALRAJ SINGH @ BILLA | 2026 INSC 618 | para 14 [0.932]",
+   "BASHEER@ N.P. BASHEER v. STATE OF KERALA | 2004 INSC 92 | para None [0.923]"
+  ],
+  "law_points": [
+   {
+    "source": "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 37",
+    "summary": "Under Section 37 of the Narcotic Drugs and Psychotropic Substances Act, 1985, a person accused of an offence involving a commercial quantity of ganja cannot be granted bail unless the Public Prosecutor has the opportunity to oppose the application and the court is satisfied that the accused is not likely to commit any offence while on bail.",
+    "quote": "no person accused of an offence punishable for [offences under section 19 or section 24 or section 27A and also for offences involving commercial quantity] shall be released on bail or on his own bond unless— (i) the Public Prosecutor has been given an opportunity to oppose the application for such "
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "Section 37 of the Narcotic Drugs and Psychotropic Substances Act, 1985, specifically addresses the bail conditions for offences involving a commercial quantity ",
+    "why": "the source does not support it: The source does not mention ganja specifically."
+   },
+   {
+    "source": "C2",
+    "point": "Section 37 of the Narcotic Drugs and Psychotropic Substances Act, 1985, applies to offences involving a commercial quantity of narcotic drugs or psychotropic su",
+    "why": "the source does not support it: No mention of ganja, and the statement implies Section 37 applies to all commercial quantities, while the source specifies conditions under Section 37 for bail. "
+   },
+   {
+    "source": "C3",
+    "point": "Section 37 of the Narcotic Drugs and Psychotropic Substances Act, 1985, mandates that a finding must be recorded under Section 37(1)(b)(ii) before granting bail",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C4",
+    "point": "In cases involving a commercial quantity of narcotic drugs or psychotropic substances, the court must ensure that the accused meets the conditions under Section",
+    "why": "the source does not support it: Changes 'may' to 'must'."
+   }
+  ],
+  "written": "SHORT ANSWER\nNo person accused of an offence punishable for offences under this law and also for offences involving commercial quantity shall be released on bail or on his own bond unless— (i) the Public Prosecutor has been given an opportunity to oppose the application for such release, and (ii) where the Public Prosecutor opposes the application, the court is satisfied that there are reasonable grounds for believing that he is not guilty of such offence and that he is not likely to commit any offence while on bail.\n\nDETAILS\n1. Offences to be cognizable and non-bailable: No person accused of an offence punishable for offences under this law and also for offences involving commercial quantity shall be released on bail or on his own bond unless— (i) the Public Prosecutor has been given an opportunity to oppose the application for such release, and (ii) where the Public Prosecutor opposes the application, the court is satisfied that there are reasonable grounds for believing that he is not guilty of such offence and that he is not likely to commit any offence while on bail.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D29",
+  "q": "mera pati dahej ke liye mujhe maarta hai, kya main divorce le sakti hoon?",
+  "seconds": 20,
+  "asked_back": [
+   "If you or someone else is in danger now, call 112 (emergency) or 181 (women's helpline).\nI understood: My husband beats me for the dowry, can I get a divorce?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My husband beats me for the dowry, can I get a divorce?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [
+   "The Special Marriage Act, 1954, section 27"
+  ],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Special Marriage Act, 1954, section 35 [0.483]",
+   "The Special Marriage Act, 1954, section 27 [0.442]"
+  ],
+  "case_hits": [
+   "ARTI MEHTA & ORS v. THE STATE OF MADHYA PRADESH & ANR | 2026 INSC 533 | para 22 [0.839]",
+   "U. SUVETHA v. STATE BY INSPECTOR OF POLICE AND ANOTHER | 2009 INSC 740 | para 4 [0.836]",
+   "UMAKANT & ANR. v. STATE OF CHHATISGARH | 2014 INSC 447 | para 11 [0.691]",
+   "DURGESH SHARMA v. JAYSHREE | 2008 INSC 1096 | para 6 [0.679]",
+   "DR. SUSHIL KUMAR PURBEY & ANR v. THE STATE OF BIHAR | 2026 INSC 212 | para 3 [0.67]"
+  ],
+  "law_points": [
+   {
+    "source": "The Special Marriage Act, 1954, section 27",
+    "summary": "The Special Marriage Act, 1954, allows for a divorce petition to be filed on the ground that the respondent has treated the petitioner with cruelty since the marriage was solemnized.",
+    "quote": "d) has since the solemnization of the marriage treated the petitioner with cruelty; or"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The wife in experienced physical abuse from her husband, which includes beating and torture, and her mother-in-law was also involved in abetting the husband. Th",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "The wife in was subjected to cruelty and harassment by her husband, which included living with him in a government accommodation. This case indicates that the h",
+    "why": "the source does not support it: The source does not explicitly state the husband's behavior was abusive, only that the wife faced cruelty and harassment."
+   },
+   {
+    "source": "L1",
+    "point": "The respondent in a divorce proceeding can make a counter-claim for relief if the petitioner has treated them with cruelty. If the cruelty is proven, the court ",
+    "why": "the section does not govern this situation: Section is about counter-claims, not initial grounds for divorce."
+   },
+   {
+    "source": "L2",
+    "point": "A wife can present a petition for divorce on the ground that the husband has treated her with cruelty since the marriage was solemnized. This provision supports",
+    "why": "the quote is not in the source word for word"
+   }
+  ],
+  "written": "SHORT ANSWER\nD) has since the solemnization of the marriage treated the petitioner with cruelty; or.\n\nDETAILS\n1. Divorce: D) has since the solemnization of the marriage treated the petitioner with cruelty; or.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D30",
+  "q": "My landlord cut my electricity to force me to leave the flat. Is that legal?",
+  "seconds": 14,
+  "asked_back": [
+   "I understood: My landlord cut my electricity to force me to leave the flat. Is that legal?\nPlease tell me: in which state or city did this happen?"
+  ],
+  "understood": "My landlord cut my electricity to force me to leave the flat. Is that legal?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Delhi Rent Control Act, 1958, section 45 [0.184]"
+  ],
+  "case_hits": [
+   "SAHELI, A WOMEN'S RESOURCES CENTRE, THROUGH MS. NALINI BHANOT AND ORS. v. COMMISSIONER OF POLICE, DELHI POLICE HEAD QUARTERS AND ORS. | 1989 INSC 386 | para None [0.834]",
+   "SMT. PUSHPA DEVI & ORS. v. MILKHI RAM | 1990 INSC 29 | para 3 [0.527]",
+   "MAHABIR PRASAD VERMA v. DR. SURINDER KAUR | 1982 INSC 46 | para 4 [0.44]",
+   "THE DIRECTOR, PRASAR BHARATI v. COMMISSIONER OF INCOME TAX, THIRUVANTHAPURAM | 2018 INSC 298 | para 38 [0.385]",
+   "G.REGHUNATHAN v. K.V. VARGHESE | 2005 INSC 371 | para 13 [0.355]"
+  ],
+  "law_points": [
+   {
+    "source": "The Delhi Rent Control Act, 1958, section 45",
+    "summary": "The Delhi Rent Control Act, 1958, prohibits landlords from cutting off essential supplies like electricity without just cause.",
+    "quote": "No landlord either himself or through any person purporting to act on his behalf shall without just and sufficient cause cut off or withhold any essential supply or service enjoyed by the tenant in respect of the premises let to him."
+   },
+   {
+    "source": "The Delhi Rent Control Act, 1958, section 45",
+    "summary": "The Controller can pass an interim order to restore amenities without giving notice to the landlord if the supply or service was cut off without just cause.",
+    "quote": "Explanation.—An interim order may be passed under this sub-section without giving notice to the landlord."
+   }
+  ],
+  "case_points": [],
+  "rejected": [],
+  "written": "SHORT ANSWER\nNo, it is not legal for a landlord to cut off essential supplies like electricity without just and sufficient cause.\n\nDETAILS\n1. No landlord either himself or through any person purporting to act on his behalf shall without just and sufficient cause cut off or withhold any essential supply or service enjoyed by the tenant in respect of the premises let to him.\n2. Interim Order for Amenities: The Controller may pass an interim order to restore amenities without giving notice to the landlord if the supply or service was cut off without just cause.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- This may not answer every part of your question.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": true
+ }
+]

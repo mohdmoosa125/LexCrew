@@ -1,0 +1,51 @@
+[
+ {
+  "id": "D01",
+  "q": "When can a court give the death penalty for murder?",
+  "seconds": 18,
+  "asked_back": [],
+  "understood": "When can a court give the death penalty for murder?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.398]",
+   "The Geneva Conventions Act, 1960 [0.315]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 104 [0.292]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.18]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.177]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.127]"
+  ],
+  "case_hits": [
+   "MUKESH & ANR. v. STATE FOR NCT OF DELHI & ORS. | 2017 INSC 448 | para 10 [0.958]",
+   "BABLU @ MUBARIK HUSSAIN v. STATE OF RAJASTHAN | 2006 INSC 998 | para None [0.911]",
+   "SUSHIL MURMU v. STATE OF JHARKHAND | 2003 INSC 708 | para None [0.904]",
+   "STATE OF RAJASTHAN v. KHERAJ RAM | 2003 INSC 413 | para 4 [0.876]",
+   "ISHWARI LAL YADAV v. STATE OF CHHATTISGARH | 2019 INSC 1115 | para 5 [0.855]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 103",
+    "summary": null,
+    "quote": "103. Punishment for murder.—(1) Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine."
+   }
+  ],
+  "case_points": [
+   {
+    "source": "SUSHIL MURMU v. STATE OF JHARKHAND (2003 INSC 708), unnumbered text",
+    "summary": "Imprisonment for life is now the normal punishment for murder, and the death penalty is an exception.",
+    "quote": "Now, under Section 354(3) of the Code the normal punishment for murder is imprisonment for life and death penalty is an exception.",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "written": "SHORT ANSWER\nAny person who commits murder must be punished with death or life imprisonment, and must also pay a fine.\n\nDETAILS\n1. For murder, imprisonment for life is the normal punishment, and the death penalty is an exception.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ }
+]

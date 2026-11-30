@@ -1,0 +1,72 @@
+# Secrets: API keys live here. Never commit.
+.env
+.env.*
+!.env.example
+
+# People's questions and lawyer-approved answers
+/review_queue/
+/saved_answers/
+
+# Law PDFs, judgments, processed data and search indexes (several GB)
+/corpus/
+/data/
+/data_v2/
+/judgments_v1/
+/judgments_all/
+/judgments_index/
+
+# Saved copy of the earlier dark screens
+/web_dark_backup/
+/web_bright_backup/
+
+# Recorded demo videos
+/demo_video/
+/vendor/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Personal notes and per-user settings
+/_bmad-output/
+/_bmad/config.user.toml
+/_bmad/custom/config.user.toml
+/_bmad/render/
+.claude/settings.local.json
+
+# Editor and operating system
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# AWS Supreme Court judgments: downloads (22 GB), processed text and search index (rebuild with judgments_aws/*.py)
+/judgments_aws/raw/
+/judgments_aws/processed/
+/judgments_aws/tmp/
+/judgments_aws/index/*
+!/judgments_aws/index/overruled.json
+/data.zip
+/data_v2_backup_before_ocr/
+*.bak_before_*
+/researchers.py.bak_before_aws
+
+# Test runs: throw-away state (results are kept as evidence)
+/eval_rag/state/
+
+# Fine-tuning caches and data
+/finetune/unsloth_compiled_cache/
+/finetune/data/
+
+# Mind maps not made for this project
+/mindmap/cyber_*
+/finetune/distill/*.jsonl
+/finetune/distill/__pycache__/

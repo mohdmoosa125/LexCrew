@@ -1,0 +1,190 @@
+// Shared by both pages. Everything from the server or the person is added as TEXT, never as HTML.
+"use strict";
+
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined && text !== null) node.textContent = text;
+  return node;
+}
+
+// Agent names on screen. Tickets made earlier still hold the old names, so they are shown with the new ones.
+// Only text the system wrote is passed through here: never a person's words or the law's words.
+const AGENT_NAMES = {
+  "Jallad": "Nexus", "Legal Researcher": "LexScan", "Case Researcher": "CaseTrace", "Legal Analysis": "Insight",
+  "Opposing Counsel": "Counterpoint", "Citation Checker": "CiteProof", "Compliance": "RiskShield",
+  "Explainer": "Outline", "Answer Writer": "Scribe", "Human Lawyer": "Lawyer Review",
+};
+const agentName = name => AGENT_NAMES[name] || name;
+const inNewNames = text => String(text).replace(/\b(Jallad|Opposing Counsel|Citation Checker|Legal Researcher)\b/g, agentName);
+
+function trailBox(trail) {
+  const box = el("div", "box");
+  box.append(el("h3", "", "What the agents did"));
+  const list = el("ul", "trail");
+  for (const step of trail || []) {
+    const item = el("li");
+    item.append(el("b", "", agentName(step.agent)), el("span", "", step.text));
+    list.append(item);
+  }
+  box.append(list);
+  return box;
+}
+
+function helpBox(lines) {
+  const box = el("div", "box help");
+  for (const line of lines) box.append(el("p", "", line));
+  return box;
+}
+
+function folded(title, children) {
+  const details = el("details", "box");
+  details.append(el("summary", "", title), ...children);
+  return details;
+}
+
+// The checked answer. `view` is the same data the terminal prints.
+function answerBlocks(view, warnings, fallback) {
+  const out = [];
+  for (const warning of warnings || []) out.push(el("p", "note", inNewNames(warning)));
+  if (!view) {
+    out.push(el("p", "", fallback || "No answer."));
+    return out;
+  }
+  if (!view.points.length) out.push(el("p", "", "No point survived the checks."));
+  view.points.forEach((point, index) => {
+    const box = el("div", "box point");
+    box.append(el("span", "tag", point.summary ? `Point ${index + 1}` : `Point ${index + 1} · the law's own words`));
+    if (point.summary) box.append(el("p", "summary", point.summary));
+    box.append(el("blockquote", "", point.quote));
+    const heading = point.summary || !point.heading ? "" : ` · ${point.heading}`;
+    box.append(el("p", "source", `${point.source}${heading} · PDF page ${point.page}`));
+    if (!point.summary) box.append(el("p", "note", "A plain summary failed the check, so it is not shown. Read the whole section."));
+    for (const note of point.notes) box.append(el("p", "note", inNewNames(note)));
+    out.push(box);
+  });
+  for (const figure of view.figures) {
+    const box = el("div", "box");
+    box.append(el("h3", "", `Counterpoint: no point above gives the ${figure.asked}. The law says`));
+    for (const found of figure.found) box.append(el("blockquote", "", found.text), el("p", "source", found.source));
+    out.push(box);
+  }
+  if (view.conditions.length) {
+    const inside = [];
+    for (const entry of view.conditions) {
+      inside.push(el("p", "source", entry.source));
+      for (const text of entry.texts) inside.push(el("blockquote", "", text));
+      if (entry.more) inside.push(el("p", "source", `and ${entry.more} more in the same section`));
+    }
+    out.push(folded("Counterpoint: conditions and exceptions not mentioned above", inside));
+  }
+  if (view.set_aside.length) {
+    const inside = [];
+    for (const item of view.set_aside) {
+      inside.push(el("blockquote", "", item.text), el("p", "source", item.source), el("p", "note", `Objection: ${item.why}.`));
+    }
+    out.push(folded(`Counterpoint set aside ${view.set_aside.length}`, inside));
+  }
+  if (view.may_not_answer) out.push(el("p", "note", "These sources may not answer all of your question."));
+  const rejected = Object.entries(view.rejected);
+  if (rejected.length) {
+    out.push(el("p", "fine", "CiteProof rejected: " + rejected.map(([why, count]) => `${count} × ${why}`).join("; ")));
+  }
+  out.push(el("p", "fine", "Draft from a test system. Not checked: whether the law or judgment is still good."));
+  return out;
+}
+
+const isWritten = written => Boolean(written && written.version === 2);
+
+// Citations stay closed until the reader opens them. No page numbers.
+function citationsBox(citations) {
+  const details = el("details", "cites");
+  details.append(el("summary", "", `View citations (${citations.length})`));
+  for (const source of citations) {
+    const entry = el("div", "cite-entry");
+    entry.append(el("p", "cite-name", source.name));
+    for (const quote of source.quotes) entry.append(el("blockquote", "", quote));
+    details.append(entry);
+  }
+  return details;
+}
+
+// One fixed shape for every answer. data-type marks what the typing animation reveals.
+function writtenBlock(written) {
+  const wrap = el("div", "answer");
+  const part = (tag, text) => {
+    const node = el(tag, "", text);
+    node.dataset.type = "";
+    return node;
+  };
+  wrap.append(part("h2", "Short answer"), part("p", written.short));
+  if (written.points.length) {
+    wrap.append(part("h2", "Details"));
+    const list = el("ol");
+    for (const point of written.points) {
+      const item = part("li");
+      if (point.title) item.append(el("strong", "", point.title));
+      item.append(el("span", "", point.text));
+      list.append(item);
+    }
+    wrap.append(list);
+  }
+  wrap.append(part("h2", "Important"));
+  const cautions = el("ul");
+  for (const note of written.important) cautions.append(part("li", note));
+  wrap.append(cautions);
+  if (written.citations.length) wrap.append(citationsBox(written.citations));
+  return wrap;
+}
+
+// Reveal an answer word by word. A click on it shows the rest at once.
+function typeOut(root, scroller) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const blocks = Array.from(root.querySelectorAll("[data-type]"));
+  const queue = blocks.map(block => {
+    const walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, {
+      acceptNode: node => node.parentElement.closest("details:not([open]) > :not(summary)")
+        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT,
+    });
+    const texts = [];
+    while (walker.nextNode()) texts.push([walker.currentNode, walker.currentNode.data.match(/\s*\S+\s*/g) || []]);
+    for (const [node] of texts) node.data = "";
+    block.hidden = true;
+    return { block, texts };
+  });
+  let b = 0, t = 0, w = 0, timer = null;
+  const nearEnd = () => scroller && scroller.scrollHeight - scroller.scrollTop - scroller.clientHeight < 120;
+  const step = () => {
+    const follow = nearEnd();
+    const current = queue[b];
+    if (!current) return stop();
+    current.block.hidden = false;
+    const entry = current.texts[t];
+    if (!entry) { b += 1; t = 0; w = 0; return; }
+    if (w >= entry[1].length) { t += 1; w = 0; return; }
+    entry[0].data += entry[1][w];
+    w += 1;
+    if (follow) scroller.scrollTop = scroller.scrollHeight;
+  };
+  const stop = () => { clearInterval(timer); root.removeEventListener("click", skip); };
+  const skip = () => {
+    while (queue[b]) step();
+    stop();
+  };
+  root.addEventListener("click", skip);
+  timer = setInterval(step, 28);
+}
+
+// What the person sees: the answer and nothing about how it was made.
+function personAnswer(data) {
+  return isWritten(data.written) ? writtenBlock(data.written) : el("p", "", data.text || "No answer.");
+}
+
+async function call(url, body) {
+  const options = body === undefined ? {} : {
+    method: "POST", headers: { "Content-Type": "application/json", "X-Nyaya": "1" }, body: JSON.stringify(body),
+  };
+  const response = await fetch(url, options);
+  if (!response.ok) throw new Error(`request failed (${response.status})`);
+  return response.json();
+}

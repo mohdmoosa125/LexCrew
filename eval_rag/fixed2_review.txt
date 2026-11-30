@@ -1,0 +1,86 @@
+== D01 When can a court give the death penalty for murder?
+  SHORT: A life-convict who commits murder must be punished with death or with imprisonment for life, which means the remainder of their natural life.
+== D02 Police arrested my son yesterday and did not tell him why. Is that all
+   * The Bharatiya Nagarik Suraksha Sanhita, 2023, section 47 :: According to section 47 of the Bharatiya Nagarik Suraksha Sanhita, 2023, the police are required to inform the person being arrested of the 
+  SHORT: Every police officer or other person arresting any person without warrant shall forthwith communicate to him full particulars of the offence for which he is arrested or other grounds for such arrest.
+== D03 My wife filed a dowry harassment case against me. Will the police arre
+  SHORT: I don't have reliable information to answer this question.
+== D04 I fear I will be arrested in a cheating case. Can I get anticipatory b
+   * The Bharatiya Nagarik Suraksha Sanhita, 2023, section 482 :: A person can apply to the High Court or the Court of Session for a direction to be released on bail if they believe they may be arrested for
+  SHORT: Any person who believes they may be arrested for a non-bailable offense may apply to the High Court or the Court of Session for a direction.
+== D05 My brother was arrested 100 days ago and the police still have not fil
+   * M. RAVINDRAN v. THE INTELLIGENCE OFFICER, DIRECTORATE OF REVENUE  :: The accused cannot be denied bail on account of delay in deciding their application or erroneous rejection of the same, even if they have in
+  SHORT: The accused cannot be denied bail on account of delay in deciding their application or erroneous rejection of the same, even if they have indicated their willingness to furnish bail.
+== D06 A cheque I gave to a supplier bounced. What punishment can I face and 
+   * The Negotiable Instruments Act, 1881, section 138 :: [law words] Where any cheque drawn by a person on an account maintained by him with a banker for payment of any amount of money to another p
+  SHORT: If a person writes a cheque that the bank cannot honour because there is not enough money in the account, they may be punished with up to two years in prison, a fine that can be twice the cheque's amo
+== D07 My manager keeps sexually harassing me at the office. What can I do?
+   * The Sexual Harassment of Women at Workplace (Prevention, Prohibit :: You can make a written complaint to the Internal Committee or the Local Committee within three months from the date of the incident or the l
+   * The Sexual Harassment of Women at Workplace (Prevention, Prohibit :: The Internal or Local Committee can extend the time limit for filing a complaint if there are valid reasons for not filing within the initia
+  SHORT: You can make a written complaint to the Internal Committee or the Local Committee within three months from the date of the incident or the last incident.
+== D08 My husband said talaq three times on the phone. Is our marriage over?
+   * SHAYARA BANO v. UNION OF INDIA AND OTHERS (2017 INSC 785), paragr :: Three pronouncements of talaq are not sufficient to divorce the wife unless there is a failure of mediation.
+  SHORT: Three pronouncements of talaq are not sufficient to divorce the wife unless there is a failure of mediation.
+== D09 I am a divorced Muslim woman. Can I claim maintenance from my former h
+   * The Muslim Women (Protection of Rights On Divorce) Act, 1986, sec :: A Magistrate can order the relatives of a divorced Muslim woman to provide maintenance if she is unable to maintain herself after the iddat 
+  SHORT: A Magistrate may order the relatives of a divorced Muslim woman to provide maintenance if she is unable to maintain herself after the iddat period and has not remarried.
+== D10 My father died in 2010. Do I, as a daughter, get a share in our Hindu 
+   * The Hindu Succession Act, 1956, section 10 :: You, as a daughter, would be entitled to an equal share in the property with other surviving daughters and the mother.
+   * The Hindu Succession Act, 1956, section 10 :: [law words] The surviving sons and daughters and the mother of the intestate shall each take one share.
+  SHORT: You, as a daughter, would be entitled to an equal share in the property with other surviving daughters and the mother.
+== D11 I lived with my partner for five years without marriage and he beats m
+  SHORT: I don't have reliable information to answer this question.
+== D12 Can a person be convicted only on the basis of a dying declaration?
+   * Sanjay Kumar Sharma v. State of Bihar & Ors (2026 INSC 223), para :: A dying declaration can be the sole basis of conviction if it inspires the full confidence of the court.
+   * TARUN SHARMA v. STATE OF HARYANA (2025 INSC 1139), paragraph 62 :: A dying declaration can be the sole basis of conviction if it inspires the full confidence of the court.
+  SHORT: A dying declaration can be the sole basis of conviction if it inspires the full confidence of the court.
+== D13 The police refused to register my FIR for theft of my bike. What can I
+   * The Bharatiya Nagarik Suraksha Sanhita, 2023, section 173 :: [law words] Any person aggrieved by a refusal on the part of an officer in charge of a police station to record the information referred to 
+  SHORT: You can send a written complaint to the Superintendent of Police. If they find it's a cognizable offence, they may investigate or direct an investigation; otherwise, you can apply to a Magistrate.
+== D14 Is privacy a fundamental right in India?
+   * JUSTICE K S PUTTASWAMY (RETD.), AND ANR. v. UNION OF INDIA AND OR :: The Supreme Court in Puttaswamy (Retd.) v. Union of India recognized privacy as a fundamental right under Part III of the Indian Constitutio
+  SHORT: Privacy is a fundamental right in India, specifically recognized as a primal, natural right inherent to an individual under Part III of the Constitution.
+== D15 Is adultery still a crime in India?
+  SHORT: I don't have reliable information to answer this question.
+== D16 Is a consensual relationship between two adult men a crime in India?
+  SHORT: I don't have reliable information to answer this question.
+== D17 Can a terminally ill person make a living will to refuse life support?
+  SHORT: I don't have reliable information to answer this question.
+== D18 My brother died in police custody. Can our family get compensation?
+   * The Fatal Accidents Act, 1855, section 1A :: [law words] Whenever the death of a person shall be caused by wrongful act, neglect or default, and the act, neglect or default is such as w
+   * The Fatal Accidents Act, 1855, section 1A :: [law words] Every such action or suit shall be for the benefit of the wife, husband, parent and child, if any, of the person whose death sha
+  SHORT: Your family may file a lawsuit for damages, but the court will consider the loss suffered and divide the remaining amount as directed.
+== D19 My uncle is accused in a criminal case and cannot afford a lawyer. Mus
+   * The Bharatiya Nagarik Suraksha Sanhita, 2023, section 341 :: The State is required to assign an advocate for the defence of an accused who cannot afford one, at the expense of the State.
+   * MOHD. HUSSAIN @ JULFIKAR ALI v. THE STATE (GOVT. OF NCT) DELHI (2 :: The Supreme Court has emphasized that the right to be heard in a criminal trial includes the right to be heard through counsel, which is ess
+   * MOHD. HUSSAIN @ JULFIKAR ALI v. THE STATE (GOVT. OF NCT) DELHI (2 :: The State is constitutionally mandated to provide free legal services to an accused person who is unable to secure legal services due to ind
+  SHORT: The State must assign an advocate to defend an accused who cannot afford one, at the State's expense.
+== D20 Can the police handcuff an undertrial prisoner while taking him to cou
+  SHORT: I don't have reliable information to answer this question.
+== D21 My father died in a road accident. How is compensation calculated for 
+  SHORT: I don't have reliable information to answer this question.
+== D22 When is a doctor criminally liable if a patient dies because of neglig
+   * DR. SURESH GUPTA v. GOVT. OF N.C.T. OF DELHI AND ANR. (2004 INSC  :: A doctor can be made criminally liable for a patient's death if the degree of negligence is gross and endangers the life of the patient.
+  SHORT: A doctor may be made criminally liable for a patient's death if the degree of negligence is gross and endangers the life of the patient.
+== D23 Two FIRs were registered against me for the same incident. Is that all
+   * RUTVIJ BHAGAT SINGH WAKHARE v. THE STATE OF MAHARASHTRA & ORS (20 :: A second FIR cannot be registered for the same incident or occurrence or incidents forming part of the same transaction.
+  SHORT: No, that is not allowed as any person may not register a second FIR for the same incident or incidents that are part of the same transaction.
+== D24 When can a High Court quash an FIR?
+   * VARINDER SINGH v. STATE OF PUNJAB & ANR. (2014 INSC 33), paragrap :: The High Court has the inherent power to quash an FIR to prevent abuse of the process of any Court or to secure the ends of justice.
+  SHORT: The High Court may quash an FIR to prevent abuse of the court process or to ensure justice is served.
+== D25 Can a criminal case be closed if both sides settle, even if the offenc
+  SHORT: I don't have reliable information to answer this question.
+== D26 Can the Supreme Court grant a divorce when the marriage has irretrieva
+   * DR. NIRMAL SINGH PANESAR v. MRS. PARAMJIT KAUR PANESAR @ AJINDER  :: The Supreme Court can grant a divorce based on the irretrievable breakdown of marriage, but it is not a matter of right. The court must exer
+   * PRAKASHCHANDRA JOSHI v. KUNTAL PRAKASHCHANDRA JOSHI @ KUNTAL VISA :: The Supreme Court can grant a divorce based on the irretrievable breakdown of marriage, but it is not a matter of right. The court must exer
+   * NEHA LAL v. ABHISHEK KUMAR (2026 INSC 73), paragraph 11 :: While the 1955 Act does not recognize irretrievable breakdown as a ground for divorce, the Supreme Court can still dissolve a marriage that 
+  SHORT: The Supreme Court may grant a divorce based on the irretrievable breakdown of marriage, but it is not a matter of right. The court must consider various factors carefully to ensure complete justice fo
+== D27 Is the sedition law still in force in India?
+   * THE STATE OF HARYANA v. KRISHAN KUMAR & ORS (2026 INSC 63), parag :: The sedition law, which was in force at the commencement of the Constitution of India, continues to be in force unless repealed or amended b
+  SHORT: The sedition law is still in effect in India unless the Indian Legislature decides to repeal or amend it.
+== D28 My cousin was caught with a commercial quantity of ganja. Can he get b
+  SHORT: I don't have reliable information to answer this question.
+== D29 mera pati dahej ke liye mujhe maarta hai, kya main divorce le sakti ho
+  SHORT: I don't have reliable information to answer this question.
+== D30 My landlord cut my electricity to force me to leave the flat. Is that 
+  SHORT: I don't have reliable information to answer this question.

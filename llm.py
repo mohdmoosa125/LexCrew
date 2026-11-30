@@ -1,0 +1,215 @@
+"""One place where every agent talks to its language model: Ollama on this computer, nothing else.
+
+Every agent uses qwen2.5:7b unless the .env file (or the Settings page) gives it another Ollama model.
+No API keys, no outside services: questions and legal text never leave this computer.
+
+The file is read again whenever it changes, so no restart is needed after editing it or after
+changing a model on the Settings page.
+"""
+import json
+import os
+import re
+import sys
+import threading
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).parent
+ENV_FILE = Path(os.environ.get("NYAYA_ENV_FILE") or ROOT / ".env")
+
+# setting name in .env -> (agent's name, what that agent does with a model)
+AGENTS = {
+    "JALLAD": ("Nexus", "understands the question and checks the laws found"),
+    "CASE": ("CaseTrace", "turns Hindi or Hinglish into English before searching judgments"),
+    "ANALYSIS": ("Insight", "writes the draft points"),
+    "OPPOSING": ("Counterpoint", "attacks the points"),
+    "CITATION": ("CiteProof", "checks that sources support what is said"),
+    "COMPLIANCE": ("RiskShield", "screens for risk"),
+    "WRITER": ("Scribe", "writes the final answer in plain words"),
+}
+
+DEFAULT_MODEL = "qwen2.5:7b"
+DEFAULT_ADDRESS = "http://127.0.0.1:11434"
+MODEL_NAME = re.compile(r"[A-Za-z0-9._:/\-]{1,120}")
+CLOUD_MODEL = re.compile(r"[:\-]cloud$")             # Ollama "cloud" models run on someone else's computer
+_cache = (None, {})
+_writing = threading.Lock()
+
+
+# ------------------------------------------------------------------ the .env file
+
+def read_env():
+    global _cache
+    try:
+        stamp = (str(ENV_FILE), ENV_FILE.stat().st_mtime_ns, ENV_FILE.stat().st_size)
+    except OSError:
+        return {}
+    if _cache[0] != stamp:
+        values = {}
+        for line in ENV_FILE.read_text(encoding="utf-8-sig").splitlines():
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                key, _, value = line.partition("=")
+                values[key.strip().upper()] = value.strip().strip('"').strip("'")
+        _cache = (stamp, values)
+    return _cache[1]
+
+
+def write_env(changes):
+    """Set some lines of .env, keeping every comment and every other line as it was."""
+    global _cache
+    if any("\n" in value or "\r" in value for value in changes.values()):
+        raise ValueError("a setting cannot contain a line break")
+    with _writing:
+        lines = ENV_FILE.read_text(encoding="utf-8-sig").splitlines() if ENV_FILE.exists() else []
+        missing = dict(changes)
+        for number, line in enumerate(lines):
+            found = re.match(r"\s*([A-Za-z0-9_]+)\s*=", line)
+            name = found.group(1).upper() if found else None
+            if name in changes:
+                lines[number] = f"{name}={changes[name]}"
+                missing.pop(name, None)
+        lines += [f"{name}={value}" for name, value in missing.items() if value]
+        part = ENV_FILE.with_name(ENV_FILE.name + ".part")        # ignored by git like every .env.* file
+        part.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        os.replace(part, ENV_FILE)
+        _cache = (None, {})
+
+
+# ------------------------------------------------------------------ which model an agent uses
+
+def address():
+    """Where Ollama listens. Only an address on this computer is accepted."""
+    base = (read_env().get("OLLAMA_URL") or DEFAULT_ADDRESS).rstrip("/")
+    return base if runs_here({"model": "", "base_url": base}) else DEFAULT_ADDRESS
+
+
+def settings(agent):
+    """The Ollama model one agent uses. Its own line wins over the shared one."""
+    env = read_env()
+    model = env.get(f"{agent}_MODEL") or env.get("LLM_MODEL") or DEFAULT_MODEL
+    if CLOUD_MODEL.search(model):
+        model = DEFAULT_MODEL
+    return {"provider": "ollama", "model": model, "base_url": address()}
+
+
+def runs_here(s):
+    """True only if the text never leaves this computer."""
+    if CLOUD_MODEL.search(s["model"]):
+        return False
+    return urlparse(s["base_url"]).hostname in ("127.0.0.1", "localhost", "::1")
+
+
+def is_local(agent):
+    return runs_here(settings(agent))
+
+
+def describe():
+    return "\n".join(f"  {agent:11} ollama     {settings(agent)['model']:28} this computer" for agent in AGENTS)
+
+
+def check_model(model):
+    if not MODEL_NAME.fullmatch(model):
+        raise ValueError("that model name has characters that are not allowed")
+    if CLOUD_MODEL.search(model):
+        raise ValueError("cloud models send text outside this computer; choose a downloaded model")
+
+
+def choose(agent, model):
+    """Save one agent's model."""
+    if agent not in AGENTS:
+        raise ValueError("unknown agent")
+    check_model(model)
+    write_env({f"{agent}_MODEL": model})
+
+
+# ------------------------------------------------------------------ talking to Ollama
+
+def fits(value, schema):
+    """Does a reply have the fields and types asked for?"""
+    kind = schema.get("type")
+    if "enum" in schema:
+        return value in schema["enum"]
+    if kind == "object":
+        return isinstance(value, dict) and all(
+            key in value and fits(value[key], schema["properties"][key]) for key in schema.get("required", []))
+    if kind == "array":
+        return isinstance(value, list) and all(fits(item, schema["items"]) for item in value)
+    expected = {"string": str, "boolean": bool, "integer": int}.get(kind)
+    return expected is None or isinstance(value, expected)
+
+
+def _request(url, body=None):
+    headers = {"Content-Type": "application/json", "User-Agent": "legal-assistant-demo"}
+    request = urllib.request.Request(url, None if body is None else json.dumps(body).encode(), headers)
+    with urllib.request.urlopen(request, timeout=180) as reply:
+        return json.load(reply)
+
+
+def _reply(s, system, user, schema, temperature=0, seed=1):
+    if not runs_here(s):
+        raise ValueError("only models on this computer are allowed")
+    body = {"model": s["model"], "stream": False, "format": schema, "keep_alive": "15m",
+            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+            "options": {"temperature": temperature, "seed": seed, "num_ctx": 12288, "num_predict": 1500}}
+    content = _request(f"{s['base_url']}/api/chat", body)["message"]["content"]
+    value = json.loads(re.sub(r"^\s*```(?:json)?|```\s*$", "", content.strip()))
+    if not fits(value, schema):
+        raise ValueError("the reply did not have the fields asked for")
+    return value
+
+
+def _why(error):
+    if isinstance(error, urllib.error.HTTPError):
+        meaning = {404: "that model is not downloaded (run: ollama pull <model>)"}
+        return f"error {error.code}: {meaning.get(error.code, error.reason)}"
+    if isinstance(error, urllib.error.URLError):
+        return "could not reach Ollama (is it running?)"
+    if isinstance(error, json.JSONDecodeError):
+        return "the reply was not in the form asked for"
+    return str(error)
+
+
+def ask(agent, system, user, schema, temperature=0):
+    """One structured answer, or None if the model cannot be used. Callers treat None as unsafe."""
+    s = settings(agent)
+    for attempt in range(2):            # one retry: a busy graphics card or a malformed reply is often a one-off
+        try:
+            return _reply(s, system, user, schema, temperature, seed=1 + attempt)
+        except urllib.error.HTTPError as error:
+            if error.code < 500 or attempt:
+                print(f"({agent} model unavailable: {_why(error)[:200]})", file=sys.stderr)
+                return None
+            time.sleep(3)
+        except (OSError, ValueError, KeyError, IndexError, TypeError) as error:
+            if attempt or isinstance(error, urllib.error.URLError):
+                print(f"({agent} model unavailable: {_why(error)[:200]})", file=sys.stderr)
+                return None
+    return None
+
+
+def test(model):
+    """Send one fixed question (nothing anyone typed) to see whether a model works."""
+    check_model(model)
+    s = {"provider": "ollama", "model": model, "base_url": address()}
+    schema = {"type": "object", "properties": {"capital": {"type": "string"}}, "required": ["capital"]}
+    started = time.time()
+    try:
+        value = _reply(s, "Answer in JSON.", "What is the capital of India?", schema)
+    except (OSError, ValueError, KeyError, IndexError, TypeError) as error:
+        return {"ok": False, "message": _why(error)[:200]}
+    return {"ok": True, "message": f"it answered \"{str(value['capital'])[:40]}\" in {time.time() - started:.1f} seconds"}
+
+
+def models():
+    """The models downloaded in Ollama right now."""
+    try:
+        names = [m["name"] for m in _request(f"{address()}/api/tags")["models"]]
+    except (OSError, KeyError, TypeError) as error:
+        raise ValueError(_why(error)[:200]) from None
+    other_kinds = re.compile(r"embed|whisper|tts|transcri|moderation|image|audio|rerank|guard", re.IGNORECASE)
+    return sorted(name for name in names
+                  if MODEL_NAME.fullmatch(name) and not other_kinds.search(name) and not CLOUD_MODEL.search(name))

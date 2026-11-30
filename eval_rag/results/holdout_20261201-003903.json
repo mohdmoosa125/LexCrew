@@ -1,0 +1,766 @@
+[
+ {
+  "id": "H01",
+  "q": "My 17 year old son is charged with murder. Can he be tried as an adult?",
+  "seconds": 25,
+  "asked_back": [
+   "I understood: My 17 year old son is charged with murder. Can he be tried as an adult?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My 17 year old son is charged with murder. Can he be tried as an adult?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 19 [0.748]",
+   "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 18 [0.494]"
+  ],
+  "case_hits": [
+   "DR. SUBRAMANIAN SWAMY & ORS. v. RAJU THR. MEMBER JUVENILE JUSTICE BOARD & ANR. | 2014 INSC 221 | para 10 [0.985]",
+   "RAVI S/O ASHOK GHUMARE v. THE STATE OF MAHARASHTRA | 2019 INSC 1114 | para 7 [0.945]",
+   "SALIL BALI v. UNION OF INDIA & ANR. | 2013 INSC 474 | para 10 [0.944]",
+   "THIRUMOORTHY v. STATE REPRESENTED BY THE INSPECTOR OF POLICE | 2024 INSC 247 | para 15 [0.926]",
+   "JUVENILE DELINQUENT v. STATE OF U.P. AND ORS | 2026 INSC 387 | para 16 [0.924]"
+  ],
+  "law_points": [
+   {
+    "source": "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 19",
+    "summary": null,
+    "quote": "19. Powers of Children’s Court.—(1) After the receipt of preliminary assessment from the Board under section 15, the Children’s Court may decide that— (i) there is a need for trial of the child as an adult as per the provisions of the Code of Criminal Procedure, 1973 (2 of 1974) and pass appropriate"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The Children’s Court has the power to decide whether a 17-year-old should be tried as an adult after a preliminary assessment by the Board.",
+    "why": "it states a number that is not in the source: [17]"
+   },
+   {
+    "source": "L1",
+    "point": "The Children’s Court must create a care plan for the rehabilitation of the child, which includes follow-up by probation officers or social workers.",
+    "why": "the source does not support it: The statement uses 'must' instead of 'may', altering the condition."
+   },
+   {
+    "source": "L1",
+    "point": "The child must be sent to a place of safety until they turn 21, after which they will be transferred to a jail.",
+    "why": "the source does not support it: The statement omits the condition that reformative services are provided during the period of stay in the place of safety."
+   },
+   {
+    "source": "C2",
+    "point": "The court must consider the youth of the offender, and special enactments prevent the trial, conviction, and sentencing of a 16-year-old or younger for murder a",
+    "why": "the source does not support it: The source states 'may' rather than 'must', and does not explicitly state that special enactments prevent trials, convictions, and sentencing must occur."
+   },
+   {
+    "source": "JUVENILE DELINQUENT v. STATE OF U.P. AND ORS (2026 INSC 387)",
+    "point": "The determination of whether a 17-year-old should be tried as an adult involves a two-tiered process: a preliminary assessment by the Juvenile Justice Board and",
+    "why": "it names a source that was not given"
+   }
+  ],
+  "written": "SHORT ANSWER\nAfter the receipt of preliminary assessment from the Board under this law, the Children’s Court may decide that— (i) there is a need for trial of the child as an adult as per the provisions of the Code of Criminal Procedure, 1973 (2 of 1974) and pass appropriate orders after trial subject to the provisions of this rule and the relevant provisions of this law, considering the special needs of the child, the tenets of fair trial and maintaining a child friendly atmosphere.\n\nDETAILS\n1. Powers of Children’s Court: After the receipt of preliminary assessment from the Board under this law, the Children’s Court may decide that— (i) there is a need for trial of the child as an adult as per the provisions of the Code of Criminal Procedure, 1973 (2 of 1974) and pass appropriate orders after trial subject to the provisions of this rule and the relevant provisions of this law, considering the special needs of the child, the tenets of fair trial and maintaining a child friendly atmosphere.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "H02",
+  "q": "Can police arrest a woman at night?",
+  "seconds": 23,
+  "asked_back": [],
+  "understood": "Can police arrest a woman at night?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43 [0.954]",
+   "The Code of Civil Procedure, 1908, section 55 [0.379]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 49 [0.275]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 44 [0.191]",
+   "The Code of Civil Procedure, 1908, section 56 [0.147]"
+  ],
+  "case_hits": [
+   "STATE OF HARYANA & ORS. v. DINESH KUMAR | 2008 INSC 22 | para 12 [0.871]",
+   "ROY V.D. v. STATE OF KERALA | 2000 INSC 518 | para 3 [0.559]",
+   "NARENDER KUMAR v. STATE (NCT) OF DELHI | 2012 INSC 249 | para 7 [0.535]",
+   "DHANRAJ ASWANI v. AMAR S. MULCHANDANI & ANR. | 2024 INSC 669 | para 45 [0.449]",
+   "DR. RINI JOHAR & ANR. v. STATE OF M.P. & ORS. | 2016 INSC 441 | para 7 [0.438]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43",
+    "summary": "Unless the circumstances indicate otherwise, a woman can be arrested based on her submission to custody, and a female police officer should not touch a woman for making the arrest.",
+    "quote": "Provided that where a woman is to be arrested, unless the circumstances indicate to the contrary, her submission to custody on an oral intimation of arrest shall be presumed and, unless the circumstances otherwise require or unless the police officer is a female, the police officer shall not touch t"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43",
+    "summary": null,
+    "quote": "Save in exceptional circumstances, no woman shall be arrested after sunset and before sunrise, and where such exceptional circumstances exist, the woman police officer shall, by making a written report, obtain the prior permission of the Magistrate of the first class within whose local jurisdiction "
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The police generally cannot arrest a woman at night unless there are exceptional circumstances, and even then, the woman police officer must obtain prior permis",
+    "why": "the source does not support it: The source specifies 'woman police officer' and 'Magistrate of the first class', while the statement omits these specifics."
+   },
+   {
+    "source": "C1",
+    "point": "The police cannot arrest a woman at night unless there are exceptional circumstances, and even then, the woman police officer must obtain prior permission from ",
+    "why": "the source never mentions \"night\": the point links it to your question by itself"
+   },
+   {
+    "source": "L1",
+    "point": "When entering a place occupied by a female, the police must give her notice and afford her a reasonable opportunity to withdraw before breaking in to make an ar",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "L1",
+    "point": "The police may use handcuffs when making an arrest for certain serious offences, but this is not directly related to the timing of the arrest.",
+    "why": "the source does not support it: The source specifies that handcuffs can be used based on the nature of the offence, not the timing of the arrest."
+   }
+  ],
+  "written": "SHORT ANSWER\nSave in exceptional circumstances, no woman shall be arrested after sunset and before sunrise, and where such exceptional circumstances exist, the woman police officer shall, by making a written report, obtain the prior permission of the Magistrate of the first class within whose local jurisdiction the offence is committed or the arrest is to be made.\n\nDETAILS\n1. Arrest how made: Save in exceptional circumstances, no woman shall be arrested after sunset and before sunrise, and where such exceptional circumstances exist, the woman police officer shall, by making a written report, obtain the prior permission of the Magistrate of the first class within whose local jurisdiction the offence is committed or the arrest is to be made.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "H03",
+  "q": "Can my confession to a police officer be used against me in court?",
+  "seconds": 19,
+  "asked_back": [
+   "I understood: Can my confession to a police officer be used against me in court?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "Can my confession to a police officer be used against me in court?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Bharatiya Sakshya Adhiniyam, 2023, section 23 [0.991]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183 [0.937]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 181 [0.917]",
+   "The Bharatiya Sakshya Adhiniyam, 2023, section 24 [0.487]",
+   "The Union Territories (Separation of Judicial and Exclusive Functions) Act, 1969, section 38A [0.439]",
+   "The Indo-Tibetan Border Police Force Act, 1992, section 120 [0.369]"
+  ],
+  "case_hits": [
+   "STATE (CBI) v. MOHD. SALIM ZARGAR @ FAYAZ & ORS. | 2025 INSC 376 | para 16 [0.998]",
+   "BHERU SINGH S/0 KALYAN SINGH v. STATE OF RAJASTHAN | 1994 INSC 44 | para 16 [0.997]",
+   "AYYUB ETC. v. STATE OF U.P. | 2002 INSC 108 | para 7 [0.997]",
+   "STATE (CBI) v. MOHD. SALIM ZARGAR @ FAYAZ & ORS. | 2025 INSC 376 | para 13 [0.997]",
+   "SAQUIB ABDUL HAMEED NACHAN v. STATE OF MAHARASHTRA | 2010 INSC 499 | para 9 [0.995]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Sakshya Adhiniyam, 2023, section 23",
+    "summary": "According to section 23 of the Bharatiya Sakshya Adhiniyam, 2023, a confession made to a police officer cannot be used against the accused in court.",
+    "quote": "No confession made to a police officer shall be proved as against a person accused of any offence."
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "Section 25 of the Evidence Act, as interpreted in STATE (CBI) v. MOHD. SALIM ZARGAR @ FAYAZ & ORS., 2025 INSC 376, states that a confession made to a police off",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C2",
+    "point": "Section 25 of the Evidence Act, as interpreted in BHERU SINGH S/0 KALYAN SINGH v. STATE OF RAJASTHAN, 1994 INSC 44, applies to any accused who has been put on t",
+    "why": "the source does not support it: The source specifies the inadmissibility applies to anyone who has made a confession to a police officer, not just those on trial."
+   },
+   {
+    "source": "C3",
+    "point": "In AYYUB ETC. v. STATE OF U.P., 2002 INSC 108, it is stated that the confession must appear to have been made voluntarily, and the police officer must ensure th",
+    "why": "the source does not support it: The source states 'should appear' not 'must appear', and the police officer 'shall satisfy himself' not 'must ensure'."
+   }
+  ],
+  "written": "SHORT ANSWER\nNo confession made to a police officer shall be proved as against a person accused of any offence.\n\nDETAILS\n1. Confession to police officer: No confession made to a police officer shall be proved as against a person accused of any offence.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "H04",
+  "q": "How long can the police keep me in custody without taking me to a magistrate?",
+  "seconds": 35,
+  "asked_back": [
+   "I understood: How long can the police keep me in custody without taking me to a magistrate?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "How long can the police keep me in custody without taking me to a magistrate?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 5,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 58 [0.958]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 187 [0.737]",
+   "The Immoral Traffic (Prevention) Act, 1956, section 17 [0.686]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 190 [0.596]"
+  ],
+  "case_hits": [
+   "CHAGANTI SATYANARAYAN & ORS. v. STATE OF ANDHRA PRADESH | 1986 INSC 116 | para 2 [0.985]",
+   "GAUTAM NAVLAKHA v. NATIONAL INVESTIGATION AGENCY | 2021 INSC 295 | para 6 [0.977]",
+   "JASKARAN JEET SINGH DEOL v. STATE OF PUNJAB | 2026 INSC 1022 | para 29 [0.957]",
+   "ENFORCEMENT DIRECTORATE, GOVERNMENT OF INDIA v. KAPIL WADHAWAN & ANR. ETC | 2023 INSC 723 | para 3 [0.945]",
+   "GAUTAM NAVLAKHA v. NATIONAL INVESTIGATION AGENCY | 2021 INSC 295 | para 6 [0.939]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 58",
+    "summary": null,
+    "quote": "No police officer shall detain in custody a person arrested without warrant for a longer period than under all the circumstances of the case is reasonable, and such period shall not, in the absence of a special order of a Magistrate under section 187, exceed twenty-four hours exclusive of the time n"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 187",
+    "summary": null,
+    "quote": "The Magistrate to whom an accused person is forwarded under this section may, irrespective of whether he has or has no jurisdiction to try the case, after taking into consideration whether such person has not been released on bail or his bail has been cancelled, authorise, from time to time, the det"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 187",
+    "summary": null,
+    "quote": "The Magistrate may authorise the detention of the accused person, beyond the period of fifteen days, if he is satisfied that adequate grounds exist for doing so, but no Magistrate shall authorise the detention of the accused person in custody under this sub-section for a total period exceeding— (i) "
+   }
+  ],
+  "case_points": [
+   {
+    "source": "CHAGANTI SATYANARAYAN & ORS. v. STATE OF ANDHRA PRADESH (1986 INSC 116), paragraph 2",
+    "summary": "The police are not allowed to detain a person for more than 24 hours without producing them before a Magistrate, except for the time needed for the journey to the Magistrate's Court.",
+    "quote": "Section 57 interdicts a police officer from-t keeping in custody a person without warrant for a longer period than 24 hours without production before a Magistrate, subject to the exception that the ti.me taken for performing the journey from the place of arrest to the Magistrate's Court can be exclu",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "GAUTAM NAVLAKHA v. NATIONAL INVESTIGATION AGENCY (2021 INSC 295), paragraph 6",
+    "summary": "The police are prohibited from detaining a person for more than 24 hours without producing them before a Magistrate, except for the time needed for the journey to the Magistrate's Court.",
+    "quote": "The terms of sub-section (1) of Section 167 have to be read in conjunction with Section 57. Section 57 interdicts a police officer from keeping in custody a person without warrant for a longer period than 24 hours without production before a Magistrate, D subject to the exception that the time taken",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The police cannot detain a person for more than 24 hours without a special order from a Magistrate, excluding the time needed for the journey to the Magistrate'",
+    "why": "the source does not support it: The statement omits the 'exclusive of the time necessary for the journey' part and changes 'in the absence of a special order' to 'without a special order', altering the meaning."
+   },
+   {
+    "source": "L2",
+    "point": "A Magistrate can authorize the detention of an accused for up to 15 days, which can be extended to 40 or 60 days, depending on the nature of the offense, but mu",
+    "why": "the source does not support it: The source allows for detention up to 90 or 60 days, not 40 or 60. Also, it states the accused is released on bail if willing, not must be released."
+   },
+   {
+    "source": "L2",
+    "point": "A Magistrate can authorize detention beyond 15 days, but the total period cannot exceed 90 days for serious offenses or 60 days for other offenses, and the accu",
+    "why": "the source does not support it: The source specifies conditions for detention beyond 15 days, but the statement omits the requirement for a Magistrate to be satisfied with adequate grounds. Additionally, the statement does not mention the specific time limits for different types of offenses as detailed in the source."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe police can keep you in custody for up to 24 hours before taking you to a magistrate, except for the time needed for the journey to the Magistrate's Court.\n\nDETAILS\n1. No police officer shall detain in custody a person arrested without warrant for a longer period than under all the circumstances of the case is reasonable, and such period shall not, in the absence of a special order of a Magistrate under this law, exceed twenty-four hours exclusive of the time necessary for the journey from the place of arrest to the Magistrate's Court, whether having jurisdiction or not.\n2. Detention of Accused Person: The Magistrate can detain an accused person in custody for up to 15 days, either in one stretch or in parts, during the initial 40 or 60 days of detention, as the case may be, without trying the case. If the Magistrate has no jurisdiction and finds further detention unnecessary, they can release the accused.\n3. The Magistrate may extend the detention of an accused person beyond 15 days if there are adequate grounds, but the total detention must not exceed 90 days for serious crimes or 60 days for other crimes. After these periods, the accused must be released on bail if willing to provide it.\n4. The police are not allowed to detain a person for more than 24 hours without producing them before a Magistrate, except for the time needed for the journey to the Magistrate's Court.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "H05",
+  "q": "Can my mother-in-law throw me out of the house she owns where I lived with my husband?",
+  "seconds": 25,
+  "asked_back": [
+   "I understood: Can my mother-in-law throw me out of the house she owns where I lived with my husband?\nPlease tell me: in which state or city did this happen?"
+  ],
+  "understood": "Can my mother-in-law throw me out of the house she owns where I lived with my husband?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [],
+  "case_hits": [
+   "CHARUL SHUKLA v. STATE OF U.P. & OTHERS | 2026 INSC 297 | para 18 [0.871]",
+   "SATISH CHANDER AHUJA v. SNEHA AHUJA | 2020 INSC 599 | para None [0.86]",
+   "SATISH CHANDER AHUJA v. SNEHA AHUJA | 2020 INSC 599 | para None [0.696]",
+   "B.P. ACHALA ANAND v. S. APPI REDDY AND ANR. | 2005 INSC 73 | para 4 [0.548]",
+   "PANKAJ MAHAJAN v. DIMPLE @ KAJAL | 2011 INSC 735 | para 21 [0.47]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "SATISH CHANDER AHUJA v. SNEHA AHUJA (2020 INSC 599), unnumbered text",
+    "summary": "The daughter-in-law is entitled to protection from dispossession, even if her husband had no ownership rights in the premises, as long as she has a right to reside there based on her residence.",
+    "quote": "The daughter-in-law, in these circumstances is entitled to protection from dispossession, though her husband never had any ownership rights in the premises.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The daughter-in-law's right to reside in the shared household is based on her residence, not the title to the property. Even if the mother-in-law is a tenant, s",
+    "why": "the source never mentions \"throw\": the point links it to your question by itself"
+   },
+   {
+    "source": "C3",
+    "point": "The daughter-in-law's right to reside in the shared household continues even if the mother-in-law is a tenant or has an equitable right to possession, as long a",
+    "why": "the source does not support it: The source does not specify the condition of the matrimonial relationship between the daughter-in-law and her husband."
+   },
+   {
+    "source": "C1",
+    "point": "The sources do not provide specific information on the legal consequences if the matrimonial relationship has ended. The situation described in the quote does n",
+    "why": "the quote reads as a party's argument, not the court's view"
+   }
+  ],
+  "written": "SHORT ANSWER\nA daughter-in-law may be entitled to protection from dispossession if she has a right to reside in the premises, even if her husband had no ownership rights.\n\nDETAILS\n1. Protection from Dispossession for Daughter-in-Law: A daughter-in-law may be entitled to protection from dispossession if she has a right to reside in the premises, even if her husband had no ownership rights.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "H06",
+  "q": "What is the punishment for rape in India?",
+  "seconds": 27,
+  "asked_back": [],
+  "understood": "What is the punishment for rape in India?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 3,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 64 [0.984]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 65 [0.936]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 70 [0.833]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.601]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.459]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 68 [0.365]"
+  ],
+  "case_hits": [
+   "PRASHANT v. STATE OF NCT OF DELHI | 2024 INSC 879 | para 13 [0.931]",
+   "STATE OF MADHYA PRADESH v. BABULAL | 2007 INSC 1215 | para None [0.909]",
+   "RAJU @ UMAKANT v. THE STATE OF MADHYA PRADESH | 2025 INSC 615 | para 19 [0.902]",
+   "INDEPENDENT THOUGHT v. UNION OF INDIA & ANR. | 2017 INSC 1030 | para 5 [0.879]",
+   "PARAMJIT SINGH BEDI v. STATE OF PUNJAB | 2026 INSC 1054 | para 13 [0.879]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 64",
+    "summary": null,
+    "quote": "64. Punishment for rape.—(1) Whoever, except in the cases provided for in sub-section (2), commits rape, shall be punished with rigorous imprisonment of either description for a term which shall not be less than ten years, but which may extend to imprisonment for life, and shall also be liable to fi"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 65",
+    "summary": "If a rape is committed on a woman under sixteen years of age, the punishment is rigorous imprisonment for at least twenty years, which may extend to life imprisonment, and a fine.",
+    "quote": "65. Punishment for rape in certain cases.—(1) Whoever, commits rape on a woman under sixteen years of age shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder "
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 70",
+    "summary": null,
+    "quote": "70. Gang rape.—(1) Where a woman is raped by one or more persons constituting a group or acting in furtherance of a common intention, each of those persons shall be deemed to have committed the offence of rape and shall be punished with rigorous imprisonment for a term which shall not be less than t"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The punishment for rape, except in certain cases, is rigorous imprisonment for a term of at least ten years, which may extend to life imprisonment, and a fine.",
+    "why": "the source does not support it: The statement accurately reflects the source, but omits the specific conditions and exceptions in sub-section (2)."
+   },
+   {
+    "source": "L3",
+    "point": "In the case of gang rape, each person involved is punished with rigorous imprisonment for at least twenty years, which may extend to life imprisonment, and a fi",
+    "why": "the source does not support it: The statement omits the condition that the fine is for medical expenses and rehabilitation, and it does not mention the death penalty for minors."
+   },
+   {
+    "source": "C1",
+    "point": "The punishment for rape, except in certain cases, is rigorous imprisonment for a term of at least ten years, which may extend to life imprisonment, and a fine, ",
+    "why": "the source does not support it: The statement omits the condition for repeated rape and the mandatory life sentence."
+   },
+   {
+    "source": "C2",
+    "point": "The punishment for rape, except in certain cases, is imprisonment for a term of at least seven years, which may be for life or extend to ten years, and a fine, ",
+    "why": "the source does not support it: The statement correctly identifies the minimum term but incorrectly states 'may be' for life instead of 'shall be', and omits the condition about the woman being the rapist's wife."
+   }
+  ],
+  "written": "SHORT ANSWER\nWhoever, except in the cases provided for under this rule, commits rape, shall be punished with rigorous imprisonment of either description for a term which shall not be less than ten years, but which may extend to imprisonment for life, and shall also be liable to fine.\n\nDETAILS\n1. Rape by a Group: If a woman is raped by one or more people who are acting together with a common intention, each person involved must be punished with at least 20 years in prison, which may be for life, and may also be fined.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "H07",
+  "q": "Can the government demolish a slum and evict people without giving any notice?",
+  "seconds": 24,
+  "asked_back": [],
+  "understood": "Can the government demolish a slum and evict people without giving any notice?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [
+   "The Slum Areas (Improvement and Clearance) Act, 1956, section 7"
+  ],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Slum Areas (Improvement and Clearance) Act, 1956, section 19 [0.879]",
+   "The Slum Areas (Improvement and Clearance) Act, 1956, section 7 [0.857]",
+   "The Slum Areas (Improvement and Clearance) Act, 1956, section 28 [0.841]",
+   "The Slum Areas (Improvement and Clearance) Act, 1956, section 21 [0.729]"
+  ],
+  "case_hits": [
+   "K. CHANDRU ETC.ETC. v. STAIE OF TAMIL NADU & ORS. | 1985 INSC 152 | para None [0.949]",
+   "OLGA TELLIS & ORS. v. BOMBAY MUNICIPAL CORPORATION & ORS. ETC. | 1985 INSC 151 | para None [0.933]",
+   "OLGA TELLIS & ORS. v. BOMBAY MUNICIPAL CORPORATION & ORS. ETC. | 1985 INSC 151 | para None [0.914]",
+   "M/S TRIG GUARDS FORCE LTD. v. MAHARASHTRA INDUS. DEV. CORPN. & ORS. | 2007 INSC 1238 | para None [0.896]",
+   "K. CHANDRU ETC.ETC. v. STAIE OF TAMIL NADU & ORS. | 1985 INSC 152 | para None [0.879]"
+  ],
+  "law_points": [
+   {
+    "source": "The Slum Areas (Improvement and Clearance) Act, 1956, section 7",
+    "summary": null,
+    "quote": "Where a competent authority upon a report from any of its officers or other information in its possession is satisfied that any building within a slum area is unfit for human habitation and is not capable at a reasonable expense of being rendered so fit, it shall serve upon the owner of the building"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "No person, including the government, can initiate eviction proceedings without the previous permission in writing of the competent authority.",
+    "why": "the source never mentions \"government\": the point links it to your question by itself"
+   },
+   {
+    "source": "L2",
+    "point": "The competent authority must issue a notice to the owner or other interested parties before ordering the demolition of a building that is unfit for human habita",
+    "why": "the source does not support it: The statement uses 'must' instead of 'may', altering the authority's power."
+   },
+   {
+    "source": "L3",
+    "point": "The competent authority can direct the eviction of occupants from a building, but must provide a reasonable opportunity to show cause why they should not be evi",
+    "why": "the section does not govern this situation: Section is about eviction procedures, not demolition."
+   },
+   {
+    "source": "L7",
+    "point": "The provisions of the Act do not apply to the eviction of tenants from government-owned buildings in a slum area.",
+    "why": "it names a source that was not given"
+   },
+   {
+    "source": "C2",
+    "point": "Section 314 of the Bombay Municipal Corporation Act does not authorize the demolition of a dwelling without notice, and such a provision is not just, fair, or r",
+    "why": "the quote reads as a party's argument, not the court's view"
+   }
+  ],
+  "written": "SHORT ANSWER\nIf a building in a slum area is found unfit for habitation and cannot be fixed at a reasonable cost, the authority may serve a notice on the owner and any other interested parties to explain why the building should not be demolished.\n\nDETAILS\n1. Demolition Notice: If a building in a slum area is found unfit for habitation and cannot be fixed at a reasonable cost, the authority may serve a notice on the owner and any other interested parties to explain why the building should not be demolished.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "H08",
+  "q": "Can the government impound my passport without giving me a hearing?",
+  "seconds": 20,
+  "asked_back": [
+   "I understood: Can the government impound my passport without giving me a hearing?\nPlease tell me: in which state or city did this happen?"
+  ],
+  "understood": "Can the government impound my passport without giving me a hearing?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Passports Act, 1967, section 10A [0.907]"
+  ],
+  "case_hits": [
+   "MANEKA GANDHI v. UNION OF INDIA | 1978 INSC 16 | para None [0.991]",
+   "DELHI TRANSPORT CORPORATION v. D.T.C. MAZDOOR CONGRESS | 1990 INSC 265 | para 1 [0.982]",
+   "SURESH NANDA v. C.B.I | 2008 INSC 98 | para 4 [0.979]",
+   "JUSTICE P. D. DINAKARAN v. HON'BLE JUDGES INQUIRY COMMITTEE & ORS. | 2011 INSC 452 | para 24 [0.943]",
+   "MANEKA GANDHI v. UNION OF INDIA | 1978 INSC 16 | para None [0.942]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "SURESH NANDA v. C.B.I (2008 INSC 98), paragraph 4",
+    "summary": "Any order with civil consequences, such as impounding a passport, must be passed after giving an opportunity of hearing to the person concerned.",
+    "quote": "It is well settled that any order which has civil consequences must be passed after giving opportunity of hearing to a party vide State of Orissa Vs. Binapani Dei [Air 1967 SC 1269).",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The court held that denying an opportunity to be heard before impounding a passport is not justified, unless there is a paramount need for secrecy, emergency, o",
+    "why": "the source does not support it: The source mentions 'a paramount need for secrecy, emergency, or promptness of action' as exceptions, not the statement's 'paramount need' alone."
+   },
+   {
+    "source": "C2",
+    "point": "The order impounding a passport must be made quasi-judicially, implying that the holder should be given an opportunity to be heard.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "L1",
+    "point": "The Central Government or designated officer can extend the period of four weeks for impounding a passport, but the holder must be given an opportunity to be he",
+    "why": "the source does not support it: The statement correctly mentions the extension of four weeks and the eight-week hearing period, but incorrectly states 'must' for the hearing, which is 'may' in the source."
+   },
+   {
+    "source": "C4",
+    "point": "The procedure for impounding a passport established by the Passports Act, 1967 is in conformity with the requirement of Article 21 and does not fall foul of tha",
+    "why": "the source does not support it: The source supports the statement, but the statement uses 'should' instead of 'can and should', which is a minor change."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe main rules that apply are set out below.\n\nDETAILS\n1. Hearing Required} Any person must be given an机会来了，: 任何涉及民事后果的命令，例如扣留护照，必须在听取相关人士的意见后才能作出。\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "H09",
+  "q": "A death row prisoner's mercy petition was pending for 12 years. Can the death sentence be changed?",
+  "seconds": 23,
+  "asked_back": [],
+  "understood": "A death row prisoner's mercy petition was pending for 12 years. Can the death sentence be changed?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 472 [0.832]",
+   "The Geneva Conventions Act, 1960, section 10 [0.298]",
+   "The Geneva Conventions Act, 1960 [0.231]",
+   "The Geneva Conventions Act, 1960 [0.153]"
+  ],
+  "case_hits": [
+   "SHATRUGHAN CHAUHAN & ANR. v. UNION OF INDIA & ORS. | 2014 INSC 46 | para 103 [0.987]",
+   "STATE OF RAJASTHAN v. JAMIL KHAN | 2013 INSC 657 | para 4 [0.983]",
+   "B. A. UMESH v. UNION OF INDIA & ORS. | 2022 INSC 1173 | para 2 [0.98]",
+   "MAHENDRA NATH DAS v. UNION OF INDIA AND OTHERS | 2013 INSC 294 | para 16 [0.958]",
+   "SHATRUGHAN CHAUHAN & ANR. v. UNION OF INDIA & ORS. | 2014 INSC 46 | para 103 [0.953]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "STATE OF RAJASTHAN v. JAMIL KHAN (2013 INSC 657), paragraph 4",
+    "summary": "The period for considering commutation of a death sentence to life imprisonment starts from the date the Apex Court judgment is pronounced, which is when the judicial process ends.",
+    "quote": "The delay therefore which could be considered while E considering the question of commutation of sentence of death into one of life imprisonment could only be from the date the judgment by the Apex Court is pronounced i.e. when the judicial process has come to an end.",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "SHATRUGHAN CHAUHAN & ANR. v. UNION OF INDIA & ORS. (2014 INSC 46), paragraph 103",
+    "summary": "Undue and unexplained delay in the disposal of mercy petitions is one of the circumstances for commutation of a death sentence into life imprisonment.",
+    "quote": "In view of the above details as well as the explanation offered in the counter affidavit filed by Respondent No. 1, we hold that the delay in disposal of mercy petitions is undue and unexplained and in the light of our conclusion in the earlier part G of our order, the unexplained and undue delay is",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The Supreme Court has extended the benefit of commutation of death sentences to life imprisonment in cases where there was a delay of up to 12 years.",
+    "why": "the source does not support it: The source mentions delays of up to 9 ½ years, not 12 years."
+   },
+   {
+    "source": "C1",
+    "point": "The Supreme Court has commuted a death sentence to life imprisonment in a case where the delay in deciding the mercy petition was 12 years, considering it as in",
+    "why": "the source does not support it: The source mentions a 12-year delay in a different case, not the current one. "
+   },
+   {
+    "source": "L1",
+    "point": "The Central Government is required to consider the mercy petition expeditiously, within 60 days of receiving the State Government's comments and records from th",
+    "why": "the section does not govern this situation: Section does not apply to death row prisoners."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe delay therefore which could be considered while E considering the question of commutation of sentence of death into one of life imprisonment could only be from the date the judgment by the Apex Court is pronounced i.e. when the judicial process has come to an end.\n\nDETAILS\n1. Undue and unexplained delay in the disposal of mercy petitions is one of the circumstances for commutation of a death sentence into life imprisonment.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "H10",
+  "q": "Is a law that makes the death penalty compulsory for an offence valid?",
+  "seconds": 15,
+  "asked_back": [],
+  "understood": "Is a law that makes the death penalty compulsory for an offence valid?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 1,
+  "law_hits": [
+   "The Extradition Act, 1962, section 34C [0.386]",
+   "The Navy Act, 1957, section 77 [0.33]",
+   "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 31A [0.296]"
+  ],
+  "case_hits": [
+   "BACHAN SINGH ETC. ETC. v. STATE OF PUNJAB ETC. ETC. | 1980 INSC 120 | para None [0.963]",
+   "GURDEV SINGH AND ANR. v. STATE OF PUNJAB | 2003 INSC 362 | para None [0.918]",
+   "STATE OF PUNJAB v. DALBIR SINGH | 2012 INSC 66 | para 8 [0.887]",
+   "RISHI MALHOTRA & ANR v. UNION OF INDIA | 2026 INSC 873 | para 6 [0.879]",
+   "BACHAN SINGH ETC. ETC. v. STATE OF PUNJAB ETC. ETC. | 1980 INSC 120 | para None [0.878]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "GURDEV SINGH AND ANR. v. STATE OF PUNJAB (2003 INSC 362), unnumbered text",
+    "summary": "Special reasons must be given for imposing the death penalty, as per the amended Criminal Procedure Code 1974.",
+    "quote": "As per the changed policy, when conviction for an offence punishable with death or in the alternative with imprisonment for life or imprisonment for a term of years is recorded, the judgment should state reasons for the sentence awarded and in the case of sentence of death, special reasons must be g",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The death penalty must pass a reasonableness test under Article 19(2) of the Indian Constitution.",
+    "why": "the source does not support it: The source discusses reasonableness for certain laws but not specifically the death penalty."
+   },
+   {
+    "source": "C4",
+    "point": "The death penalty is not per se unconstitutional in India, provided it is imposed after a lawful trial with robust procedural safeguards.",
+    "why": "the source does not support it: The source does not mention 'lawful trial with robust procedural safeguards' as a condition."
+   },
+   {
+    "source": "C1",
+    "point": "The death penalty provisions in the Penal Code must satisfy the requirements of reasonableness and public interest under Article 19(1)(g) and (1)(h) of the Indi",
+    "why": "the source does not support it: The source mentions reasonableness and public interest under Article 19, but not specifically 19(1)(g) and (1)(h)."
+   }
+  ],
+  "written": "SHORT ANSWER\nAs per the changed policy, when conviction for an offence punishable with death or in the alternative with imprisonment for life or imprisonment for a term of years is recorded, the judgment should state reasons for the sentence awarded and in the case of sentence of death, special reasons must be given.\n\nDETAILS\n1. As per the changed policy, when conviction for an offence punishable with death or in the alternative with imprisonment for life or imprisonment for a term of years is recorded, the judgment should state reasons for the sentence awarded and in the case of sentence of death, special reasons must be given.\n\nIMPORTANT\n- This may not answer every part of your question.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "H11",
+  "q": "Who decides child custody after divorce and what matters most?",
+  "seconds": 17,
+  "asked_back": [],
+  "understood": "Who decides child custody after divorce and what matters most?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Prohibition of Child Marriage Act, 2006, section 5 [0.73]"
+  ],
+  "case_hits": [
+   "YASHITA SAHU v. STATE OF RAJASTHAN & ORS. | 2020 INSC 58 | para 5 [0.911]",
+   "LAHARI SAKHAMURI v. SOBHAN KODALI | 2019 INSC 383 | para 3 [0.898]",
+   "YASHITA SAHU v. STATE OF RAJASTHAN & ORS. | 2020 INSC 58 | para 5 [0.889]",
+   "KOMAL KRISHAN ARORA & ORS. v. SANDEEP KUMAR & ORS. | 2025 INSC 1123 | para 17 [0.866]",
+   "RAJESWARI CHANDRASEKAR GANESH v. THE STATE OF TAMIL NADU & ORS. | 2022 INSC 721 | para 11 [0.843]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "YASHITA SAHU v. STATE OF RAJASTHAN & ORS. (2020 INSC 58), paragraph 5",
+    "summary": "The Supreme Court has held that the welfare of the child is the paramount consideration in deciding matters of custody.",
+    "quote": "Welfare of the child – the paramount consideration",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The district court must prioritize the welfare and best interests of the child when making custody decisions.",
+    "why": "the source does not support it: The source uses "
+   },
+   {
+    "source": "C4",
+    "point": "The welfare of the child must be considered in its broadest sense, encompassing physical, moral, and religious well-being, when determining custody.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "The best interests of the child are paramount, but the child is not typically involved in the decision-making process and does not have a formal representation.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe welfare of the child is the most important factor when deciding custody matters.\n\nDETAILS\n1. Child Custody: The welfare of the child is the most important factor when deciding custody matters.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "H12",
+  "q": "mujhe police ne bina warrant pakda, kya ye sahi hai?",
+  "seconds": 19,
+  "asked_back": [
+   "I understood: The police arrested me without a warrant, is this okay?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "The police arrested me without a warrant, is this okay?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 55 [0.972]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35 [0.96]"
+  ],
+  "case_hits": [
+   "KASIREDDY UPENDER REDDY v. STATE OF ANDHRA PRADESH AND ORS. | 2025 INSC 768 | para 11 [0.986]",
+   "‘R’ v. ‘E’ & Anr | 2026 INSC 1049 | para 50 [0.975]",
+   "SATENDER KUMAR ANTIL v. CENTRAL BUREAU OF INVESTIGATION | 2026 INSC 115 | para 17 [0.971]",
+   "THE STATE OF PUNJAB v. AJAIB SINGH AND ANOTHER | 1952 INSC 57 | para 3 [0.969]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 7 [0.968]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35",
+    "summary": null,
+    "quote": "35. When police may arrest without warrant.—(1) Any police officer may without an order from a Magistrate and without a warrant, arrest any person— (a) who commits, in the presence of a police officer, a cognizable offence; or (b) against whom a reasonable complaint has been made, or credible inform"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The police must provide a written order to a subordinate officer before they can arrest someone without a warrant. The person to be arrested must be notified of",
+    "why": "the source does not support it: The statement incorrectly uses 'must' instead of 'may' and omits the condition that the order can be shown upon request."
+   },
+   {
+    "source": "L2",
+    "point": "A police officer can arrest someone without a warrant if they witness a cognizable offence or if there is a reasonable suspicion based on a complaint or credibl",
+    "why": "the source does not support it: The statement accurately reflects the conditions for arrest without a warrant, but omits the specific terms and conditions required, such as preventing further offenses or ensuring court appearance. "
+   },
+   {
+    "source": "C2",
+    "point": "A police officer can arrest someone without a warrant if they witness a cognizable offence or if there is a reasonable suspicion based on a complaint or credibl",
+    "why": "the source does not support it: The statement omits the condition about the potential sentence length."
+   },
+   {
+    "source": "C1",
+    "point": "The police can arrest someone without a warrant if the conditions in Section 35 of the Bharatiya Nagarik Suraksha Sanhita, 2023 are met.",
+    "why": "the source does not support it: Section 35 is not mentioned; the source refers to Section 41 of Cr.P.C."
+   },
+   {
+    "source": "not_answered",
+    "point": "The sources do not address the specific place (Delhi) or the time (last month) of the arrest. They provide general guidelines on when a police officer can arres",
+    "why": "it names a source that was not given"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe police may arrest you without a warrant if they witness you committing a cognizable offence or if they have a reasonable suspicion that you have committed such an offence, provided they believe there is a basis for the arrest.\n\nDETAILS\n1. Police Arrest Powers: Any police officer may arrest any person without a Magistrate's order or warrant if the person commits a cognizable offence in their presence or if the officer has a reasonable suspicion that the person has committed a cognizable offence punishable with imprisonment for up to seven years, provided the officer believes there is a basis for the arrest.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- This may not answer every part of your question.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ }
+]

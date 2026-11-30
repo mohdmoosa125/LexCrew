@@ -1,0 +1,745 @@
+[
+ {
+  "id": "D01",
+  "q": "When can a court give the death penalty for murder?",
+  "seconds": 25,
+  "asked_back": [],
+  "understood": "When can a court give the death penalty for murder?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.383]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 104 [0.232]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 109 [0.225]",
+   "The Geneva Conventions Act, 1960 [0.188]",
+   "The Geneva Conventions Act, 1960 [0.118]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.109]"
+  ],
+  "case_hits": [
+   "MUKESH & ANR. v. STATE FOR NCT OF DELHI & ORS. | 2017 INSC 448 | para 10 [0.977]",
+   "BABLU @ MUBARIK HUSSAIN v. STATE OF RAJASTHAN | 2006 INSC 998 | para None [0.973]",
+   "STATE OF RAJASTHAN v. KHERAJ RAM | 2003 INSC 413 | para 4 [0.964]",
+   "STATE OF U.P. v. SATISH | 2005 INSC 68 | para None [0.962]",
+   "ISHWARI LAL YADAV v. STATE OF CHHATTISGARH | 2019 INSC 1115 | para 5 [0.952]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The court can impose the death penalty only if there are special reasons, which must be recorded in writing.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C2",
+    "point": "The death penalty can be awarded in rarest of rare cases when the community's collective conscience is shocked.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C3",
+    "point": "The death penalty can be awarded in rarest of rare cases when the community's collective conscience is shocked.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C4",
+    "point": "The death penalty can be awarded in rarest of rare cases when the community's collective conscience is shocked.",
+    "why": "the source does not support it: The source specifies conditions under which the death penalty can be imposed, including the manner of the crime, not just the community's shock."
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D03",
+  "q": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "seconds": 34,
+  "asked_back": [
+   "I understood: My wife filed a dowry harassment case against me. Will the police arrest me straight away?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35 [0.553]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 55 [0.416]"
+  ],
+  "case_hits": [
+   "‘R’ v. ‘E’ & Anr | 2026 INSC 1049 | para 53 [0.782]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 7 [0.647]",
+   "SATENDER KUMAR ANTIL v. CENTRAL BUREAU OF INVESTIGATION | 2026 INSC 115 | para 17 [0.596]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 8 [0.56]",
+   "RAJESH SHARMA & ORS. v. STATE OF U.P. & ANR. | 2017 INSC 683 | para 8 [0.547]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The police can arrest without a warrant if they have a reasonable suspicion that a cognizable offence has been committed, and they believe the person has commit",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C2",
+    "point": "The police have discretion to decide whether to arrest based on the specific circumstances of the case.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "It is prudent for a police officer to reasonably verify the genuineness of the allegation before making an arrest.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "L1",
+    "point": "If the police decide not to arrest, they must record the reasons in writing.",
+    "why": "the source does not support it: The source requires recording reasons only when arrest is not required, not when deciding not to arrest."
+   },
+   {
+    "source": "C1",
+    "point": "The police should scrupulously follow the provisions of Section 35 of the BNSS to avoid wrongful arrests.",
+    "why": "the source does not support it: The source refers to Section 41 of the Cr.P.C., not Section 35 of the BNSS."
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D08",
+  "q": "My husband said talaq three times on the phone. Is our marriage over?",
+  "seconds": 15,
+  "asked_back": [
+   "I understood: My husband said talaq three times on the phone. Is our marriage over?\nPlease tell me: in which state or city did this happen?"
+  ],
+  "understood": "My husband said talaq three times on the phone. Is our marriage over?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 1,
+  "law_hits": [
+   "The Muslim Women (Protection of Rights on Marriage) Act,, 2019 [0.565]",
+   "The Muslim Women (Protection of Rights on Marriage) Act,, 2019, section 4 [0.33]",
+   "The Muslim Women (Protection of Rights on Marriage) Act,, 2019, section 3 [0.259]",
+   "The Muslim Women (Protection of Rights on Marriage) Act,, 2019, section 5 [0.111]"
+  ],
+  "case_hits": [
+   "SHAYARA BANO v. UNION OF INDIA AND OTHERS | 2017 INSC 785 | para 51 [0.937]",
+   "SHAYARA BANO v. UNION OF INDIA AND OTHERS | 2017 INSC 785 | para 14 [0.924]",
+   "RAHNA JALAL v. STATE OF KERALA AND ANOTHER | 2020 INSC 707 | para 4 [0.796]",
+   "IQBALBANO v. STATE OF U.P. AND ANR. | 2007 INSC 685 | para 6 [0.749]",
+   "SUPRIYO @ SUPRIYA CHAKRABORTY & ANR v. UNION OF INDIA | 2023 INSC 920 | para 122 [0.736]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "SHAYARA BANO v. UNION OF INDIA AND OTHERS (2017 INSC 785), paragraph 51",
+    "summary": "Three pronouncements of talaq are not sufficient to divorce the wife unless there is a failure of mediation.",
+    "quote": "The mere B pronouncement oftalag three times even in the presence of the wife is not sufficient to effect a divorce under Mohammadan Law. As held by the Supreme Court in Shamim Ara s case [2002 (3) KLT 537 (SC)]. there should be an attempt of mediation by two mediators; one on the side of the husban",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The talaq must be pronounced three times in succession, not just three times in total.",
+    "why": "the source does not support it: The source allows three pronouncements in total, not necessarily in succession."
+   },
+   {
+    "source": "C2",
+    "point": "The third pronouncement of talaq becomes effective, but the source does not specify the outcome.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "L1",
+    "point": "The pronouncement of talaq is void and illegal under the Muslim Women (Protection of Rights on Marriage) Act, 2019.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C4",
+    "point": "Three pronouncements of talaq are not sufficient to constitute a valid divorce unless there is evidence of such pronouncements.",
+    "why": "the quote is not in the source word for word"
+   }
+  ],
+  "written": "SHORT ANSWER\nThree pronouncements of talaq are not sufficient to divorce the wife unless there is a failure of mediation.\n\nDETAILS\n1. Talaq: Three pronouncements of talaq are not sufficient to divorce the wife unless there is a failure of mediation.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D11",
+  "q": "I lived with my partner for five years without marriage and he beats me. Can I get protection under the law?",
+  "seconds": 23,
+  "asked_back": [
+   "If you or someone else is in danger now, call 112 (emergency) or 181 (women's helpline).\nI understood: I lived with my partner for five years without marriage and he beats me. Can I get protection under the law?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "I lived with my partner for five years without marriage and he beats me. Can I get protection under the law?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 3,
+  "law_hits": [
+   "The Protection of Women from Domestic Violence Act, 2005, section 18 [0.663]",
+   "The Protection of Women from Domestic Violence Act, 2005, section 5 [0.331]",
+   "The Protection of Women from Domestic Violence Act, 2005, section 2 [0.249]"
+  ],
+  "case_hits": [
+   "INDRA SARMA v. V.K.V. SARMA | 2013 INSC 786 | para 10 [0.74]",
+   "SHAURABH KUMAR TRIPATHI v. VIDHI RAWAL | 2025 INSC 734 | para 14 [0.708]",
+   "HIRAL P. HARSORA AND ORS. v. KUSUM NAROTTAMDAS HARSORA AND ORS. | 2016 INSC 955 | para 15 [0.63]",
+   "SARASWATHY v. BABU | 2013 INSC 782 | para 14 [0.561]",
+   "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR | 2026 INSC 784 | para 14 [0.517]"
+  ],
+  "law_points": [
+   {
+    "source": "The Protection of Women from Domestic Violence Act, 2005, section 18",
+    "summary": "The Magistrate can issue a protection order if domestic violence is established or likely to occur, prohibiting the respondent from committing acts of domestic violence.",
+    "quote": "The Magistrate may, after giving the aggrieved person and the respondent an opportunity of being heard and on being prima facie satisfied that domestic violence has taken place or is likely to take place, pass a protection order in favour of the aggrieved person and prohibit the respondent from—"
+   },
+   {
+    "source": "The Protection of Women from Domestic Violence Act, 2005, section 18",
+    "summary": "The Magistrate can issue a protection order to prevent the respondent from committing acts of domestic violence, including entering the aggrieved person's workplace or attempting to communicate with them.",
+    "quote": "18. Protection orders.—The Magistrate may, after giving the aggrieved person and the respondent an opportunity of being heard and on being prima facie satisfied that domestic violence has taken place or is likely to take place, pass a protection order in favour of the aggrieved person and prohibit t"
+   },
+   {
+    "source": "The Protection of Women from Domestic Violence Act, 2005, section 5",
+    "summary": null,
+    "quote": "A police officer, Protection Officer, service provider or Magistrate who has received a complaint of domestic violence or is otherwise present at the place of an incident of domestic violence or when the incident of domestic violence is reported to him, shall inform the aggrieved person—"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "The police and other officials must inform the aggrieved person of their rights and available services when a complaint of domestic violence is made.",
+    "why": "the source does not support it: The statement uses 'must' instead of 'shall', altering the condition slightly."
+   },
+   {
+    "source": "C2",
+    "point": "The aggrieved person has the right to reside in the shared household, even if they do not have any legal interest in it, and cannot be evicted without legal pro",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C1",
+    "point": "The term ",
+    "why": "the source does not support it: The statement is incomplete and does not fully capture the context."
+   }
+  ],
+  "written": "SHORT ANSWER\nYou may get protection under the law, as a Magistrate may issue a protection order if domestic violence is established or likely to occur.\n\nDETAILS\n1. Protection Order for Domestic Violence: The Magistrate may issue a protection order if domestic violence is established or likely to occur, prohibiting the respondent from committing acts of domestic violence.\n2. A police officer, Protection Officer, service provider or Magistrate who has received a complaint of domestic violence or is otherwise present at the place of an incident of domestic violence or when the incident of domestic violence is reported to him, shall inform the aggrieved person.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D15",
+  "q": "Is adultery still a crime in India?",
+  "seconds": 23,
+  "asked_back": [],
+  "understood": "Is adultery still a crime in India?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 58 [0.996]",
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 67 [0.97]",
+   "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR | 2026 INSC 784 | para 19 [0.635]",
+   "VIJAYAKUMAR v. STATE OF TAMIL NADU, REPRESENTED BY THE INSPECTOR OF POLICE | 2026 INSC 525 | para 33 [0.273]",
+   "SALIL DHAWAN v. PRIYANSHI GHAI | 2026 INSC 577 | para 7 [0.116]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "According to the Supreme Court judgment in Joseph Shine v. Union of India (2018), international trends show that very few countries continue to treat adultery a",
+    "why": "the source does not support it: The source mentions that few nations continue to treat adultery as a crime, but it does not specify that these are the only reasons for retaining it."
+   },
+   {
+    "source": "C4",
+    "point": "In the Supreme Court judgment in Joseph Shine v. Union of India (2019), the Constitution Bench declared Section 497 of the IPC unconstitutional, as it treats th",
+    "why": "the source does not support it: Correct, but omits the part about sexual freedom of the wife being dependent on husband's consent."
+   },
+   {
+    "source": "C2",
+    "point": "The right of a husband to claim damages from his wife’s paramour was abolished by the Law Reform (Miscellaneous Provisions) Act of 1970 on January 1, 1971.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "According to the Supreme Court judgment in Joseph Shine v. Union of India (2018), international trends show that very few countries continue to treat adultery a",
+    "why": "the source does not support it: The source mentions that few nations continue to treat adultery as a crime, but it does not specify that these are the only reasons for retaining it."
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D16",
+  "q": "Is a consensual relationship between two adult men a crime in India?",
+  "seconds": 18,
+  "asked_back": [],
+  "understood": "Is a consensual relationship between two adult men a crime in India?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 1,
+  "law_hits": [],
+  "case_hits": [
+   "NAVTEJ SINGH JOHAR & ORS. v. UNION OF INDIA THR. SECRETARY MINISTRY OF LAW AND JUSTICE | 2018 INSC 790 | para 156 [0.987]",
+   "NAVTEJ SINGH JOHAR & ORS. v. UNION OF INDIA THR. SECRETARY MINISTRY OF LAW AND JUSTICE | 2018 INSC 790 | para 136 [0.986]",
+   "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR | 2026 INSC 784 | para 19 [0.872]",
+   "SAKSHI v. UNION OF INDIA | 2004 INSC 383 | para 7 [0.844]",
+   "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR | 2026 INSC 784 | para 11 [0.828]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "NAVTEJ SINGH JOHAR & ORS. v. UNION OF INDIA THR. SECRETARY MINISTRY OF LAW AND JUSTICE (2018 INSC 790), paragraph 156",
+    "summary": "Section 377, as it criminalizes consensual sexual relations between LGBT persons of the same sex in private, discriminates against them based on their sexual orientation, which violates their fundamental rights under the Constitution.",
+    "quote": "Section 377 insofar as it criminalises voluntary sexual relations between LGBT persons of the same sex in private, discriminates against them on the basis of their “sexual orientation” which is violative of their fundamental rights guaranteed by Articles 14, 19, and 21 of the Constitution.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "Consensual relationships between adults, including those of the same sex, cannot be classified as criminal offenses in the same category as non-consensual acts ",
+    "why": "the source does not support it: The source supports the statement but does not explicitly mention non-consensual acts or bestiality in the same category. }"
+   },
+   {
+    "source": "C2",
+    "point": "Consensual sexual activities between adults are considered private and do not pose a threat to society or cause injury to others.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "Section 377 criminalizes consensual sexual conduct between adults, which should not be considered a crime, and stigmatizes LGBTQ individuals in society.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "There must be a distinction made between consensual relationships of adults in private, whether they are heterosexual or homosexual in nature.",
+    "why": "the quote is not in the source word for word"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe relevant provisions of this law insofar as it criminalises voluntary sexual relations between LGBT persons of the same sex in private, discriminates against them on the basis of their “sexual orientation” which is violative of their fundamental rights guaranteed by Articles 14, 19, and 21 of the Constitution.\n\nDETAILS\n1. The relevant provisions of this law insofar as it criminalises voluntary sexual relations between LGBT persons of the same sex in private, discriminates against them on the basis of their “sexual orientation” which is violative of their fundamental rights guaranteed by Articles 14, 19, and 21 of the Constitution.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D17",
+  "q": "Can a terminally ill person make a living will to refuse life support?",
+  "seconds": 24,
+  "asked_back": [],
+  "understood": "Can a terminally ill person make a living will to refuse life support?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "COMMON CAUSE (A REGD. SOCIETY) v. UNION OF INDIA & ANOTHER | 2018 INSC 223 | para 4 [0.953]",
+   "COMMON CAUSE (A REGD. SOCIETY) v. UNION OF INDIA & ANOTHER | 2018 INSC 223 | para 50 [0.95]",
+   "HARISH RANA …APPLICANT v. UNION OF INDIA & ORS | 2026 INSC 222 | para None [0.885]",
+   "HARISH RANA …APPLICANT v. UNION OF INDIA & ORS | 2026 INSC 222 | para None [0.827]",
+   "PYARE LAL v. STATE OF HARYANA | 2020 INSC 457 | para 4 [0.117]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The Supreme Court in C1 acknowledges that terminally ill individuals can make a living will to refuse life support, as it allows them to express their wishes in",
+    "why": "it states a number that is not in the source: [1]"
+   },
+   {
+    "source": "C2",
+    "point": "The Supreme Court in C2 states that a terminally ill, conscious, and competent patient has the right to refuse medical treatment that merely prolongs life, whic",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C3",
+    "point": "The Supreme Court in C3 recognizes the complexity of determining when the point of precipice has been reached for an unconscious or incompetent patient, where f",
+    "why": "it states a number that is not in the source: [3]"
+   },
+   {
+    "source": "C4",
+    "point": "The Supreme Court in C4 acknowledges that individuals in terminal illness or permanent vegetative state can be deprived of their right to refuse unwanted medica",
+    "why": "it states a number that is not in the source: [4]"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D20",
+  "q": "Can the police handcuff an undertrial prisoner while taking him to court?",
+  "seconds": 13,
+  "asked_back": [],
+  "understood": "Can the police handcuff an undertrial prisoner while taking him to court?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43 [0.718]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 305 [0.101]"
+  ],
+  "case_hits": [
+   "IN RE M.P. DWIVEDI AND ORS. v. . | 1996 INSC 48 | para 3 [0.998]",
+   "CITIZENS FOR DEMOCRACY v. THE STATE OF ASSAM AND ORS. | 1995 INSC 320 | para None [0.996]",
+   "IN RE M.P. DWIVEDI AND ORS. v. . | 1996 INSC 48 | para 3 [0.992]",
+   "PREM SHANKAR SHUKLA v. DELHI ADMINISTRATION | 1980 INSC 96 | para 6 [0.99]",
+   "PREM SHANKAR SHUKLA v. DELHI ADMINISTRATION | 1980 INSC 96 | para 6 [0.987]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The police and jail authorities cannot handcuff prisoners on their own initiative while transporting them from jail to court.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C1",
+    "point": "Handcuffing can be permitted by a Magistrate if there is a well-grounded inference that a prisoner is likely to escape or if there is concrete proof of the pris",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C1",
+    "point": "Extra armed guards can be deployed to prevent escape attempts, but this does not justify handcuffing prisoners as a routine practice.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "L1",
+    "point": "The use of force, including handcuffing, cannot result in the death of a person who is not accused of an offence punishable with death or life imprisonment.",
+    "why": "the section does not govern this situation: Section discusses death, not handcuffing for transportation."
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D21",
+  "q": "My father died in a road accident. How is compensation calculated for his family?",
+  "seconds": 27,
+  "asked_back": [
+   "I understood: My father died in a road accident. How is compensation calculated for his family?\nPlease tell me: in which state or city did this happen?"
+  ],
+  "understood": "My father died in a road accident. How is compensation calculated for his family?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Code on Social Security, 2020, section 76 [0.128]",
+   "The Code on Social Security, 2020, section 32 [0.124]"
+  ],
+  "case_hits": [
+   "BIJOY KUMAR DUGAR v. BIDYADHAR DUTT AND ORS. | 2006 INSC 131 | para None [0.992]",
+   "SMT. SARLA VERMA & ORS. v. DELHI TRANSPORT CORPORATION & ANR. | 2009 INSC 506 | para 9 [0.943]",
+   "P. S. SOMANATHAN AND ORS. v. DISTRICT INSURANCE OFFICER AND ANR. | 2011 INSC 131 | para 12 [0.942]",
+   "MG. DIR., BANGALORE METROPOLITAN TPT. CORP. v. SAROJAMMA & ANR. | 2008 INSC 510 | para 8 [0.931]",
+   "THE MANAGING DIRECTOR, TNSTC v. SRIPRIYAND ORS. | 2007 INSC 264 | para 5 [0.924]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The compensation is calculated based on the deceased's annual earnings and the amount spent on dependants, considering the abrupt termination of life.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "The compensation is determined by the deceased's age, income, and the number of dependents.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C3",
+    "point": "The compensation is determined by the deceased's age, income, and the number of dependents.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C2",
+    "point": "The compensation calculation involves adjustments to the income, deduction of personal living expenses, and application of a multiplier based on the deceased's ",
+    "why": "the quote is not in the source word for word"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D25",
+  "q": "Can a criminal case be closed if both sides settle, even if the offence is not compoundable?",
+  "seconds": 27,
+  "asked_back": [],
+  "understood": "Can a criminal case be closed if both sides settle, even if the offence is not compoundable?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Coinage Act, 2011, section 19 [0.821]",
+   "The Dowry Prohibition Act, 1961, section 8 [0.62]",
+   "The Surrogacy (Regulation) Act, 2021, section 43 [0.575]",
+   "The Companies Act, 2013, section 441 [0.569]",
+   "The Recycling of Ships Act, 2019, section 35 [0.394]",
+   "The Drugs and Cosmetics Act, 1940, section 32B [0.374]"
+  ],
+  "case_hits": [
+   "MANOJ SHARMA v. STATE & ORS. | 2008 INSC 1166 | para 1 [0.994]",
+   "NARINDER SINGH & ORS. v. STATE OF PUNJAB & ANR. | 2014 INSC 217 | para 14 [0.994]",
+   "RAMJI LAL BAIRWA & ANR. v. STATE OF RAJASTHAN & ORS. | 2024 INSC 846 | para 24 [0.991]",
+   "RAMGOPAL & ANR. v. THE STATE OF MADHYA PRADESH | 2021 INSC 568 | para 10 [0.99]",
+   "NAUSHEY ALI & ORS. v. STATE OF U.P. & ANR. | 2025 INSC 182 | para 6 [0.989]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "RAMGOPAL & ANR. v. THE STATE OF MADHYA PRADESH (2021 INSC 568), paragraph 10",
+    "summary": "The High Court can quash criminal proceedings for non-compoundable offences if the parties have amicably settled their dispute and the victim consents to the nullification of the proceedings.",
+    "quote": "The High Court, therefore, having regard to the nature of the offence and the fact that parties have amicably settled their dispute and the victim has willingly consented to the nullification of criminal G proceedings, can quash such proceedings in exercise of its inherent powers under Section 482 C",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "Cases under Section 302 IPC or other serious offences cannot be compounded, and the High Court cannot quash proceedings in such cases based on a compromise betw",
+    "why": "the source does not support it: The source does not state the High Court cannot quash such cases; it states such quashing is not allowed on compromise.}"
+   },
+   {
+    "source": "C2",
+    "point": "The High Court can quash criminal proceedings for non-compoundable offences if the dispute between the offender and the victim has been settled, and the continu",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C3",
+    "point": "The High Court can quash criminal proceedings for non-compoundable offences if the dispute between the offender and the victim has been settled, and the continu",
+    "why": "the source does not support it: The source specifies that such quashing applies only when offences are not compoundable, not all non-compoundable offences."
+   },
+   {
+    "source": "L1",
+    "point": "Offences under the Coinage Act, 2011, are cognizable, bailable, but not compoundable.",
+    "why": "the section does not govern this situation: Different Act, not Indian Act."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe High Court may quash criminal proceedings for non-compoundable offences if the parties have settled their dispute amicably and the victim consents.\n\nDETAILS\n1. Criminal Proceedings Can Be Quashed: The High Court may quash criminal proceedings for non-compoundable offences if the parties have settled their dispute amicably and the victim consents.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D27",
+  "q": "Is the sedition law still in force in India?",
+  "seconds": 14,
+  "asked_back": [],
+  "understood": "Is the sedition law still in force in India?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [],
+  "case_hits": [
+   "VINOD DUA v. UNION OF INDIA & ORS. | 2021 INSC 304 | para 15 [0.675]",
+   "VINOD DUA v. UNION OF INDIA & ORS. | 2021 INSC 304 | para 15 [0.577]",
+   "THE STATE OF HARYANA v. KRISHAN KUMAR & ORS | 2026 INSC 63 | para 27 [0.506]",
+   "BRIJ BHUSHAN AND ANOTHER v. THE STATE OF DELHI. | 1950 INSC 15 | para None [0.479]",
+   "KEDAR NATH SINGH v. STATE OF BIHAR | 1962 INSC 17 | para None [0.474]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "THE STATE OF HARYANA v. KRISHAN KUMAR & ORS (2026 INSC 63), paragraph 27",
+    "summary": "The sedition law, which was in force at the commencement of the Constitution of India, continues to be in force unless repealed or amended by the Legislature.",
+    "quote": "“repeals” of the laws which were in force in the territory of India immediately on the commencement of the Constitution of India, shall continue to be in force until altered, repealed or amended by the Legislature or other competent authority.",
+    "notes": []
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The sedition law in India has not changed since the 19th century, as evidenced by a statement from 1867-71.",
+    "why": "it states a number that is not in the source: [19]"
+   },
+   {
+    "source": "C2",
+    "point": "The sedition law in India is considered to be within the limits laid down in clause (2) of Article 19 of the Constitution of India.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C4",
+    "point": "The sedition law in India aims to check sedition, but it does not consider isolated, mildly seditious acts as a threat to the security of the State.",
+    "why": "the source does not support it: The source does not explicitly state that isolated, mildly seditious acts are not considered a threat."
+   },
+   {
+    "source": "C1",
+    "point": "Sedition is defined as a comprehensive term that includes practices calculated to disturb the tranquillity of the State and subvert the Government and laws of t",
+    "why": "the quote is not in the source word for word"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe sedition law is still in effect in India unless the Indian Legislature decides to repeal or amend it.\n\nDETAILS\n1. Sedition Law Continues: The sedition law is still in effect unless the Indian Legislature decides to repeal or amend it.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D28",
+  "q": "My cousin was caught with a commercial quantity of ganja. Can he get bail?",
+  "seconds": 34,
+  "asked_back": [
+   "I understood: My cousin was caught with a commercial quantity of ganja. Can he get bail?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My cousin was caught with a commercial quantity of ganja. Can he get bail?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 2,
+  "law_hits": [
+   "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 37 [0.961]",
+   "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 30 [0.794]"
+  ],
+  "case_hits": [
+   "STATE BY THE INSPECTOR OF POLICE v. B. RAMU | 2024 INSC 114 | para 8 [0.984]",
+   "NIKESH TARACHAND SHAH v. UNION OF INDIA & ANR. | 2017 INSC 1137 | para 10 [0.96]",
+   "THE STATE OF MEGHALAYA v. LALRINTLUANGA SAILO & ANR. | 2024 INSC 537 | para None [0.954]",
+   "STATE OF PUNJAB v. BALRAJ SINGH @ BILLA | 2026 INSC 618 | para 14 [0.932]",
+   "BASHEER@ N.P. BASHEER v. STATE OF KERALA | 2004 INSC 92 | para None [0.923]"
+  ],
+  "law_points": [
+   {
+    "source": "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 37",
+    "summary": "Under Section 37 of the Narcotic Drugs and Psychotropic Substances Act, 1985, a person accused of an offence involving a commercial quantity of ganja cannot be granted bail unless certain conditions are met.",
+    "quote": "no person accused of an offence punishable for [offences under section 19 or section 24 or section 27A and also for offences involving commercial quantity] shall be released on bail or on his own bond unless—"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "STATE BY THE INSPECTOR OF POLICE v. B. RAMU (2024 INSC 114), paragraph 8",
+    "summary": "Section 37 of the Narcotic Drugs and Psychotropic Substances Act, 1985, specifically addresses the bail conditions for offences involving a commercial quantity of narcotic drugs or psychotropic substances.",
+    "quote": "Section 37 of the NDPS Act deals with bail to the accused charged in connection with offence involving commercial quantity of a narcotic drug or psychotropic substance.",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The court must be satisfied that the accused is not likely to commit any offence while on bail, and the Public Prosecutor must have the opportunity to oppose th",
+    "why": "the source does not support it: Adds 'must' to court's satisfaction, drops 'unless' condition. "
+   },
+   {
+    "source": "C2",
+    "point": "The same conditions under Section 37 of the Narcotic Drugs and Psychotropic Substances Act, 1985, apply to offences involving a commercial quantity of narcotic ",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C3",
+    "point": "The High Court erred in granting bail to the accused solely on the ground that she was suffering from HIV, without considering the conditions under Section 37(1",
+    "why": "the quote is not in the source word for word"
+   }
+  ],
+  "written": "SHORT ANSWER\nAny person accused of an offence involving a commercial quantity of ganja under this law cannot be granted bail unless certain conditions are met.\n\nDETAILS\n1. A particular legal provision deals with bail to the accused charged in connection with offence involving commercial quantity of a narcotic drug or psychotropic substance.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ },
+ {
+  "id": "D29",
+  "q": "mera pati dahej ke liye mujhe maarta hai, kya main divorce le sakti hoon?",
+  "seconds": 19,
+  "asked_back": [
+   "If you or someone else is in danger now, call 112 (emergency) or 181 (women's helpline).\nI understood: My husband beats me for the dowry, can I get a divorce?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My husband beats me for the dowry, can I get a divorce?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [
+   "The Special Marriage Act, 1954, section 27"
+  ],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Special Marriage Act, 1954, section 35 [0.483]",
+   "The Special Marriage Act, 1954, section 27 [0.442]"
+  ],
+  "case_hits": [
+   "ARTI MEHTA & ORS v. THE STATE OF MADHYA PRADESH & ANR | 2026 INSC 533 | para 22 [0.839]",
+   "U. SUVETHA v. STATE BY INSPECTOR OF POLICE AND ANOTHER | 2009 INSC 740 | para 4 [0.836]",
+   "UMAKANT & ANR. v. STATE OF CHHATISGARH | 2014 INSC 447 | para 11 [0.691]",
+   "DURGESH SHARMA v. JAYSHREE | 2008 INSC 1096 | para 6 [0.679]",
+   "DR. SUSHIL KUMAR PURBEY & ANR v. THE STATE OF BIHAR | 2026 INSC 212 | para 3 [0.67]"
+  ],
+  "law_points": [
+   {
+    "source": "The Special Marriage Act, 1954, section 27",
+    "summary": "The Special Marriage Act, 1954, allows for a divorce petition to be filed on the ground that the respondent has treated the petitioner with cruelty since the marriage was solemnized.",
+    "quote": "d) has since the solemnization of the marriage treated the petitioner with cruelty; or"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The wife in C2 experienced physical abuse from her husband, which includes beating and torture, and her mother-in-law was also involved in abetting the husband.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C1",
+    "point": "The wife in C1 was subjected to cruelty and harassment by her husband, which included living with him in a government accommodation. This case indicates that th",
+    "why": "it states a number that is not in the source: [1]"
+   },
+   {
+    "source": "L1",
+    "point": "The respondent in a divorce proceeding can make a counter-claim for relief if the petitioner has treated them with cruelty. If the cruelty is proven, the court ",
+    "why": "the section does not govern this situation: Section is about counter-claims, not initial grounds for divorce."
+   },
+   {
+    "source": "L2",
+    "point": "A wife can present a petition for divorce on the ground that the husband has treated her with cruelty since the marriage was solemnized. This provision supports",
+    "why": "the quote is not in the source word for word"
+   }
+  ],
+  "written": "SHORT ANSWER\nD) has since the solemnization of the marriage treated the petitioner with cruelty; or.\n\nDETAILS\n1. Divorce: D) has since the solemnization of the marriage treated the petitioner with cruelty; or.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false
+ }
+]

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LexCrew · Lawyer desk</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 48 48">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+      <path stroke="#3b2416" d="M24 8v31M15 40h18M10 14h28"/>
+      <path stroke="#b0862f" d="M10 14L4 27a6 5 0 0 0 12 0zM38 14l-6 13a6 5 0 0 0 12 0z"/>
+    </g>
+  </symbol>
+</svg>
+
+<div class="app">
+  <header class="top-bar">
+    <nav class="links left" aria-label="Pages">
+      <a class="link" href="/" target="_blank" rel="noopener">Person's chat</a>
+      <a class="link on" href="/lawyer">Lawyer desk</a>
+      <a class="link" href="/agents" target="agents-3d">Agents in 3D</a>
+      <a class="link" href="/settings" target="settings">Settings</a>
+    </nav>
+    <a class="mark" href="/lawyer"><svg><use href="#logo"/></svg><span>LexCrew</span><small>Lawyer desk</small></a>
+    <div class="links right">
+      <a class="ghost" href="/" target="_blank" rel="noopener">Open chat</a>
+    </div>
+  </header>
+  <main class="main">
+    <div class="scroll">
+      <div class="band" role="presentation"></div>
+      <h1 class="page-title">Review desk</h1>
+      <p class="fine desk-note">No login: anyone using this computer can approve. For the demo only.</p>
+      <div class="desk">
+        <div class="stack"><div class="stack" id="list"></div><div class="stack" id="saved"></div></div>
+        <div class="stack" id="detail"></div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="/common.js"></script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+let selected = null, listed = "";
+
+async function refresh() {
+  let tickets;
+  try { tickets = await call("/api/lawyer/tickets"); }
+  catch { $("list").replaceChildren(el("p", "note", "Cannot reach the server.")); listed = ""; return; }
+  const signature = JSON.stringify([tickets.map(t => t.id), selected]);
+  if (signature === listed) return;
+  listed = signature;
+  const items = tickets.map(ticket => {
+    const button = el("button", "ticket" + (ticket.id === selected ? " on" : ""));
+    button.append(el("span", "", ticket.question), el("span", "source", `${ticket.id} · ${ticket.created.replace("T", " ")}`));
+    button.onclick = () => show(ticket.id);
+    return button;
+  });
+  $("list").replaceChildren(el("div", "label", `${tickets.length} waiting`), ...items);
+  if (!tickets.length) $("list").append(el("p", "fine", "Nothing to review. New questions appear here by themselves."));
+}
+
+async function show(id) {
+  selected = id;
+  const ticket = await call(`/api/lawyer/tickets/${id}`);
+  const head = el("div", "box");
+  head.append(el("h3", "", "Question"), el("p", "", ticket.question), el("p", "source", `Understood as: ${ticket.understood}`),
+              el("p", "note", "Held because: " + inNewNames(ticket.reasons.join("; "))));
+  const note = el("textarea");
+  note.placeholder = "Note to the person: a correction or advice (optional)";
+  note.setAttribute("aria-label", "Note to the person");
+  note.maxLength = 2000;
+  const approve = el("button", "btn ok", "Approve"), reject = el("button", "btn no", "Reject");
+  const reuse = el("input");
+  reuse.type = "checkbox";
+  reuse.checked = true;
+  const reuseLabel = el("label", "check");
+  reuseLabel.append(reuse, el("span", "", "Save this answer: it and your note will be shown to anyone who asks the same question"));
+  const status = el("p", "note");
+  const decide = async approved => {
+    approve.disabled = reject.disabled = true;
+    try {
+      const result = await call(`/api/lawyer/tickets/${id}`, { approved, note: note.value, reuse: reuse.checked });
+      selected = null;
+      const kept = result.saved_for_reuse ? " It is saved for the same question." : "";
+      $("detail").replaceChildren(el("p", "", approved ? "Approved. The person can see it now." + kept : "Rejected. The person has been told."));
+      refresh();
+      showSavedList();
+    } catch {
+      status.textContent = "Could not save. This ticket may already be decided.";
+      approve.disabled = reject.disabled = false;
+    }
+  };
+  approve.onclick = () => decide(true);
+  reject.onclick = () => decide(false);
+  const buttons = el("div", "buttons");
+  buttons.append(approve, reject);
+  const decision = el("div", "box decide");
+  decision.append(el("h3", "", "Your decision"), note, reuseLabel, buttons, status);
+
+  const parts = [head];
+  if (isWritten(ticket.written)) {
+    parts.push(el("div", "label", "What the person will read"), writtenBlock(ticket.written),
+               el("div", "label", "The checked draft it was written from"));
+  }
+  if (ticket.trail) parts.push(trailBox(ticket.trail));
+  parts.push(...answerBlocks(ticket.view, ticket.warnings, ticket.answer), decision);
+  $("detail").replaceChildren(...parts);
+  refresh();
+}
+
+async function showSavedList() {
+  let saved;
+  try { saved = await call("/api/lawyer/saved"); } catch { return; }
+  const rows = saved.map(entry => {
+    const row = el("div", "ticket");
+    const remove = el("button", "btn no small", "Remove");
+    remove.onclick = async () => {
+      await call(`/api/lawyer/saved/${entry.id}/remove`, {});
+      showSavedList();
+    };
+    row.append(el("span", "", entry.question),
+               el("span", "source", `approved ${entry.approved.slice(0, 10)}${entry.place ? " · " + entry.place : ""}`), remove);
+    return row;
+  });
+  $("saved").replaceChildren(el("div", "label", `${saved.length} saved answers`), ...rows);
+}
+
+refresh();
+showSavedList();
+setInterval(refresh, 3000);
+</script>
+</body>
+</html>
