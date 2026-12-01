@@ -18,7 +18,9 @@ import json
 import logging
 import os
 import re
+import subprocess
 import sys
+import threading
 import time
 from pathlib import Path
 
@@ -32,6 +34,7 @@ from langgraph.types import Command                                     # noqa: 
 
 import jallad                                                           # noqa: E402
 import analysis                                                         # noqa: E402
+import llm                                                              # noqa: E402
 from questions import AREAS, DEV, HOLDOUT, LAY                          # noqa: E402
 
 REPLY = "It happened in Delhi last month."
@@ -48,12 +51,60 @@ def build():
                        as_text=answer_writer.as_text, lookup=lambda *a, **k: None)
 
 
+class GPU:
+    """Samples the graphics card's used memory every 2 seconds (nvidia-smi), for the benchmark."""
+
+    def __init__(self):
+        self.samples, self._stop = [], threading.Event()
+        threading.Thread(target=self._run, daemon=True).start()
+
+    def _run(self):
+        while not self._stop.is_set():
+            try:
+                used = subprocess.run(["nvidia-smi", "--query-gpu=memory.used,memory.total", "--format=csv,noheader,nounits"],
+                                      capture_output=True, text=True, timeout=10).stdout.split(",")
+                self.samples.append((time.time(), int(used[0]), int(used[1])))
+            except (OSError, ValueError, IndexError, subprocess.SubprocessError):
+                pass
+            self._stop.wait(2)
+
+    def peak(self, since):
+        values = [mib for t, mib, _ in self.samples if t >= since]
+        return max(values) if values else None
+
+
+def model_calls(since):
+    """The model calls made since a time, summed up (from llm.CALLS)."""
+    calls = [c for c in list(llm.CALLS) if c["start"] >= since]
+    by_agent = {}
+    for c in calls:
+        a = by_agent.setdefault(c["agent"], {"calls": 0, "seconds": 0.0})
+        a["calls"] += 1
+        a["seconds"] = round(a["seconds"] + c["seconds"], 2)
+    ends = sorted([(c["start"], 1) for c in calls] + [(c["start"] + c["seconds"], -1) for c in calls])
+    running = peak = 0
+    for _, step in ends:
+        running += step
+        peak = max(peak, running)
+    return {"count": len(calls), "failed": [c["outcome"] for c in calls if c["outcome"] != "ok"],
+            "retries": sum(c["attempt"] > 1 for c in calls), "seconds": round(sum(c["seconds"] for c in calls), 1),
+            "prompt_tokens": sum(c.get("prompt_tokens") or 0 for c in calls),
+            "output_tokens": sum(c.get("output_tokens") or 0 for c in calls),
+            "load_seconds": round(sum(c.get("load_seconds") or 0 for c in calls), 1),
+            "peak_concurrent": peak, "by_agent": by_agent}
+
+
 def run_one(app, item, tag):
     config = {"configurable": {"thread_id": f"eval-{item['id']}-{tag}"}, "recursion_limit": 80}
     payload, started, asked_back = {"query": item["q"]}, time.time(), []
+    steps, last = [], time.time()
     while True:
-        for _ in app.stream(payload, config, stream_mode="updates"):
-            pass
+        for update in app.stream(payload, config, stream_mode="updates"):
+            now = time.time()
+            for node in update:
+                if node != "__interrupt__":
+                    steps.append((node, round(now - last, 2)))   # time since the previous agent reported
+            last = now
         snapshot = app.get_state(config)
         if not snapshot.next:
             break
@@ -61,9 +112,34 @@ def run_one(app, item, tag):
         if "question" in asked and len(asked_back) < 2:
             asked_back.append(asked["question"])
             payload = Command(resume=item.get("reply", REPLY))
+            last = time.time()
             continue
         break                                                           # waiting for a lawyer: read the draft
+    RUN_STEPS[:] = steps
     return snapshot.values, asked_back, time.time() - started
+
+
+RUN_STEPS = []          # the agents of the last run_one, in order, with seconds each
+
+
+def handoff_checks(state):
+    """Did each agent's work reach the next one intact? Counts of breaks, so 0 everywhere is the goal."""
+    draft, checked = state.get("draft") or {}, state.get("verification") or {}
+    evidence, claims = draft.get("evidence") or {}, draft.get("claims") or []
+    label = lambda c: c.get("source", "").strip().strip("[]").upper()
+    drafted = {c.get("point") for c in claims}
+    objections = (state.get("opposing") or {}).get("objections") or {}
+    shown = {p["source"] for p in analysis.view(state)["points"]} if checked else set()
+    cited = [c["name"] for c in ((state.get("written") or {}).get("citations") or [])]
+    from answer_writer import citation_name
+    return {
+        "claims_naming_missing_source": sum(label(c) not in evidence for c in claims),     # Insight -> CiteProof
+        "objections_not_matching_a_claim": sum(k not in drafted for k in objections),     # Counterpoint -> CiteProof
+        "passed_quote_not_in_source": sum(analysis.plain(c["quote"]).strip(" .\"'") not in
+                                          analysis.plain(evidence.get(c["source"], {}).get("text", ""))
+                                          for c in checked.get("passed", [])),           # CiteProof -> Scribe
+        "answer_citations_not_from_checked_points": sum(n not in {citation_name(s) for s in shown} for n in cited),
+    }
 
 
 def cited(state):
@@ -115,6 +191,7 @@ def score(item, state, asked_back, seconds):
                            for h in (state.get("legal_result") or {}).get("set_aside", [])],
         "objected": [{"point": p[:160], "why": why} for p, why in ((state.get("opposing") or {}).get("objections") or {}).items()],
         "send_backs": state.get("send_backs", 0),
+        "risk": state.get("risk"), "risk_reasons": state.get("risk_reasons"),
         "short_from": (state.get("written") or {}).get("short_from"),
     }
 
@@ -128,22 +205,27 @@ def main():
         at = args.index("--repeat")
         repeat, args = int(args[at + 1]), args[:at] + args[at + 2:]
     which = args[0] if args else "dev"
-    items = {"dev": DEV, "holdout": HOLDOUT, "areas": AREAS, "lay": LAY, "all": DEV + HOLDOUT}[which]
+    items = {"dev": DEV, "holdout": HOLDOUT, "areas": AREAS, "lay": LAY, "all": DEV + HOLDOUT,
+             "every": DEV + HOLDOUT + AREAS + LAY}[which]       # "every" + ids: pick questions from any set
     only = set(args[1:])
     if only:
         items = [i for i in items if i["id"] in only]
     tag = time.strftime("%Y%m%d-%H%M%S")
     print(f"loading ... ({len(items)} questions)", flush=True)
     app = build()
-    results = []
+    results, gpu = [], GPU()
     for item in [i for _ in range(repeat) for i in items]:
         run = sum(r["id"] == item["id"] for r in results) + 1
+        started = time.time()
         try:
             state, asked_back, seconds = run_one(app, item, f"{tag}-{run}")
             r = score(item, state, asked_back, seconds)
+            r["agents"] = list(RUN_STEPS)
+            r["checks"] = handoff_checks(state)
         except Exception as error:                                     # one failure must not stop the run
             r = {"id": item["id"], "q": item["q"], "error": repr(error)}
-        r["run"] = run
+        r.update(run=run, model=model_calls(started), gpu_peak_mib=gpu.peak(started),
+                 wall_seconds=round(time.time() - started, 1))
         results.append(r)
         if "error" in r:
             print(f"{r['id']} ERROR {r['error']}", flush=True)

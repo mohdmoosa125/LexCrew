@@ -6,6 +6,7 @@ No API keys, no outside services: questions and legal text never leave this comp
 The file is read again whenever it changes, so no restart is needed after editing it or after
 changing a model on the Settings page.
 """
+import collections
 import json
 import os
 import re
@@ -37,6 +38,9 @@ MODEL_NAME = re.compile(r"[A-Za-z0-9._:/\-]{1,120}")
 CLOUD_MODEL = re.compile(r"[:\-]cloud$")             # Ollama "cloud" models run on someone else's computer
 _cache = (None, {})
 _writing = threading.Lock()
+# every model call, for the benchmark and tracing: agent, start, seconds, attempt, outcome, tokens. In memory only,
+# capped, and never the question or the reply (agents' prompts can hold what a person typed).
+CALLS = collections.deque(maxlen=5000)
 
 
 # ------------------------------------------------------------------ the .env file
@@ -149,13 +153,17 @@ def _request(url, body=None):
         return json.load(reply)
 
 
-def _reply(s, system, user, schema, temperature=0, seed=1):
+def _reply(s, system, user, schema, temperature=0, seed=1, record=None):
     if not runs_here(s):
         raise ValueError("only models on this computer are allowed")
     body = {"model": s["model"], "stream": False, "format": schema, "keep_alive": "15m",
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
             "options": {"temperature": temperature, "seed": seed, "num_ctx": 12288, "num_predict": 1500}}
-    content = _request(f"{s['base_url']}/api/chat", body)["message"]["content"]
+    answer = _request(f"{s['base_url']}/api/chat", body)
+    if record is not None:                      # Ollama's own counts and timings (nanoseconds)
+        record.update(prompt_tokens=answer.get("prompt_eval_count"), output_tokens=answer.get("eval_count"),
+                      load_seconds=round((answer.get("load_duration") or 0) / 1e9, 3))
+    content = answer["message"]["content"]
     value = json.loads(re.sub(r"^\s*```(?:json)?|```\s*$", "", content.strip()))
     if not fits(value, schema):
         raise ValueError("the reply did not have the fields asked for")
@@ -177,19 +185,33 @@ def ask(agent, system, user, schema, temperature=0):
     """One structured answer, or None if the model cannot be used. Callers treat None as unsafe."""
     s = settings(agent)
     for attempt in range(2):            # one retry: a busy graphics card or a malformed reply is often a one-off
+        record = {"agent": agent, "start": time.time(), "attempt": attempt + 1}
         try:                            # at temperature 0 the retry would repeat the same reply (or the same
                                         # endless loop, "token repeat limit reached"), so it is a little warmer
-            return _reply(s, system, user, schema, max(temperature, 0.3) if attempt else temperature, seed=1 + attempt)
+            value = _reply(s, system, user, schema, max(temperature, 0.3) if attempt else temperature,
+                           seed=1 + attempt, record=record)
+            _done(record, "ok")
+            return value
         except urllib.error.HTTPError as error:
+            _done(record, f"http_{error.code}")
             if error.code < 500 or attempt:
                 print(f"({agent} model unavailable: {_why(error)[:200]})", file=sys.stderr)
                 return None
             time.sleep(3)
         except (OSError, ValueError, KeyError, IndexError, TypeError) as error:
+            _done(record, "unreachable" if isinstance(error, urllib.error.URLError) else
+                  "timeout" if isinstance(error, TimeoutError) else
+                  "bad_json" if isinstance(error, json.JSONDecodeError) else
+                  "wrong_fields" if isinstance(error, ValueError) else type(error).__name__)
             if attempt or isinstance(error, urllib.error.URLError):
                 print(f"({agent} model unavailable: {_why(error)[:200]})", file=sys.stderr)
                 return None
     return None
+
+
+def _done(record, outcome):
+    record.update(outcome=outcome, seconds=round(time.time() - record["start"], 3))
+    CALLS.append(record)
 
 
 def test(model):
