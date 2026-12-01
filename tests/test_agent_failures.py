@@ -307,3 +307,12 @@ def test_scribe_drops_a_broken_point_and_keeps_the_good_one(monkeypatch):
     written = answer_writer.rewrite({"case_file": {"question": "who may arrest"}, "warnings": []})
     assert [p["text"] for p in written["points"]] == [] or all(not answer_writer.output_problems(p["text"]) for p in written["points"])
     assert written["dropped_points"] == 1 and written["citations"]
+
+
+def test_health_reports_ollama_down(monkeypatch):
+    import health
+    monkeypatch.setattr(health.llm, "_request", FakeOllama(urllib.error.URLError("refused")))
+    monkeypatch.setattr(health, "gpu", lambda: {"ok": True})
+    monkeypatch.setattr(health, "libraries", lambda: {"acts": {"ok": True}, "judgments": {"ok": True}})
+    report = health.check()
+    assert report["healthy"] is False and report["ollama"]["ok"] is False
