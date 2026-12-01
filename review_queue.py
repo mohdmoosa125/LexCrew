@@ -1,7 +1,9 @@
 """Answers waiting for a human lawyer. One small file per ticket in review_queue/.
 
-The files hold what people typed, which can be private. There is no login: anyone who can use
-this computer can read and approve them. That is acceptable for a test system only.
+The files hold what people typed, which can be private. In the browser they can be read and decided
+only after logging in as the lawyer (access.py; webapp.py notes each read and decision in the audit
+log). The files themselves are plain text and are not encrypted: anyone who can open this folder on
+this computer can still read them, so keep the computer itself locked.
 """
 import json
 import os

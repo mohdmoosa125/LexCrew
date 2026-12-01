@@ -1,0 +1,168 @@
+RETRIEVAL THRESHOLD CALIBRATION (offline, from existing result files)
+
+Result files: lay_20261201-135808.json, all_20261201-141127.json, areas_20261201-143742.json
+Current values: KEEP_SCORE 0.10, GOOD_SCORE 0.30 (researchers.py), STRONG_LAW 0.30 (analysis.py). All hand-picked.
+
+LIMITS OF THIS CALIBRATION (read before using any number below)
+ (a) The result files only hold hits that ALREADY passed KEEP_SCORE 0.10, and only the top 6 Acts / top
+     5 judgments per question. So only thresholds >= 0.10 can be evaluated; rows below that (marked *) just
+     repeat the 0.10 row. The files cannot show what a LOWER threshold or a longer list would add.
+     A section the person named exactly is kept whatever its score; the files do not mark those hits.
+ (b) Only the expected items listed in questions.py count as relevant (labels by the developer, not a lawyer).
+     Another correct section or judgment counts as not relevant, so precision is a LOWER BOUND.
+ (c) DEV and LAY were used while fixing (tuning sets); HOLDOUT and AREAS are held out. A threshold is chosen on
+     the tuning sets only and then checked on the held-out sets; the tables are printed apart.
+ (d) "expected items found" counts only items the search returned at all. Items the search never returned are in
+     the "never returned" column and no threshold can bring them back.
+
+== ACTS (LexScan) - TUNING sets (DEV + LAY): 31 questions that expect an Act
+  thr   expected  never     found  kept  dropped  other-hits  precision  recall    recall     questions keeping  nothing >= thr
+                  returned                       kept        (low bnd)  of found  of expctd  an expected item   (of them: expected was found)
+ *0.00        73     43        30    30        0         103      0.226     1.000      0.411        22/31           1 (0)
+ *0.02        73     43        30    30        0         103      0.226     1.000      0.411        22/31           1 (0)
+ *0.04        73     43        30    30        0         103      0.226     1.000      0.411        22/31           1 (0)
+ *0.06        73     43        30    30        0         103      0.226     1.000      0.411        22/31           1 (0)
+ *0.08        73     43        30    30        0         103      0.226     1.000      0.411        22/31           1 (0)
+  0.10        73     43        30    30        0         103      0.226     1.000      0.411        22/31           1 (0)
+  0.12        73     43        30    30        0          99      0.233     1.000      0.411        22/31           1 (0)
+  0.14        73     43        30    30        0          94      0.242     1.000      0.411        22/31           2 (0)
+  0.16        73     43        30    30        0          92      0.246     1.000      0.411        22/31           2 (0)
+  0.18        73     43        30    30        0          89      0.252     1.000      0.411        22/31           2 (0)
+  0.20        73     43        30    30        0          87      0.256     1.000      0.411        22/31           3 (0)
+  0.22        73     43        30    30        0          85      0.261     1.000      0.411        22/31           3 (0)
+  0.24        73     43        30    30        0          84      0.263     1.000      0.411        22/31           3 (0)
+  0.26        73     43        30    28        2          83      0.252     0.933      0.384        22/31           3 (0)
+  0.28        73     43        30    28        2          80      0.259     0.933      0.384        22/31           3 (0)
+  0.30        73     43        30    26        4          76      0.255     0.867      0.356        21/31           4 (0)
+  0.32        73     43        30    25        5          73      0.255     0.833      0.342        20/31           4 (0)
+  0.34        73     43        30    23        7          68      0.253     0.767      0.315        18/31           4 (0)
+  0.36        73     43        30    22        8          65      0.253     0.733      0.301        18/31           4 (0)
+  0.38        73     43        30    22        8          60      0.268     0.733      0.301        18/31           6 (1)
+  0.40        73     43        30    22        8          55      0.286     0.733      0.301        18/31           7 (1)
+  0.42        73     43        30    22        8          51      0.301     0.733      0.301        18/31           7 (1)
+  0.44        73     43        30    20       10          49      0.290     0.667      0.274        18/31           8 (2)
+  0.46        73     43        30    19       11          45      0.297     0.633      0.260        17/31           9 (3)
+  0.48        73     43        30    18       12          43      0.295     0.600      0.247        16/31          10 (4)
+  0.50        73     43        30    17       13          40      0.298     0.567      0.233        15/31          11 (4)
+  0.52        73     43        30    17       13          40      0.298     0.567      0.233        15/31          11 (4)
+  0.54        73     43        30    17       13          37      0.315     0.567      0.233        15/31          11 (4)
+  0.56        73     43        30    16       14          36      0.308     0.533      0.219        14/31          12 (5)
+  0.58        73     43        30    15       15          31      0.326     0.500      0.205        13/31          14 (7)
+  0.60        73     43        30    15       15          27      0.357     0.500      0.205        13/31          14 (7)
+
+== JUDGMENTS (CaseTrace) - TUNING sets (DEV + LAY): 29 questions that expect a judgment
+  thr   expected  never     found  kept  dropped  other-hits  precision  recall    recall     questions keeping  nothing >= thr
+                  returned                       kept        (low bnd)  of found  of expctd  an expected item   (of them: expected was found)
+ *0.00        60     35        25    25        0         111      0.234     1.000      0.417        21/29           0 (0)
+ *0.02        60     35        25    25        0         111      0.234     1.000      0.417        21/29           0 (0)
+ *0.04        60     35        25    25        0         111      0.234     1.000      0.417        21/29           0 (0)
+ *0.06        60     35        25    25        0         111      0.234     1.000      0.417        21/29           0 (0)
+ *0.08        60     35        25    25        0         111      0.234     1.000      0.417        21/29           0 (0)
+  0.10        60     35        25    25        0         111      0.234     1.000      0.417        21/29           0 (0)
+  0.12        60     35        25    25        0         109      0.238     1.000      0.417        21/29           0 (0)
+  0.14        60     35        25    25        0         109      0.238     1.000      0.417        21/29           0 (0)
+  0.16        60     35        25    25        0         109      0.238     1.000      0.417        21/29           0 (0)
+  0.18        60     35        25    25        0         109      0.238     1.000      0.417        21/29           0 (0)
+  0.20        60     35        25    25        0         108      0.239     1.000      0.417        21/29           0 (0)
+  0.22        60     35        25    25        0         108      0.239     1.000      0.417        21/29           0 (0)
+  0.24        60     35        25    25        0         108      0.239     1.000      0.417        21/29           0 (0)
+  0.26        60     35        25    25        0         107      0.241     1.000      0.417        21/29           0 (0)
+  0.28        60     35        25    25        0         106      0.243     1.000      0.417        21/29           0 (0)
+  0.30        60     35        25    25        0         106      0.243     1.000      0.417        21/29           0 (0)
+  0.32        60     35        25    25        0         106      0.243     1.000      0.417        21/29           0 (0)
+  0.34        60     35        25    25        0         106      0.243     1.000      0.417        21/29           0 (0)
+  0.36        60     35        25    24        1         106      0.237     0.960      0.400        21/29           0 (0)
+  0.38        60     35        25    24        1         106      0.237     0.960      0.400        21/29           0 (0)
+  0.40        60     35        25    24        1         106      0.237     0.960      0.400        21/29           0 (0)
+  0.42        60     35        25    23        2         106      0.232     0.920      0.383        20/29           0 (0)
+  0.44        60     35        25    23        2         106      0.232     0.920      0.383        20/29           0 (0)
+  0.46        60     35        25    23        2         106      0.232     0.920      0.383        20/29           0 (0)
+  0.48        60     35        25    22        3         105      0.228     0.880      0.367        19/29           0 (0)
+  0.50        60     35        25    22        3         105      0.228     0.880      0.367        19/29           0 (0)
+  0.52        60     35        25    22        3         103      0.231     0.880      0.367        19/29           0 (0)
+  0.54        60     35        25    22        3         101      0.235     0.880      0.367        19/29           1 (1)
+  0.56        60     35        25    22        3         100      0.237     0.880      0.367        19/29           1 (1)
+  0.58        60     35        25    22        3          97      0.242     0.880      0.367        19/29           1 (1)
+  0.60        60     35        25    21        4          97      0.236     0.840      0.350        18/29           1 (1)
+
+== ACTS (LexScan) - HELD-OUT sets (HOLDOUT + AREAS): 18 questions that expect an Act
+  thr   expected  never     found  kept  dropped  other-hits  precision  recall    recall     questions keeping  nothing >= thr
+                  returned                       kept        (low bnd)  of found  of expctd  an expected item   (of them: expected was found)
+ *0.00        29     17        12    12        0          47      0.203     1.000      0.414         9/18           1 (0)
+ *0.02        29     17        12    12        0          47      0.203     1.000      0.414         9/18           1 (0)
+ *0.04        29     17        12    12        0          47      0.203     1.000      0.414         9/18           1 (0)
+ *0.06        29     17        12    12        0          47      0.203     1.000      0.414         9/18           1 (0)
+ *0.08        29     17        12    12        0          47      0.203     1.000      0.414         9/18           1 (0)
+  0.10        29     17        12    12        0          47      0.203     1.000      0.414         9/18           1 (0)
+  0.12        29     17        12    12        0          45      0.211     1.000      0.414         9/18           2 (0)
+  0.14        29     17        12    12        0          44      0.214     1.000      0.414         9/18           3 (0)
+  0.16        29     17        12    12        0          44      0.214     1.000      0.414         9/18           3 (0)
+  0.18        29     17        12    12        0          44      0.214     1.000      0.414         9/18           3 (0)
+  0.20        29     17        12    12        0          44      0.214     1.000      0.414         9/18           3 (0)
+  0.22        29     17        12    12        0          43      0.218     1.000      0.414         9/18           4 (0)
+  0.24        29     17        12    12        0          39      0.235     1.000      0.414         9/18           4 (0)
+  0.26        29     17        12    12        0          38      0.240     1.000      0.414         9/18           4 (0)
+  0.28        29     17        12    12        0          37      0.245     1.000      0.414         9/18           4 (0)
+  0.30        29     17        12    12        0          30      0.286     1.000      0.414         9/18           5 (0)
+  0.32        29     17        12    12        0          29      0.293     1.000      0.414         9/18           5 (0)
+  0.34        29     17        12    12        0          28      0.300     1.000      0.414         9/18           5 (0)
+  0.36        29     17        12    12        0          28      0.300     1.000      0.414         9/18           5 (0)
+  0.38        29     17        12    11        1          27      0.289     0.917      0.379         9/18           5 (0)
+  0.40        29     17        12    11        1          27      0.289     0.917      0.379         9/18           5 (0)
+  0.42        29     17        12    11        1          27      0.289     0.917      0.379         9/18           5 (0)
+  0.44        29     17        12    11        1          25      0.306     0.917      0.379         9/18           5 (0)
+  0.46        29     17        12    11        1          22      0.333     0.917      0.379         9/18           5 (0)
+  0.48        29     17        12    11        1          20      0.355     0.917      0.379         9/18           5 (0)
+  0.50        29     17        12    10        2          19      0.345     0.833      0.345         8/18           5 (0)
+  0.52        29     17        12    10        2          18      0.357     0.833      0.345         8/18           6 (1)
+  0.54        29     17        12    10        2          18      0.357     0.833      0.345         8/18           6 (1)
+  0.56        29     17        12     9        3          18      0.333     0.750      0.310         7/18           7 (2)
+  0.58        29     17        12     9        3          18      0.333     0.750      0.310         7/18           7 (2)
+  0.60        29     17        12     8        4          18      0.308     0.667      0.276         6/18           8 (3)
+
+== JUDGMENTS (CaseTrace) - HELD-OUT sets (HOLDOUT + AREAS): 58 questions that expect a judgment
+  thr   expected  never     found  kept  dropped  other-hits  precision  recall    recall     questions keeping  nothing >= thr
+                  returned                       kept        (low bnd)  of found  of expctd  an expected item   (of them: expected was found)
+ *0.00        80     45        35    35        0         225      0.219     1.000      0.438        35/58           0 (0)
+ *0.02        80     45        35    35        0         225      0.219     1.000      0.438        35/58           0 (0)
+ *0.04        80     45        35    35        0         225      0.219     1.000      0.438        35/58           0 (0)
+ *0.06        80     45        35    35        0         225      0.219     1.000      0.438        35/58           0 (0)
+ *0.08        80     45        35    35        0         225      0.219     1.000      0.438        35/58           0 (0)
+  0.10        80     45        35    35        0         225      0.219     1.000      0.438        35/58           0 (0)
+  0.12        80     45        35    35        0         225      0.219     1.000      0.438        35/58           0 (0)
+  0.14        80     45        35    35        0         224      0.220     1.000      0.438        35/58           0 (0)
+  0.16        80     45        35    34        1         223      0.218     0.971      0.425        34/58           0 (0)
+  0.18        80     45        35    34        1         222      0.218     0.971      0.425        34/58           0 (0)
+  0.20        80     45        35    34        1         222      0.218     0.971      0.425        34/58           0 (0)
+  0.22        80     45        35    34        1         222      0.218     0.971      0.425        34/58           0 (0)
+  0.24        80     45        35    34        1         222      0.218     0.971      0.425        34/58           0 (0)
+  0.26        80     45        35    34        1         221      0.219     0.971      0.425        34/58           0 (0)
+  0.28        80     45        35    34        1         218      0.221     0.971      0.425        34/58           0 (0)
+  0.30        80     45        35    34        1         217      0.222     0.971      0.425        34/58           0 (0)
+  0.32        80     45        35    34        1         216      0.223     0.971      0.425        34/58           0 (0)
+  0.34        80     45        35    34        1         216      0.223     0.971      0.425        34/58           0 (0)
+  0.36        80     45        35    34        1         215      0.224     0.971      0.425        34/58           0 (0)
+  0.38        80     45        35    34        1         214      0.225     0.971      0.425        34/58           0 (0)
+  0.40        80     45        35    34        1         212      0.226     0.971      0.425        34/58           0 (0)
+  0.42        80     45        35    34        1         209      0.229     0.971      0.425        34/58           0 (0)
+  0.44        80     45        35    34        1         206      0.231     0.971      0.425        34/58           0 (0)
+  0.46        80     45        35    34        1         206      0.228     0.971      0.425        34/58           0 (0)
+  0.48        80     45        35    34        1         203      0.231     0.971      0.425        34/58           0 (0)
+  0.50        80     45        35    32        3         201      0.227     0.914      0.400        32/58           1 (1)
+  0.52        80     45        35    32        3         198      0.230     0.914      0.400        32/58           2 (2)
+  0.54        80     45        35    32        3         196      0.231     0.914      0.400        32/58           3 (3)
+  0.56        80     45        35    32        3         193      0.231     0.914      0.400        32/58           3 (3)
+  0.58        80     45        35    32        3         192      0.232     0.914      0.400        32/58           3 (3)
+  0.60        80     45        35    32        3         192      0.229     0.914      0.400        32/58           3 (3)
+
+How to read: 'kept' / 'dropped' are expected items at or above / below the threshold; 'other-hits kept' are
+hits that match no expected item. The last column is what a GOOD_SCORE / STRONG_LAW at that value would
+label weak: questions with no hit that high, and in brackets how many of them did have the expected item.
+* = below the KEEP_SCORE already applied when the files were made: not evaluable.
+
+Rule: the highest KEEP threshold that keeps >= 98% of the expected items found on the tuning sets, then checked on the held-out sets; at least 30 expected items found are needed per kind.
+  Acts: expected items found on tuning sets 30, highest threshold meeting the rule there 0.24; held-out recall of found at the shared candidate 0.24: 1.0 (12 items)
+  judgments: expected items found on tuning sets 25, highest threshold meeting the rule there 0.34; held-out recall of found at the shared candidate 0.24: 0.971 (35 items)
+GOOD_SCORE and STRONG_LAW: no rule is applied to them here; the last column shows the cost of each value.
+
+RECOMMENDATION: keep current values; they remain provisional (judgments: only 25 expected items found on the tuning sets, fewer than 30; judgments: at 0.24 the held-out sets keep only 34/35 of the expected items found, below 98%).

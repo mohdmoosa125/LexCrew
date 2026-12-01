@@ -5,12 +5,21 @@ let state = null;
 let listed = null;                      // the model list, asked once
 const OTHER = "\u0000other";
 
-// like call() in common.js, but keeps the server's reason when it refuses
-async function send(url, body) {
-  const response = await fetch(url, {
-    method: "POST", headers: { "Content-Type": "application/json", "X-Nyaya": "1" }, body: JSON.stringify(body),
-  });
+// like call() in common.js, but keeps the server's reason when it refuses.
+// csrfToken and accessStatus() come from common.js: the login made on the Lawyer page also counts here.
+async function send(url, body, again) {
+  const headers = { "Content-Type": "application/json", "X-Nyaya": "1" };
+  if (csrfToken) headers["X-CSRF-Token"] = csrfToken;
+  const response = await fetch(url, { method: "POST", headers, body: JSON.stringify(body) });
   const data = await response.json().catch(() => ({}));
+  if (response.status === 401 || response.status === 403) {
+    // maybe the login happened in another tab after this page was opened: ask once, then try once more
+    const access = again ? null : await accessStatus().catch(() => null);
+    if (access && access.logged_in) return send(url, body, true);
+    const adminOnly = response.status === 403 && csrfToken;
+    throw new Error(adminOnly ? "Log in on the Lawyer page first, with the settings (admin) password"
+                              : "Log in on the Lawyer page first");
+  }
   if (!response.ok) throw new Error(typeof data.detail === "string" ? data.detail : `request failed (${response.status})`);
   return data;
 }
@@ -148,5 +157,10 @@ function draw() {
   everyone.replaceChildren(...row("all", "every agent", state.agents[0].model, "Apply to all"), reset);
 }
 
+accessStatus().then(access => {
+  if (access.logged_in && access.roles.includes("admin")) {
+    document.getElementById("login-note").textContent = "You are logged in. Changes are saved to this computer.";
+  }
+}).catch(() => {});
 fetch("/api/settings").then(response => response.json()).then(data => { state = data; draw(); })
   .catch(() => announce("Could not load the settings. Is webapp.py running?"));

@@ -27,6 +27,7 @@
     </nav>
     <a class="mark" href="/lawyer"><svg><use href="#logo"/></svg><span>LexCrew</span><small>Lawyer desk</small></a>
     <div class="links right">
+      <button class="ghost" id="logout" type="button" hidden>Log out</button>
       <a class="ghost" href="/" target="_blank" rel="noopener">Open chat</a>
     </div>
   </header>
@@ -34,8 +35,9 @@
     <div class="scroll">
       <div class="band" role="presentation"></div>
       <h1 class="page-title">Review desk</h1>
-      <p class="fine desk-note">No login: anyone using this computer can approve. For the demo only.</p>
-      <div class="desk">
+      <p class="fine desk-note">Only a logged-in lawyer can read, approve or reject these answers.</p>
+      <div class="column" id="access"></div>
+      <div class="desk" id="desk" hidden>
         <div class="stack"><div class="stack" id="list"></div><div class="stack" id="saved"></div></div>
         <div class="stack" id="detail"></div>
       </div>
@@ -47,12 +49,121 @@
 <script>
 "use strict";
 const $ = id => document.getElementById(id);
-let selected = null, listed = "";
+let selected = null, listed = "", timer = null, active = true;
+for (const kind of ["keydown", "pointerdown"]) document.addEventListener(kind, () => { active = true; });
 
-async function refresh() {
+// ---- logging in. Nothing about any question is asked for or shown until the server says "logged in".
+
+function field(label, type, remember) {
+  const input = el("input");
+  input.type = type;
+  input.placeholder = label;
+  input.setAttribute("aria-label", label);
+  input.autocomplete = remember;
+  input.spellcheck = false;
+  input.maxLength = 200;
+  return input;
+}
+
+function accessBox(title, lines, inputs, buttonText, onSubmit) {
+  const form = el("form", "box");
+  const row = el("div", "agent-row"), button = el("button", "pill-btn", buttonText), message = el("p", "note");
+  button.type = "submit";
+  row.append(...inputs, button);
+  form.append(el("h3", "", title), ...lines.map(line => el("p", "", line)), row, message);
+  form.onsubmit = async event => {
+    event.preventDefault();
+    button.disabled = true;
+    message.textContent = "";
+    try { await onSubmit(); }
+    catch (error) { message.textContent = error.detail || error.plain || "Cannot reach the server. Is the app still running?"; }
+    button.disabled = false;
+  };
+  $("access").replaceChildren(form);
+  if (inputs.length) inputs[0].focus();
+}
+
+function plain(text) {
+  const error = new Error(text);
+  error.plain = text;
+  return error;
+}
+
+async function logIn(password) {
+  const result = await call("/api/access/login", { password });
+  csrfToken = result.csrf;
+  await start();
+}
+
+function showLogin(note) {
+  const password = field("Password", "password", "current-password");
+  accessBox("Log in", [note || "Type the lawyer's password to open the review desk."], [password], "Log in",
+            () => logIn(password.value));
+}
+
+function showSetup() {
+  const code = field("Setup code", "text", "off");
+  const first = field("New password", "password", "new-password"), again = field("New password again", "password", "new-password");
+  accessBox("Set a password (first time)", [
+    "No password has been set yet, so the review desk is closed.",
+    "Look at the black console window that opened when the app started. It shows a setup code. Type that code here, then choose a password of at least 10 characters and type it twice.",
+  ], [code, first, again], "Set password", async () => {
+    if (first.value.length < 10) throw plain("The password must be at least 10 characters long.");
+    if (first.value !== again.value) throw plain("The two passwords are not the same. Type them again.");
+    await call("/api/access/setup", { code: code.value.trim(), password: first.value });
+    await logIn(first.value);
+  });
+}
+
+function closeDesk() {
+  clearInterval(timer);
+  timer = null;
+  selected = null;
+  listed = "";
+  for (const id of ["list", "saved", "detail"]) $(id).replaceChildren();
+  $("desk").hidden = true;
+}
+
+async function start() {
+  closeDesk();
+  $("logout").hidden = true;
+  let status;
+  try { status = await accessStatus(); }
+  catch { $("access").replaceChildren(el("p", "note", "Cannot reach the server. Is the app still running?")); return; }
+  if (!status.configured) return showSetup();
+  if (!status.logged_in) return showLogin();
+  $("logout").hidden = false;
+  if (!status.roles.includes("lawyer")) {
+    $("access").replaceChildren(el("p", "note", "You are logged in for the Settings page only. To review answers, press Log out and log in with the lawyer's password."));
+    return;
+  }
+  $("access").replaceChildren();
+  $("desk").hidden = false;
+  refresh();
+  showSavedList();
+  timer = setInterval(() => { refresh(!active); active = false; }, 3000);
+}
+
+// the login ended (30 minutes without use, 8 hours in all, or logged out in another tab): hide everything
+function refused(error) {
+  if (error.status !== 401 && error.status !== 403) return false;
+  start();
+  return true;
+}
+
+$("logout").onclick = async () => {
+  try { await call("/api/access/logout", {}); } catch { /* the login is forgotten on this page either way */ }
+  csrfToken = null;
+  start();
+};
+
+async function refresh(quiet) {
   let tickets;
-  try { tickets = await call("/api/lawyer/tickets"); }
-  catch { $("list").replaceChildren(el("p", "note", "Cannot reach the server.")); listed = ""; return; }
+  try { tickets = await call("/api/lawyer/tickets", undefined, quiet); }
+  catch (error) {
+    if (!refused(error)) { $("list").replaceChildren(el("p", "note", "Cannot reach the server.")); listed = ""; }
+    return;
+  }
   const signature = JSON.stringify([tickets.map(t => t.id), selected]);
   if (signature === listed) return;
   listed = signature;
@@ -68,7 +179,12 @@ async function refresh() {
 
 async function show(id) {
   selected = id;
-  const ticket = await call(`/api/lawyer/tickets/${id}`);
+  let ticket;
+  try { ticket = await call(`/api/lawyer/tickets/${id}`); }
+  catch (error) {
+    if (!refused(error)) $("detail").replaceChildren(el("p", "note", "Could not open this ticket."));
+    return;
+  }
   const head = el("div", "box");
   head.append(el("h3", "", "Question"), el("p", "", ticket.question), el("p", "source", `Understood as: ${ticket.understood}`),
               el("p", "note", "Held because: " + inNewNames(ticket.reasons.join("; "))));
@@ -92,7 +208,8 @@ async function show(id) {
       $("detail").replaceChildren(el("p", "", approved ? "Approved. The person can see it now." + kept : "Rejected. The person has been told."));
       refresh();
       showSavedList();
-    } catch {
+    } catch (error) {
+      if (refused(error)) return;
       status.textContent = "Could not save. This ticket may already be decided.";
       approve.disabled = reject.disabled = false;
     }
@@ -117,12 +234,13 @@ async function show(id) {
 
 async function showSavedList() {
   let saved;
-  try { saved = await call("/api/lawyer/saved"); } catch { return; }
+  try { saved = await call("/api/lawyer/saved"); } catch (error) { refused(error); return; }
   const rows = saved.map(entry => {
     const row = el("div", "ticket");
     const remove = el("button", "btn no small", "Remove");
     remove.onclick = async () => {
-      await call(`/api/lawyer/saved/${entry.id}/remove`, {});
+      try { await call(`/api/lawyer/saved/${entry.id}/remove`, {}); }
+      catch (error) { if (refused(error)) return; }
       showSavedList();
     };
     row.append(el("span", "", entry.question),
@@ -132,9 +250,7 @@ async function showSavedList() {
   $("saved").replaceChildren(el("div", "label", `${saved.length} saved answers`), ...rows);
 }
 
-refresh();
-showSavedList();
-setInterval(refresh, 3000);
+start();
 </script>
 </body>
 </html>

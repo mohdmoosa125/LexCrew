@@ -3,7 +3,13 @@
     & "C:\\RAG System\\.venv\\Scripts\\python.exe" webapp.py
 
 Then open http://127.0.0.1:8765 (person) and http://127.0.0.1:8765/lawyer (lawyer).
-It listens on this computer only. There is NO login: use it for a demo, not for real people.
+It listens on this computer only.
+
+The lawyer's desk and the Settings page need a login (see access.py): a password whose hash is kept
+in .env, a login cookie, and a second token on every change. The first time, a one-time setup code is
+printed in this window; type it on the Lawyer page to set the password. The person's chat needs no login.
+Everything the lawyer does is noted in audit/lawyer_actions.jsonl (never the questions or answers).
+The connection is plain http, which is safe only because nothing outside this computer can reach it.
 """
 import importlib.util
 import json
@@ -27,11 +33,12 @@ if __name__ == "__main__" and importlib.util.find_spec("legal_rag") is None:
                              env={**os.environ, "PYTHONUTF8": "1", "PYTHONDONTWRITEBYTECODE": "1"}))
 
 import uvicorn
-from fastapi import FastAPI, HTTPException, Request
+from fastapi import Depends, FastAPI, HTTPException, Request, Response
 from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 from pydantic import BaseModel, Field
 
 import jallad                                   # sets up the paths and imports every agent
+import access
 import activity
 import analysis
 import compliance
@@ -72,6 +79,18 @@ class Decision(BaseModel):
     approved: bool
     note: str = Field(default="", max_length=2000)
     reuse: bool = True
+
+
+class Login(BaseModel):
+    password: str = Field(min_length=1, max_length=access.MAX_LENGTH)
+
+
+class Setup(BaseModel):
+    code: str = Field(min_length=1, max_length=40)
+    password: str = Field(min_length=1, max_length=access.MAX_LENGTH)
+
+
+lawyer_only = Depends(access.require("lawyer"))
 
 
 # ------------------------------------------------------------------ one question, step by step
@@ -296,23 +315,47 @@ def person_ticket(ticket_id: str):
     return for_person(find(ticket_id))
 
 
+@app.get("/api/access/status")
+def access_status(request: Request):
+    return access.status(request)
+
+
+@app.post("/api/access/login")
+def access_login(body: Login, request: Request, response: Response):
+    return access.login(request, response, body.password)
+
+
+@app.post("/api/access/logout")
+def access_logout(request: Request, response: Response):
+    return access.logout(request, response)
+
+
+@app.post("/api/access/setup")
+def access_setup(body: Setup, request: Request):
+    return access.setup(request, body.code, body.password)
+
+
 @app.get("/api/lawyer/tickets")
-def waiting():
+def waiting(who=lawyer_only):
+    access.audit_list(who)
     return [{key: t.get(key) for key in ("id", "created", "question", "reasons")} for t in review_queue.waiting()]
 
 
 @app.get("/api/lawyer/tickets/{ticket_id}")
-def lawyer_ticket(ticket_id: str):
-    return find(ticket_id)
+def lawyer_ticket(ticket_id: str, who=lawyer_only):
+    ticket = find(ticket_id)
+    access.audit("ticket_read", who, ticket_id)
+    return ticket
 
 
 @app.post("/api/lawyer/tickets/{ticket_id}")
-def decide(ticket_id: str, body: Decision):
+def decide(ticket_id: str, body: Decision, who=lawyer_only):
     find(ticket_id)
     try:
         ticket = review_queue.decide(ticket_id, body.approved, body.note.strip(), body.reuse)
-    except ValueError as error:
-        raise HTTPException(409, str(error))
+    except ValueError:
+        raise HTTPException(409, "no waiting ticket with that number")
+    access.audit("ticket_approved" if body.approved else "ticket_rejected", who, ticket_id)
     activity.record("lawyer", "jallad", "result", "Approved." if body.approved else "I do not approve this.")
     activity.record("jallad", "user", "answer" if body.approved else "say",
                     "The lawyer approved it. Here is your answer." if body.approved
@@ -321,15 +364,16 @@ def decide(ticket_id: str, body: Decision):
 
 
 @app.get("/api/lawyer/saved")
-def saved_list():
+def saved_list(who=lawyer_only):
     return [{key: e.get(key) for key in ("id", "question", "approved", "note")} | {"place": e["match"]["place"]}
             for e in saved_answers.entries()]
 
 
 @app.post("/api/lawyer/saved/{entry_id}/remove")
-def saved_remove(entry_id: str):
+def saved_remove(entry_id: str, who=lawyer_only):
     if not saved_answers.remove(entry_id):
         raise HTTPException(404, "no such saved answer")
+    access.audit("saved_removed", who, entry_id)
     return {"ok": True}
 
 
@@ -354,6 +398,10 @@ def main():
     graph = jallad.build()
     print("\nModels in use (change them on the Settings page or in .env):\n" + llm.describe())
     print(f"\nReady.\n  Person : {address}\n  Lawyer : {address}/lawyer\n  Models : {address}/settings\nPress Ctrl+C to stop.", flush=True)
+    if not access.configured():                 # first time: no password yet, so nobody can use the lawyer's desk
+        print("\nNo lawyer password is set yet. To set one, open the Lawyer page and type this setup code:\n\n"
+              f"      {access.new_setup_code()}\n\n"
+              "It works once, and only until this window is closed. (Or run: python access.py set-password)", flush=True)
     if "--no-browser" not in sys.argv:
         threading.Timer(1.0, webbrowser.open, [address]).start()
     uvicorn.run(app, host=HOST, port=PORT, log_level="warning")

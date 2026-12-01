@@ -2,18 +2,24 @@
 
 Choices are written to .env. There are no API keys and no outside services.
 webapp.py's middleware already refuses other hosts and pages without our header.
+
+Saving a choice and testing a model need a login with the "admin" role (see access.py): saving writes
+.env, and a test loads a model onto the one graphics card. Reading the choices and the model list
+stays open: they show model names only, change nothing, and /api/info already shows the model.
 """
 from pathlib import Path
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, Depends, HTTPException
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
+import access
 import llm
 import model_catalogue
 
 WEB = Path(__file__).parent / "web"
 router = APIRouter()
+admin_only = Depends(access.require("admin"))
 
 
 class Choice(BaseModel):
@@ -47,7 +53,7 @@ def read():
 
 
 @router.post("/api/settings/agent")
-def choose(body: Choice):
+def choose(body: Choice, who=admin_only):
     if body.agent != "all" and body.agent not in llm.AGENTS:
         raise HTTPException(400, "unknown agent")
     try:
@@ -55,6 +61,7 @@ def choose(body: Choice):
             llm.choose(agent, body.model.strip())
     except ValueError as error:
         raise HTTPException(400, str(error))
+    access.audit("settings_changed", who, body.agent)
     return state()
 
 
@@ -70,7 +77,7 @@ def models():
 
 
 @router.post("/api/settings/test")
-def test(body: Model):
+def test(body: Model, who=admin_only):
     try:
         return llm.test(body.model.strip())
     except ValueError as error:

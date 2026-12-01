@@ -180,11 +180,37 @@ function personAnswer(data) {
   return isWritten(data.written) ? writtenBlock(data.written) : el("p", "", data.text || "No answer.");
 }
 
-async function call(url, body) {
-  const options = body === undefined ? {} : {
-    method: "POST", headers: { "Content-Type": "application/json", "X-Nyaya": "1" }, body: JSON.stringify(body),
-  };
-  const response = await fetch(url, options);
+// The login's second token. The server wants it back on every change (approve, reject, remove, save).
+// It lives in this variable only: never in localStorage, so it is gone when the page is closed.
+let csrfToken = null;
+
+// Ask the server whether a password is set and whether this browser is logged in; remember the token.
+async function accessStatus() {
+  const response = await fetch("/api/access/status");
   if (!response.ok) throw new Error(`request failed (${response.status})`);
+  const status = await response.json();
+  csrfToken = status.csrf || null;
+  return status;
+}
+
+// `quiet` marks a call the page made by itself while nobody was using it, so it does not keep a login alive.
+// A refused call throws an Error with .status (the number) and .detail (the server's plain reason, if any).
+async function call(url, body, quiet) {
+  const headers = {};
+  if (quiet) headers["X-Idle"] = "1";
+  const options = { headers };
+  if (body !== undefined) {
+    Object.assign(headers, { "Content-Type": "application/json", "X-Nyaya": "1" });
+    if (csrfToken) headers["X-CSRF-Token"] = csrfToken;
+    Object.assign(options, { method: "POST", body: JSON.stringify(body) });
+  }
+  const response = await fetch(url, options);
+  if (!response.ok) {
+    const data = await response.json().catch(() => ({}));
+    const error = new Error(`request failed (${response.status})`);
+    error.status = response.status;
+    error.detail = typeof data.detail === "string" ? data.detail : "";
+    throw error;
+  }
   return response.json();
 }
