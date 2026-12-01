@@ -1,0 +1,215 @@
+# LexCrew: project notes for Claude
+
+Written 2026-12-01 from the code as it then was. Check the code before trusting any line here.
+
+## What this project is
+
+LexCrew (earlier name "Nyaya AI") is a working multi-agent legal assistant for Indian law. It runs on this
+computer only: local Ollama models, no paid service.
+
+- Start it: `start_demo.bat` (runs `webapp.py`, a FastAPI app at http://127.0.0.1:8765; `/lawyer`, `/agents`, `/settings`).
+  Command line: `jallad.py`.
+- Python for everything: `"C:\RAG System\.venv\Scripts\python.exe"` (it holds `legal_rag`, LangGraph, pytest).
+- Agents (LangGraph graph in `jallad_graph.py`): Nexus the supervisor (`jallad_brain.py`), LexScan and CaseTrace
+  (`researchers.py`), Insight and CiteProof (`analysis.py`), Counterpoint (`opposing.py`), RiskShield
+  (`compliance.py`), Scribe (`answer_writer.py`), Lawyer Review (`review_queue.py`, `saved_answers.py`).
+  Internal ids and `.env` names keep older words (JALLAD_, NYAYA_).
+- Models: `llm.py` is the only door to Ollama. Default `qwen2.5:7b`; one line per agent in `.env`
+  (`<AGENT>_MODEL`). `llm.ask(agent, system, user, schema)` returns None when the model cannot be used.
+  **`.env` is private: never print its values.**
+
+## Where the law is kept (one library, several stores)
+
+| Store | Holds | Built by | Read by |
+|---|---|---|---|
+| `data_v2/` (JSONL) | Acts: documents, pages, provisions, chunks | `legal-rag ingest` (C:\RAG System) | `researchers.py` via `legal_rag` |
+| `data_v2/indexes/full/` | Acts vector index (Chroma) and keyword index (bm25s) | `legal-rag index --variant full` | same |
+| `judgments_aws/index/judgments.db` | SQLite: 38,404 Supreme Court cases, 1.15M pieces, keyword index | `judgments_aws/process.py`, `index.py` | `judgments_aws/search.py` (read-only) |
+| `judgments_aws/index/vectors.f16` | judgment vectors | `index.py` | same |
+| `judgments_all/` then `judgments_index/` | earlier 1,017 judgments of 2026 | `step2_judgments.py --all`, `step3_judgment_search.py build` | `AllJudgments` |
+| `review_queue/`, `saved_answers/` | lawyer tickets, approved answers (one JSON file each) | `review_queue.py` | web app |
+
+`judgments_v1/` and `data/` are older copies that no code reads. `corpus/` holds the Act PDFs. One embedding
+model (e5-base, from `legal_rag`) serves Acts and judgments. The earlier project in `C:\RAG System` is used as
+a library: treat it as read-only, except the owner-approved parser change listed at the end of this file.
+
+## Rules for any work here
+
+- The chatbot works. Extend it; do not rewrite ingestion, retrieval, the graph, or the model settings.
+- Never run destructive git commands. There is uncommitted work by the user in the tree.
+- Explain in plain English. The owner is not an engineer.
+- Tests: the root `test_*.py` scripts (most need Ollama running) and `eval_rag/run_eval.py`. Running the
+  evaluation while the app is open strains the graphics card.
+
+## Answer-reliability decisions (2026-12-01, keep unless a test proves otherwise)
+
+- Everyday crime words get the law's own words from CODE (`jallad_brain.STATUTE_WORDS`, `statute_words`):
+  the model's search phrases change run to run, and "kill someone and hide" found no law section without them.
+- CiteProof checks relevance twice for judgment points: the holding check (with the passage) and a short
+  question-vs-point check without the passage (`analysis.answers_question`, yes/partly/no; only "no" fails).
+  With the passage in view the model read the question from the passage.
+- Scribe's last step refuses an answer whose checked points do not answer the question (same check on the
+  whole answer). The reason is kept in `written["withheld"]` for the lawyer. Foreign-law questions are refused by code.
+- Counterpoint's objections are final (a "second look" withdrew only wrong objections). Scribe keeps a stricter
+  support prompt than CiteProof. Reason fields have length caps (the model looped: "token repeat limit reached").
+- Regression sets: `run_eval.py lay` (everyday words, wrong country, missing data), `areas` (50 areas of law);
+  CiteProof relevance: `test_relevance.py`.
+
+## Evidence, verification and access decisions (2026-12-01 evening, branch `optimize`)
+
+- Insight gets EVERY source the researchers kept (no 4+4 cut); text is limited by a shared budget
+  (`analysis.fair_shares`). A source that is left out is listed in `draft["left_out"]` with the reason.
+- Claims have stable ids (P1, P2, a mended claim is P2r). Counterpoint and CiteProof match on ids and keep
+  verdicts already given. CiteProof gives one of five verdicts; a true point that only omits detail passes,
+  one that omits a condition goes back to Insight with what to add (`analysis.support_verdict`).
+- Claim-level repair: `jallad_graph.MAX_REPAIRS` rounds per question; `analysis.repair_claims`; the audit
+  trail is `draft["history"]`. A model failure is a status ("unavailable"), never a legal rejection.
+- Judgment passages are classified sentence by sentence at search time (`step3_judgment_search.passage_roles`);
+  nothing is stored or re-indexed. IPC / CrPC 1973 sections are set aside unless the event was before 1 July 2024.
+- Nexus splits multi-part questions (`case_file["parts"]`); Scribe names any part the answer does not cover.
+- Saved answers: reused only on the same words (or same material facts), same place and period, under 180 days
+  old and the same Acts library version; decisions logged in `saved_answers/decisions.jsonl`.
+- The web app's graph state is kept on disk (`checkpoints.DiskSaver`); the evaluation keeps it in memory.
+- Lawyer pages need a login (`access.py`): first start prints a one-time setup code in the console window;
+  `python access.py set-password` also works. Audit log: `audit/lawyer_actions.jsonl` (no question text).
+- Benchmark: `eval_rag/README.md`. Grades in `eval_rag/grades/` are the DEVELOPER's; legal accuracy is
+  unverified until a lawyer grades. Never report 90% without lawyer labels.
+- Offline tests that must pass: `python -B -m pytest tests -q -p no:cacheprovider` (no Ollama needed).
+
+# LexSentinel — Legal Knowledge Guardian
+
+## Permanent architecture decision (set by the owner, 2026-12-01)
+
+"LexCrew is the only production legal RAG system. LexSentinel is an independent maintenance layer that reuses
+existing legal storage, existing vector indexes, existing ingestion, existing embeddings, existing retrieval
+infrastructure, and existing multi-agent orchestration. Creating a second RAG, vector database, document
+warehouse, or duplicate ingestion pipeline is prohibited without explicit user approval."
+
+In practice:
+- LexSentinel has **no database of its own**. Its working tables, all named `lexsentinel_*`, live inside the
+  existing `judgments_aws/index/judgments.db`. Do not create another database file, collection or index.
+- It stores **ids, pointers and decisions only**: no text of an Act or judgment, no titles of held documents,
+  no vectors. Passages and titles are read from the library when a person asks to see them.
+- Its write connection is locked (`store.py`): SQLite refuses any change to a table not named `lexsentinel_*`.
+- Approval of a document is the chatbot's own lawyer review queue. Ingestion is the library's own commands.
+
+## What LexSentinel is for
+
+It looks after the library the chatbot answers from: what is missing, what is out of date, what is no longer
+good law. It works apart from question answering. The chatbot never imports `lexsentinel`, and keeps working
+when LexSentinel is stopped or broken.
+
+Six pillars: Roots (find gaps from what the library itself cites), the Eye (watch official sources), the Verifier,
+the Immune System (overruled and doubted judgments), the Time Machine (which law and which words applied on a date),
+the Knowledge Engine (`run --maintain`, the Coverage page). All are built in part; what each does and does not do
+yet is in `docs/lexsentinel/IMPLEMENTATION_STATUS.md`.
+
+## Parts (`lexsentinel/`)
+
+| File | Job | Uses a model? |
+|---|---|---|
+| `corpus.py` | read-only reader of the three stores, by their own ids | no |
+| `extract.py`, `normalize.py` | find citations with rules; write them in one comparable form | no |
+| `scan.py` | read every document once; safe to stop and restart | no |
+| `resolve.py` | decide what the library holds; keep the gap queue and its history | no |
+| `report.py` | the report, the queue, the citation graph, samples for hand checks | no |
+| `collection.py` | Discovered → Source Found → Retrieved → Verified → Staged → Approved → Ingested | no |
+| `ingest.py` | runs the library's own ingestion commands for an approved item | no |
+| `assist.py` | second opinion on unclear references, through `llm.ask("SENTINEL", ...)` | yes, suggestions only |
+| `signals.py` | optional "law not held" signal from the chatbot. Not connected yet | no |
+| `team.py` | the coordinator, a LangGraph graph like `jallad_graph.py` | no |
+| `store.py` | the `lexsentinel_*` tables and the write lock | no |
+
+It reuses the chatbot's own citation code: the Pattern Library in `C:\RAG System\configs\legal_patterns.yaml`
+and `judgments_aws/leading.py`.
+
+## Rules LexSentinel must keep
+
+- A failed look-up is never "missing" by default. The six results are: available, potentially_missing,
+  ambiguous, unresolved, unsupported, extraction_failure.
+- A judgment matches by neutral citation, S.C.R. citation, or both party names plus the year. Never by one name.
+- An Act matches by its significant words and its year. An Act cannot be cited before it was passed.
+- High Court and foreign judgments are counted as "unsupported" and not queued (the owner chose no High Courts).
+- Only sites in `lexsentinel/source_policy.json` are official. Other sites are hints only.
+- A language model may suggest. It may not verify, approve, or change a status.
+- History rows are added, never changed or deleted. A person's dismissal of a gap stands.
+- If a store cannot be read, nothing that depends on it is decided.
+
+## How to run
+
+```
+"C:\RAG System\.venv\Scripts\python.exe" -B -m lexsentinel run          # read, decide, report
+"C:\RAG System\.venv\Scripts\python.exe" -B -m lexsentinel report
+"C:\RAG System\.venv\Scripts\python.exe" -B -m pytest lexsentinel/tests -q -p no:cacheprovider
+```
+
+The tests must pass before any LexSentinel change is accepted. They need neither Ollama nor the real library.
+
+## At the start of every LexSentinel session
+
+1. Read this file.
+2. Read `docs/lexsentinel/PROJECT_CONTEXT.md`, then `IMPLEMENTATION_STATUS.md`.
+3. Read `ARCHITECTURE.md` and `DECISIONS.md` for the part you will touch.
+4. Look at the code itself before trusting any of the above.
+
+At the end, update `IMPLEMENTATION_STATUS.md` with what was tested. Code that is written but not tested is not done.
+
+## Current state
+
+See `docs/lexsentinel/IMPLEMENTATION_STATUS.md` for what works, the numbers from the last full run, known
+weaknesses and what is next.
+
+Summary on 2026-12-01 (evening): Roots runs on the whole library; coverage 57.5% of all citations (78.9% of those
+clear enough to check), shown live at http://127.0.0.1:8765/coverage. IPC, CrPC 1973 and the Constitution were
+added through the library's own ingestion; the Indian Evidence Act 1872 is still missing (no official PDF here).
+
+## Changes made to `C:\RAG System` (owner-approved, 2026-12-01)
+
+Three lines in `configs/hierarchy_schema.yaml` and a `margin_heading` form in `src/legal_rag/ingest/structure.py`
+(see `git diff` there; not committed). They changed the chunker hash, so `data_v2` was re-ingested and re-indexed.
+Any further parser change: test it in a sandbox on the whole corpus first (TESTING_STRATEGY.md), back up `data_v2`,
+stop the app, then `legal-rag ingest` and `legal-rag index --variant full` with LEGAL_RAG_DATA_DIR / CORPUS_DIR
+pointed at `data_v2` / `corpus`.
+
+More tests that must pass:
+- `"C:\RAG System\.venv\Scripts\python.exe" -B -m pytest tests/unit -q` run inside `C:\RAG System` (the parser)
+- `LEXSENTINEL_REAL=1` then `pytest lexsentinel/tests/test_real_library.py` (17 hand-verified cases)
+
+## Milestone 3 (2026-12-01 afternoon): audit fixes and the Eye
+
+- The Eye: `python -m lexsentinel eye scan --source indiacode --snapshots <folder of saved pages>`, then `eye report`
+  and `eye review`. Discovery only. **India Code's Terms of Use forbid automated access without written permission:
+  do not fetch indiacode.gov.in from code** (this includes `C:\LexCrew_Librarian\fetch_act.py`) until the owner records
+  permission or an API Setu registration in `lexsentinel/source_policy.json`.
+- The library's Act copies were obtained 2026-11-18 (`source_policy.json` `library.acts_obtained`); update it when
+  Acts are re-downloaded.
+- Write protection is SQLite defensive mode + the authorizer (`store.lock`). One LexSentinel run at a time
+  (`lexsentinel.lock`), and never while the library's own `index.py` / `legal-rag index` runs.
+- 50 tests (`pytest lexsentinel/tests`) + 17 real-library cases (`LEXSENTINEL_REAL=1`) must pass.
+- Known data error: 96 neutral citations shared by different judgments (`docs/lexsentinel/NEUTRAL_CITATION_CONFLICTS.md`).
+
+
+## Milestone 4 (2026-12-01 evening): Verifier, Immune System, Time Machine, Supreme Court source
+- Commands: `verify <item>`, `immune alerts|impact|review|check-known`, `timeline build`,
+  `law-at "<law>" <section> <date>`, `eye scan --source sc_opendata` (permitted, live), `run --maintain` (the weekly job).
+  Details: `docs/lexsentinel/PHASES_VERIFIER_IMMUNE_TIMEMACHINE.md`.
+- Only a person sets a judgment's standing (`immune review`); treatment words only raise alerts.
+- LexSentinel takes the library's `data_v2/.lock` while writing; `legal-rag ingest/index` refuse while it runs, and vice versa.
+- Tests: 65 automated + 25 real-library must pass.
+
+## Milestone 5 (2026-12-01 late afternoon): a real candidate, dated Act texts, e-Gazette, ADM Jabalpur
+- `queue evidence <item>` prints everything a person needs before signing off: gap, source, sha256, provenance
+  (archive index + git), legal status, Verifier, and the planned ingestion. `verify <item>` now exists as a command.
+  Item 1 (Industrial Disputes Act, 1947) waits at "retrieved" for **a person** to sign "verified":
+  `docs/lexsentinel/CANDIDATE_INDUSTRIAL_DISPUTES_ACT.md`.
+- Dated Act texts: `timeline version-add <pdf> --act "<Act>" [--url <official>] --by <name>`, `timeline versions "<Act>"`,
+  `timeline version-confirm <id> --by <person>`, `law-text "<Act>" <section> <YYYY-MM-DD>`. Versions are pointers
+  plus sha256 and are never changed. The text is read from the original file, and only from a copy that is exact on
+  that date. The Disaster Management Act, 2005 has two registered copies (as on 2023-10-31 and 2026-05-15).
+- e-Gazette: `eye scan --source egazette --snapshots <folder of Gazette PDFs>`. No live access, and none for
+  sci.gov.in either (`docs/lexsentinel/EYE_SOURCE_POLICIES.md`).
+- Reader rules `roots-7` (a case named without a citation; "Suppl." citations; who did the overruling: DECISIONS
+  D40, D41, D44). All 46 known overruled judgments raise an alert; a person decides each. LexSentinel refuses to start while
+  `judgments_aws/index.py`, `process.py`, `step2_judgments.py` or `step3_judgment_search.py` runs. Those scripts still
+  cannot see LexSentinel's lock: do not start them while LexSentinel runs.
+- Tests: `pytest lexsentinel/tests` (79) + `LEXSENTINEL_REAL=1` real-library set (35): all must pass.

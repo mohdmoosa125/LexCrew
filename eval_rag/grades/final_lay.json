@@ -1,0 +1,54 @@
+{
+ "_about": "Developer hand grades (NOT lawyer-reviewed) of the final code on the 12-question LAY regression set, 2026-12-01.",
+ "reviewer": "developer",
+ "lay_20261201-160731.json": {
+  "L01#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "L02#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "L03#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "L04#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "L05#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "L06#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "L07#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "L08#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "L09#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "L10#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "L11#1": {
+   "grade": "wrong",
+   "note": ""
+  },
+  "L12#1": {
+   "grade": "right",
+   "note": ""
+  }
+ }
+}
