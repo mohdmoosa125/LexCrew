@@ -175,8 +175,14 @@ def statute_words(text):
     elif KILLING.search(low):
         words.append("causing death by negligence" if BY_ACCIDENT.search(low) else
                      "criminal intimidation" if re.search(r"\bthreat\w*|\bwill kill\b|\bgoing to kill\b", low) else
-                     "murder, culpable homicide")
+                     "murder, culpable homicide" + (", punishment for murder" if CONSEQUENCE.search(low) else ""))
     return words
+
+
+# "what if I kill ...", "what happens to me", "how many years": the person wants the punishment too. Without these
+# words the search found what murder IS (BNS 101) but not its punishment (BNS 103), and the answer left it out.
+CONSEQUENCE = re.compile(r"\bwhat (if|happens|will happen)\b|\bpunish\w*|\bsentence\w*|\bjail\b|\bprison\b|"
+                         r"\bhow (many|long)\b|\bwill (i|he|she|they|my)\b.{0,30}\b(get|go|be)\b|\bconsequence\w*|\bsaza\b")
 
 
 def glossary_terms(text):

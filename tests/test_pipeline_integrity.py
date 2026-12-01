@@ -360,3 +360,9 @@ def test_scribe_writes_the_limitation_into_the_notes(monkeypatch):
 def test_insight_is_told_the_parts():
     text = analysis.question_block({"question": "q", "understood": "q", "parts": ["First?", "Second?"]})
     assert "1. First?" in text and "2. Second?" in text
+
+
+def test_a_question_about_consequences_of_killing_also_searches_the_punishment():
+    assert "punishment for murder" in " ".join(jallad_brain.statute_words("What if I kill someone and hide?"))
+    assert "punishment for murder" not in " ".join(jallad_brain.statute_words("My son is charged with murder. Can he be tried as an adult?"))
+    assert jallad_brain.statute_words("he threatened to kill me") == ["criminal intimidation"]

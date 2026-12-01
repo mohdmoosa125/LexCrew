@@ -24,6 +24,7 @@ from legal_rag.core import fusion                               # noqa: E402
 from legal_rag.shared.patterns import PHRASE_KINDS, merge_references   # noqa: E402
 
 from step3_judgment_search import JudgmentSearch, passage_roles   # noqa: E402
+from jallad_brain import NEW_CODES_FROM, OLD_CODES, find_date      # noqa: E402
 
 sys.path.insert(0, str(ROOT / "judgments_aws"))
 import search as aws_judgments                                  # noqa: E402
@@ -105,12 +106,21 @@ class Researchers:
             return re.sub(r"^the |,? ?(act|code|sanhita)?,? *(1[789]|20)\d\d$| act$", "", (name or "").casefold().strip()).strip()
 
         named = {plain(n) for ref in statutes for n in [*ref.act_titles, ref.act_hint] if plain(n)}
-        hits, seen = [], set()
+        when, _ = find_date(original)
+        old_codes_apply = bool(when) and when < NEW_CODES_FROM
+        hits, seen, skipped_old = [], set(), 0
         for chunk, score in ranked:
             key = self._section_key(chunk)
             if key in seen:
                 continue
             seen.add(key)
+            # The IPC / CrPC 1973 / Evidence Act repeat most sections of the new codes, so they took half of the
+            # six places and were then set aside by Jallad: "kill someone and hide" never reached BNS 103. They are
+            # searched only for events before 1 July 2024, or when the person names the old section.
+            if OLD_CODES.search(chunk.act_title or "") and not old_codes_apply and chunk.chunk_id not in exact \
+                    and plain(chunk.act_title) not in named:
+                skipped_old += 1
+                continue
             text, cut = self._whole_section(chunk)
             hits.append({"origin": "pdf", "act": chunk.act_title, "section": chunk.section_no,
                          "heading": chunk.section_heading, "path": chunk.provision_path,
@@ -119,6 +129,9 @@ class Researchers:
                          "named_act": plain(chunk.act_title) in named})
             if len(hits) == LAW_HITS:
                 break
+        if skipped_old:
+            notes.append("Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events "
+                         "before 1 July 2024.")
         return hits, notes
 
     # ------------------------------------------------------------- Case Researcher
