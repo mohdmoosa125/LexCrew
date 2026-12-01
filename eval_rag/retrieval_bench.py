@@ -91,7 +91,7 @@ def main():
             hits = team.judgments.search(text, k=K)
             entry["case_seconds"] = round(time.time() - started, 2)
             entry["case"] = scores(hits, case_units(item), case_match)
-            entry["case_top"] = [f"{h['title'][:60]} para {h.get('paragraph')} [{h['score']:.2f}]" for h in hits[:5]]
+            entry["case_top"] = [f"{(h.get('title') or h.get('source_file') or '')[:60]} para {h.get('paragraph')} [{h['score']:.2f}]" for h in hits[:5]]
         per_question.append(entry)
         print(row["id"], {k: entry[k] for k in ("law", "case") if k in entry}, flush=True)
     summary = {}

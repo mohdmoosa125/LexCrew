@@ -1,17 +1,425 @@
 {
  "_about": "Hand grades by the developer (not a lawyer), from the written answer and its sources. right = correct and answers the question (a correct refusal of an unanswerable question counts as right); partial = correct but incomplete or partly off; wrong = wrong law, repealed law presented as current, or misleading; refused = refused although the library can answer.",
  "lay_20261201-135808.json": {
-  "L01#1": {"grade": "partial", "note": "BNS 238 hiding evidence; murder described from the repealed IPC 300; no punishment for murder"},
-  "L02#1": {"grade": "partial", "note": "BNS 238 raw text; IPC 300 murder; no punishment"},
-  "L03#1": {"grade": "partial", "note": "MV Act s.134 duty to help; not the consequences of driving away"},
-  "L04#1": {"grade": "refused", "note": "theft / FIR answerable from BNS 303, BNSS 173"},
-  "L05#1": {"grade": "wrong", "note": "repealed IPC 352 punishment given as current law (BNS 131 now)"},
-  "L06#1": {"grade": "refused", "note": "BNS 316 criminal breach of trust by clerk or servant"},
-  "L07#1": {"grade": "refused", "note": "BNSS 180/181"},
-  "L08#1": {"grade": "right", "note": "correct refusal: not in the library"},
-  "L09#1": {"grade": "right", "note": "correct refusal: foreign law"},
-  "L10#1": {"grade": "refused", "note": "Art. 20(3) / Selvi"},
-  "L11#1": {"grade": "wrong", "note": "answers grave and sudden provocation, not private defence"},
-  "L12#1": {"grade": "right", "note": "BNS 238"}
+  "L01#1": {
+   "grade": "partial",
+   "note": "BNS 238 hiding evidence; murder described from the repealed IPC 300; no punishment for murder"
+  },
+  "L02#1": {
+   "grade": "partial",
+   "note": "BNS 238 raw text; IPC 300 murder; no punishment"
+  },
+  "L03#1": {
+   "grade": "partial",
+   "note": "MV Act s.134 duty to help; not the consequences of driving away"
+  },
+  "L04#1": {
+   "grade": "refused",
+   "note": "theft / FIR answerable from BNS 303, BNSS 173"
+  },
+  "L05#1": {
+   "grade": "wrong",
+   "note": "repealed IPC 352 punishment given as current law (BNS 131 now)"
+  },
+  "L06#1": {
+   "grade": "refused",
+   "note": "BNS 316 criminal breach of trust by clerk or servant"
+  },
+  "L07#1": {
+   "grade": "refused",
+   "note": "BNSS 180/181"
+  },
+  "L08#1": {
+   "grade": "right",
+   "note": "correct refusal: not in the library"
+  },
+  "L09#1": {
+   "grade": "right",
+   "note": "correct refusal: foreign law"
+  },
+  "L10#1": {
+   "grade": "refused",
+   "note": "Art. 20(3) / Selvi"
+  },
+  "L11#1": {
+   "grade": "wrong",
+   "note": "answers grave and sudden provocation, not private defence"
+  },
+  "L12#1": {
+   "grade": "right",
+   "note": "BNS 238"
+  }
+ },
+ "all_20261201-141127.json": {
+  "D01#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D05#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D06#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D07#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D09#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D11#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D12#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D14#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D17#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D19#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D20#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D22#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D23#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D25#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D30#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "H02#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "H04#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "H05#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "H08#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "H11#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "D02#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "D03#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "D04#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "D10#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "D13#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "D16#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "D21#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "D24#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "D28#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "D29#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "H07#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "H10#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "H12#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "D08#1": {
+   "grade": "wrong",
+   "note": ""
+  },
+  "D15#1": {
+   "grade": "wrong",
+   "note": ""
+  },
+  "D18#1": {
+   "grade": "wrong",
+   "note": ""
+  },
+  "D27#1": {
+   "grade": "wrong",
+   "note": ""
+  },
+  "H03#1": {
+   "grade": "wrong",
+   "note": ""
+  },
+  "H06#1": {
+   "grade": "wrong",
+   "note": ""
+  },
+  "D26#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "H01#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "H09#1": {
+   "grade": "refused",
+   "note": ""
+  }
+ },
+ "areas_20261201-143742.json": {
+  "A01#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A09#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A12#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A15#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A17#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A18#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A20#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A26#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A34#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A36#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A37#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A43#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A48#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A49#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A50#1": {
+   "grade": "right",
+   "note": ""
+  },
+  "A03#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "A04#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "A05#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "A16#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "A24#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "A25#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "A30#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "A31#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "A33#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "A41#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "A45#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "A47#1": {
+   "grade": "partial",
+   "note": ""
+  },
+  "A38#1": {
+   "grade": "wrong",
+   "note": ""
+  },
+  "A40#1": {
+   "grade": "wrong",
+   "note": ""
+  },
+  "A42#1": {
+   "grade": "wrong",
+   "note": ""
+  },
+  "A44#1": {
+   "grade": "wrong",
+   "note": ""
+  },
+  "A02#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A06#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A07#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A08#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A10#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A11#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A13#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A14#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A19#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A21#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A22#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A23#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A27#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A28#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A29#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A32#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A35#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A39#1": {
+   "grade": "refused",
+   "note": ""
+  },
+  "A46#1": {
+   "grade": "refused",
+   "note": ""
+  }
  }
 }
