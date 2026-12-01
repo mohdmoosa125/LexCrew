@@ -1,0 +1,31 @@
+Hand review of results/areas_20261201-025634.json (50 area-of-law questions, run after the 2026-12-01 fixes).
+Developer's reading, not a lawyer's. 0 Ollama errors in the run.
+
+RIGHT (21): A01 basic structure (scorer missed it: my regex did not match "MINERVA MILLS LTD. & ORS."), A04 anthem,
+  A10 25% RTE seats, A11 candidate disclosure, A13 Sabarimala, A15 inter-caste couple protection, A18 mob lynching,
+  A20 answer sheet RTI, A24 summoning extra accused, A26 victim's sole testimony, A28 promise to marry,
+  A30 economic-offence bail, A32 death-sentence mitigation, A34 mother as guardian, A36 inter-country adoption,
+  A37 false cases = cruelty, A39 GPA/will not a transfer, A43 IBC valid, A48 arbitrary tenders, A49 polluter pays,
+  A50 tax planning.
+
+PARTLY RIGHT (9): A05 50% rule (short answer drifts to local bodies), A09 RTE (no "fundamental right"),
+  A25 victim's name (short answer about children only), A27 wife under 18 (quotes clause, not the reading-down),
+  A29 UAPA delay (gives the general half-sentence rule, not Najeeb), A35 custody (welfare, not tender years),
+  A41 arbitrability (not fraud/tenancy), A45 medical-negligence compensation, A47 dismissal without inquiry.
+
+WRONG (6):
+  A07 short answer says India does NOT recognise a third gender (NALSA says it does).
+  A38 says no arrest until the Family Welfare Committee reports (Rajesh Sharma, later modified by Social Action Forum).
+  A40 says a Delhi landlord cannot evict a shop tenant for own business need (old MP case; Satyawati Sharma says he can).
+  A42 answers from the National Housing Bank Act, not SARFAESI.
+  A44 says a consumer forum must first refer a doctor case to experts (that direction was held not binding in V. Kishan Rao,
+      the very case cited).
+  A46 gives one judgment's own order ("start regularisation within six months") as a general rule.
+
+REFUSED (14): A02 A03 A06 A08 A12 A14 A16 A17 A19 A21 A22 A23 A31 A33.
+  In 11 of the 14 the search found the right judgment; points were lost at Counterpoint objections and the
+  Citation Checker's "description / argument / this case only" check.
+
+Patterns: (1) judgments whose rule was later changed (A38, A40, A44) pass every check - overruled.json only lists
+whole judgments; (2) a "this case only" order slipped through the holding check (A46); (3) refusals mostly come
+after correct retrieval, from the checks on judgment passages.

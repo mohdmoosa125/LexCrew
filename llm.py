@@ -177,8 +177,9 @@ def ask(agent, system, user, schema, temperature=0):
     """One structured answer, or None if the model cannot be used. Callers treat None as unsafe."""
     s = settings(agent)
     for attempt in range(2):            # one retry: a busy graphics card or a malformed reply is often a one-off
-        try:
-            return _reply(s, system, user, schema, temperature, seed=1 + attempt)
+        try:                            # at temperature 0 the retry would repeat the same reply (or the same
+                                        # endless loop, "token repeat limit reached"), so it is a little warmer
+            return _reply(s, system, user, schema, max(temperature, 0.3) if attempt else temperature, seed=1 + attempt)
         except urllib.error.HTTPError as error:
             if error.code < 500 or attempt:
                 print(f"({agent} model unavailable: {_why(error)[:200]})", file=sys.stderr)

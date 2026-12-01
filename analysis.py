@@ -47,7 +47,7 @@ ANALYSIS_SCHEMA = {"type": "object", "properties": {
     "claims": {"type": "array", "maxItems": MAX_CLAIMS, "items": {"type": "object", "properties": {
         "source": {"type": "string"}, "quote": {"type": "string"}, "point": {"type": "string"}},
         "required": ["source", "quote", "point"]}},
-    "not_answered": {"type": "string"}}, "required": ["claims", "not_answered"]}
+    "not_answered": {"type": "string", "maxLength": 300}}, "required": ["claims", "not_answered"]}
 
 ANALYSIS_SYSTEM = """You are the Legal Analysis agent of an Indian legal help desk.
 Answer the QUESTION using only the SOURCES. Do not use anything you remember.
@@ -111,18 +111,26 @@ def numbers_in(text):
     return found | {value for word, value in WORD_NUMBERS.items() if re.search(rf"\b{word}\b", low)}
 
 
-SUPPORT_SCHEMA = {"type": "object", "properties": {"reason": {"type": "string"}, "supported": {"type": "boolean"}},
+# every free-text reason has a length cap: on long sections with (i), (ii) lists the model can otherwise keep
+# writing inside the string until Ollama aborts ("token repeat limit reached") and the check is lost
+REASON = {"type": "string", "maxLength": 200}
+
+SUPPORT_SCHEMA = {"type": "object", "properties": {"reason": REASON, "supported": {"type": "boolean"}},
                   "required": ["reason", "supported"]}
 
 SUPPORT_SYSTEM = """You check legal citations strictly. Decide whether the SOURCE supports the STATEMENT.
-supported is false if the statement adds anything, changes who may do what, drops an important condition,
-turns "may" into "must", or is about a different situation from the source.
+supported is false if the statement adds anything the source does not say, gets a number, time limit or person
+wrong, changes who may do what, turns "may" into "must", says the opposite, or is about a different situation from
+the source. It is also false if it states a rule as applying always when the source makes that rule depend on a
+condition or exception.
+The statement does NOT have to repeat everything in the source: leaving out other parts, other rules, reasons or
+details is fine, as long as everything the statement does say is true to the source.
 reason: at most 20 words."""
 
 
 HOLDING_SCHEMA = {"type": "object", "properties": {
     "kind": {"type": "string", "enum": ["rule", "description", "argument", "this_case_only", "changed"]},
-    "answers": {"type": "boolean"}, "reason": {"type": "string"}}, "required": ["kind", "answers", "reason"]}
+    "answers": {"type": "boolean"}, "reason": REASON}, "required": ["kind", "answers", "reason"]}
 HOLDING_SYSTEM = """You check one point taken from an Indian court judgment before it is shown to a person.
 Read the PASSAGE and decide what the QUOTED WORDS are:
  rule = the court ITSELF states the law or principle that it applies or lays down;
@@ -135,8 +143,28 @@ Read the PASSAGE and decide what the QUOTED WORDS are:
 answers: true only if the POINT directly answers the QUESTION as it stands today.
 reason: at most 15 words."""
 
+# A separate, SHORT look at relevance for judgment points: question and point only, no passage. With the long
+# passage in front of it the model read the question from the passage ("can a court order a fresh
+# investigation?") and passed Kusumavati's de novo point for "what if I kill someone and hide?" (test_relevance.py)
+ANSWERS_SCHEMA = {"type": "object", "properties": {
+    "question_asks": {"type": "string", "maxLength": 150}, "point_tells": {"type": "string", "maxLength": 150},
+    "answers": {"type": "string", "enum": ["yes", "partly", "no"]}}, "required": ["question_asks", "point_tells", "answers"]}
+ANSWERS_SYSTEM = """A person asked a legal QUESTION. Decide whether the POINT answers it.
+question_asks: in a few words, what the person wants to know.
+point_tells: in a few words, what the POINT tells them.
+answers: yes = it answers the question; partly = it answers one part of it or gives a rule the person needs for it;
+no = it is about a different matter. A true statement of law about a different matter is "no" (for example: how
+courts order investigations does not answer "what happens if I commit a crime")."""
+
+
+def answers_question(question, point):
+    """True / False, or None if the model cannot be asked. "partly" counts: a two-part question is often
+    answered one point at a time (a yes/no field dropped 8 of 30 sound points in the 50-question set)."""
+    reply = ask_model(ANSWERS_SYSTEM, f"QUESTION: {question}\n\nPOINT: {point}", ANSWERS_SCHEMA, agent="CITATION")
+    return None if reply is None else reply["answers"] != "no"
+
 FIT_SCHEMA = {"type": "object", "properties": {"applies": {"type": "boolean"}, "answers": {"type": "boolean"},
-                                              "reason": {"type": "string"}}, "required": ["applies", "answers", "reason"]}
+                                              "reason": REASON}, "required": ["applies", "answers", "reason"]}
 FIT_SYSTEM = """You check one point taken from a section of an Indian Act before it is shown to a person.
 applies: true only if this section governs the situation in the QUESTION. It is false if the section is about a
 different subject (for example cosmetics instead of narcotic drugs), a different group of people (for example
@@ -160,7 +188,12 @@ def fit_check(question, point, source):
                     "argument": "the words are a party's argument, not the court's decision",
                     "this_case_only": "the words decide only that particular case",
                     "changed": "the passage says this rule was later changed or struck down"}[reply["kind"]]
-        return "" if reply["answers"] else "it does not answer the question: " + reply["reason"]
+        if not reply["answers"]:
+            return "it does not answer the question: " + reply["reason"]
+        verdict = answers_question(question, point["point"])
+        if verdict is None:
+            return "it could not be checked: the language model is not running"
+        return "" if verdict else "it does not answer the question asked"
     reply = ask_model(FIT_SYSTEM, f"QUESTION: {question}\n\nSECTION: {source['name']}. {source['heading']}\n"
                                   f"TEXT: {source['text'][:2500]}\n\nPOINT: {point['point']}", FIT_SCHEMA, agent="CITATION")
     if reply is None:
@@ -171,7 +204,8 @@ def fit_check(question, point, source):
 
 
 SOURCE_WORD = re.compile(r"[0-9a-z]+")
-LABEL = re.compile(r"\s*\[?\b[LC]\d{1,2}\b\]?")
+# "The Supreme Court in C1 holds" -> "The Supreme Court holds": the little word before a label goes with it
+LABEL = re.compile(r"\s*(?:\b(?:in|under|per|from|by|see|according to)\s+)?\[?\b[LC]\d{1,2}\b\]?,?", re.IGNORECASE)
 
 
 def source_span(quote, text):
@@ -201,7 +235,8 @@ def source_span(quote, text):
 
 def repair(claim, evidence):
     """Use the source's real words for the quote, and drop the model's source labels ("in C1") from the point."""
-    claim = {**claim, "point": " ".join(LABEL.sub(" ", claim["point"]).split())}
+    point = " ".join(re.sub(r"\(\s*\)", "", LABEL.sub(" ", claim["point"])).split()).replace(" .", ".")
+    claim = {**claim, "point": point[:1].upper() + point[1:]}
     source = evidence.get(claim["source"].strip().strip("[]").upper())
     if source and plain(claim["quote"]).strip(" .\"'") not in plain(source["text"]):
         span = source_span(claim["quote"], source["text"])
@@ -276,10 +311,11 @@ def check(state):
     question = case.get("understood") or case.get("question") or ""
     passed, words_only, rejected, shown = [], [], [], set()
     for claim in draft["claims"]:
+        drafted = claim["point"]        # Opposing Counsel's objections are keyed by the words as drafted
         claim = repair(claim, draft["evidence"])
         verified, why = check_claim(claim, draft["evidence"], question)
         if verified:
-            passed.append(verified)
+            passed.append({**verified, "drafted": drafted})
             continue
         rejected.append({**claim, "why": why})
         label = claim["source"].strip().strip("[]").upper()
@@ -291,7 +327,10 @@ def check(state):
         if real and not unfit and (label, quote) not in shown and not fit_check(
                 question, {"quote": claim["quote"], "point": claim["quote"]}, source):
             shown.add((label, quote))
-            words_only.append({"source": label, "quote": claim["quote"], "was": claim["point"]})
+            words_only.append({"source": label, "quote": claim["quote"], "was": drafted})
+    # Opposing Counsel's objections are final. A "second look with the source" was tried on 2026-12-01: in the
+    # full eval both objections it withdrew were wrong (a repealed maintenance rule; a riot-compensation section
+    # for a custodial death), so it was removed.
     return {"passed": passed, "words_only": words_only, "rejected": rejected}
 
 
@@ -318,7 +357,7 @@ def view(state):
     for label, item in items:
         source = evidence[label]
         quote = " ".join(item["quote"].split())
-        why = opposing["objections"].get(item.get("point", item.get("was")))
+        why = opposing["objections"].get(item.get("drafted") or item.get("point", item.get("was")))
         if why:
             words = item.get("point") or f'the law\'s words: "{quote[:160]}"'
             set_aside.append({"source": source["name"], "text": words, "why": why})

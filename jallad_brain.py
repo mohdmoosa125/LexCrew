@@ -150,11 +150,33 @@ STATUTE_WORDS = {
     r"\bfir\b|एफ़?आईआर": "information relating to a cognizable offence given to officer in charge of a police station",
     r"cheque.{0,12}bounc|bounced? cheque|चेक बाउंस": "dishonour of cheque for insufficiency of funds",
     r"anticipatory bail|agrim zamanat|अग्रिम": "direction for grant of bail to person apprehending arrest",
+    # everyday crime words (added 2026-12-01: "What if I kill someone and hide?" found no law section, because the
+    # search text never had the law's own words; with them, BNS 238 scores 0.90 instead of 0.05)
+    r"\b(hide|hid|hiding|hidden|conceal\w*|bur(y|ied|ying)|dispos\w* of (the|a|his|her) body|destroy\w* (the )?evidence"
+    r"|clean\w* (up )?the (blood|scene))\b": "causing disappearance of evidence of offence to screen offender",
+    r"\b(abscond\w*|run away|ran away|flee|fled|escap\w*)\b": "proclamation for person absconding",
+    r"\b(stole|stolen|steal\w*|snatch\w*|pickpocket\w*)\b": "theft",
+    r"\b(slap\w*|punch\w*|kick\w*|beat|beaten|beating)\b": "voluntarily causing hurt, assault or criminal force",
+    r"\b(take|took|taking|steal\w*|stole)\b.{0,40}\b(money|cash)\b.{0,40}\b(employer|company|office|shop|cash ?box)":
+        "criminal breach of trust by clerk or servant",
+    r"self.?defen[cs]e|defending (him|her|my|them)sel\w*|in (his|her|my) defence": "right of private defence of the body",
 }
+KILLING = re.compile(r"\b(kill\w*|murder\w*|shot dead|stabbed to death|beat\w* to death)\b")
+VEHICLE_HIT = re.compile(r"\b(hit|ran over|run over|knock\w* down)\b.{0,40}\b(car|bike|vehicle|truck|scooter|bus)\b"
+                         r"|\b(car|bike|vehicle|truck|scooter|bus)\b.{0,40}\b(hit|ran over|run over|knock\w*)\b")
+BY_ACCIDENT = re.compile(r"\b(accident\w*|negligen\w*|rash\w*)\b")
 
 
 def statute_words(text):
-    return [words for pattern, words in STATUTE_WORDS.items() if re.search(pattern, text.casefold())]
+    low = text.casefold()
+    words = [w for pattern, w in STATUTE_WORDS.items() if re.search(pattern, low)]
+    if VEHICLE_HIT.search(low):                 # hitting someone with a vehicle is not murder
+        words.append("causing death by negligence, duty of driver in case of accident and injury to a person")
+    elif KILLING.search(low):
+        words.append("causing death by negligence" if BY_ACCIDENT.search(low) else
+                     "criminal intimidation" if re.search(r"\bthreat\w*|\bwill kill\b|\bgoing to kill\b", low) else
+                     "murder, culpable homicide")
+    return words
 
 
 def glossary_terms(text):
@@ -273,9 +295,26 @@ def understand(case_file, past):
         else:
             warnings.append("BEFORE 1 JULY 2024: the older codes (IPC, CrPC, Evidence Act) may apply. "
                             "They are NOT in the law library.")
+    foreign = foreign_law(question + " " + english)
+    if foreign:
+        warnings.append(f"FOREIGN LAW: the question is about the law of {foreign}; the library holds Indian law only.")
     return {"question": search_text, "understood": english, "missing": [], "place": place, "date": when.isoformat() if when else "",
             "date_words": when_words, "own": own, "criminal": criminal, "follow_up": follow_up,
-            "warnings": warnings}
+            "warnings": warnings, "foreign": foreign}
+
+
+FOREIGN = {"the United Kingdom": r"united kingdom|\buk\b|england|britain|british law",
+           "the United States": r"united states|\busa\b|\bu\.s\.(a\.)?|american law|\bamerica\b",
+           "Canada": r"\bcanad", "Australia": r"australia", "Pakistan": r"pakistan", "Bangladesh": r"bangladesh",
+           "Nepal": r"\bnepal", "the UAE": r"\buae\b|dubai|abu dhabi", "Singapore": r"singapore"}
+
+
+def foreign_law(text):
+    """The country whose law a question asks about, when it is not India ("" otherwise). Code, not model."""
+    low = text.casefold()
+    if re.search(r"\bindia|\bbharat", low):
+        return ""
+    return next((country for country, pattern in FOREIGN.items() if re.search(pattern, low)), "")
 
 
 # ------------------------------------------------------------------ check the researchers' laws
@@ -284,7 +323,7 @@ def understand(case_file, past):
 NEVER_REMOVE = ("bharatiya nyaya sanhita", "bharatiya nagarik suraksha sanhita", "bharatiya sakshya",
                 "constitution of india", "code of civil procedure")
 
-FIT_SCHEMA = {"type": "object", "properties": {"reason": {"type": "string"}, "fits": {"type": "boolean"}},
+FIT_SCHEMA = {"type": "object", "properties": {"reason": {"type": "string", "maxLength": 200}, "fits": {"type": "boolean"}},
               "required": ["reason", "fits"]}
 
 FIT_SYSTEM = """You check whether one section of an Indian Act is about the person's situation.

@@ -32,7 +32,7 @@ from langgraph.types import Command                                     # noqa: 
 
 import jallad                                                           # noqa: E402
 import analysis                                                         # noqa: E402
-from questions import DEV, HOLDOUT                                      # noqa: E402
+from questions import AREAS, DEV, HOLDOUT, LAY                          # noqa: E402
 
 REPLY = "It happened in Delhi last month."
 
@@ -109,27 +109,41 @@ def score(item, state, asked_back, seconds):
                      for r in (state.get("verification") or {}).get("rejected", [])],
         "written": written,
         "negative": item.get("negative", False),
+        # what happened between the agents, so a wrong or changing answer can be traced to where it went wrong
+        "search_text": (state.get("case_file") or {}).get("question"),
+        "laws_set_aside": [f"{h.get('act')}, s. {h.get('section')}: {h.get('why')}"
+                           for h in (state.get("legal_result") or {}).get("set_aside", [])],
+        "objected": [{"point": p[:160], "why": why} for p, why in ((state.get("opposing") or {}).get("objections") or {}).items()],
+        "send_backs": state.get("send_backs", 0),
+        "short_from": (state.get("written") or {}).get("short_from"),
     }
 
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     logging.disable(logging.INFO)
-    which = sys.argv[1] if len(sys.argv) > 1 else "dev"
-    items = {"dev": DEV, "holdout": HOLDOUT, "all": DEV + HOLDOUT}[which]
-    only = set(sys.argv[2:])
+    args = sys.argv[1:]
+    repeat = 1
+    if "--repeat" in args:                          # the same questions again, to see what changes run to run
+        at = args.index("--repeat")
+        repeat, args = int(args[at + 1]), args[:at] + args[at + 2:]
+    which = args[0] if args else "dev"
+    items = {"dev": DEV, "holdout": HOLDOUT, "areas": AREAS, "lay": LAY, "all": DEV + HOLDOUT}[which]
+    only = set(args[1:])
     if only:
         items = [i for i in items if i["id"] in only]
     tag = time.strftime("%Y%m%d-%H%M%S")
     print(f"loading ... ({len(items)} questions)", flush=True)
     app = build()
     results = []
-    for item in items:
+    for item in [i for _ in range(repeat) for i in items]:
+        run = sum(r["id"] == item["id"] for r in results) + 1
         try:
-            state, asked_back, seconds = run_one(app, item, tag)
+            state, asked_back, seconds = run_one(app, item, f"{tag}-{run}")
             r = score(item, state, asked_back, seconds)
         except Exception as error:                                     # one failure must not stop the run
             r = {"id": item["id"], "q": item["q"], "error": repr(error)}
+        r["run"] = run
         results.append(r)
         if "error" in r:
             print(f"{r['id']} ERROR {r['error']}", flush=True)
@@ -146,6 +160,15 @@ def main():
         print(f"  {k:11} {sum(bool(r[k]) for r in ok)}/{len(ok)}  ({100 * sum(bool(r[k]) for r in ok) / n:.0f}%)")
     print(f"  off-topic Acts cited in {sum(bool(r['off_topic']) for r in ok)} answers; "
           f"no checked point at all in {sum(r['points'] == 0 for r in ok if not r['negative'])}")
+    if repeat > 1:                                  # which stage changed between runs of the same question
+        for qid in dict.fromkeys(r["id"] for r in ok):
+            runs = [r for r in ok if r["id"] == qid]
+            changed = [stage for stage, key in (("search words", "search_text"), ("laws found", "law_hits"),
+                                                ("judgments found", "case_hits"), ("points", "law_points"),
+                                                ("case points", "case_points"), ("objections", "objected"),
+                                                ("answer", "written"))
+                       if len({json.dumps(r[key], sort_keys=True) for r in runs}) > 1]
+            print(f"  {qid}: {'same every run' if not changed else 'changed: ' + ', '.join(changed)}")
 
 
 if __name__ == "__main__":

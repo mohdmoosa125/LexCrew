@@ -29,6 +29,8 @@ def judge(question, points):
     """points: [(heading, point text)]. Returns one objection (or "") for each."""
     listing = "\n".join(f"{i}. [{heading}] {point}" for i, (heading, point) in enumerate(points, 1))
     reply = ask_model(SYSTEM, f"QUESTION: {question}\n\nPOINTS:\n{listing}", SCHEMA, agent="OPPOSING")
+    # Note: "limit: none" with "wrong_situation" looks self-contradictory, but the model uses it for "not relevant"
+    # and is mostly right then (test_opposing_counsel.py lost 4 catches when it was ignored), so it is kept.
     found = {v["number"]: v["label"] for v in (reply or {"verdicts": []})["verdicts"]}
     return [OBJECTIONS.get(found.get(i), "") for i in range(1, len(points) + 1)]
 

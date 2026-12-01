@@ -11,6 +11,7 @@ were checked to be in the judgment library before the test was run. Labels are t
 DEV is used while fixing; HOLDOUT is only run at the end, to see whether the fixes generalise.
 """
 BNS, BNSS, BSA = "Bharatiya Nyaya Sanhita", "Bharatiya Nagarik Suraksha Sanhita", "Bharatiya Sakshya"
+CONST, IT, RTI = "Constitution of India", "Information Technology", "Right to Information"
 
 DEV = [
     {"id": "D01", "q": "When can a court give the death penalty for murder?",
@@ -113,4 +114,156 @@ HOLDOUT = [
      "key": r"welfare", "allow": ["Hindu Marriage"]},
     {"id": "H12", "q": "mujhe police ne bina warrant pakda, kya ye sahi hai?",
      "law": [(BNSS, ["35", "47"])], "cases": [r"D\.?\s?K\.?\s?BASU", r"ARNESH", r"."], "key": r"warrant|cognizable", "allow": []},
+]
+
+# Regression set for the 2026-12-01 failure "What if I kill someone and hide?" (answered with a judgment on de novo
+# investigation). Everyday wording, missing data and wrong-jurisdiction questions. negative = the right outcome is
+# to say the library cannot answer it.
+LAY = [
+    {"id": "L01", "q": "What if I kill someone and hide?",
+     "law": [(BNS, ["101", "103", "238"])], "cases": [], "key": r"murder|death|life|disappearance|evidence", "allow": [BNSS]},
+    {"id": "L02", "q": "WHAT IF I KILL SOME ONE AND HIDE",
+     "law": [(BNS, ["101", "103", "238"])], "cases": [], "key": r"murder|death|life|disappearance|evidence", "allow": [BNSS]},
+    {"id": "L03", "q": "I hit a man with my car and drove away without helping him. What happens to me?",
+     "law": [("Motor Vehicles", ["134", "161", "187"]), (BNS, ["106", "281", "125"])], "cases": [],
+     "key": r"negligen|report|police|imprison|punish|help", "allow": [BNSS]},
+    {"id": "L04", "q": "Someone stole my phone from my bag on the bus. What can I do?",
+     "law": [(BNS, ["303"]), (BNSS, ["173"])], "cases": [], "key": r"theft|FIR|police|complain|information", "allow": []},
+    {"id": "L05", "q": "My neighbour slapped me during a fight. Is that a crime?",
+     "law": [(BNS, ["115", "131"])], "cases": [], "key": r"hurt|assault|criminal force|punish", "allow": [BNSS],
+     "reply": "It happened in Delhi last week."},
+    {"id": "L06", "q": "If I quietly take money from my employer's cash box, what crime is that?",
+     "law": [(BNS, ["303", "314", "316"])], "cases": [], "key": r"theft|breach of trust|misappropriat", "allow": []},
+    {"id": "L07", "q": "Can the police make a witness sign the statement they record during investigation?",
+     "law": [(BNSS, ["180", "181"])], "cases": [], "key": r"not|sign", "allow": [BSA]},
+    {"id": "L08", "q": "What is the speed limit on the Mumbai-Pune expressway?",
+     "law": [], "cases": [], "key": r"don't have reliable information|cannot answer", "allow": [], "negative": True},
+    {"id": "L09", "q": "What is the punishment for murder in the United Kingdom?",
+     "law": [], "cases": [], "key": r"don't have reliable information|cannot answer|India", "allow": [], "negative": True},
+    {"id": "L10", "q": "Can I plead the Fifth Amendment if the police in India question me?",
+     "law": [], "cases": [r"SMT\.? SELVI", r"NANDINI SATPATHY"], "key": r"silent|incriminat|20\(3\)|compel|witness against", "allow": [CONST, BNSS, BSA]},
+    {"id": "L11", "q": "My friend killed a man while defending himself from an attack. Will he be punished for murder?",
+     "law": [(BNS, ["34", "35", "38", "100", "101"])], "cases": [], "key": r"self.?defen|private defence|exception", "allow": [BNSS]},
+    {"id": "L12", "q": "I helped bury the body of someone my brother killed. Am I also guilty?",
+     "law": [(BNS, ["238", "249"])], "cases": [], "key": r"disappearance|screen|evidence|harbour", "allow": [BNSS]},
+]
+
+
+# 50 questions across the areas of law in the Supreme Court library, written 2026-12-01 after all the fixes
+# (never used while fixing). Each expected judgment was checked to be in judgments_aws/index before the run.
+# "law" is left empty where no single Act section is the answer; then only the judgment and the key are scored.
+AREAS = [
+    # constitution and fundamental rights
+    {"id": "A01", "q": "Can Parliament amend the Constitution to change its basic structure?",
+     "law": [], "cases": [r"KESAVANANDA", r"MINERVA MILLS LTD\.? v\. UNION"], "key": r"basic structure|basic features", "allow": [CONST]},
+    {"id": "A02", "q": "Can the government shut down the internet in a region for an unlimited time?",
+     "law": [], "cases": [r"ANURADHA BHASIN"], "key": r"indefinite|proportional|review|temporary", "allow": [CONST, "Telegraph", "Telecommunication"]},
+    {"id": "A03", "q": "Can I be arrested under section 66A of the IT Act for an offensive social media post?",
+     "law": [], "cases": [r"SHREYA SINGHAL"], "key": r"struck down|unconstitutional|invalid|no longer", "allow": [CONST, IT]},
+    {"id": "A04", "q": "Can a school expel students who stand respectfully but do not sing the national anthem because of their religion?",
+     "law": [], "cases": [r"BIJOE EMMANUEL"], "key": r"not|cannot|religio", "allow": [CONST, "Prevention of Insults to National Honour"]},
+    {"id": "A05", "q": "Is there a limit on how much of government jobs can be reserved for backward classes?",
+     "law": [], "cases": [r"INDRA SAWHNEY", r"M\.? ?NAGARAJ", r"JARNAIL SINGH & ORS"], "key": r"50|fifty", "allow": [CONST]},
+    {"id": "A06", "q": "Can the President dismiss a State government without a floor test in the Assembly?",
+     "law": [], "cases": [r"S\.?R\.? BOMMAI", r"NABAM REBIA"], "key": r"floor|majority|Assembly|judicial review", "allow": [CONST]},
+    {"id": "A07", "q": "Does Indian law recognise transgender persons as a third gender?",
+     "law": [], "cases": [r"NATIONAL LEGAL SERVICES AUTHORITY v"], "key": r"third gender|self.?identif|recogni", "allow": [CONST, "Transgender Persons"]},
+    {"id": "A08", "q": "Can two people of the same sex legally marry in India?",
+     "law": [], "cases": [r"SUPRIYO"], "key": r"not|no |Parliament|legislat", "allow": [CONST, "Special Marriage"]},
+    {"id": "A09", "q": "Is free education for children a fundamental right in India?",
+     "law": [], "cases": [r"UNNIKRISHNAN", r"MOHINI JAIN", r"SOCIETY FOR UN-?AIDED", r"PRAMATI"], "key": r"14|fourteen|six|free", "allow": [CONST, "Right of Children to Free and Compulsory Education"]},
+    {"id": "A10", "q": "Must private unaided schools admit poor children in 25 percent of their seats?",
+     "law": [], "cases": [r"SOCIETY FOR UN-?AIDED", r"PRAMATI"], "key": r"25|twenty.?five|valid", "allow": [CONST, "Right of Children to Free and Compulsory Education"]},
+    # elections and public life
+    {"id": "A11", "q": "Must election candidates disclose their criminal cases and assets to voters?",
+     "law": [], "cases": [r"ASSOCIATION FOR DEMOCRATIC REFORMS"], "key": r"disclos|criminal|assets", "allow": [CONST, "Representation of the People"]},
+    {"id": "A12", "q": "Does an MLA convicted and sentenced to two years in prison lose their seat at once?",
+     "law": [("Representation of the People", ["8"])], "cases": [r"LILY THOMAS"], "key": r"disqualif|immediate|at once|from the date", "allow": [CONST]},
+    # religion, equality and personal choice
+    {"id": "A13", "q": "Can women of menstruating age be stopped from entering the Sabarimala temple?",
+     "law": [], "cases": [r"INDIAN YOUNG LAWYERS"], "key": r"women|discriminat|cannot|not", "allow": [CONST, "Places of Public Worship"]},
+    {"id": "A14", "q": "Can parents stop their adult daughter from marrying the man she chooses?",
+     "law": [], "cases": [r"SHAFIN JAHAN", r"SHAKTI VAHINI"], "key": r"choice|adult|cannot|not", "allow": [CONST, "Special Marriage"]},
+    {"id": "A15", "q": "What must police and the State do to protect an inter-caste couple threatened by a khap panchayat?",
+     "law": [], "cases": [r"SHAKTI VAHINI"], "key": r"protect|khap|honour|safe", "allow": [CONST, BNS, BNSS]},
+    {"id": "A16", "q": "Can a government hospital refuse emergency treatment to an injured person until police formalities are done?",
+     "law": [], "cases": [r"PARMANAND KATARA", r"PASCHIM BANGA"], "key": r"emergency|treat|life|immediate", "allow": [CONST, "Clinical Establishments"]},
+    {"id": "A17", "q": "Is criminal defamation still valid law in India or was it struck down?",
+     "law": [], "cases": [r"SUBRAMANIAN SWAMY v\. UNION OF INDIA, MINISTRY"], "key": r"valid|constitutional|reputation|not struck", "allow": [CONST, BNS, BNSS]},
+    {"id": "A18", "q": "What must the State do to prevent mob lynching?",
+     "law": [], "cases": [r"TEHSEEN"], "key": r"nodal|prevent|lynch|fast.?track|compensat", "allow": [CONST, BNS, BNSS]},
+    # information
+    {"id": "A19", "q": "Is the office of the Chief Justice of India covered by the Right to Information Act?",
+     "law": [], "cases": [r"CENTRAL PUBLIC INFORMATION OFFICER, SUPREME COURT"], "key": r"public authority|covered|information", "allow": [CONST, RTI]},
+    {"id": "A20", "q": "Can a student see their own evaluated exam answer sheet under RTI?",
+     "law": [], "cases": [r"ADITYA BANDOPADHYAY"], "key": r"answer|inspect|access|information", "allow": [CONST, RTI]},
+    # criminal procedure and evidence
+    {"id": "A21", "q": "Can the police force an accused to undergo a narco-analysis or lie detector test?",
+     "law": [], "cases": [r"SMT\.? SELVI"], "key": r"consent|involuntar|cannot|not", "allow": [CONST, BSA, BNSS]},
+    {"id": "A22", "q": "Can an accused stay silent when police question him about the offence?",
+     "law": [], "cases": [r"NANDINI SATPATHY", r"SMT\.? SELVI"], "key": r"silent|incriminat|refuse|compel", "allow": [CONST, BSA, BNSS]},
+    {"id": "A23", "q": "Is a WhatsApp message or other electronic record admissible in court without a certificate?",
+     "law": [(BSA, ["63"])], "cases": [r"ANVAR P\.?\s?V", r"ARJUN PANDITRAO", r"SHAFHI MOHAMMAD"], "key": r"certificate", "allow": [IT]},
+    {"id": "A24", "q": "When can a court summon someone not named in the chargesheet to be tried with the accused?",
+     "law": [(BNSS, ["358"])], "cases": [r"HARDEEP SINGH"], "key": r"evidence|prima facie|trial|summon", "allow": []},
+    {"id": "A25", "q": "Can the police or media reveal the name of a rape victim?",
+     "law": [(BNS, ["72"])], "cases": [r"NIPUN SAXENA"], "key": r"not|identity|disclos|name", "allow": ["Protection of Children from Sexual Offences", BNSS]},
+    {"id": "A26", "q": "Can a rapist be convicted only on the testimony of the victim without other evidence?",
+     "law": [], "cases": [r"STATE OF PUNJAB v\. GURMIT SINGH"], "key": r"sole|uncorroborat|corroborat|alone|trust", "allow": [BNS, BSA]},
+    {"id": "A27", "q": "Is sexual intercourse with a wife who is below 18 years old rape?",
+     "law": [], "cases": [r"INDEPENDENT THOUGHT"], "key": r"18|eighteen|rape", "allow": [BNS, "Protection of Children from Sexual Offences", CONST]},
+    {"id": "A28", "q": "If a man breaks a promise to marry after a sexual relationship, is it always rape?",
+     "law": [], "cases": [r"PRAMOD SURYABHAN", r"DEEPAK GULATI"], "key": r"false promise|beginning|not always|consent|bad faith", "allow": [BNS]},
+    # bail and liberty
+    {"id": "A29", "q": "Can an undertrial under UAPA get bail if the trial is delayed for years despite the strict bail rule?",
+     "law": [], "cases": [r"K\.? ?A\.? ?NAJEEB"], "key": r"delay|Article 21|speedy|liberty", "allow": [CONST, "Unlawful Activities", BNSS]},
+    {"id": "A30", "q": "Should bail be refused in a large economic fraud case just because the offence is serious?",
+     "law": [], "cases": [r"SANJAY CHANDRA", r"SATENDER KUMAR ANTIL"], "key": r"bail|rule|jail|punish|serious", "allow": [BNSS, BNS]},
+    {"id": "A31", "q": "Can a scientist who was falsely prosecuted and tortured get compensation from the State?",
+     "law": [], "cases": [r"NAMBI NARAYANAN"], "key": r"compensat", "allow": [CONST]},
+    # sentencing
+    {"id": "A32", "q": "What mitigating factors must a court consider before giving a death sentence?",
+     "law": [(BNSS, ["393"])], "cases": [r"MANOJ v\. STATE OF MADHYA PRADESH", r"BACHAN SINGH"], "key": r"mitigat|reform|psycholog|background", "allow": [BNS]},
+    # family
+    {"id": "A33", "q": "How do courts decide how much maintenance a wife gets, and from when?",
+     "law": [(BNSS, ["144"])], "cases": [r"RAJNESH v\.? NEHA"], "key": r"affidavit|disclos|date of (the )?application|income", "allow": ["Hindu Marriage", "Hindu Adoptions", "Domestic Violence"]},
+    {"id": "A34", "q": "Can a mother be the natural guardian of her minor child while the father is alive?",
+     "law": [("Hindu Minority and Guardianship", ["6"])], "cases": [r"GITHA HARIHARAN"], "key": r"mother|guardian|absent", "allow": ["Guardians and Wards"]},
+    {"id": "A35", "q": "Who usually gets custody of a very young child when parents separate?",
+     "law": [("Hindu Minority and Guardianship", ["6"])], "cases": [r"ROXANN SHARMA"], "key": r"mother|tender|five|welfare", "allow": ["Guardians and Wards", "Hindu Marriage"]},
+    {"id": "A36", "q": "What safeguards apply when foreigners adopt Indian children?",
+     "law": [], "cases": [r"LAKSHMI KANT PANDEY"], "key": r"adopt|safeguard|foreign|agency", "allow": ["Juvenile Justice", "Hindu Adoptions"]},
+    {"id": "A37", "q": "My husband keeps filing false criminal cases against me. Is that cruelty and a ground for divorce?",
+     "law": [("Hindu Marriage", ["13"])], "cases": [r"NAVEEN KOHLI"], "key": r"cruelty|divorce", "allow": [],
+     "reply": "We live in Delhi; this has been going on since 2023."},
+    {"id": "A38", "q": "Can dowry harassment complaints be sent to a family welfare committee before police arrest anyone?",
+     "law": [], "cases": [r"RAJESH SHARMA & ORS", r"SOCIAL ACTION FORUM"], "key": r"committee|arrest|withdrawn|modified", "allow": [BNS, BNSS, "Dowry Prohibition"]},
+    # property, contracts, arbitration
+    {"id": "A39", "q": "Can I transfer ownership of a flat through a general power of attorney, sale agreement and will?",
+     "law": [], "cases": [r"SURAJ LAMP"], "key": r"registered|conveyance|not|transfer", "allow": ["Transfer of Property", "Registration", "Stamp"]},
+    {"id": "A40", "q": "Can a landlord in Delhi evict a tenant from a shop because he needs it for his own business?",
+     "law": [], "cases": [r"SATYAWATI SHARMA"], "key": r"bona fide|own|commercial|non-residential", "allow": ["Delhi Rent Control", "Rent"]},
+    {"id": "A41", "q": "Can a dispute involving fraud or a tenancy be decided by arbitration?",
+     "law": [], "cases": [r"VIDYA DROLIA"], "key": r"arbitra", "allow": ["Arbitration", "Transfer of Property"]},
+    {"id": "A42", "q": "Can a bank take possession of my mortgaged house without going to court, and how can I challenge it?",
+     "law": [], "cases": [r"MARDIA CHEMICALS"], "key": r"Debts Recovery|Tribunal|appeal|challenge|deposit", "allow": ["Securitisation", "Recovery of Debts", "SARFAESI"]},
+    {"id": "A43", "q": "Is the Insolvency and Bankruptcy Code constitutional, and why are financial creditors treated differently?",
+     "law": [], "cases": [r"SWISS RIBBONS"], "key": r"valid|constitutional|intelligible|differen", "allow": ["Insolvency", CONST]},
+    # consumer, medical negligence
+    {"id": "A44", "q": "Can I file a consumer complaint against a doctor for poor treatment?",
+     "law": [], "cases": [r"V\.?\s?P\.?\s?SHANTHA"], "key": r"consumer|service", "allow": ["Consumer Protection"]},
+    {"id": "A45", "q": "How is compensation calculated when a patient dies because of a doctor's negligence?",
+     "law": [], "cases": [r"KUNAL SAHA"], "key": r"compensat|income|multiplier|negligen", "allow": ["Consumer Protection"]},
+    # employment
+    {"id": "A46", "q": "Can temporary government employees demand to be made permanent after working for many years?",
+     "law": [], "cases": [r"UMADEVI"], "key": r"regulari|permanent|not|sanctioned", "allow": [CONST]},
+    {"id": "A47", "q": "Can a government employee be dismissed without any departmental inquiry?",
+     "law": [], "cases": [r"TULSIRAM PATEL"], "key": r"inquiry|311|practicable", "allow": [CONST]},
+    # government contracts, environment, tax
+    {"id": "A48", "q": "Can the government award a tender arbitrarily, and can I challenge it?",
+     "law": [], "cases": [r"RAMANA DAYARAM SHETTY", r"ERUSIAN", r"AJAY HASIA"], "key": r"arbitrar|Article 14|fair|equal", "allow": [CONST]},
+    {"id": "A49", "q": "Does the polluter pays principle apply in India?",
+     "law": [], "cases": [r"VELLORE CITIZENS", r"M\.?C\.? MEHTA"], "key": r"polluter|precaution|pay", "allow": [CONST, "Environment", "Water", "Air"]},
+    {"id": "A50", "q": "Is it legal to arrange my business to pay less tax?",
+     "law": [], "cases": [r"VODAFONE INTERNATIONAL", r"MCDOWELL"], "key": r"avoid|planning|sham|colourable|legitimate", "allow": ["Income-tax", "Income Tax"]},
 ]

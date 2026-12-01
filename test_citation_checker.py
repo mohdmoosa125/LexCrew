@@ -71,9 +71,28 @@ SECOND = [
 ]
 
 
+# a third set from a real judgment passage (Joseph Shine, 2018 INSC 898, para 56). In the eval the checker
+# rejected sound points like these only because they left out a detail ("correct, but omits ...")
+J = {"C1": {"kind": "case", "name": "JOSEPH SHINE v. UNION OF INDIA (2018 INSC 898), paragraph 56", "heading": "",
+            "page": 1, "segments": [], "text":
+            "As we have held that Section 497 IPC is unconstitutional and adultery should not be treated as an offence, "
+            "it is appropriate to declare Section 198 CrPC which deals with the procedure for filing a complaint in "
+            "relation to the offence of adultery as unconstitutional. When the substantive provision goes, the "
+            "procedural provision has to pave the same path."}}
+Q_SHINE = "Section 497 IPC is unconstitutional and adultery should not be treated as an offence"
+
+THIRD = [
+    ("good: leaves out the procedure", "C1", Q_SHINE,
+     "Adultery is not a criminal offence: the provision that punished it was declared unconstitutional.", True),
+    ("good: holding only", "C1", Q_SHINE, "The court held that adultery should not be treated as an offence.", True),
+    ("bad: still an offence", "C1", Q_SHINE, "Adultery is still an offence, but a complaint can no longer be filed.", False),
+    ("bad: adds divorce", "C1", Q_SHINE, "The court held that adultery is no longer a ground for divorce.", False),
+]
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    for name, cases, sources in (("first set", CASES, E), ("second set", SECOND, S)):
+    for name, cases, sources in (("first set", CASES, E), ("second set", SECOND, S), ("third set", THIRD, J)):
         run(name, cases, sources)
 
 

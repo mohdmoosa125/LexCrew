@@ -11,9 +11,17 @@ tidied of legal numbering, so that nothing important is lost or invented.
 """
 import re
 
-from analysis import OLD_CODES, SUPPORT_SCHEMA, SUPPORT_SYSTEM, numbers_in, plain, view
+from analysis import OLD_CODES, SUPPORT_SCHEMA, answers_question, numbers_in, plain, view
 from jallad_brain import ask_model
 from step3_judgment_search import adds_law
+
+# The rewrite of an already-checked fact must keep ALL of it, so this stays stricter than the Citation Checker's
+# prompt (which lets a point leave out other parts of a long source): with that looser wording, rewrites that
+# widened who a rule covers ("staff" for "the person in charge") were accepted in test_answer_writer.py.
+SUPPORT_SYSTEM = """You check legal citations strictly. Decide whether the SOURCE supports the STATEMENT.
+supported is false if the statement adds anything, changes who may do what, drops an important condition,
+turns "may" into "must", or is about a different situation from the source.
+reason: at most 20 words."""
 
 VERSION = 2                  # saved answers written in an older shape are not reused
 TRIES = 4
@@ -45,6 +53,9 @@ SOURCE_TALK = re.compile(
     r"as (stated|held|per)|the (court|bench) (held|observed|noted|stated|said)|the (text|passage|provision) (says|states))\b"
     r"|\bsub-section\b|\bsection \d|\bact,? (19|20)\d\d| v(s)?\. |\bsupra\b|\bread(s)? thus\b|\bdirections issued\b",
     re.IGNORECASE)
+
+# the small model sometimes slips into another script mid-sentence ("the police can arrest a嫌疑人")
+NOT_ENGLISH = re.compile(r"[^\x00-ɏ‐-›₹]")
 
 NOTHING = "I don't have reliable information to answer this question."
 DISCLAIMER = "This is general information, not legal advice."
@@ -125,6 +136,7 @@ def plain_references(text):
     text = re.sub(r"\s*" + NAMED_LAW, "", text)
     text = re.sub(r"^\s*Explanation\.?\s*[—-]\s*", "", text)
     text = re.sub(r"[Ff]or the purposes of this section,\s*", "", text)
+    text = re.sub(r"(?i)\b(?:the )?provisions? of " + SECTIONS, "the relevant provisions of this law", text)
     text = re.sub(r"(?i)\b(?:under|in) " + SECTIONS, "under this law", text)
     text = re.sub(r"(?i)\b" + SECTIONS, "the relevant provisions of this law", text)
     text = re.sub(r"(?i)\b(?:under|in) sub-section\s*\(\w+\)", "under this rule", text)
@@ -166,29 +178,61 @@ def one_point(fact):
         text = " ".join(reply["text"].split()).strip(" {}\"").strip()          # no stray braces or line breaks
         title = " ".join(reply["title"].split()).strip(" {}[]\"'.:")
         why = "it mentions where the information came from" if SOURCE_TALK.search(text) else \
+              "it is not all in English" if NOT_ENGLISH.search(text) else \
               ("it is empty" if not text else broken(text, [checked_against]))
         if not why:
-            if SOURCE_TALK.search(title) or numbers_in(title) or adds_law(base, title):
+            if SOURCE_TALK.search(title) or numbers_in(title) or adds_law(base, title) or NOT_ENGLISH.search(title) \
+                    or re.search(r"[{}\[\]]", title) or len(title.split()) > 7:
                 title = topic(fact["heading"])
             return title, text, False
         feedback = f"\n\nYour last rewrite was rejected because {why}. Stay closer to the fact."
-    if fact["summary"] and not SOURCE_TALK.search(fact["summary"]):          # already passed the citation check
-        return topic(fact["heading"]), tidy(fact["summary"]), False
-    return topic(fact["heading"]), tidy(fact["quote"]), True
+    for text, left in ((fact["summary"], False), (fact["quote"], True)):    # both already passed the citation check
+        clean = without_source_talk(text or "")
+        if clean:
+            return topic(fact["heading"]), clean, left
+    return topic(fact["heading"]), "", True          # it cannot be said without naming a source: left out
 
 
-def short_answer(question, points, facts):
+# citing language: narrower than SOURCE_TALK, which also refuses plain words such as "judgment" that a checked
+# statement may use as its subject ("from the date the Apex Court judgment is pronounced")
+CITING = re.compile(
+    r"\b(sources?|paragraph|para|sanhita|adhiniyam|bnss?|bsa|ipc|cr\.?p\.?c|scc|insc|according to|"
+    r"as (stated|held|per)|the (court|bench) (held|observed|noted|stated|said)|the (text|passage|provision) (says|states))\b"
+    r"|\bsub-section\b|\bsection \d|\bact,? (19|20)\d\d| v(s)?\. |\bsupra\b|\bread(s)? thus\b|\bdirections issued\b",
+    re.IGNORECASE)
+
+
+def without_source_talk(text):
+    """The text tidied, with bracketed asides that name a source ("(now Section 35 of the BNSS)") dropped;
+    "" if it still cites where it came from ("Arnesh Kumar (supra) read thus")."""
+    text = re.sub(r"\s*\([^()]*\)", lambda m: "" if CITING.search(m[0]) else m[0], text)
+    text = tidy(text)
+    return "" if CITING.search(text) or NOT_ENGLISH.search(text) else text
+
+
+def short_answer(question, points, facts, plain_points):
+    """(text, borrowed a point?, how it was made). `plain_points`: which points were put in plain words."""
     listing = "\n".join(f"- {p['text']}" for p in points)
     material = [{**f, "text": p["text"]} for p, f in zip(points, facts)]
     for attempt in range(3):
         reply = ask_model(SHORT_SYSTEM, f"QUESTION: {question}\n\nPOINTS:\n{listing}", SHORT_SCHEMA,
                           temperature=0 if attempt == 0 else 0.5, agent="WRITER")
         text = " ".join((reply or {}).get("text", "").split())
-        if text and whole_sentence(text) and not SOURCE_TALK.search(text) and not broken(text, material):
-            return text, False
-    if whole_sentence(points[0]["text"]):
-        return points[0]["text"], True
-    return PLEASE_READ, False                               # never a sentence cut off in the middle
+        if text and whole_sentence(text) and not SOURCE_TALK.search(text) and not NOT_ENGLISH.search(text) \
+                and not copies_legal_text(text, points, facts) \
+                and not broken(text, material):
+            return text, False, "model"
+    if plain_points[0] and whole_sentence(points[0]["text"]):     # never the law's raw words as the short answer
+        return points[0]["text"], True, "first point"
+    return PLEASE_READ, False, "none"                       # never a sentence cut off in the middle
+
+
+def copies_legal_text(text, points, facts):
+    """The short answer repeats a passage's raw words that no plain point says ("Whoever, except in the cases
+    provided for ..."): accepted by the word-for-word check, but not an answer an ordinary person can read."""
+    said = plain(" ".join(p["text"] for p in points))
+    runs = [" ".join(w) for w in zip(*(plain(text).split()[i:] for i in range(12)))]
+    return any(run in plain(f["quote"]) and run not in said for run in runs for f in facts)
 
 
 PLEASE_READ = "The main rules that apply are set out below."
@@ -250,16 +294,29 @@ def says_the_same(one, other):
     return bool(first and second) and len(first & second) / min(len(first), len(second)) >= 0.7
 
 
+def case_question(case):
+    """What the person asked: their own words (or the full English reading), not the search text with terms."""
+    return case.get("understood") or " ".join(case.get("facts") or []) or case.get("question", "")
+
+
+def refusal(why):
+    """Nothing reliable to say. `why` is kept for the lawyer's desk; the person sees the plain refusal."""
+    return {"version": VERSION, "short": NOTHING, "points": [], "important": ["Please speak to a lawyer.", DISCLAIMER],
+            "citations": [], "unsimplified": 0, "short_from": "none", "withheld": why}
+
+
 def rewrite(state):
+    case = state["case_file"]
+    if case.get("foreign"):                                 # code decides: the library holds Indian law only
+        return {**refusal(f"the question is about the law of {case['foreign']}"),
+                "short": f"I can only answer questions about Indian law, and this asks about the law of {case['foreign']}."}
     checked = view(state)
     facts = facts_of(checked)
     if not facts:
-        return {"version": VERSION, "short": NOTHING, "points": [], "important": ["Please speak to a lawyer.", DISCLAIMER],
-                "citations": [], "unsimplified": 0}
+        return refusal("no checked point")
 
-    case = state["case_file"]
     question = case.get("understood") or case["question"]
-    points, used, unsimplified = [], [], 0
+    points, used, lefts = [], [], []
     for fact in facts:
         title, text, left = one_point(fact)
         if text and not any(says_the_same(text, p["text"]) for p in points):
@@ -267,15 +324,23 @@ def rewrite(state):
                 title = ""
             points.append({"title": title, "text": text})
             used.append(fact)
-            unsimplified += left
+            lefts.append(left)
+    if not points:                                        # every checked point needed a source's name to be said
+        return refusal("every checked point needed a source's name to be said")
     # an exception clause ("However, if ...") is never summed up: its limits are easily lost
-    main = [(p, f) for p, f in zip(points, used)
-            if not re.match(r"\s*(\(\w+\)\s*)?(Provided|However)\b", f["quote"])] or list(zip(points, used))
-    short, borrowed = short_answer(question, [p for p, _ in main], [f for _, f in main])
+    main = [(p, f, left) for p, f, left in zip(points, used, lefts)
+            if not re.match(r"\s*(\(\w+\)\s*)?(Provided|However)\b", f["quote"])] or list(zip(points, used, lefts))
+    short, borrowed, made = short_answer(question, [p for p, _, _ in main], [f for _, f, _ in main],
+                                         [not left for _, _, left in main])
     if borrowed and len(points) > 1:                      # do not print the same sentence twice
-        points = points[1:]
+        points = [p for p in points if p is not main[0][0]]
+    # the final gate: true, checked points that do not answer what was asked are not an answer (2026-12-01:
+    # "What if I kill someone and hide?" got a correct point on ordering de novo investigations)
+    whole = " ".join([short] + [p["text"] for p in points])
+    if answers_question(case_question(case), whole) is False:
+        return refusal("the checked points do not answer the question asked")
     return {"version": VERSION, "short": short, "points": points, "important": cautions(state, checked, used),
-            "citations": citations_for(used), "unsimplified": unsimplified}
+            "citations": citations_for(used), "unsimplified": sum(lefts), "short_from": made}
 
 
 def as_text(written):
