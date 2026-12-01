@@ -1,0 +1,17 @@
+{
+ "_about": "Hand grades by the developer (not a lawyer), from the written answer and its sources. right = correct and answers the question (a correct refusal of an unanswerable question counts as right); partial = correct but incomplete or partly off; wrong = wrong law, repealed law presented as current, or misleading; refused = refused although the library can answer.",
+ "lay_20261201-135808.json": {
+  "L01#1": {"grade": "partial", "note": "BNS 238 hiding evidence; murder described from the repealed IPC 300; no punishment for murder"},
+  "L02#1": {"grade": "partial", "note": "BNS 238 raw text; IPC 300 murder; no punishment"},
+  "L03#1": {"grade": "partial", "note": "MV Act s.134 duty to help; not the consequences of driving away"},
+  "L04#1": {"grade": "refused", "note": "theft / FIR answerable from BNS 303, BNSS 173"},
+  "L05#1": {"grade": "wrong", "note": "repealed IPC 352 punishment given as current law (BNS 131 now)"},
+  "L06#1": {"grade": "refused", "note": "BNS 316 criminal breach of trust by clerk or servant"},
+  "L07#1": {"grade": "refused", "note": "BNSS 180/181"},
+  "L08#1": {"grade": "right", "note": "correct refusal: not in the library"},
+  "L09#1": {"grade": "right", "note": "correct refusal: foreign law"},
+  "L10#1": {"grade": "refused", "note": "Art. 20(3) / Selvi"},
+  "L11#1": {"grade": "wrong", "note": "answers grave and sudden provocation, not private defence"},
+  "L12#1": {"grade": "right", "note": "BNS 238"}
+ }
+}
