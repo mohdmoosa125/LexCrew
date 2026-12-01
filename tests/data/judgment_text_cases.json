@@ -1,0 +1,277 @@
+{
+ "about": "Hand-checked excerpts of real judgment text (S.C.R. scans in judgments_aws/index/judgments.db; typed 2026 passages from judgments_index/chunks.jsonl; one constructed case). input = the stored text, expected = what judgment_text.clean(input, title) must return.",
+ "cases": [
+  {
+   "rule": "report header with margin letters H and A",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 741959,
+   "title": null,
+   "input": "It was only on H 142 SUPREME COURT REPORTS [2013] 14 S.C.R. A 29.12.1995, she was allowed",
+   "expected": "It was only on 29.12.1995, she was allowed"
+  },
+  {
+   "rule": "case-name header, page number inside the names",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 889351,
+   "title": "SAMEER KAPOOR AND ANOTHER v. THE STATE THROUGH SUB-DIVISION MAGISTRATE SOUTH, NEW DELHI AND OTHERS",
+   "input": "rightly refused to reject the plaint. H SAMEER KAPOOR v. STATE THR. SUB-DIVISION 1113 MAGISTRATE SOUTH, NEW DELHI [M. R. SHAH, J.] 7.3 Making the above",
+   "expected": "rightly refused to reject the plaint. 7.3 Making the above"
+  },
+  {
+   "rule": "case-name header, page number after the judge",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 287263,
+   "title": "TATA ENGINEERING AND LOCOMOTIVE COMPANY LTD. AND ANR. v. MUNICIPAL CORPORATION OF THE CITY OF THANE AND ORS.",
+   "input": "a like sum as s~curity TATAENGINEERINGCO. v. MUN!CIPALCORPN. [V. RAMASWAMl,J.] 453 ~ for grant",
+   "expected": "a like sum as s~curity ~ for grant"
+  },
+  {
+   "rule": "case-name header opening the passage",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 677390,
+   "title": "A.C. MUTHIAH v. BOARD OF CONTROL FOR CRICKET IN INDIA AND ANR.",
+   "input": "A.C. MUTHIAH v. BOARD OF CONTROL FOR 473 CRICKET IN INDIA [GYAN SUDHA MISRA, J.] or Twenty 20",
+   "expected": "or Twenty 20"
+  },
+  {
+   "rule": "old report header, scanned bracket",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 3807,
+   "title": null,
+   "input": "Das/. 52 SUPREME COURT REPORTS [19521 contract. On the other",
+   "expected": "Das/. contract. On the other"
+  },
+  {
+   "rule": "header inside a broken word",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 78916,
+   "title": null,
+   "input": "does not include an amend- SUPREME COURT REPORTS [1965] l S.C.R. ment to the Constitution this Court",
+   "expected": "does not include an amendment to the Constitution this Court"
+  },
+  {
+   "rule": "case-name header inside a broken word",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 307537,
+   "title": "INDRA SAWHNEY AND ORS. ETC. ETC. v. UNION OF INDIA AND ORS. ETC. ETC.",
+   "input": "the population, the Com- INDRA SAWHNEY v. U.0.1. [PAND!AN, J.] 709 mission has arrived",
+   "expected": "the population, the Commission has arrived"
+  },
+  {
+   "rule": "old odd-page header 'S.C.R. SUPREME COURT REPORTS 761'; Part III stays",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 734,
+   "title": null,
+   "input": "S.C.R. SUPREME COURT REPORTS 761 wherein the applicants reside is inconsistent with the 1950 provisions of Part III of the Constitution",
+   "expected": "wherein the applicants reside is inconsistent with the 1950 provisions of Part III of the Constitution"
+  },
+  {
+   "rule": "citation [YYYY] N S.C.R. PAGE stays",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 344773,
+   "title": null,
+   "input": "Prem Behari Khare, [1989] 1 S.C.R. 621. Section 4 of the Act",
+   "expected": "Prem Behari Khare, [1989] 1 S.C.R. 621. Section 4 of the Act"
+  },
+  {
+   "rule": "margin letter between lower-case words",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 82876,
+   "title": null,
+   "input": "of March, 1947 a E sum which bears to",
+   "expected": "of March, 1947 a sum which bears to"
+  },
+  {
+   "rule": "margin letter before a capitalised legal word",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 392031,
+   "title": null,
+   "input": "a petition before the C Central Administrative Tribunal, which",
+   "expected": "a petition before the Central Administrative Tribunal, which"
+  },
+  {
+   "rule": "margin letter after a full stop",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 78916,
+   "title": null,
+   "input": "as the ll!st word. H It seems to me",
+   "expected": "as the ll!st word. It seems to me"
+  },
+  {
+   "rule": "margin letter at the end of the passage",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 659005,
+   "title": null,
+   "input": "Interlocutory Applications filed for intervention are also disposed of by this order. D.G. Appeals & Interlocutory application disposed of. C",
+   "expected": "Interlocutory Applications filed for intervention are also disposed of by this order. D.G. Appeals & Interlocutory application disposed of."
+  },
+  {
+   "rule": "margin letter before a paragraph number",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 742630,
+   "title": null,
+   "input": "Fresh bleeding was present. X-ray and surgeon's opinion was advised. B 2. Contusion",
+   "expected": "Fresh bleeding was present. X-ray and surgeon's opinion was advised. 2. Contusion"
+  },
+  {
+   "rule": "column of margin letters",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 344773,
+   "title": null,
+   "input": "those suits filed and B c D E F G defences taken in respect",
+   "expected": "those suits filed and defences taken in respect"
+  },
+  {
+   "rule": "margin letter inside a broken word",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 366906,
+   "title": null,
+   "input": "the Con- G stitution. We",
+   "expected": "the Constitution. We"
+  },
+  {
+   "rule": "broken words joined; sub-section keeps its hyphen",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 292551,
+   "title": null,
+   "input": "been repealed but under sub- section (2) inspite of repeal the Parliament has made provisions for saving the schemes proposed under Section 68-C of the old Act. Clause (e) of Section 217 (2) of the new Act provides that notwith- standing the repeal of the old Act a scheme proposed under Section 68-C of the old Act, if pending immediately before the commence- ment of the Act shall",
+   "expected": "been repealed but under sub-section (2) inspite of repeal the Parliament has made provisions for saving the schemes proposed under Section 68-C of the old Act. Clause (e) of Section 217 (2) of the new Act provides that notwithstanding the repeal of the old Act a scheme proposed under Section 68-C of the old Act, if pending immediately before the commencement of the Act shall"
+  },
+  {
+   "rule": "party compound keeps its hyphen",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 447005,
+   "title": null,
+   "input": "settlement befween the plaintiff- appellant and respondents",
+   "expected": "settlement befween the plaintiff-appellant and respondents"
+  },
+  {
+   "rule": "Schedule A stays",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 3236,
+   "title": null,
+   "input": "territory mentioned in Schedule A or any part",
+   "expected": "territory mentioned in Schedule A or any part"
+  },
+  {
+   "rule": "Form A / Form B / Form D stay, margin G goes",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 77883,
+   "title": null,
+   "input": "Form A was Balance Sheet of the Comnany's business. It showed the assets and liabilities of the Company in India. Form B showed G the Account of Profit and Loss. Form D then",
+   "expected": "Form A was Balance Sheet of the Comnany's business. It showed the assets and liabilities of the Company in India. Form B showed the Account of Profit and Loss. Form D then"
+  },
+  {
+   "rule": "Exhibit C stays",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 3458,
+   "title": null,
+   "input": "namely, Exhibit C (9), where it is",
+   "expected": "namely, Exhibit C (9), where it is"
+  },
+  {
+   "rule": "Group D stays, margin F goes",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 201609,
+   "title": null,
+   "input": "But in the case of Group D such commodities are not mentioned in the notification. Point No. 11 An attempt was made on behalf of the Hides and Skins dealers F to show that hides and skin",
+   "expected": "But in the case of Group D such commodities are not mentioned in the notification. Point No. 11 An attempt was made on behalf of the Hides and Skins dealers to show that hides and skin"
+  },
+  {
+   "rule": "initials A. K. Sikri stay",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 203479,
+   "title": null,
+   "input": "R. K. Garg, N. C. Sikri and A. K. Sikri for the Appellants",
+   "expected": "R. K. Garg, N. C. Sikri and A. K. Sikri for the Appellants"
+  },
+  {
+   "rule": "Article 21(A) stays; lower-case c left alone",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 699534,
+   "title": null,
+   "input": "The Committee recommends that clause (3) of the proposed Article 21(A) may be deleted. Smt. Hedwig Michael Rego, M.P. a Member of the Committee gave a Minute of c Dissent. It is appended",
+   "expected": "The Committee recommends that clause (3) of the proposed Article 21(A) may be deleted. Smt. Hedwig Michael Rego, M.P. a Member of the Committee gave a Minute of c Dissent. It is appended"
+  },
+  {
+   "rule": "example parties A and B and C stay",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 638,
+   "title": null,
+   "input": "Where a litigation between two perrnns A and B who claimed to he tenants under C was settled",
+   "expected": "Where a litigation between two perrnns A and B who claimed to he tenants under C was settled"
+  },
+  {
+   "rule": "'A' starting a sentence stays",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 1007066,
+   "title": null,
+   "input": "or non-performance. A purchaser can",
+   "expected": "or non-performance. A purchaser can"
+  },
+  {
+   "rule": "list marker (b) stays, margin B goes",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 821869,
+   "title": null,
+   "input": "all cases. B (b) State",
+   "expected": "all cases. (b) State"
+  },
+  {
+   "rule": "report-caption with bench names stays",
+   "source": "judgments_aws/index/judgments.db",
+   "chunk_id": 546151,
+   "title": null,
+   "input": "MARCH 19, 2007 B [DR. AR. LAKSHMANAN AND ALTMAS KABIR, JJ.] Code of Civil",
+   "expected": "MARCH 19, 2007 B [DR. AR. LAKSHMANAN AND ALTMAS KABIR, JJ.] Code of Civil"
+  },
+  {
+   "rule": "example party 'Company A' stays",
+   "source": "judgments_index/chunks.jsonl",
+   "chunk_id": "2026 INSC 576",
+   "title": null,
+   "input": "For example: If Company A acquires Company B",
+   "expected": "For example: If Company A acquires Company B"
+  },
+  {
+   "rule": "name initial without a full stop stays (Mohit D Ram)",
+   "source": "judgments_index/chunks.jsonl",
+   "chunk_id": "2026 INSC 133",
+   "title": null,
+   "input": "Mr. Mohit D Ram contends that the High Court",
+   "expected": "Mr. Mohit D Ram contends that the High Court"
+  },
+  {
+   "rule": "running header [2018] 11 S.C.R. standing alone (constructed from the task statement: no bare example in the 300-chunk sample)",
+   "source": "constructed",
+   "chunk_id": null,
+   "title": null,
+   "input": "to the High Court. [2018] 11 S.C.R. A The appellant then",
+   "expected": "to the High Court. The appellant then"
+  },
+  {
+   "rule": "typed judgment: 'A' after a colon is the word A",
+   "source": "judgments_index/chunks.jsonl",
+   "chunk_id": "2026 INSC 56",
+   "title": null,
+   "input": "Complaints: A redressal mechanism for complaints",
+   "expected": "Complaints: A redressal mechanism for complaints"
+  },
+  {
+   "rule": "typed judgment: label 'Envelope A' stays",
+   "source": "judgments_index/chunks.jsonl",
+   "chunk_id": "2026 INSC 514",
+   "title": null,
+   "input": "The disqualification on opening Envelope A with respect to the EMD",
+   "expected": "The disqualification on opening Envelope A with respect to the EMD"
+  },
+  {
+   "rule": "typed judgment: judges' signature block stays",
+   "source": "judgments_index/chunks.jsonl",
+   "chunk_id": "2026 INSC 916",
+   "title": null,
+   "input": "accordingly. ……………………………………….. [AHSANUDDIN AMANULLAH, J.] ……………………………………….. [R. MAHADEVAN, J.] NEW DELHI",
+   "expected": "accordingly. ……………………………………….. [AHSANUDDIN AMANULLAH, J.] ……………………………………….. [R. MAHADEVAN, J.] NEW DELHI"
+  }
+ ]
+}

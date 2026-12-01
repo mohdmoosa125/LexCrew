@@ -25,6 +25,7 @@ from legal_rag.shared.patterns import PHRASE_KINDS, merge_references   # noqa: E
 
 from step3_judgment_search import JudgmentSearch, passage_roles   # noqa: E402
 from jallad_brain import NEW_CODES_FROM, OLD_CODES, find_date      # noqa: E402
+import judgment_text                                            # noqa: E402
 
 sys.path.insert(0, str(ROOT / "judgments_aws"))
 import search as aws_judgments                                  # noqa: E402
@@ -142,6 +143,9 @@ class Researchers:
         found = self.judgments.search(question, k=CASE_HITS)
         hits = []
         for h in found:
+            # scanned law-report text: page headers, margin letters ("the B Court") and line-end hyphens out,
+            # so Insight copies and CiteProof checks the same words (nothing stored is changed)
+            h = judgment_text.clean_chunk(h)
             roles = passage_roles(h)        # facts / argument / reasoning / holding / order, whole passage
             hits.append({"origin": "pdf", "score": round(h["score"], 3), "court": h.get("court", "Supreme Court of India"),
                          "cited_by": h.get("cited_by", 0), **{k: h[k] for k in keep}, "role": roles["role"],
