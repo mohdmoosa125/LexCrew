@@ -72,6 +72,9 @@ a library: treat it as read-only, except the owner-approved parser change listed
 - The web app's graph state is kept on disk (`checkpoints.DiskSaver`); the evaluation keeps it in memory.
 - Lawyer pages need a login (`access.py`): first start prints a one-time setup code in the console window;
   `python access.py set-password` also works. Audit log: `audit/lawyer_actions.jsonl` (no question text).
+- Open web calls are limited (`webapp.py`): `/api/activity` hides people's words without a lawyer login;
+  tickets are 32 hex (old 8-hex still open), 20 unknown numbers in 10 min block look-ups for 10 min;
+  `/api/ask` takes 1 running + 3 waiting, then 429. Login: 5 free wrong tries, then 2..60 s waits, lock at 15.
 - Benchmark: `eval_rag/README.md`. Grades in `eval_rag/grades/` are the DEVELOPER's; legal accuracy is
   unverified until a lawyer grades. Never report 90% without lawyer labels.
 - Offline tests that must pass: `python -B -m pytest tests -q -p no:cacheprovider` (no Ollama needed).

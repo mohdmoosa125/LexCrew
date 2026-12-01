@@ -161,11 +161,14 @@ function watch(body, id, chatId) {
     if (!body.isConnected || current.id !== chatId) return clearInterval(timer);
     try {
       const ticket = await call(`/api/ticket/${id}`);
-      if (ticket.status === "waiting") return;
+      if (ticket.status === "waiting") {
+        if (!body.querySelector(".pill")) showTicket(body, ticket);     // it could not be checked before
+        return;
+      }
       clearInterval(timer);
       showTicket(body, ticket, true);
       body.scrollIntoView({ block: "start" });
-    } catch { /* the server may be restarting */ }
+    } catch { /* the server may be restarting, or look-ups are paused for a while (429) */ }
   }, 3000);
 }
 
@@ -240,7 +243,12 @@ async function open(chat) {
         const ticket = await call(`/api/ticket/${message.ticket}`);
         showTicket(body, ticket);
         if (ticket.status === "waiting") watch(body, ticket.id, chat.id);
-      } catch { body.append(el("p", "fine", `Ticket ${message.ticket} is no longer on this computer.`)); }
+      } catch (error) {
+        if (error.status === 429) {        // too many wrong ticket numbers were tried: keep checking quietly
+          body.append(el("p", "fine", "This answer cannot be checked right now. It will appear here by itself."));
+          watch(body, message.ticket, chat.id);
+        } else body.append(el("p", "fine", `Ticket ${message.ticket} is no longer on this computer.`));
+      }
     } else if (message.saved) showAnswer(body, message.saved, false, true);
     else body.append(el("p", "", message.text));
   }
@@ -303,6 +311,12 @@ async function send(text) {
       method: "POST", headers: { "Content-Type": "application/json", "X-Nyaya": "1" },
       body: JSON.stringify({ chat_id: chat.id, message: text }),
     });
+    if (response.status === 429) {           // too many questions waiting: say so, ask nothing else
+      const data = await response.json().catch(() => ({}));
+      finish({ type: "error", text: typeof data.detail === "string" && data.detail
+                                    ? data.detail : "The assistant is busy; please try again in a minute." });
+      throw null;
+    }
     if (!response.ok) throw new Error(String(response.status));
     const reader = response.body.getReader(), decoder = new TextDecoder();
     let buffer = "", ended = false;
@@ -318,8 +332,8 @@ async function send(text) {
       }
     }
     if (!ended) throw new Error("stopped early");
-  } catch {
-    finish({ type: "error", text: "Could not reach the server. Is webapp.py still running?" });
+  } catch (error) {
+    if (error !== null) finish({ type: "error", text: "Could not reach the server. Is webapp.py still running?" });
   }
   busy = false;
   $("send").disabled = false;

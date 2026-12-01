@@ -10,6 +10,10 @@ in .env, a login cookie, and a second token on every change. The first time, a o
 printed in this window; type it on the Lawyer page to set the password. The person's chat needs no login.
 Everything the lawyer does is noted in audit/lawyer_actions.jsonl (never the questions or answers).
 The connection is plain http, which is safe only because nothing outside this computer can reach it.
+
+Limits on the open calls: at most 3 questions wait behind the one being answered (/api/ask); the
+3D page's feed (/api/activity) hides what people typed unless a lawyer is logged in; looking up
+ticket numbers that do not exist is limited (/api/ticket). Errors never show file paths or internals.
 """
 import importlib.util
 import json
@@ -21,7 +25,9 @@ import socket
 import subprocess
 import sys
 import threading
+import time
 import webbrowser
+from collections import deque
 from pathlib import Path
 
 RIGHT_PYTHON = r"C:\RAG System\.venv\Scripts\python.exe"      # has the models' libraries
@@ -54,6 +60,22 @@ app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
 app.include_router(settings_pages.router)       # /settings: which model each agent uses
 one_at_a_time = threading.Lock()                # one graphics card, one set of models
 graph = None
+
+MOST_WAITING = 3                                # questions allowed to wait behind the one being answered
+BUSY = "The assistant is busy; please try again in a minute."
+_line = {"count": 0}                            # questions accepted and not finished (running + waiting)
+_line_lock = threading.Lock()
+
+MOST_MISSES, MISS_WINDOW, MISS_BLOCK = 20, 10 * 60, 10 * 60
+TOO_MANY_LOOKUPS = ("Too many look-ups of ticket numbers that do not exist. "
+                    "Please try again in 10 minutes.")
+
+
+@app.exception_handler(Exception)
+async def hide_internals(request: Request, error: Exception):
+    """An unexpected error: the page gets a plain line, never a path or a stack; the console gets the kind."""
+    logging.error("request failed (%s)", type(error).__name__)
+    return JSONResponse({"detail": "Something went wrong on the server. Please try again."}, status_code=500)
 
 
 @app.middleware("http")
@@ -157,6 +179,7 @@ def report(node, text, told):
 
 
 def run_question(chat_id, message, events):
+    """Answer one question, putting progress and the result on `events`. The caller ends the stream."""
     config = {"configurable": {"thread_id": chat_id}, "recursion_limit": 80}
     try:
         with one_at_a_time:
@@ -189,8 +212,28 @@ def run_question(chat_id, message, events):
         logging.exception("question failed")
         activity.record("jallad", "user", "say", "Something went wrong.")
         events.put({"type": "error", "text": "Something went wrong. Check that Ollama is running, then try again."})
+
+
+def join_line():
+    """Take a place in line, or False when 1 question is running and MOST_WAITING already wait."""
+    with _line_lock:
+        if _line["count"] >= 1 + MOST_WAITING:
+            return False
+        _line["count"] += 1
+        return True
+
+
+def take_turn(chat_id, message, events):
+    """Run in a thread for each accepted question: wait for the graph, answer, give the place back."""
+    try:
+        run_question(chat_id, message, events)
+    except Exception:                           # run_question catches its own errors; this is a last guard
+        logging.exception("question failed")
+        events.put({"type": "error", "text": "Something went wrong. Please try again."})
     finally:
-        events.put(None)
+        with _line_lock:
+            _line["count"] -= 1
+        events.put(None)                        # the end of the stream, after the place is free again
 
 
 def outcome(config, message, trail):
@@ -280,8 +323,10 @@ def agents_list():
 
 
 @app.get("/api/activity")
-def activity_since(after: int = 0):
-    return activity.since(after)
+def activity_since(request: Request, after: int = 0):
+    """Anyone on this computer may watch the agents work, but only a lawyer's login sees what people typed."""
+    session = access.current(request)
+    return activity.since(after, full=bool(session) and "lawyer" in session["roles"])
 
 
 @app.get("/api/info")
@@ -293,8 +338,10 @@ def info():
 
 @app.post("/api/ask")
 def ask(body: Ask):
+    if not join_line():
+        raise HTTPException(429, BUSY, headers={"Retry-After": "60"})
     events = queue.Queue()
-    threading.Thread(target=run_question, args=(body.chat_id, body.message.strip(), events), daemon=True).start()
+    threading.Thread(target=take_turn, args=(body.chat_id, body.message.strip(), events), daemon=True).start()
 
     def lines():
         while (event := events.get()) is not None:
@@ -303,8 +350,37 @@ def ask(body: Ask):
     return StreamingResponse(lines(), media_type="application/x-ndjson")
 
 
+class MissLimit:
+    """Ticket numbers that do not exist. After MOST_MISSES of them in MISS_WINDOW seconds, every
+    look-up (even of a real ticket) is refused for MISS_BLOCK seconds, so numbers cannot be guessed
+    by trying many. One count for everyone: every caller is on this computer. Memory only."""
+
+    def __init__(self, clock=time.monotonic):
+        self.clock, self.misses, self.blocked_until = clock, deque(), 0.0
+        self.lock = threading.Lock()
+
+    def wait(self):
+        """Whole seconds until look-ups are allowed again, or 0."""
+        with self.lock:
+            left = self.blocked_until - self.clock()
+        return max(1, int(left + 0.999)) if left > 0 else 0
+
+    def missed(self):
+        with self.lock:
+            now = self.clock()
+            while self.misses and now - self.misses[0] >= MISS_WINDOW:
+                self.misses.popleft()
+            self.misses.append(now)
+            if len(self.misses) >= MOST_MISSES:
+                self.blocked_until = now + MISS_BLOCK
+                self.misses.clear()
+
+
+ticket_misses = MissLimit()
+
+
 def find(ticket_id):
-    ticket = review_queue.load(ticket_id) if ticket_id.isalnum() else None
+    ticket = review_queue.load(ticket_id)       # None for a number in the wrong form, too
     if ticket is None:
         raise HTTPException(404, "no such ticket")
     return ticket
@@ -312,7 +388,15 @@ def find(ticket_id):
 
 @app.get("/api/ticket/{ticket_id}")
 def person_ticket(ticket_id: str):
-    return for_person(find(ticket_id))
+    seconds = ticket_misses.wait()
+    if seconds:
+        raise HTTPException(429, TOO_MANY_LOOKUPS, headers={"Retry-After": str(seconds)})
+    try:
+        ticket = find(ticket_id)
+    except HTTPException:
+        ticket_misses.missed()
+        raise
+    return for_person(ticket)
 
 
 @app.get("/api/access/status")

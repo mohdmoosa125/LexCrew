@@ -2,6 +2,9 @@
 
 Kept in memory only. It holds the question people typed and short progress lines, never the
 draft or final answer, and never API keys.
+
+/api/activity is open to anyone on this computer, so by default it gives out public(): the same
+events with the person's words replaced (see public). Only a lawyer's login sees the full text.
 """
 import threading
 from collections import deque
@@ -49,9 +52,41 @@ def record(sender, receiver, kind, text):
         EVENTS.append({"seq": _seq, "from": sender, "to": receiver, "kind": kind, "text": text[:300]})
 
 
-def since(after):
+QUESTION_PLACEHOLDER = "(a question)"
+ANSWER_PLACEHOLDER = "(an answer)"
+MESSAGE_PLACEHOLDER = "(a message to the person)"
+TASK_PLACEHOLDER = "(a task)"
+# what Nexus may say to the person that never holds the person's words
+FIXED_SAYINGS = {"A lawyer is checking your answer.", "Something went wrong.",
+                 "The lawyer did not approve that answer.", "I have understood the question."}
+FIXED_TASKS = set(TASKS.values()) | {"Please do that again, the check found a problem."}
+UNDERSTOOD = "I have understood the question"
+
+
+def public(event):
+    """The event without anything the person typed: who, to whom, what kind and when stay, so the 3D
+    page still moves. The question becomes "(a question)", any answer text "(an answer)". Nexus's
+    follow-up question and "understood the question (place, date)" can repeat the person's facts,
+    so they are cut back to a fixed line. Agents' results are counts written by the code, and are kept."""
+    kind, text = event["kind"], event["text"]
+    if event["from"] == "user" or kind == "question":
+        text = QUESTION_PLACEHOLDER
+    elif kind == "answer":
+        text = ANSWER_PLACEHOLDER
+    elif kind == "say":
+        text = UNDERSTOOD + "." if text.startswith(UNDERSTOOD) else text if text in FIXED_SAYINGS else MESSAGE_PLACEHOLDER
+    elif kind == "task":
+        text = text if text in FIXED_TASKS else TASK_PLACEHOLDER
+    elif kind != "result":
+        text = MESSAGE_PLACEHOLDER
+    return {**event, "text": text}
+
+
+def since(after, full=False):
+    """Events after number `after`. full=True (a lawyer's login only) keeps the person's words."""
     with _lock:
-        return {"last": _seq, "events": [e for e in EVENTS if e["seq"] > after]}
+        events = [e for e in EVENTS if e["seq"] > after]
+        return {"last": _seq, "events": events if full else [public(e) for e in events]}
 
 
 def roster():

@@ -157,15 +157,18 @@ def test_setup_without_a_code_printed_is_refused(client):
     assert not access.configured()
 
 
-def test_setup_wrong_code_is_refused_then_throttled(client, world):
+def test_setup_wrong_code_is_refused_then_throttled(client, world, clock):
+    # changed with the new throttle: 5 wrong codes are free; the 6th brings a 2-second wait
     code = access.new_setup_code()
-    for _ in range(5):
+    for _ in range(6):
         reply = client.post("/api/access/setup", json={"code": "AAAA-AAAA-AAAA-AAAA", "password": PASSWORD})
         assert reply.status_code == 403
     assert not access.configured()
     locked = client.post("/api/access/setup", json={"code": code, "password": PASSWORD})      # even the right code
-    assert locked.status_code == 429 and not access.configured()
+    assert locked.status_code == 429 and not access.configured() and locked.headers["retry-after"] == "2"
     assert code not in audit_text(world) and code not in locked.text
+    clock["now"] += 2
+    assert client.post("/api/access/setup", json={"code": code, "password": PASSWORD}).status_code == 200
 
 
 def test_setup_right_code_works_once_only(client, world, clock):
@@ -342,14 +345,16 @@ def test_changing_the_password_ends_old_logins(client, with_password, hashes):
 
 
 def test_login_throttling(client, with_password, world, clock):
-    for _ in range(5):
+    # changed with the new throttle: after 6 wrong tries there is a short wait, not a 5-minute lock
+    for _ in range(6):
         assert client.post("/api/access/login", json={"password": "wrong password!"}).status_code == 401
     locked = client.post("/api/access/login", json={"password": PASSWORD})          # right password, still refused
-    assert locked.status_code == 429 and "set-cookie" not in locked.headers and "retry-after" in locked.headers
-    assert actions(world) == ["login_failed"] * 5 + ["denied"]
-    clock["now"] += 4 * 60
+    assert locked.status_code == 429 and "set-cookie" not in locked.headers and locked.headers["retry-after"] == "2"
+    assert "2 seconds" in locked.json()["detail"]
+    assert actions(world) == ["login_failed"] * 6 + ["denied"]
+    clock["now"] += 1
     assert client.post("/api/access/login", json={"password": PASSWORD}).status_code == 429
-    clock["now"] += 61
+    clock["now"] += 1
     log_in(client)
 
 

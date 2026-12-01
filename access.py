@@ -18,6 +18,7 @@ import hashlib
 import hmac
 import json
 import logging
+import math
 import os
 import secrets
 import threading
@@ -42,7 +43,15 @@ COOKIE = "lexcrew_session"
 IDLE_LIMIT = 30 * 60                # seconds without use before a login ends
 TOTAL_LIMIT = 8 * 60 * 60           # seconds after which a login ends whatever happens
 MOST_SESSIONS = 20
-MOST_FAILURES, FAILURE_WINDOW, LOCK_TIME = 5, 10 * 60, 5 * 60
+# Wrong passwords (and wrong setup codes). Everyone on this computer shares one counter, so the
+# numbers are chosen to make it slow, not instant, for anyone to lock the lawyer out:
+FREE_FAILURES = 5                   # the first 5 wrong tries in the window need no wait (typing mistakes)
+FIRST_PAUSE, LONGEST_PAUSE = 2, 60  # from the 6th: wait 2 s before the next try, doubling up to 60 s
+LOCK_AFTER = 15                     # the 15th wrong try in the window locks every try ...
+FAILURE_WINDOW = 15 * 60            # ... the window: wrong tries older than 15 minutes are forgotten
+LOCK_TIME = 5 * 60                  # ... for 5 minutes. After that the right password works at once.
+# Reaching the lock takes about 5 minutes of wrong tries (2+4+8+16+32+60+60+60+60 s of waiting),
+# and between the waits the right password still gets in. At most 15 guesses per about 10 minutes.
 LIST_AUDIT_EVERY = 60               # the desk asks for the list every 3 seconds; log that once a minute
 CHANGING = ("POST", "PUT", "PATCH", "DELETE")
 
@@ -115,24 +124,32 @@ def _roles_for(password):
 # ------------------------------------------------------------------ too many wrong tries
 
 class Throttle:
-    """After 5 wrong tries in 10 minutes, refuse every try for 5 minutes. One counter for everyone:
-    this app has one user on one computer."""
+    """Wrong tries: a few are free, then a short wait that grows after each one, then a full lock
+    (see the numbers above). One counter for everyone: every caller is on this computer (127.0.0.1),
+    so there is nothing to tell people apart by. A right try clears the count."""
 
     def __init__(self):
-        self.failures, self.locked_until = [], 0.0
+        self.failures, self.locked_until, self.pause_until = [], 0.0, 0.0
+
+    def locked(self):
+        return _now() < self.locked_until
 
     def wait(self):
-        """Seconds still to wait, or 0."""
-        return max(0, int(self.locked_until - _now()) + 1) if _now() < self.locked_until else 0
+        """Whole seconds still to wait (the lock or the short pause), or 0."""
+        left = max(self.locked_until, self.pause_until) - _now()
+        return max(1, math.ceil(left)) if left > 0 else 0
 
     def failed(self):
         now = _now()
         self.failures = [t for t in self.failures if now - t < FAILURE_WINDOW] + [now]
-        if len(self.failures) >= MOST_FAILURES:
-            self.locked_until, self.failures = now + LOCK_TIME, []
+        count = len(self.failures)
+        if count >= LOCK_AFTER:
+            self.locked_until, self.pause_until, self.failures = now + LOCK_TIME, 0.0, []
+        elif count > FREE_FAILURES:
+            self.pause_until = now + min(FIRST_PAUSE * 2 ** (count - FREE_FAILURES - 1), LONGEST_PAUSE)
 
     def worked(self):
-        self.failures = []
+        self.failures, self.pause_until = [], 0.0
 
 
 login_tries, setup_tries = Throttle(), Throttle()
@@ -140,12 +157,16 @@ login_tries, setup_tries = Throttle(), Throttle()
 
 def _refuse_if_locked(tries, request):
     seconds = tries.wait()
-    if seconds:
+    if not seconds:
+        return
+    if tries.locked():
         audit("denied", request, reason="too_many_tries")
         minutes = max(1, round(seconds / 60))
-        raise HTTPException(429, f"Too many wrong tries. Please wait about {minutes} minute"
-                                 f"{'' if minutes == 1 else 's'} and try again.",
-                            headers={"Retry-After": str(seconds)})
+        message = f"Too many wrong tries. Please wait about {minutes} minute{'' if minutes == 1 else 's'} and try again."
+    else:
+        audit("denied", request, reason="wait_after_wrong_try")
+        message = f"Too many wrong tries. Please wait {seconds} second{'' if seconds == 1 else 's'} and try again."
+    raise HTTPException(429, message, headers={"Retry-After": str(seconds)})
 
 
 # ------------------------------------------------------------------ the audit log
