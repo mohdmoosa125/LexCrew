@@ -344,3 +344,63 @@ def test_default_folder_follows_state_dir(tmp_path, monkeypatch):
     assert (tmp_path / "checkpoints").is_dir()
     monkeypatch.delenv("NYAYA_STATE_DIR")
     assert checkpoints.default_folder() == Path(checkpoints.__file__).parent / "checkpoints"
+
+
+# ---------- Windows: the file is briefly held by a scanner or another reader ----------
+def test_file_in_use_is_retried_for_write_and_read(tmp_path, monkeypatch):
+    monkeypatch.setattr(checkpoints, "WAITS", (0.001,) * 6)
+    real_replace, real_read, refused = os.replace, Path.read_bytes, {"replace": 0, "read": 0}
+
+    def busy_replace(src, dst):
+        refused["replace"] += 1
+        if refused["replace"] % 4:                       # three refusals, then it goes through
+            raise PermissionError(13, "Permission denied")
+        return real_replace(src, dst)
+
+    def busy_read(self):
+        refused["read"] += 1
+        if refused["read"] % 4:
+            raise PermissionError(13, "Permission denied")
+        return real_read(self)
+
+    monkeypatch.setattr(checkpoints.os, "replace", busy_replace)
+    app, saver = start(tmp_path)
+    _, before = step(app, {"query": "q", "sim": {"high_risk": True}}, "held")
+    assert refused["replace"] > 8 and not saver._unsaved
+    assert not [p for p in tmp_path.iterdir() if p.name.endswith((".tmp", ".bad"))]
+
+    monkeypatch.setattr(Path, "read_bytes", busy_read)
+    app2, _ = start(tmp_path)
+    after = app2.get_state(config_for("held"))
+    assert refused["read"] >= 4 and after.values == before.values and pending(after) == pending(before)
+    assert not [p for p in tmp_path.iterdir() if p.name.endswith(".bad")]
+
+
+def test_failed_write_keeps_the_chat_in_memory_and_is_written_later(tmp_path, monkeypatch, caplog):
+    monkeypatch.setattr(checkpoints, "WAITS", (0.001,) * 3)
+    app, saver = start(tmp_path, max_threads=1)
+    _, first = step(app, {"query": "q", "sim": {}}, "stuck")
+    on_disk = saver.path_for("stuck").read_bytes()
+    real_replace = os.replace
+
+    def locked(src, dst):
+        raise PermissionError(13, "Permission denied")
+
+    monkeypatch.setattr(checkpoints.os, "replace", locked)
+    with caplog.at_level(logging.ERROR, logger="checkpoints"):
+        _, paused = step(app, {"query": "q2", "sim": {"high_risk": True}}, "stuck")   # the run itself is unharmed
+    assert paused.next == ("human_review",) and paused.values["history"] == [first.values["final"]]
+    assert "stuck" in saver._unsaved and any("could not save" in r.getMessage() for r in caplog.records)
+    assert saver.path_for("stuck").read_bytes() == on_disk          # the old file is whole, not half-written
+    assert not [p for p in tmp_path.iterdir() if p.name.endswith((".tmp", ".bad"))]
+    app.get_state(config_for("someone else"))                       # memory is full, but an unsaved chat stays
+    assert app.get_state(config_for("stuck")).values == paused.values
+    assert saver.flush() == 1
+
+    monkeypatch.setattr(checkpoints.os, "replace", real_replace)    # the lock goes away
+    assert saver.flush() == 0 and not saver._unsaved
+    app2, _ = start(tmp_path)
+    after = app2.get_state(config_for("stuck"))
+    assert after.values == paused.values and pending(after) == pending(paused)
+    _, done = step(app2, Command(resume={"approved": True}), "stuck")
+    assert done.values["final"]

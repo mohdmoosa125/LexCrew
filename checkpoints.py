@@ -31,6 +31,7 @@ Not supported (same as InMemorySaver in langgraph-checkpoint 4.3): `copy_thread`
 """
 import hashlib
 import io
+import itertools
 import logging
 import os
 import pickle
@@ -45,6 +46,20 @@ log = logging.getLogger(__name__)
 
 FORMAT = 1
 SUFFIX = ".ckpt"
+# Windows refuses to read or replace a file while a virus scanner, a backup tool or another reader
+# holds it open ("Permission denied"). That passes in milliseconds, so wait and try again: ~4 s in all.
+WAITS = (0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.3, 0.5, 0.5, 0.75, 0.75, 0.75)
+_serial = itertools.count()
+
+
+def _patiently(action):
+    """Run `action`, trying again for a few seconds while Windows says the file is in use."""
+    for wait in WAITS:
+        try:
+            return action()
+        except PermissionError:
+            time.sleep(wait)
+    return action()
 
 
 def default_folder():
@@ -76,10 +91,10 @@ class DiskSaver(InMemorySaver):
     def _read(self, path, thread_id=None):
         """The saved chat in `path`, or None if there is none or it cannot be used (then set aside)."""
         try:
-            raw = path.read_bytes()
+            raw = _patiently(path.read_bytes)
         except FileNotFoundError:
             return None
-        except OSError as error:
+        except OSError as error:                            # still locked after several seconds, or a disk fault
             log.warning("checkpoints: cannot read %s (%s); starting this chat fresh", path.name, error)
             self._set_aside(path)
             return None
@@ -102,7 +117,7 @@ class DiskSaver(InMemorySaver):
     @staticmethod
     def _set_aside(path):
         try:
-            os.replace(path, path.with_name(path.name + ".bad"))
+            _patiently(lambda: os.replace(path, path.with_name(path.name + ".bad")))
         except OSError as error:
             log.warning("checkpoints: could not set aside %s (%s)", path.name, error)
 
@@ -116,29 +131,33 @@ class DiskSaver(InMemorySaver):
             "blobs": {k[1:]: v for k, v in self.blobs.items() if k[0] == thread_id},
         }
         path = self.path_for(thread_id)
-        temp = path.with_name(f"{path.name}.{os.getpid()}.{threading.get_ident()}.tmp")
+        temp = path.with_name(f"{path.name}.{os.getpid()}.{threading.get_ident()}.{next(_serial)}.tmp")
         try:
             with open(temp, "wb") as out:
                 pickle.dump(data, out, protocol=4)
                 out.flush()
                 os.fsync(out.fileno())
-            for attempt in range(5):                        # Windows: a virus scanner may hold the file briefly
-                try:
-                    os.replace(temp, path)
-                    break
-                except PermissionError:
-                    if attempt == 4:
-                        raise
-                    time.sleep(0.05 * (attempt + 1))
+            _patiently(lambda: os.replace(temp, path))
             self._unsaved.discard(thread_id)
+            return True
         except Exception as error:
+            # The chat stays complete in memory, is never dropped from memory while unsaved, and the
+            # whole chat is written again at its next change or at flush(). The old file is untouched.
             self._unsaved.add(thread_id)
-            log.error("checkpoints: could not save chat to %s (%s); it will be lost on restart",
+            log.error("checkpoints: could not save chat to %s (%s); kept in memory, will try again",
                       path.name, error)
             try:
                 os.remove(temp)
             except OSError:
                 pass
+            return False
+
+    def flush(self):
+        """Try again to write every chat whose last write failed. Returns how many are still unsaved."""
+        with self._lock:
+            for thread_id in list(self._unsaved):
+                self._write(thread_id)
+            return len(self._unsaved)
 
     # ---------- memory ----------
     def _forget(self, thread_id):
@@ -172,6 +191,8 @@ class DiskSaver(InMemorySaver):
             self._evict(thread_id)
 
     def _evict(self, current=None):
+        if len(self._loaded) > self.max_threads and self._unsaved:
+            self.flush()
         spare = [t for t in self._loaded if t != current and t not in self._unsaved]
         while len(self._loaded) > self.max_threads and spare:
             self._forget(spare.pop(0))
