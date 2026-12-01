@@ -73,6 +73,15 @@ class GPU:
         return max(values) if values else None
 
 
+def library_fingerprint():
+    """Which Acts library and judgment index answered: if this changes inside a run, the run mixed libraries."""
+    meta = ROOT / "data_v2" / "indexes" / "full" / "index_meta.json"
+    acts = json.loads(meta.read_text(encoding="utf-8")).get("chunks_sha256", "")[:12] if meta.exists() else "none"
+    vectors = ROOT / "judgments_aws" / "index" / "vectors.f16"
+    judgments = f"{vectors.stat().st_size}-{int(vectors.stat().st_mtime)}" if vectors.exists() else "none"
+    return f"acts:{acts} judgments:{judgments}"
+
+
 def model_calls(since):
     """The model calls made since a time, summed up (from llm.CALLS)."""
     calls = [c for c in list(llm.CALLS) if c["start"] >= since]
@@ -225,7 +234,7 @@ def main():
         except Exception as error:                                     # one failure must not stop the run
             r = {"id": item["id"], "q": item["q"], "error": repr(error)}
         r.update(run=run, model=model_calls(started), gpu_peak_mib=gpu.peak(started),
-                 wall_seconds=round(time.time() - started, 1))
+                 wall_seconds=round(time.time() - started, 1), library=library_fingerprint())
         results.append(r)
         if "error" in r:
             print(f"{r['id']} ERROR {r['error']}", flush=True)
