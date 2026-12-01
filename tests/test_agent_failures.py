@@ -282,3 +282,28 @@ def test_trace_keeps_no_question_or_answer_text(tmp_path, monkeypatch):
     assert "Ramesh" not in text and "Park Street" not in text
     trace = json.loads(text)
     assert trace["claims"][0]["verdict"] == "rejected" and trace["final"] == "refused: no checked point"
+
+
+@pytest.mark.parametrize("text,bad", [
+    ("Whoever causes any evidence of the offence to disappear, or gives false information, shall.", True),
+    ("admit an electronic record in court without further proof.", True),
+    ("The police must tell you why you are arrested [L1].", True),
+    ("The court may order a fine of up to twice the cheque amount.", False),
+    ("This decision cannot just be based on how serious the crime is.", False),
+])
+def test_scribe_output_checks(text, bad):
+    assert bool(answer_writer.output_problems(text)) == bad
+
+
+def test_scribe_drops_a_broken_point_and_keeps_the_good_one(monkeypatch):
+    good = {**FACT}
+    broken = {**FACT, "summary": None, "heading": "Evidence",
+              "quote": "Whoever causes any evidence of the offence to disappear shall"}
+    monkeypatch.setattr(answer_writer, "view", lambda s: {"points": [], "figures": [], "conditions": [],
+                                                          "may_not_answer": False, "set_aside": [], "rejected": {}})
+    monkeypatch.setattr(answer_writer, "facts_of", lambda checked: [good, broken])
+    monkeypatch.setattr(answer_writer, "ask_model", lambda *a, **k: None)          # every rewrite fails
+    monkeypatch.setattr(answer_writer, "answers_question", lambda q, t: True)
+    written = answer_writer.rewrite({"case_file": {"question": "who may arrest"}, "warnings": []})
+    assert [p["text"] for p in written["points"]] == [] or all(not answer_writer.output_problems(p["text"]) for p in written["points"])
+    assert written["dropped_points"] == 1 and written["citations"]

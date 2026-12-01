@@ -340,6 +340,13 @@ def rewrite(state):
             lefts.append(left)
     if not points:                                        # every checked point needed a source's name to be said
         return refusal("every checked point needed a source's name to be said")
+    # deterministic output checks: a point that fails is dropped (all points are verified evidence, so dropping
+    # one never adds anything unchecked); if none is left, the safe refusal
+    keep = [i for i, p in enumerate(points) if not output_problems(p["text"])]
+    dropped = [output_problems(points[i]["text"]) for i in range(len(points)) if i not in keep]
+    points, used, lefts = [points[i] for i in keep], [used[i] for i in keep], [lefts[i] for i in keep]
+    if not points:
+        return refusal("every point failed the output checks: " + "; ".join(sorted({d[0] for d in dropped})))
     # an exception clause ("However, if ...") is never summed up: its limits are easily lost
     main = [(p, f, left) for p, f, left in zip(points, used, lefts)
             if not re.match(r"\s*(\(\w+\)\s*)?(Provided|However)\b", f["quote"])] or list(zip(points, used, lefts))
@@ -347,13 +354,46 @@ def rewrite(state):
                                          [not left for _, _, left in main])
     if borrowed and len(points) > 1:                      # do not print the same sentence twice
         points = [p for p in points if p is not main[0][0]]
+    if short not in (PLEASE_READ, NOTHING) and output_problems(short):
+        short, made = PLEASE_READ, "none"
     # the final gate: true, checked points that do not answer what was asked are not an answer (2026-12-01:
     # "What if I kill someone and hide?" got a correct point on ordering de novo investigations)
     whole = " ".join([short] + [p["text"] for p in points])
     if answers_question(case_question(case), whole) is False:
         return refusal("the checked points do not answer the question asked")
+    citations = citations_for(used)
+    if not citations:                                      # an answer with points must say where they come from
+        return refusal("the answer had no citations")
     return {"version": VERSION, "short": short, "points": points, "important": cautions(state, checked, used),
-            "citations": citations_for(used), "unsimplified": sum(lefts), "short_from": made}
+            "citations": citations, "unsimplified": sum(lefts), "short_from": made,
+            "dropped_points": len(dropped)}
+
+
+RAW_LABEL = re.compile(r"\[[LC]\d{1,2}\]|\b[LC]\d{1,2}\b")
+# a sentence cut off by the source's line break ("... knows or believes to be false shall."); "is" / "be" are
+# left out: "how serious the crime is." is a whole sentence
+DANGLING_END = re.compile(r"\b(shall|may|must|the|a|an|of|to|and|or|with|by|for|which|that)\s*[.?!]\s*$", re.IGNORECASE)
+
+
+def output_problems(text):
+    """Deterministic checks on a sentence the person will read: [] if it is fine."""
+    t = " ".join((text or "").split())
+    problems = []
+    if not t:
+        return ["empty"]
+    if not whole_sentence(t):
+        problems.append("not a whole sentence")
+    if DANGLING_END.search(t):
+        problems.append("ends in the middle of a sentence")
+    if RAW_LABEL.search(t):
+        problems.append("raw source label")
+    if CITING.search(t):
+        problems.append("names its source")
+    if NOT_ENGLISH.search(t):
+        problems.append("not all in English")
+    if re.search(r"[{}\[\]]|\"\s*:\s*\"", t):
+        problems.append("broken JSON or brackets")
+    return problems
 
 
 def as_text(written):
