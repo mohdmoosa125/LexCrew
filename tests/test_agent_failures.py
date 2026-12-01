@@ -266,3 +266,19 @@ def test_translation_goes_through_the_shared_door(monkeypatch):
     assert step3.translate("meri zamanat") == "my bail" and asked == ["CASE"]
     monkeypatch.setattr(step3.llm, "ask", lambda *a, **k: None)
     assert step3.in_english("mujhe zamanat kab milegi police ne pakda") .startswith("mujhe")   # searched as typed
+
+
+def test_trace_keeps_no_question_or_answer_text(tmp_path, monkeypatch):
+    import tracing
+    monkeypatch.setattr(tracing, "TRACES", tmp_path)
+    secret = "My neighbour Ramesh Kumar of 12 Park Street slapped me"
+    state = {"draft": {"claims": [{**CLAIM, "id": "P1"}], "evidence": SOURCE, "status": "ok"},
+             "verification": {"passed": [], "rejected": [{**CLAIM, "id": "P1", "why": "the source does not support it: x"}],
+                              "unavailable": [], "words_only": []},
+             "opposing": {"objections": {}, "objections_by_id": {}, "status": "ok"},
+             "written": {"withheld": "no checked point", "points": [], "short": "I don't have reliable information"}}
+    path = tracing.save(tracing.build("abc123", secret, state, [("legal_analysis", 1.0)], time.time()))
+    text = path.read_text(encoding="utf-8")
+    assert "Ramesh" not in text and "Park Street" not in text
+    trace = json.loads(text)
+    assert trace["claims"][0]["verdict"] == "rejected" and trace["final"] == "refused: no checked point"

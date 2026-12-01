@@ -70,3 +70,4 @@ desktop.ini
 /mindmap/cyber_*
 /finetune/distill/*.jsonl
 /finetune/distill/__pycache__/
+/traces/

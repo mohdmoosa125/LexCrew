@@ -35,6 +35,7 @@ from langgraph.types import Command                                     # noqa: 
 import jallad                                                           # noqa: E402
 import analysis                                                         # noqa: E402
 import llm                                                              # noqa: E402
+import tracing                                                          # noqa: E402
 from questions import AREAS, DEV, HOLDOUT, LAY                          # noqa: E402
 
 REPLY = "It happened in Delhi last month."
@@ -222,6 +223,7 @@ def main():
             r = score(item, state, asked_back, seconds)
             r["agents"] = list(RUN_STEPS)
             r["checks"] = handoff_checks(state)
+            r["trace"] = tracing.save(tracing.build(tracing.new_id(), item["q"], state, RUN_STEPS, started)).stem
         except Exception as error:                                     # one failure must not stop the run
             r = {"id": item["id"], "q": item["q"], "error": repr(error)}
         r.update(run=run, model=model_calls(started), gpu_peak_mib=gpu.peak(started),
