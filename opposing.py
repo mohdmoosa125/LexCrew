@@ -111,7 +111,14 @@ def attack(state):
         source = draft["evidence"].get(c["source"].strip("[] ").upper())
         heading = (source or {}).get("heading") or "court judgment"
         points.append((heading, c["point"]))
-    verdicts = judge(question, points)
+    # points already judged keep their verdict: after one point is mended, only the new point is judged
+    before = state.get("opposing") or {}
+    known = {i: (before.get("objections_by_id") or {}).get(i, "") for i in before.get("judged") or []}
+    fresh = [n for n, c in enumerate(claims) if c.get("id") not in known]
+    judged = judge(question, [points[n] for n in fresh]) if fresh else []
+    verdicts = [known.get(c.get("id"), "") for c in claims]
+    for n, verdict in zip(fresh, judged):
+        verdicts[n] = verdict
     status = "model_unavailable" if any(v is None for v in verdicts) else "ok"   # not "no objection"
     objections = {c["point"]: why for c, why in zip(claims, verdicts) if why}
     by_id = {c["id"]: why for c, why in zip(claims, verdicts) if why and c.get("id")}
@@ -120,5 +127,6 @@ def attack(state):
     objected = {c["source"].strip("[] ").upper() for c in claims if c["point"] in objections} - set(used)
     shown = " ".join(f"{c['point']} {c['quote']}" for c in kept if c["source"].strip("[] ").upper().startswith("L"))
     return {"objections": objections, "objections_by_id": by_id, "status": status,
+            "judged": [c["id"] for c, v in zip(claims, verdicts) if c.get("id") and v is not None],
             "conditions": conditions_left_out(draft, used),
             "figures": figures_left_out(question, draft, {"objected": objected}, shown)}

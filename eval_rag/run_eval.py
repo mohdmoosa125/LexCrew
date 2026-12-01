@@ -47,7 +47,7 @@ def build():
     team = jallad.Researchers()
     return build_graph(legal=team.legal(), case=team.case(),
                        understand=jallad_brain.understand, validate=jallad_brain.validate,
-                       analyse=analysis.analyse, check=analysis.check, write=analysis.write,
+                       analyse=analysis.analyse, repair=analysis.repair_claims, check=analysis.check, write=analysis.write,
                        attack=opposing.attack, assess=compliance.assess, rewrite=answer_writer.rewrite,
                        as_text=answer_writer.as_text, lookup=lambda *a, **k: None)
 
@@ -149,6 +149,11 @@ def handoff_checks(state):
                                           analysis.plain(evidence.get(c["source"], {}).get("text", ""))
                                           for c in checked.get("passed", [])),           # CiteProof -> Scribe
         "answer_citations_not_from_checked_points": sum(n not in {citation_name(s) for s in shown} for n in cited),
+        # researchers -> Insight: every retrieved source is either in the evidence or listed as left out, with a reason
+        "retrieved_sources_missing_from_evidence": max(0, len((state.get("legal_result") or {}).get("hits", []))
+                                                       + len((state.get("case_result") or {}).get("hits", []))
+                                                       - len(evidence) - len(draft.get("left_out") or []))
+        if draft else 0,
     }
 
 
@@ -202,6 +207,14 @@ def score(item, state, asked_back, seconds):
         "objected": [{"point": p[:160], "why": why} for p, why in ((state.get("opposing") or {}).get("objections") or {}).items()],
         "send_backs": state.get("send_backs", 0),
         "risk": state.get("risk"), "risk_reasons": state.get("risk_reasons"),
+        "coverage": (state.get("written") or {}).get("coverage") or [],
+        "parts": (state.get("case_file") or {}).get("parts") or [],
+        "evidence_dropped": len(((state.get("draft") or {}).get("left_out")) or []),
+        "repairs": state.get("repairs", 0),
+        "repair_history": [{k: h.get(k) for k in ("id", "stage", "outcome", "new_id")}
+                           for h in ((state.get("draft") or {}).get("history") or [])],
+        "claim_statuses": [{"id": c.get("id"), "status": c.get("status")} for bucket in ("passed", "rejected", "unavailable")
+                           for c in (state.get("verification") or {}).get(bucket, [])],
         "short_from": (state.get("written") or {}).get("short_from"),
     }
 

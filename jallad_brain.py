@@ -217,6 +217,28 @@ def search_terms(english):
     return [str(t) for t in (reply or {}).get("terms", [])][:3]
 
 
+PARTS_SCHEMA = {"type": "object", "properties": {
+    "parts": {"type": "array", "maxItems": 4, "items": {"type": "string", "maxLength": 140}}}, "required": ["parts"]}
+PARTS_SYSTEM = """Split the QUESTION into the separate things the person asks, at most 4.
+Write each part as a short question in the person's own words. If the person asks only one thing, give one part.
+Do not add any law, section number, fact, advice or answer. Do not split one question into its details."""
+
+
+def question_parts(english, allowed):
+    """The separate questions inside one message ("what punishment can I face AND can the court order
+    compensation?"), so that no part is skipped silently later. [] when there is only one, or the model
+    cannot be asked, or a part adds a law or number the person never wrote (code checks that)."""
+    if not re.search(r"\band\b|\bor\b|\balso\b|[?,;].*\S", english, re.IGNORECASE):
+        return []
+    reply = ask_model(PARTS_SYSTEM, f"QUESTION: {english}", PARTS_SCHEMA)
+    parts = []
+    for part in (reply or {}).get("parts", []):
+        part = " ".join(str(part).split())
+        if len(part.split()) >= 3 and not adds_law(allowed, part) and part.casefold() not in {p.casefold() for p in parts}:
+            parts.append(part)
+    return parts if len(parts) > 1 else []
+
+
 DANGLING = {"for", "fot", "of", "the", "a", "an", "to", "in", "on", "if", "and", "or", "about", "under", "is", "when",
             "ka", "ki", "ke", "liye", "agar", "aur"}
 
@@ -300,7 +322,7 @@ def understand(case_file, past):
         warnings.append(f"FOREIGN LAW: the question is about the law of {foreign}; the library holds Indian law only.")
     return {"question": search_text, "understood": english, "missing": [], "place": place, "date": when.isoformat() if when else "",
             "date_words": when_words, "own": own, "criminal": criminal, "follow_up": follow_up,
-            "warnings": warnings, "foreign": foreign}
+            "warnings": warnings, "foreign": foreign, "parts": question_parts(english, allowed + " " + english)}
 
 
 FOREIGN = {"the United Kingdom": r"united kingdom|\buk\b|england|britain|british law",

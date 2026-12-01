@@ -111,10 +111,16 @@ def hold_for_lawyer(question, state, asked):
 
 
 def build():
+    import checkpoints                              # chats and pending pauses survive a restart
+    saver = checkpoints.DiskSaver()
+    try:
+        saver.cleanup()                             # drop chats untouched for 30 days
+    except Exception as error:
+        logging.getLogger(__name__).warning("could not clean up old chat checkpoints: %s", error)
     team = Researchers()
-    return build_graph(legal=team.legal(), case=team.case(),
+    return build_graph(checkpointer=saver, legal=team.legal(), case=team.case(),
                        understand=jallad_brain.understand, validate=jallad_brain.validate,
-                       analyse=analysis.analyse, check=analysis.check, write=analysis.write,
+                       analyse=analysis.analyse, repair=analysis.repair_claims, check=analysis.check, write=analysis.write,
                        attack=opposing.attack, assess=compliance.assess, rewrite=answer_writer.rewrite,
                        as_text=answer_writer.as_text, lookup=saved_answers.find)
 

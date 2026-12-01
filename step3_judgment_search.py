@@ -165,10 +165,83 @@ ARGUMENT = re.compile(
     r"(appellant|respondent|petitioner)s?(\(s\))? (would |further )?(submit|contend|argue)", re.IGNORECASE)
 
 
+# ---- what each sentence of a judgment passage is (rules, read at search time; nothing is stored or re-indexed)
+ROLE_RULES = [      # first match wins
+    ("dissent", re.compile(r"\bI (respectfully |am unable to |regret (that )?I )?(dissent|disagree|differ)\b|"
+                           r"\bdissenting (opinion|judgment)\b|\bminority (view|opinion)\b", re.IGNORECASE)),
+    ("argument", ARGUMENT),
+    ("argument", re.compile(r"\b(submits?|submitted|contends?|contended|argues?|argued|urged|pleaded|pointed out) that\b|"
+                            r"\b(the )?(case|stand|plea|contention|submission|grievance) of the (appellant|respondent|"
+                            r"petitioner|prosecution|defence|accused|state|revenue|assessee)\b|"
+                            r"\breliance (is|was|has been) placed\b|\bit (is|was) (also |further )?(submitted|contended|"
+                            r"argued|urged)\b", re.IGNORECASE)),
+    ("order", re.compile(r"\b(appeals?|petitions?|applications?|writ petitions?) (is|are|stands?|stand) (hereby |accordingly )?"
+                         r"(allowed|dismissed|disposed|rejected)\b|\b(is|are) (hereby )?(set aside|quashed|restored|"
+                         r"remanded|acquitted)\b|\bno order as to costs\b|\bordered accordingly\b|\bwe (hereby )?"
+                         r"(direct|order) that\b", re.IGNORECASE)),
+    ("holding", re.compile(r"\bwe (hold|declare|conclude|find)\b|\bwe (therefore|accordingly|thus|hence),? (hold|declare|"
+                           r"conclude)\b|\bwe are (of|clearly of) the (considered |firm |clear )?(view|opinion)\b|"
+                           r"\bin our (considered |firm )?(view|opinion|judgment)\b|\bit is (hereby )?(held|declared)\b|"
+                           r"\bwe have no (hesitation|doubt)\b|\b(it is|the law is) (now )?(well|firmly|trite)[- ]?"
+                           r"(settled|established)\b|\bthe (settled )?(legal )?position (is|that emerges)\b", re.IGNORECASE)),
+    ("issue", re.compile(r"\b(question|issue|point)s? (that|which)? ?(arises?|falls?|for (our )?(consideration|determination))\b|"
+                         r"\bthe (short|only|core|main) (question|issue|point)\b", re.IGNORECASE)),
+    ("procedural history", re.compile(r"\bthe (High Court|trial court|Sessions (Judge|Court)|Tribunal|learned (single )?judge|"
+                                      r"division bench|appellate (court|authority)) (has |had )?(held|dismissed|allowed|"
+                                      r"convicted|acquitted|rejected|affirmed|confirmed|reversed|granted|refused)\b|"
+                                      r"\baggrieved by\b|\bspecial leave\b|\b(this|the present) appeal (arises|is directed)\b|"
+                                      r"\bleave granted\b", re.IGNORECASE)),
+    ("facts", re.compile(r"\bthe (prosecution case|facts|factual (matrix|background))\b|\bbriefly stated\b|\b(FIR|complaint) "
+                         r"was (lodged|registered|filed)\b|\bP\.?W\.?[- ]?\d+\b|\bthe deceased\b|\bon \d{1,2}[./-]\d{1,2}[./-]\d{2,4}\b",
+                         re.IGNORECASE)),
+]
+CONTINUES_ARGUMENT = re.compile(r"^\s*(he|she|they|it was|it is|according to (him|her|them)|further(more)?|moreover|"
+                                r"in support|in this (regard|connection)|lastly|secondly|thirdly|alternatively)\b", re.IGNORECASE)
+SENTENCE_END = re.compile(r"(?<=[.?!;])\s+(?=[\"“(]?[A-Z0-9])")
+
+
+def sentence_roles(text):
+    """[(sentence, role)] for a passage. A sentence after a party's argument that carries on ("He further ...",
+    "According to him ...") is still that argument until the court speaks again."""
+    out, in_argument = [], False
+    for sentence in (s for s in SENTENCE_END.split(text or "") if s.strip()):
+        role = next((name for name, rule in ROLE_RULES if rule.search(sentence)), None)
+        if role is None:
+            role = "argument" if in_argument and CONTINUES_ARGUMENT.search(sentence) else "reasoning"
+        in_argument = role == "argument"
+        out.append((sentence, role))
+    return out
+
+
+def passage_roles(chunk):
+    """Structured role data for one judgment passage: its main role, whether the court's own holding words are in
+    it, and how much of it is a party's argument (by characters, over the WHOLE passage)."""
+    rows = sentence_roles(chunk.get("text") or "")
+    total = sum(len(s) for s, _ in rows) or 1
+    share = {}
+    for sentence, role in rows:
+        share[role] = share.get(role, 0) + len(sentence) / total
+    section = (chunk.get("section") or "").casefold()
+    if any(w in section for w in ("submission", "contention", "argument")):
+        share["argument"] = max(share.get("argument", 0), 0.6)
+    main = max(share, key=share.get) if share else "reasoning"
+    return {"role": main, "has_holding": share.get("holding", 0) > 0, "argument_share": round(share.get("argument", 0), 2),
+            "shares": {k: round(v, 2) for k, v in share.items()}}
+
+
+def role_of_quote(text, quote):
+    """The role of the sentence(s) of `text` that a quote comes from ("" if it cannot be placed)."""
+    fold = lambda s: " ".join(s.split()).casefold()
+    wanted = fold(quote)[:60]
+    for sentence, role in sentence_roles(text):
+        if wanted and wanted in fold(sentence):
+            return role
+    return ""
+
+
 def looks_like_argument(chunk):
-    """A rough warning sign, not a classification: the paragraph may be a party's case, not the court's view."""
-    section = (chunk["section"] or "").casefold()
-    return any(w in section for w in ("submission", "contention", "argument")) or bool(ARGUMENT.search(chunk["text"][:250]))
+    """The passage is mostly a party's case, not the court's view (the whole passage is read, not its opening)."""
+    return passage_roles(chunk)["argument_share"] >= 0.5
 
 
 def adds_law(question, translation):

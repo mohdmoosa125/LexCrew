@@ -11,7 +11,7 @@ tidied of legal numbering, so that nothing important is lost or invented.
 """
 import re
 
-from analysis import OLD_CODES, SUPPORT_SCHEMA, answers_question, numbers_in, plain, view
+from analysis import OLD_CODES, REASON, answers_question, numbers_in, plain, view
 from jallad_brain import ask_model
 from step3_judgment_search import adds_law
 
@@ -22,6 +22,9 @@ SUPPORT_SYSTEM = """You check legal citations strictly. Decide whether the SOURC
 supported is false if the statement adds anything, changes who may do what, drops an important condition,
 turns "may" into "must", or is about a different situation from the source.
 reason: at most 20 words."""
+
+SUPPORT_SCHEMA = {"type": "object", "properties": {"reason": REASON, "supported": {"type": "boolean"}},
+                  "required": ["reason", "supported"]}
 
 VERSION = 2                  # saved answers written in an older shape are not reused
 TRIES = 4
@@ -361,12 +364,25 @@ def rewrite(state):
     whole = " ".join([short] + [p["text"] for p in points])
     if answers_question(case_question(case), whole) is False:
         return refusal("the checked points do not answer the question asked")
+    coverage = parts_covered(case, whole)
+    notes = cautions(state, checked, used)
+    for part in [c["part"] for c in coverage if not c["covered"]]:      # never skip a part silently
+        notes.insert(0, f'This does not answer: "{part}"')
     citations = citations_for(used)
     if not citations:                                      # an answer with points must say where they come from
         return refusal("the answer had no citations")
-    return {"version": VERSION, "short": short, "points": points, "important": cautions(state, checked, used),
+    return {"version": VERSION, "short": short, "points": points, "important": notes,
             "citations": citations, "unsimplified": sum(lefts), "short_from": made,
-            "dropped_points": len(dropped)}
+            "dropped_points": len(dropped), "coverage": coverage}
+
+
+def parts_covered(case, answer):
+    """For a question Nexus split into parts: does the finished answer deal with each one? A part that is not
+    covered is named in the notes. (No reply from the model counts as not covered: never a silent skip.)"""
+    parts = case.get("parts") or []
+    if len(parts) < 2:
+        return []
+    return [{"part": part, "covered": answers_question(part, answer) is True} for part in parts]
 
 
 RAW_LABEL = re.compile(r"\[[LC]\d{1,2}\]|\b[LC]\d{1,2}\b")

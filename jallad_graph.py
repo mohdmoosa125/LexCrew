@@ -19,6 +19,8 @@ from langgraph.graph import END, START, StateGraph
 from langgraph.types import Command, interrupt
 
 MAX_SEND_BACKS = 2       # per question; after that, unresolved work goes to the lawyer
+MAX_REPAIRS = 2          # per question: rounds in which Insight mends single rejected points (not a redraft)
+KEPT_IN_REPAIR = ("draft", "opposing", "verification")   # the other points keep the verdicts they have
 WEB_NEEDS_LAWYER = True  # not yet decided by the project owner
 NO_ANSWER_YET = "No answer written yet: the agents after research are still stand-ins."
 
@@ -56,6 +58,8 @@ class State(TypedDict, total=False):
     final_ok: bool
     lawyer: dict
     problem: dict          # {"send_to": node, "why": text}, reported to Jallad
+    repair: list           # points for Insight to mend: [{"id", "stage", "problem"}]
+    repairs: int
     send_backs: int
     escalate: bool
     unresolved: list
@@ -177,6 +181,11 @@ def make_jallad(understand, validate, lookup):
             if n <= s.get("sim", {}).get("final_fail", 0):
                 problem = {"send_to": "explainer", "why": "simple version lost a condition"}
 
+        if problem and problem.get("repair"):          # mend single points; everything else stands
+            update.update({key: None for key in DOWNSTREAM if key not in KEPT_IN_REPAIR})
+            update.update(problem=None, repair=problem["repair"], repairs=s.get("repairs", 0) + 1)
+            return Command(goto="legal_analysis", update=update)
+
         if problem:
             update["problem"] = None
             used = s.get("send_backs", 0)
@@ -213,7 +222,8 @@ def new_turn(s):  # chat memory: keep past answers, clear the previous question'
         past = past + [{k: before[k] for k in keep if k in before}]
     cleared = {k: None for k in ["case_file", "legal_result", "case_result",
                                  "problem", "final", "feedback", "saved"] + DOWNSTREAM}
-    return {**cleared, "history": history, "past": past, "warnings": [], "send_backs": 0,
+    return {**cleared, "history": history, "past": past, "warnings": [], "send_backs": 0, "repairs": 0,
+            "repair": None,
             "escalate": False, "unresolved": [], "runs": {}}
 
 
@@ -258,7 +268,7 @@ def ask_user(s):  # chat pauses until the user replies
              "Please tell me: " + " ".join(case_file["missing"])]
     reply = interrupt({"question": "\n".join(line for line in lines if line)})
     facts = s["case_file"]["facts"] + [reply]
-    stale = {k: None for k in ["legal_result", "case_result"] + DOWNSTREAM}
+    stale = {k: None for k in ["legal_result", "case_result", "repair"] + DOWNSTREAM}
     return {**stale, "case_file": {"facts": facts, "missing": [], "asked": True}}  # research again
 
 
@@ -299,9 +309,11 @@ def deliver(s):  # code, not a model, attaches the warnings
     return {"final": "\n".join(([] if written.get("text") else s["warnings"]) + [body] + (s.get("helplines") or []))}
 
 
-def real_analysis(analyse):
+def real_analysis(analyse, repair=None):
     def legal_analysis(s):
-        return {"draft": analyse(s), "problem": None}
+        if repair and s.get("repair") and s.get("draft"):     # mend the named points only
+            return {"draft": repair(s), "problem": None, "repair": None}
+        return {"draft": analyse(s), "problem": None, "repair": None}
     return legal_analysis
 
 
@@ -319,10 +331,26 @@ def real_opposing(attack):
     return opposing_counsel
 
 
-def real_citation_check(check):
+def points_to_mend(s, result):
+    """Points that failed a check and can go back to Insight one by one: what Counterpoint objected to and what
+    CiteProof rejected. Points whose check could not RUN are not here (nothing is known to be wrong with them)."""
+    current = {c.get("id") for c in s["draft"]["claims"]}
+    mend = {r["id"]: {"id": r["id"], "stage": "CiteProof", "problem": r["why"]}
+            for r in result["rejected"] if r.get("id") and r["id"] in current}
+    for claim_id, why in ((s.get("opposing") or {}).get("objections_by_id") or {}).items():
+        if claim_id in current and claim_id not in mend:
+            mend[claim_id] = {"id": claim_id, "stage": "Counterpoint", "problem": why}
+    return list(mend.values())
+
+
+def real_citation_check(check, can_repair=False):
     def citation_checker(s):
         result = check(s)
         problem, feedback = None, None
+        mend = points_to_mend(s, result) if can_repair and s.get("repairs", 0) < MAX_REPAIRS else []
+        if mend:                        # partial failure: those points go back, the sound ones stay
+            problem = {"send_to": "legal_analysis", "why": f"{len(mend)} point(s) need mending", "repair": mend}
+            return {"citations_done": True, "verification": result, "problem": problem, "feedback": None}
         if s["draft"]["claims"] and not result["passed"] and not result.get("words_only") \
                 and result["rejected"]:         # nothing usable; checks that could not RUN are no reason to redraft
             feedback = [f"- {r['point']} ({r['why']})" for r in result["rejected"]]
@@ -353,7 +381,8 @@ def real_writer(write):
 
 
 def build_graph(legal=None, case=None, understand=None, validate=None, analyse=None, check=None, write=None,
-                attack=None, assess=None, rewrite=None, as_text=None, lookup=None):
+                attack=None, assess=None, rewrite=None, as_text=None, lookup=None, repair=None,
+                checkpointer=None):
     """legal / case: dicts with 'search', 'grade', 'web'.
     understand(case_file, past) -> additions to the case file; validate(case_file, legal_result) -> result."""
     g = StateGraph(State)
@@ -363,9 +392,9 @@ def build_graph(legal=None, case=None, understand=None, validate=None, analyse=N
         lookup or (lambda case_file: None)))
     g.add_node("legal_researcher", build_researcher("legal", LegalOutput, **(legal or {})))
     g.add_node("case_researcher", build_researcher("case", CaseOutput, **(case or {})))
-    for fn in (new_turn, real_analysis(analyse) if analyse else legal_analysis,
+    for fn in (new_turn, real_analysis(analyse, repair) if analyse else legal_analysis,
                real_opposing(attack) if attack else opposing_counsel,
-               real_citation_check(check) if check else citation_checker,
+               real_citation_check(check, can_repair=bool(repair)) if check else citation_checker,
                real_compliance(assess) if assess else compliance,
                real_writer(write) if write else explainer,
                real_answer_writer(rewrite, as_text) if rewrite else answer_writer,
@@ -379,7 +408,7 @@ def build_graph(legal=None, case=None, understand=None, validate=None, analyse=N
     g.add_edge("cannot_answer", END)
     g.add_edge("deliver", END)
     g.add_edge("saved_answer", END)
-    return g.compile(checkpointer=InMemorySaver())  # use a database saver in production
+    return g.compile(checkpointer=checkpointer or InMemorySaver())   # jallad.build() passes a saver kept on disk
 
 
 # ---------- Route tests ----------

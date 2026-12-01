@@ -23,7 +23,7 @@ from legal_rag import wiring                                    # noqa: E402
 from legal_rag.core import fusion                               # noqa: E402
 from legal_rag.shared.patterns import PHRASE_KINDS, merge_references   # noqa: E402
 
-from step3_judgment_search import JudgmentSearch             # noqa: E402
+from step3_judgment_search import JudgmentSearch, passage_roles   # noqa: E402
 
 sys.path.insert(0, str(ROOT / "judgments_aws"))
 import search as aws_judgments                                  # noqa: E402
@@ -127,8 +127,14 @@ class Researchers:
         keep = ("title", "citation", "date", "paragraph", "page_start", "source_file", "text",
                 "quoted_share", "looks_like_argument", "paragraph_reliable", "segments")
         found = self.judgments.search(question, k=CASE_HITS)
-        return [{"origin": "pdf", "score": round(h["score"], 3), "court": h.get("court", "Supreme Court of India"),
-                 "cited_by": h.get("cited_by", 0), **{k: h[k] for k in keep}} for h in found], []
+        hits = []
+        for h in found:
+            roles = passage_roles(h)        # facts / argument / reasoning / holding / order, whole passage
+            hits.append({"origin": "pdf", "score": round(h["score"], 3), "court": h.get("court", "Supreme Court of India"),
+                         "cited_by": h.get("cited_by", 0), **{k: h[k] for k in keep}, "role": roles["role"],
+                         "has_holding": roles["has_holding"], "argument_share": roles["argument_share"],
+                         "looks_like_argument": roles["argument_share"] >= 0.5})
+        return hits, []
 
     # ------------------------------------------------------------- the nodes of each subgraph
 
