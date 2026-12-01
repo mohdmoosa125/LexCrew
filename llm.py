@@ -206,6 +206,7 @@ def ask(agent, system, user, schema, temperature=0):
             print(f"({agent} model unavailable: waited {QUEUE_LIMIT} s for the graphics card)", file=sys.stderr)
             return None
         record["wait"] = round(time.time() - record["start"], 3)
+        record["_held"] = True
         try:                            # at temperature 0 the retry would repeat the same reply (or the same
                                         # endless loop, "token repeat limit reached"), so it is a little warmer
             value = _reply(s, system, user, schema, max(temperature, 0.3) if attempt else temperature,
@@ -226,12 +227,16 @@ def ask(agent, system, user, schema, temperature=0):
             if attempt or isinstance(error, urllib.error.URLError):
                 print(f"({agent} model unavailable: {_why(error)[:200]})", file=sys.stderr)
                 return None
+        except Exception as error:      # anything else (a reply cut off mid-way...): free the slot, report it
+            _done(record, type(error).__name__)
+            print(f"({agent} model unavailable: {type(error).__name__})", file=sys.stderr)
+            return None
     return None
 
 
 def _done(record, outcome):
     """Close one call: free its place in the queue (if it had one) and log it. seconds includes the wait."""
-    if "wait" in record:
+    if record.pop("_held", False):
         _slots.release()
     record.update(outcome=outcome, seconds=round(time.time() - record["start"], 3))
     CALLS.append(record)

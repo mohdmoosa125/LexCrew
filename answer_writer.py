@@ -199,8 +199,10 @@ def one_point(fact):
 # citing language: narrower than SOURCE_TALK, which also refuses plain words such as "judgment" that a checked
 # statement may use as its subject ("from the date the Apex Court judgment is pronounced")
 CITING = re.compile(
-    r"\b(sources?|paragraph|para|sanhita|adhiniyam|bnss?|bsa|ipc|cr\.?p\.?c|scc|insc|according to|"
-    r"as (stated|held|per)|the (court|bench) (held|observed|noted|stated|said)|the (text|passage|provision) (says|states))\b"
+    r"\b(the sources?|paragraph|para|sanhita|adhiniyam|bnss?|bsa|ipc|cr\.?p\.?c|scc|insc|"
+    r"(according to|as per|as stated in|as held in) (the )?(section|act|code|sanhita|court|judgment|source|passage|"
+    r"provision|ruling|bench|[LC]\d)|as held|the (court|bench) (held|observed|noted|stated|said)|"
+    r"the (text|passage|provision) (says|states))\b"
     r"|\bsub-section\b|\bsection \d|\bact,? (19|20)\d\d| v(s)?\. |\bsupra\b|\bread(s)? thus\b|\bdirections issued\b",
     re.IGNORECASE)
 

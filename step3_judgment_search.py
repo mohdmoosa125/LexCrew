@@ -167,10 +167,15 @@ ARGUMENT = re.compile(
 
 # ---- what each sentence of a judgment passage is (rules, read at search time; nothing is stored or re-indexed)
 ROLE_RULES = [      # first match wins
+    ("holding", re.compile(r"\b(we are |we find ourselves )?unable to (accept|agree|countenance|sustain)\b|"
+                           r"\bcannot (be )?(accept(ed)?|sustain(ed)?|countenanced|agreed? with)\b|"
+                           r"\b(is|are|stands?|must be) (rejected|repelled|negatived|overruled)\b|"
+                           r"\bno (merit|substance|force) in\b|\bwe do not (accept|agree|find)\b|"
+                           r"\b(is|are) (not )?(acceptable|tenable|sustainable|well[- ]founded)\b", re.IGNORECASE)),
     ("dissent", re.compile(r"\bI (respectfully |am unable to |regret (that )?I )?(dissent|disagree|differ)\b|"
                            r"\bdissenting (opinion|judgment)\b|\bminority (view|opinion)\b", re.IGNORECASE)),
     ("argument", ARGUMENT),
-    ("argument", re.compile(r"\b(submits?|submitted|contends?|contended|argues?|argued|urged|pleaded|pointed out) that\b|"
+    ("argument", re.compile(r"\b(submits?|submitted|contends?|contended|argues?|argued|urged|pleaded) that\b|"
                             r"\b(the )?(case|stand|plea|contention|submission|grievance) of the (appellant|respondent|"
                             r"petitioner|prosecution|defence|accused|state|revenue|assessee)\b|"
                             r"\breliance (is|was|has been) placed\b|\bit (is|was) (also |further )?(submitted|contended|"
@@ -195,16 +200,31 @@ ROLE_RULES = [      # first match wins
                          r"was (lodged|registered|filed)\b|\bP\.?W\.?[- ]?\d+\b|\bthe deceased\b|\bon \d{1,2}[./-]\d{1,2}[./-]\d{2,4}\b",
                          re.IGNORECASE)),
 ]
-CONTINUES_ARGUMENT = re.compile(r"^\s*(he|she|they|it was|it is|according to (him|her|them)|further(more)?|moreover|"
+CONTINUES_ARGUMENT = re.compile(r"^\s*(he|she|they|according to (him|her|them)|further(more)?|moreover|"
                                 r"in support|in this (regard|connection)|lastly|secondly|thirdly|alternatively)\b", re.IGNORECASE)
 SENTENCE_END = re.compile(r"(?<=[.?!;])\s+(?=[\"“(]?[A-Z0-9])")
+
+
+NOT_AN_END = re.compile(r"(\b(v|vs|No|Nos|Mr|Mrs|Ms|Dr|Hon|Art|Arts|Sec|Secs|cl|para|paras|p|pp|ibid|viz|i\.e|e\.g|etc)"
+                        r"|\b[A-Z])\.$", re.IGNORECASE)
+
+
+def sentences(text):
+    """Split a passage into sentences without breaking at \"v.\", \"No.\", \"Mr.\" or initials (\"A.K. Sikri\")."""
+    out = []
+    for piece in (p for p in SENTENCE_END.split(text or "") if p.strip()):
+        if out and NOT_AN_END.search(out[-1].rstrip()):
+            out[-1] = f"{out[-1]} {piece}"
+        else:
+            out.append(piece)
+    return out
 
 
 def sentence_roles(text):
     """[(sentence, role)] for a passage. A sentence after a party's argument that carries on ("He further ...",
     "According to him ...") is still that argument until the court speaks again."""
     out, in_argument = [], False
-    for sentence in (s for s in SENTENCE_END.split(text or "") if s.strip()):
+    for sentence in sentences(text):
         role = next((name for name, rule in ROLE_RULES if rule.search(sentence)), None)
         if role is None:
             role = "argument" if in_argument and CONTINUES_ARGUMENT.search(sentence) else "reasoning"

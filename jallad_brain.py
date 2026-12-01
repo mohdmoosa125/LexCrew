@@ -340,7 +340,7 @@ FOREIGN = {"the United Kingdom": r"united kingdom|\buk\b|england|britain|british
 def foreign_law(text):
     """The country whose law a question asks about, when it is not India ("" otherwise). Code, not model."""
     low = text.casefold()
-    if re.search(r"\bindia|\bbharat", low):
+    if re.search(r"\bindia|\bbharat", low) or find_place(text):   # "my employer in Dubai ... I am in Mumbai"
         return ""
     return next((country for country, pattern in FOREIGN.items() if re.search(pattern, low)), "")
 
@@ -402,7 +402,8 @@ def validate(case_file, result):
     before_new_codes = bool(when) and date.fromisoformat(when) < NEW_CODES_FROM
     for hit in result["hits"]:
         replaced = bool(OLD_CODES.search(hit.get("act") or "")) and not before_new_codes
-        if hit.get("origin") != "pdf" or "act" not in hit or hit.get("exact_reference"):
+        if hit.get("origin") != "pdf" or "act" not in hit or hit.get("exact_reference") \
+                or (replaced and hit.get("named_act")):
             kept.append({**hit, "replaced": replaced})      # a section the person named is always shown
             continue
         title = hit["act"].casefold()

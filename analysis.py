@@ -14,8 +14,8 @@ from step3_judgment_search import ARGUMENT, role_of_quote
 STRONG_LAW = 0.30           # a section scoring below this (and not named by the person) is only a weak match
 # Every source the researchers kept reaches Insight (there used to be a cut at 4 Acts and 4 judgments, which
 # silently dropped the 5th and 6th). What is limited is the TEXT, by a budget shared fairly between sources, so
-# the prompt still fits the 12k context: 24,000 + 8,000 characters is about 8,000 tokens.
-LAW_BUDGET, CASE_BUDGET = 24000, 8000
+# the prompt still fits the 12k context: 20,000 + 7,000 characters is about 7,000-8,500 tokens of legal text.
+LAW_BUDGET, CASE_BUDGET = 20000, 7000
 LAW_CHARS, CASE_CHARS = 6000, 1600        # the most any one source may take
 MIN_QUOTE = 25
 MAX_CLAIMS = 5
@@ -292,7 +292,7 @@ def status_of(why):
                           ("the source is not enough", "INSUFFICIENT_EVIDENCE"),
                           ("the source does not support", "UNSUPPORTED"), ("the source never mentions", "UNSUPPORTED"),
                           ("it states a number", "CONTRADICTED"), ("it names a source", "INCORRECT_CITATION"),
-                          ("the quote is", "INCORRECT_QUOTATION"), ("the quote reads", "NOT_THE_COURTS_VIEW"),
+                          ("the quote is from", "NOT_THE_COURTS_VIEW"), ("the quote is", "INCORRECT_QUOTATION"), ("the quote reads", "NOT_THE_COURTS_VIEW"),
                           ("the judgment is only", "NOT_THE_COURTS_VIEW"), ("the words", "NOT_THE_COURTS_VIEW"),
                           ("the passage says this rule", "OUTDATED_AUTHORITY"), ("the passage is about the old", "OUTDATED_AUTHORITY"),
                           ("the section does not govern", "NOT_RELEVANT"), ("it does not answer", "NOT_RELEVANT")):
