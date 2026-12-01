@@ -253,6 +253,9 @@ def cautions(state, checked, used):
         out.append("This happened before 1 July 2024, so the older criminal laws may apply instead.")
     if any("began after the date" in note for f in used for note in f["notes"]):
         out.append("A newer law is described here and may not apply to something that happened earlier.")
+    if any("replaced on 1 July 2024" in note for f in used for note in f["notes"]):
+        out.insert(0, "Part of this answer describes the old criminal law, replaced on 1 July 2024. It applies only "
+                      "to events before that date.")
     if "NOT IN THE LAW LIBRARY" in warnings:
         out.append("I do not have information on one of the laws you mentioned.")
     if "Only weak matches" in warnings or "Jallad doubts" in warnings:
@@ -299,6 +302,14 @@ def case_question(case):
     return case.get("understood") or " ".join(case.get("facts") or []) or case.get("question", "")
 
 
+NOT_CHECKED = "I could not check the sources just now, so I cannot give an answer yet. Please try again in a few minutes."
+
+
+def checking_was_down(state):
+    return ((state.get("draft") or {}).get("status") == "model_unavailable"
+            or bool((state.get("verification") or {}).get("unavailable")))
+
+
 def refusal(why):
     """Nothing reliable to say. `why` is kept for the lawyer's desk; the person sees the plain refusal."""
     return {"version": VERSION, "short": NOTHING, "points": [], "important": ["Please speak to a lawyer.", DISCLAIMER],
@@ -313,6 +324,8 @@ def rewrite(state):
     checked = view(state)
     facts = facts_of(checked)
     if not facts:
+        if checking_was_down(state):        # an infrastructure status, not "the law has no answer"
+            return {**refusal("the checking model was not available"), "short": NOT_CHECKED}
         return refusal("no checked point")
 
     question = case.get("understood") or case["question"]

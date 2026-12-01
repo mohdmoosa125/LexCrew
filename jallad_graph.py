@@ -309,9 +309,11 @@ def real_opposing(attack):
     def opposing_counsel(s):
         result = attack(s)
         claims, problem, feedback = s["draft"]["claims"], None, None
-        if claims and len(result["objections"]) == len({c["point"] for c in claims}):   # nothing left standing
-            feedback = [f"- source {c['source']}: {result['objections'][c['point']]}; use a different source"
-                        for c in claims]
+        by_id = result.get("objections_by_id") or {}
+        why = (lambda c: by_id.get(c["id"])) if by_id and all(c.get("id") for c in claims) else \
+              (lambda c: result["objections"].get(c["point"]))           # older drafts without claim ids
+        if claims and all(why(c) for c in claims):                         # nothing left standing
+            feedback = [f"- source {c['source']}: {why(c)}; use a different source" for c in claims]
             problem = {"send_to": "legal_analysis", "why": "Opposing Counsel objected to every point"}
         return {"opposing_done": True, "opposing": result, "problem": problem, "feedback": feedback}
     return opposing_counsel
@@ -321,7 +323,8 @@ def real_citation_check(check):
     def citation_checker(s):
         result = check(s)
         problem, feedback = None, None
-        if s["draft"]["claims"] and not result["passed"] and not result.get("words_only"):   # nothing usable
+        if s["draft"]["claims"] and not result["passed"] and not result.get("words_only") \
+                and result["rejected"]:         # nothing usable; checks that could not RUN are no reason to redraft
             feedback = [f"- {r['point']} ({r['why']})" for r in result["rejected"]]
             problem = {"send_to": "legal_analysis", "why": "no point passed the citation check"}
         return {"citations_done": True, "verification": result, "problem": problem, "feedback": feedback}

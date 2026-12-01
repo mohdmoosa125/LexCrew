@@ -26,12 +26,15 @@ OBJECTIONS = {"wrong_situation": "it is for a different kind of person or situat
 
 
 def judge(question, points):
-    """points: [(heading, point text)]. Returns one objection (or "") for each."""
+    """points: [(heading, point text)]. Returns one objection (or "") for each, or None for each if the model
+    could not be asked: "not checked" must never look like "no objection"."""
     listing = "\n".join(f"{i}. [{heading}] {point}" for i, (heading, point) in enumerate(points, 1))
     reply = ask_model(SYSTEM, f"QUESTION: {question}\n\nPOINTS:\n{listing}", SCHEMA, agent="OPPOSING")
+    if reply is None:
+        return [None] * len(points)
     # Note: "limit: none" with "wrong_situation" looks self-contradictory, but the model uses it for "not relevant"
     # and is mostly right then (test_opposing_counsel.py lost 4 catches when it was ignored), so it is kept.
-    found = {v["number"]: v["label"] for v in (reply or {"verdicts": []})["verdicts"]}
+    found = {v["number"]: v["label"] for v in reply["verdicts"]}
     return [OBJECTIONS.get(found.get(i), "") for i in range(1, len(points) + 1)]
 
 
@@ -109,11 +112,13 @@ def attack(state):
         heading = (source or {}).get("heading") or "court judgment"
         points.append((heading, c["point"]))
     verdicts = judge(question, points)
+    status = "model_unavailable" if any(v is None for v in verdicts) else "ok"   # not "no objection"
     objections = {c["point"]: why for c, why in zip(claims, verdicts) if why}
+    by_id = {c["id"]: why for c, why in zip(claims, verdicts) if why and c.get("id")}
     kept = [c for c in claims if c["point"] not in objections]
     used = list(dict.fromkeys(c["source"].strip("[] ").upper() for c in kept))
     objected = {c["source"].strip("[] ").upper() for c in claims if c["point"] in objections} - set(used)
     shown = " ".join(f"{c['point']} {c['quote']}" for c in kept if c["source"].strip("[] ").upper().startswith("L"))
-    return {"objections": objections,
+    return {"objections": objections, "objections_by_id": by_id, "status": status,
             "conditions": conditions_left_out(draft, used),
             "figures": figures_left_out(question, draft, {"objected": objected}, shown)}

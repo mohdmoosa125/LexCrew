@@ -27,7 +27,8 @@ def evidence_of(state):
         found[f"L{number}"] = {
             "kind": "law", "name": f"{h['act']}, section {h['section']}" if h.get("section") else h["act"],
             "heading": h.get("heading") or "", "page": h["page"], "text": h["text"][:LAW_CHARS],
-            "newer": h.get("newer_than_event", False), "shortened": len(h["text"]) > LAW_CHARS or h.get("cut", False),
+            "newer": h.get("newer_than_event", False), "replaced": h.get("replaced", False),
+            "shortened": len(h["text"]) > LAW_CHARS or h.get("cut", False),
             "strong": h.get("score", 0) >= STRONG_LAW or h.get("exact_reference", False) or h.get("named_act", False),
         }
     usable = [h for h in state["case_result"]["hits"] if not h.get("looks_like_argument")]
@@ -74,6 +75,8 @@ def analyse(state):
     blocks = []
     for label, e in evidence.items():
         note = " [this law began AFTER the event date]" if e.get("newer") else ""
+        if e.get("replaced"):
+            note += " [REPEALED: replaced on 1 July 2024 by the new criminal codes; say so if you use it]"
         if e["kind"] == "law" and not e.get("strong"):
             note += " [WEAK MATCH: may not be about this question]"
         if e.get("cited_by"):
@@ -84,9 +87,12 @@ def analyse(state):
     if state.get("feedback"):
         prompt += "\n\nYour last attempt was rejected. Do not repeat these mistakes:\n" + "\n".join(state["feedback"])
     reply = ask_model(ANALYSIS_SYSTEM, prompt, ANALYSIS_SCHEMA, agent="ANALYSIS")
-    if reply is None:
-        return {"claims": [], "not_answered": "The language model is not running.", "evidence": evidence}
-    return {"claims": reply["claims"][:MAX_CLAIMS], "not_answered": reply["not_answered"].strip(), "evidence": evidence}
+    if reply is None:                   # an infrastructure status, never a legal finding
+        return {"claims": [], "not_answered": "The language model is not running.", "evidence": evidence,
+                "status": "model_unavailable"}
+    # every claim gets a stable id: Counterpoint and CiteProof match on it, never on the (edited) wording
+    claims = [{**c, "id": f"P{n}"} for n, c in enumerate(reply["claims"][:MAX_CLAIMS], 1)]
+    return {"claims": claims, "not_answered": reply["not_answered"].strip(), "evidence": evidence, "status": "ok"}
 
 
 # ------------------------------------------------------------------ Citation Checker
@@ -110,6 +116,10 @@ def numbers_in(text):
     found = {int(n.replace(",", "")) for n in re.findall(r"\d[\d,]*", low)}
     return found | {value for word, value in WORD_NUMBERS.items() if re.search(rf"\b{word}\b", low)}
 
+
+# A model failure is an INFRASTRUCTURE status, kept apart from legal rejections (check() files it under
+# "unavailable"); it must never read as "the source does not support this".
+UNAVAILABLE = "it could not be checked: the language model is not running"
 
 # every free-text reason has a length cap: on long sections with (i), (ii) lists the model can otherwise keep
 # writing inside the string until Ollama aborts ("token repeat limit reached") and the check is lost
@@ -182,7 +192,7 @@ def fit_check(question, point, source):
                                           f"\n\nQUOTED WORDS: {point['quote']}\nPOINT: {point['point']}",
                           HOLDING_SCHEMA, agent="CITATION")
         if reply is None:
-            return "it could not be checked: the language model is not running"
+            return UNAVAILABLE
         if reply["kind"] != "rule":
             return {"description": "the judgment is only describing something here, not stating its own rule",
                     "argument": "the words are a party's argument, not the court's decision",
@@ -192,12 +202,12 @@ def fit_check(question, point, source):
             return "it does not answer the question: " + reply["reason"]
         verdict = answers_question(question, point["point"])
         if verdict is None:
-            return "it could not be checked: the language model is not running"
+            return UNAVAILABLE
         return "" if verdict else "it does not answer the question asked"
     reply = ask_model(FIT_SYSTEM, f"QUESTION: {question}\n\nSECTION: {source['name']}. {source['heading']}\n"
                                   f"TEXT: {source['text'][:2500]}\n\nPOINT: {point['point']}", FIT_SCHEMA, agent="CITATION")
     if reply is None:
-        return "it could not be checked: the language model is not running"
+        return UNAVAILABLE
     if not reply["applies"]:
         return "the section does not govern this situation: " + reply["reason"]
     return "" if reply["answers"] else "it does not answer the question: " + reply["reason"]
@@ -271,7 +281,7 @@ def check_claim(claim, evidence, question=""):
     verdict = ask_model(SUPPORT_SYSTEM, f"SOURCE ({source['name']}. {source['heading']}):\n{source['text']}\n\n"
                                         f"STATEMENT: {claim['point']}", SUPPORT_SCHEMA, agent="CITATION")
     if verdict is None:
-        return None, "it could not be checked: the language model is not running"
+        return None, UNAVAILABLE
     if not verdict["supported"]:
         return None, "the source does not support it: " + verdict["reason"]
     missing = topic_not_in_source(question, claim["point"], source)
@@ -309,13 +319,16 @@ def check(state):
     draft = state["draft"]
     case = state.get("case_file") or {}
     question = case.get("understood") or case.get("question") or ""
-    passed, words_only, rejected, shown = [], [], [], set()
+    passed, words_only, rejected, unavailable, shown = [], [], [], [], set()
     for claim in draft["claims"]:
-        drafted = claim["point"]        # Opposing Counsel's objections are keyed by the words as drafted
+        drafted = claim["point"]        # kept for old drafts without ids (objections were keyed by wording)
         claim = repair(claim, draft["evidence"])
         verified, why = check_claim(claim, draft["evidence"], question)
         if verified:
             passed.append({**verified, "drafted": drafted})
+            continue
+        if why == UNAVAILABLE:          # not checked is not rejected: no words-only fallback, no legal verdict
+            unavailable.append({**claim, "why": why})
             continue
         rejected.append({**claim, "why": why})
         label = claim["source"].strip().strip("[]").upper()
@@ -327,11 +340,19 @@ def check(state):
         if real and not unfit and (label, quote) not in shown and not fit_check(
                 question, {"quote": claim["quote"], "point": claim["quote"]}, source):
             shown.add((label, quote))
-            words_only.append({"source": label, "quote": claim["quote"], "was": drafted})
+            words_only.append({"source": label, "quote": claim["quote"], "was": drafted, "id": claim.get("id")})
     # Opposing Counsel's objections are final. A "second look with the source" was tried on 2026-12-01: in the
     # full eval both objections it withdrew were wrong (a repealed maintenance rule; a riot-compensation section
     # for a custodial death), so it was removed.
-    return {"passed": passed, "words_only": words_only, "rejected": rejected}
+    return {"passed": passed, "words_only": words_only, "rejected": rejected, "unavailable": unavailable}
+
+
+def objection_for(item, opposing):
+    """Counterpoint's objection to one checked item: by claim id when the draft has ids, else by wording."""
+    by_id = opposing.get("objections_by_id") or {}
+    if item.get("id") and by_id:
+        return by_id.get(item["id"])
+    return opposing["objections"].get(item.get("drafted") or item.get("point", item.get("was")))
 
 
 # ------------------------------------------------------------------ laying out the answer (not the Explainer yet)
@@ -357,7 +378,7 @@ def view(state):
     for label, item in items:
         source = evidence[label]
         quote = " ".join(item["quote"].split())
-        why = opposing["objections"].get(item.get("drafted") or item.get("point", item.get("was")))
+        why = objection_for(item, opposing)
         if why:
             words = item.get("point") or f'the law\'s words: "{quote[:160]}"'
             set_aside.append({"source": source["name"], "text": words, "why": why})
@@ -365,6 +386,9 @@ def view(state):
         notes = []
         if source.get("newer"):
             notes.append("This law began after the date you gave. It may not apply.")
+        if source.get("replaced"):
+            notes.append("This law was replaced on 1 July 2024 by the new criminal codes; it applies only to "
+                         "events before that date.")
         if source.get("shortened"):
             notes.append("The section is long and only part of it was read.")
         if source["kind"] == "case" and OLD_CODES.search(source["text"]):

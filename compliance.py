@@ -106,6 +106,13 @@ def doubts_about_the_answer(state):
     checked = state.get("verification")
     if checked and not checked.get("passed") and not checked.get("words_only"):
         reasons.append("no point in the draft passed the citation check")
+    # a check that could not RUN (model unavailable) is reported as such, never as a legal finding
+    if (state.get("draft") or {}).get("status") == "model_unavailable":
+        reasons.append("the drafting model was not available")
+    if (state.get("opposing") or {}).get("status") == "model_unavailable":
+        reasons.append("Counterpoint could not check the points (model not available)")
+    if checked and checked.get("unavailable"):
+        reasons.append(f"{len(checked['unavailable'])} point(s) could not be citation-checked (model not available)")
     results = [state.get("legal_result") or {}, state.get("case_result") or {}]
     if any(r.get("status") == "failed" for r in results):
         reasons.append("part of the search failed")

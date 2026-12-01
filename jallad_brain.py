@@ -358,6 +358,8 @@ def personal_law_misfit(title, case_file):
 LIMITED = (r"\bthis act\b|punishable under (sub-)?section|offence under section|under that section|"
            r"cantonment|railway|forest")
 NEW_CODES = ("bharatiya nyaya sanhita", "bharatiya nagarik suraksha sanhita", "bharatiya sakshya")
+# the codes the new ones replaced (the IPC and CrPC 1973 were added to the library on 2026-12-01, owner-approved)
+OLD_CODES = re.compile(r"indian penal code|code of criminal procedure,? 1973|indian evidence act", re.IGNORECASE)
 
 
 def validate(case_file, result):
@@ -368,11 +370,19 @@ def validate(case_file, result):
     """
     kept, aside, doubtful = [], [], []
     place = case_file.get("place", "")
+    when = case_file.get("date")
+    before_new_codes = bool(when) and date.fromisoformat(when) < NEW_CODES_FROM
     for hit in result["hits"]:
+        replaced = bool(OLD_CODES.search(hit.get("act") or "")) and not before_new_codes
         if hit.get("origin") != "pdf" or "act" not in hit or hit.get("exact_reference"):
-            kept.append(hit)                                # a section the person named is always shown
+            kept.append({**hit, "replaced": replaced})      # a section the person named is always shown
             continue
         title = hit["act"].casefold()
+        if replaced:                # the IPC / CrPC / Evidence Act govern only events before 1 July 2024
+            aside.append({**hit, "why": "replaced on 1 July 2024 by the Bharatiya Nyaya Sanhita, Nagarik Suraksha "
+                                        "Sanhita or Sakshya Adhiniyam; it applies only to events before that date"
+                                        + ("" if when else " (you have not given a date)")})
+            continue
         misfit = "" if hit.get("named_act") else personal_law_misfit(title, case_file)
         if misfit:
             aside.append({**hit, "why": misfit})
@@ -399,8 +409,7 @@ def validate(case_file, result):
         notes.append("Jallad doubts the laws found fit this question. Check them carefully.")
     else:
         aside += doubtful
-    when = case_file.get("date")
-    if when and case_file.get("criminal") and date.fromisoformat(when) < NEW_CODES_FROM:
+    if when and case_file.get("criminal") and before_new_codes:
         kept = [{**h, "newer_than_event": any(n in h.get("act", "").casefold() for n in NEW_CODES)} for h in kept]
     status = result["status"] if kept or not aside else "none_applies"
     return {**result, "hits": kept, "set_aside": aside, "status": status, "notes": notes}

@@ -43,6 +43,18 @@ _writing = threading.Lock()
 CALLS = collections.deque(maxlen=5000)
 
 
+def _parallel():
+    """How many model calls may run at once. Default 1: one 12 GB card, one 7B model, and two agents asking at
+    the same moment only made both slower (and risked running out of memory). Set OLLAMA_PARALLEL in .env."""
+    try:
+        return max(1, int(read_env().get("OLLAMA_PARALLEL") or os.environ.get("OLLAMA_PARALLEL") or 1))
+    except ValueError:
+        return 1
+
+
+QUEUE_LIMIT = 600                   # seconds a call may wait for its turn before it counts as unavailable
+
+
 # ------------------------------------------------------------------ the .env file
 
 def read_env():
@@ -81,6 +93,9 @@ def write_env(changes):
         part.write_text("\n".join(lines) + "\n", encoding="utf-8")
         os.replace(part, ENV_FILE)
         _cache = (None, {})
+
+
+_slots = threading.BoundedSemaphore(_parallel())       # the model-call queue (read once, at start)
 
 
 # ------------------------------------------------------------------ which model an agent uses
@@ -186,6 +201,11 @@ def ask(agent, system, user, schema, temperature=0):
     s = settings(agent)
     for attempt in range(2):            # one retry: a busy graphics card or a malformed reply is often a one-off
         record = {"agent": agent, "start": time.time(), "attempt": attempt + 1}
+        if not _slots.acquire(timeout=QUEUE_LIMIT):         # the queue: one model call at a time by default
+            _done(record, "queue_timeout")
+            print(f"({agent} model unavailable: waited {QUEUE_LIMIT} s for the graphics card)", file=sys.stderr)
+            return None
+        record["wait"] = round(time.time() - record["start"], 3)
         try:                            # at temperature 0 the retry would repeat the same reply (or the same
                                         # endless loop, "token repeat limit reached"), so it is a little warmer
             value = _reply(s, system, user, schema, max(temperature, 0.3) if attempt else temperature,
@@ -210,6 +230,9 @@ def ask(agent, system, user, schema, temperature=0):
 
 
 def _done(record, outcome):
+    """Close one call: free its place in the queue (if it had one) and log it. seconds includes the wait."""
+    if "wait" in record:
+        _slots.release()
     record.update(outcome=outcome, seconds=round(time.time() - record["start"], 3))
     CALLS.append(record)
 

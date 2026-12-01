@@ -184,15 +184,16 @@ TRANSLATOR = ("You are a translator. Translate the user's Hindi or Hinglish into
               "Translate only what is written. Never add a law, a section number or a fact. ")
 
 
+TRANSLATION = {"type": "object", "properties": {"english": {"type": "string", "maxLength": 600}}, "required": ["english"]}
+
+
 def translate(query):
-    """The Ollama model chosen for CASE on the Settings page (qwen2.5:7b unless changed)."""
-    s = llm.settings("CASE")
-    body = {"model": s["model"], "stream": False, "options": {"temperature": 0, "seed": 1},
-            "system": TRANSLATOR + "Reply with the translation only.", "prompt": query}
-    request = urllib.request.Request(f"{s['base_url']}/api/generate", json.dumps(body).encode(),
-                                     {"Content-Type": "application/json"})
-    with urllib.request.urlopen(request, timeout=120) as reply:
-        return json.load(reply)["response"]
+    """The Ollama model chosen for CASE on the Settings page (qwen2.5:7b unless changed), through llm.ask like
+    every other agent (one queue, retry, logging, keep-alive). Raises ValueError when the model cannot be used."""
+    reply = llm.ask("CASE", TRANSLATOR + 'Reply in JSON: {"english": "<the translation>"}.', query, TRANSLATION)
+    if reply is None:
+        raise ValueError("the translation model is not available")
+    return reply["english"]
 
 
 def in_english(query):

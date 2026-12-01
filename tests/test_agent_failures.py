@@ -190,3 +190,79 @@ def test_foreign_law_question_refused_by_code():
 
 def test_graph_routes_including_missing_results_and_failed_search():
     jallad_graph.route_tests()          # nothing found, search failed, send-backs, lawyer, chat turns
+
+
+# ------------------------------------------------------------------ added with the step-1 repairs
+
+import threading            # noqa: E402
+import time                 # noqa: E402
+
+import jallad_brain         # noqa: E402
+import opposing             # noqa: E402
+import step3_judgment_search as step3   # noqa: E402
+
+
+def test_queue_runs_one_model_call_at_a_time(monkeypatch):
+    running, peak = [0], [0]
+
+    def slow(url, body=None):
+        running[0] += 1
+        peak[0] = max(peak[0], running[0])
+        time.sleep(0.05)
+        running[0] -= 1
+        return answer('{"ok": true}')
+    monkeypatch.setattr(llm, "_request", slow)
+    threads = [threading.Thread(target=llm.ask, args=("CITATION", "s", "u", SCHEMA)) for _ in range(4)]
+    [t.start() for t in threads]
+    [t.join() for t in threads]
+    assert peak[0] == 1
+    assert all("wait" in c for c in list(llm.CALLS)[-4:])
+
+
+def test_counterpoint_unavailable_is_reported_not_silent(monkeypatch):
+    monkeypatch.setattr(opposing, "ask_model", lambda *a, **k: None)
+    state = {"draft": {"claims": [{**CLAIM, "id": "P1"}], "evidence": SOURCE}, "case_file": {"question": "q"}}
+    result = opposing.attack(state)
+    assert result["status"] == "model_unavailable" and not result["objections"]
+
+
+def test_objection_matched_by_claim_id(monkeypatch):
+    monkeypatch.setattr(analysis, "check_claim", lambda c, ev, q="": ({**c, "point": "Reworded by CiteProof.",
+                                                                         "source": "L1", "voice": ""}, ""))
+    claims = [{**CLAIM, "id": "P1"}, {**CLAIM, "id": "P2", "point": "Another point."}]
+    state = {"draft": {"claims": claims, "not_answered": "", "evidence": SOURCE},
+             "opposing": {"objections": {CLAIM["point"]: "off topic"}, "objections_by_id": {"P1": "off topic"},
+                          "conditions": [], "figures": []}, "case_file": {"question": "q"}}
+    state["verification"] = analysis.check(state)
+    view = analysis.view(state)
+    assert len(view["set_aside"]) == 1 and len(view["points"]) == 1
+
+
+IPC = {"origin": "pdf", "act": "The Indian Penal Code, 1860", "section": "302", "heading": "Punishment for murder",
+       "text": "Whoever commits murder shall be punished with death.", "score": 0.8}
+
+
+def test_repealed_code_set_aside_for_current_question():
+    out = jallad_brain.validate({"question": "punishment for murder", "facts": ["q"], "date": ""},
+                                {"hits": [IPC], "status": "found", "notes": []})
+    assert not out["hits"] and "replaced on 1 July 2024" in out["set_aside"][0]["why"]
+
+
+def test_repealed_code_kept_for_an_older_event():
+    out = jallad_brain.validate({"question": "murder", "facts": ["q"], "date": "2019-05-01", "criminal": True},
+                                {"hits": [IPC], "status": "found", "notes": []})
+    assert out["hits"] and not out["hits"][0].get("replaced")
+
+
+def test_repealed_code_named_by_the_person_is_kept_but_marked():
+    out = jallad_brain.validate({"question": "what is IPC 302", "facts": ["q"], "date": ""},
+                                {"hits": [{**IPC, "exact_reference": True}], "status": "found", "notes": []})
+    assert out["hits"][0]["replaced"] is True
+
+
+def test_translation_goes_through_the_shared_door(monkeypatch):
+    asked = []
+    monkeypatch.setattr(step3.llm, "ask", lambda agent, *a, **k: asked.append(agent) or {"english": "my bail"})
+    assert step3.translate("meri zamanat") == "my bail" and asked == ["CASE"]
+    monkeypatch.setattr(step3.llm, "ask", lambda *a, **k: None)
+    assert step3.in_english("mujhe zamanat kab milegi police ne pakda") .startswith("mujhe")   # searched as typed
