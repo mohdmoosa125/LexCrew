@@ -145,6 +145,7 @@ textarea::placeholder { color: #8b7a68; }
 .ticket { text-align: left; width: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
 button.ticket:hover { box-shadow: var(--shadow); }
 .ticket.on { border-color: var(--accent); background: var(--tint); }
+.ticket .source { overflow-wrap: anywhere; }    /* ticket numbers are 32 characters long */
 .stack { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .desk-note { text-align: center; margin-top: 6px; }
 .stack > .answer { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; }

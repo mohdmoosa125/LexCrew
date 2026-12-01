@@ -7,6 +7,7 @@ this computer can still read them, so keep the computer itself locked.
 """
 import json
 import os
+import re
 import uuid
 from datetime import datetime
 from pathlib import Path
@@ -14,10 +15,17 @@ from pathlib import Path
 import saved_answers
 
 QUEUE = Path(os.environ.get("NYAYA_STATE_DIR") or Path(__file__).parent) / "review_queue"
+# A ticket number is 8 to 64 plain letters and digits. New ones are 32 random hex characters (128 bits),
+# far too many to guess; tickets made earlier have 8 and still open.
+TICKET_ID = re.compile(r"[A-Za-z0-9]{8,64}")
+
+
+def valid_id(ticket_id):
+    return isinstance(ticket_id, str) and TICKET_ID.fullmatch(ticket_id) is not None
 
 
 def _path(ticket_id):
-    if not ticket_id.isalnum():
+    if not valid_id(ticket_id):
         raise ValueError("not a ticket number")
     return QUEUE / f"{ticket_id}.json"
 
@@ -29,13 +37,16 @@ def save(ticket):
 
 def new(question, understood, held):
     """`held` is what the graph paused with: the draft, warnings, reasons."""
-    ticket = {"id": uuid.uuid4().hex[:8], "created": datetime.now().isoformat(timespec="seconds"),
+    ticket = {"id": uuid.uuid4().hex, "created": datetime.now().isoformat(timespec="seconds"),
               "status": "waiting", "question": question, "understood": understood, "note": "", **held}
     save(ticket)
     return ticket
 
 
 def load(ticket_id):
+    """The ticket, or None if there is none with that number (or it is not a ticket number at all)."""
+    if not valid_id(ticket_id):
+        return None
     path = _path(ticket_id)
     return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else None
 

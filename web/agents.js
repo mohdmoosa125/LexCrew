@@ -1,5 +1,7 @@
 // The agents as a 3D room. Real runs arrive from /api/activity; "Play a sample" is clearly marked.
 // All text is added with textContent, never as HTML.
+// Without a lawyer's login the server hides what people typed: questions arrive as "(a question)",
+// answers as "(an answer)"; who spoke to whom, and when, is the same, so the room moves as before.
 import * as THREE from "./three.module.min.js";
 
 const $ = id => document.getElementById(id);
@@ -368,7 +370,11 @@ $("form").onsubmit = async event => {
       method: "POST", headers: { "Content-Type": "application/json", "X-Nyaya": "1" },
       body: JSON.stringify({ chat_id: chatId, message }),
     });
-    await response.text();                       // the steps arrive through the activity log
+    if (response.status === 429) {               // too many questions already waiting
+      const data = await response.json().catch(() => ({}));
+      $("state").textContent = typeof data.detail === "string" && data.detail
+        ? data.detail : "The assistant is busy; please try again in a minute.";
+    } else await response.text();                // the steps arrive through the activity log
   } catch { $("state").textContent = "Could not send. Is webapp.py still running?"; }
   $("send").disabled = false;
   $("box").focus();
