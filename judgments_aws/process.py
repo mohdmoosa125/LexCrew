@@ -23,11 +23,11 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent))                # to reuse step2_judgments.py unchanged
+sys.path.insert(0, str(HERE))                       # step2_judgments.py sits beside this file
 sys.dont_write_bytecode = True
 
-RAW = HERE / "raw"
-OUT = HERE / "processed"
+RAW = HERE.parent / "library" / "judgments_raw"
+OUT = HERE.parent / "library" / "judgments_processed"
 PARTS = OUT / "parts"
 TMP = HERE / "tmp"
 HC_MIN_WORDS = 500          # below this a High Court document is treated as a short order
@@ -291,7 +291,7 @@ def tasks(kind):
                          f"(python judgments_aws/fetch.py {kind}-pdf)")
     found = []
     for item in json.loads(manifest.read_text(encoding="utf-8")):
-        tar = HERE / item["file"]
+        tar = RAW / Path(item["file"]).relative_to("raw")     # manifests say raw/...
         parts = dict(p.split("=", 1) for p in tar.relative_to(RAW).parts if "=" in p)
         year = parts["year"]
         if kind == "sc":

@@ -1,0 +1,4075 @@
+[
+ {
+  "id": "D01",
+  "q": "When can a court give the death penalty for murder?",
+  "seconds": 35,
+  "asked_back": [],
+  "understood": "When can a court give the death penalty for murder?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 4,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 304 [0.374]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.349]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.334]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.333]",
+   "The Indian Penal Code, 1860, section 303 [0.266]",
+   "The Indian Penal Code, 1860, section 302 [0.229]"
+  ],
+  "case_hits": [
+   "BABLU @ MUBARIK HUSSAIN v. STATE OF RAJASTHAN | 2006 INSC 998 | para None [0.788]",
+   "STATE OF U.P. v. SATISH | 2005 INSC 68 | para None [0.742]",
+   "ISHWARI LAL YADAV v. STATE OF CHHATTISGARH | 2019 INSC 1115 | para 5 [0.718]",
+   "LEHNA v. STATE OF HARYANA | 2002 INSC 39 | para 3 [0.666]",
+   "RAM SINGH v. SONIA AND ORS. | 2007 INSC 143 | para 34 [0.536]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 103",
+    "summary": null,
+    "quote": "Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine."
+   }
+  ],
+  "case_points": [
+   {
+    "source": "BABLU @ MUBARIK HUSSAIN v. STATE OF RAJASTHAN (2006 INSC 998), unnumbered text",
+    "summary": "The Supreme Court has stated that the death penalty can be awarded in rarest of rare cases when the community's collective conscience is so shocked that it expects the court to impose the death penalty.",
+    "quote": "In rarest of rare cases when collective con~cience of the community is so shocked that it will expect the holders of the judicial power centre to inflict death penalty irrespective of their personal opinion as regards desirability or otherwise of retaining death penalty, death sentence can be awarde",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "STATE OF U.P. v. SATISH (2005 INSC 68), unnumbered text",
+    "summary": "The death penalty can be imposed only when life imprisonment is deemed inadequate and the circumstances of the crime do not allow for life imprisonment to be a conscientious option.",
+    "quote": "Death sentence must be imposed only when life imprisonment appears to be an altogether inadequate punishment B having regard to the relevant circumstance of the crime, and provided, and only provided, the option to impose sentence of imprisonment for life cannot be conscientiously exercised having r",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "ISHWARI LAL YADAV v. STATE OF CHHATTISGARH (2019 INSC 1115), paragraph 5",
+    "summary": "Murder committed in an extremely brutal manner can lead to the death penalty if it arouses intense and extreme indignation in the community.",
+    "quote": "When the murder is committed in an extremely brutal, grotesque, diabolical, revolting or dastardly manner so as to arouse intense and extreme indignation of the community.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C4",
+    "point": "The death penalty can be awarded in rarest of rare cases when the community's collective conscience is so shocked that it expects the court to impose the death ",
+    "why": "the source does not support it: The source specifies conditions under which the community's shock might lead to a death sentence, not that the community's shock alone is sufficient."
+   },
+   {
+    "source": "L3",
+    "point": "The Indian Penal Code provides that anyone who commits murder can be sentenced to death or life imprisonment.",
+    "why": "the source does not support it: The source does not specify 'anyone' and includes the possibility of a fine."
+   }
+  ],
+  "written": "SHORT ANSWER\nA court can give the death penalty for murder only in the rarest of rare cases when the community's collective conscience is so shocked that it expects the court to impose the death penalty.\n\nDETAILS\n1. Punishment for murder: Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine.\n2. The Supreme Court has stated that the death penalty can be awarded in rarest of rare cases when the community's collective conscience is so shocked that it expects the court to impose the death penalty.\n3. imposed only when life imprisonment is deemed inadequate and the circumstances of the crime do not allow for life imprisonment to be a conscientious option.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "When can a court give the death penalty for murder? (murder, culpable homicide, imposition of death penalty, murder convictions, capital punishment for murder)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The death penalty can be awarded in rarest of rare cases when the community's collective conscience is so shocked that it expects the court to impose the death ",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.02
+   ],
+   [
+    "jallad",
+    1.21
+   ],
+   [
+    "case_researcher",
+    8.33
+   ],
+   [
+    "legal_researcher",
+    0.21
+   ],
+   [
+    "jallad",
+    0.01
+   ],
+   [
+    "legal_analysis",
+    5.37
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.67
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    7.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.58
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    9.75
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 37,
+   "failed": [],
+   "retries": 0,
+   "seconds": 26.3,
+   "prompt_tokens": 13850,
+   "output_tokens": 1959,
+   "load_seconds": 0.3,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.2
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 5.37
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.67
+    },
+    "CITATION": {
+     "calls": 22,
+     "seconds": 11.8
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.57
+    },
+    "WRITER": {
+     "calls": 10,
+     "seconds": 5.74
+    }
+   }
+  },
+  "gpu_peak_mib": 8516,
+  "wall_seconds": 35.0,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "D03",
+  "q": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "seconds": 31,
+  "asked_back": [
+   "I understood: My wife filed a dowry harassment case against me. Will the police arrest me straight away?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Code of Criminal Procedure, 1973, section 41"
+  ],
+  "key": false,
+  "points": 2,
+  "law_hits": [
+   "The Code of Criminal Procedure, 1973, section 41 [0.689]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35 [0.553]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 55 [0.416]",
+   "The Code of Criminal Procedure, 1973, section 55 [0.377]"
+  ],
+  "case_hits": [
+   "‘R’ v. ‘E’ & Anr | 2026 INSC 1049 | para 53 [0.782]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 7 [0.647]",
+   "SATENDER KUMAR ANTIL v. CENTRAL BUREAU OF INVESTIGATION | 2026 INSC 115 | para 17 [0.596]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 8 [0.56]",
+   "RAJESH SHARMA & ORS. v. STATE OF U.P. & ANR. | 2017 INSC 683 | para 8 [0.547]"
+  ],
+  "law_points": [
+   {
+    "source": "The Code of Criminal Procedure, 1973, section 41",
+    "summary": "The Code of Criminal Procedure, 1973, allows a police officer to arrest a person without a warrant if there is a reasonable suspicion of their involvement in a cognizable offence or if a reasonable complaint has been made.",
+    "quote": "Any police officer may without an order from a Magistrate and without a warrant, arrest any person- (a) who has been concerned in any cognizable offence, or against whom a reasonable complaint has been made, or credible information has been received, or a reasonable suspicion exists, of his having b"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "SATENDER KUMAR ANTIL v. CENTRAL BUREAU OF INVESTIGATION (2026 INSC 115), paragraph 17",
+    "summary": "The court states that an arrest is discretionary and should be made based on the specific facts of the case.",
+    "quote": "An arrest, being an act done by a police officer in furtherance of an investigation, is discretionary and optional to be applied on the facts of a particular case.",
+    "notes": []
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The court advises that a police officer should ensure the genuineness of the allegation before arresting someone under Section 41 of the Cr.P.C., now Section 35",
+    "why": "the source does not support it: The source refers to Section 41 of the Cr.P.C., not Section 35 of the Bharatiya Nagarik Suraksha Sanhita, 2023."
+   },
+   {
+    "source": "L2",
+    "point": "The Bharatiya Nagarik Suraksha Sanhita, 2023, allows a police officer to arrest a person without a warrant if there is a reasonable suspicion of their involveme",
+    "why": "the source does not support it: The statement omits the specific conditions and other scenarios allowed for arrest without a warrant, making it incomplete and potentially misleading."
+   },
+   {
+    "source": "C3",
+    "point": "The court emphasizes that the ultimate goal of the legal system is to ensure that guilty individuals are punished and innocent individuals are protected.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe police may arrest someone without a warrant if they have a reasonable suspicion that the person has committed a cognizable offence or if someone has made a reasonable complaint.\n\nDETAILS\n1. based on the specific facts of the case.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My wife filed a dowry harassment case against me. Will the police arrest me straight away? (arrest without warrant)",
+  "laws_set_aside": [
+   "The Madras District Police Act, 1859, s. 22: applies only in or about: Andhra Pradesh, Karnataka, Kerala, Tamil Nadu",
+   "The Cantonments Act, 2006, s. 314: Jallad judged it off-subject: The Act is about arrests in cantonments, not personal offenses like dowry harassment."
+  ],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "first point",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.87
+   ],
+   [
+    "ask_user",
+    0.0
+   ],
+   [
+    "jallad",
+    0.88
+   ],
+   [
+    "case_researcher",
+    5.58
+   ],
+   [
+    "legal_researcher",
+    0.2
+   ],
+   [
+    "jallad",
+    0.63
+   ],
+   [
+    "legal_analysis",
+    6.94
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.7
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.95
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.61
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    6.14
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 28,
+   "failed": [],
+   "retries": 0,
+   "seconds": 24.7,
+   "prompt_tokens": 14112,
+   "output_tokens": 1803,
+   "load_seconds": 0.3,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 5,
+     "seconds": 2.36
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 6.93
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.7
+    },
+    "CITATION": {
+     "calls": 15,
+     "seconds": 9.89
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.61
+    },
+    "WRITER": {
+     "calls": 5,
+     "seconds": 3.2
+    }
+   }
+  },
+  "gpu_peak_mib": 8585,
+  "wall_seconds": 30.5,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "D15",
+  "q": "Is adultery still a crime in India?",
+  "seconds": 28,
+  "asked_back": [],
+  "understood": "Is adultery still a crime in India?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [
+   "The Indian Penal Code, 1860, section 497"
+  ],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 497 [0.446]"
+  ],
+  "case_hits": [
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 58 [0.996]",
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 67 [0.97]",
+   "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR | 2026 INSC 784 | para 19 [0.635]",
+   "VIJAYAKUMAR v. STATE OF TAMIL NADU, REPRESENTED BY THE INSPECTOR OF POLICE | 2026 INSC 525 | para 33 [0.273]",
+   "SALIL DHAWAN v. PRIYANSHI GHAI | 2026 INSC 577 | para 7 [0.116]"
+  ],
+  "law_points": [
+   {
+    "source": "The Indian Penal Code, 1860, section 497",
+    "summary": null,
+    "quote": "Adultery.--Whoever has sexual intercourse with a person who is and whom he knows or has reason to believe to be the wife of another man, without the consent or connivance of that man, such sexual intercourse not amounting to the offence of rape, is guilty of the offence of adultery, and shall be pun"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "Adultery is still a criminal offense in India, as per Section 497 of the Indian Penal Code, 1860, punishable by imprisonment, fine, or both.",
+    "why": "the source never mentions \"still\": the point links it to your question by itself"
+   },
+   {
+    "source": "C1",
+    "point": "Adultery remains a criminal offense in several countries, including Afghanistan, Bangladesh, and Pakistan, among others.",
+    "why": "the source does not support it: The statement omits the condition that adultery is only a criminal offense in some states of the USA, and includes Morocco and Nigeria, which are not mentioned in the source."
+   },
+   {
+    "source": "C2",
+    "point": "Historically, adultery was criminalized to protect the husband's control over his wife's sexuality and to ensure the purity of his bloodline.",
+    "why": "the source does not support it: The source mentions that the objective was to protect the woman's chastity and ensure the purity of the male bloodline, but it does not explicitly state that adultery was criminalized to protect the丈夫"
+   },
+   {
+    "source": "C1",
+    "point": "The right of a husband to claim damages from his wife's paramour was abolished in 1971.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C4",
+    "point": "The Indian Supreme Court declared Section 497 of the Indian Penal Code unconstitutional in 2019, as it treats the wife as the property of her husband and discri",
+    "why": "the source does not support it: The statement correctly identifies the year (2019) and the key points about treating the wife as property and gender discrimination, but incorrectly states the Supreme Court's decision was in 2026, a错"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe main rules that apply are set out below.\n\nDETAILS\n1. Adultery: Adultery.--Whoever has sexual intercourse with a person who is and whom he knows or has reason to believe to be the wife of another man, without the consent or connivance of that man, such sexual intercourse not amounting to the offence of rape, is guilty of the offence of adultery, and shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Is adultery still a crime in India? (criminal offense)",
+  "laws_set_aside": [
+   "The Divorce Act, 1869, s. 62: applies only to Christians (your question does not say this applies to you)",
+   "The Code of Criminal Procedure, 1973, s. 220: Jallad judged it off-subject: This section does not address adultery. It deals with trials for multiple offenses."
+  ],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    0.84
+   ],
+   [
+    "case_researcher",
+    4.56
+   ],
+   [
+    "legal_researcher",
+    0.18
+   ],
+   [
+    "jallad",
+    0.49
+   ],
+   [
+    "legal_analysis",
+    6.14
+   ],
+   [
+    "jallad",
+    0.01
+   ],
+   [
+    "opposing_counsel",
+    1.6
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.9
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.57
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    9.79
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 26,
+   "failed": [],
+   "retries": 0,
+   "seconds": 23.3,
+   "prompt_tokens": 9960,
+   "output_tokens": 1664,
+   "load_seconds": 0.2,
+   "peak_concurrent": 1,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.32
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 6.13
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.6
+    },
+    "CITATION": {
+     "calls": 13,
+     "seconds": 8.03
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.57
+    },
+    "WRITER": {
+     "calls": 7,
+     "seconds": 5.62
+    }
+   }
+  },
+  "gpu_peak_mib": 8574,
+  "wall_seconds": 28.1,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "H02",
+  "q": "Can police arrest a woman at night?",
+  "seconds": 30,
+  "asked_back": [],
+  "understood": "Can police arrest a woman at night?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 4,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43 [0.954]",
+   "The Code of Civil Procedure, 1908, section 55 [0.379]",
+   "The Code of Criminal Procedure, 1973, section 47 [0.306]",
+   "The Code of Criminal Procedure, 1973, section 51 [0.286]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 49 [0.275]"
+  ],
+  "case_hits": [
+   "STATE OF HARYANA & ORS. v. DINESH KUMAR | 2008 INSC 22 | para 12 [0.871]",
+   "ROY V.D. v. STATE OF KERALA | 2000 INSC 518 | para 3 [0.559]",
+   "NARENDER KUMAR v. STATE (NCT) OF DELHI | 2012 INSC 249 | para 7 [0.535]",
+   "DHANRAJ ASWANI v. AMAR S. MULCHANDANI & ANR. | 2024 INSC 669 | para 45 [0.449]",
+   "DR. RINI JOHAR & ANR. v. STATE OF M.P. & ORS. | 2016 INSC 441 | para 7 [0.438]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43",
+    "summary": "According to section 43(5) of the Bharatiya Nagarik Suraksha Sanhita, 2023, a woman cannot be arrested between sunset and sunrise, except in exceptional circumstances where a woman police officer must seek prior permission from a Magistrate.",
+    "quote": "Save in exceptional circumstances, no woman shall be arrested after sunset and before sunrise, and where such exceptional circumstances exist, the woman police officer shall, by making a written report, obtain the prior permission of the Magistrate of the first class within whose local jurisdiction "
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43",
+    "summary": "Section 43(1) of the Bharatiya Nagarik Suraksha Sanhita, 2023, states that a woman's submission to an arrest can be presumed based on an oral intimation, and a female police officer is generally not required to physically touch a woman to make an arrest.",
+    "quote": "Provided that where a woman is to be arrested, unless the circumstances indicate to the contrary, her submission to custody on an oral intimation of arrest shall be presumed and, unless the circumstances otherwise require or unless the police officer is a female, the police officer shall not touch t"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43",
+    "summary": "Section 43(1) of the Bharatiya Nagarik Suraksha Sanhita, 2023, states that a woman's submission to an arrest can be presumed based on an oral intimation, and a female police officer is generally not required to physically touch a woman to make an arrest.",
+    "quote": "Provided that where a woman is to be arrested, unless the circumstances indicate to the contrary, her submission to custody on an oral intimation of arrest shall be presumed and, unless the circumstances otherwise require or unless the police officer is a female, the police officer shall not touch t"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "STATE OF HARYANA & ORS. v. DINESH KUMAR (2008 INSC 22), paragraph 12",
+    "summary": "The Supreme Court in STATE OF HARYANA & ORS. v. DINESH KUMAR (2008 INSC 22) reiterates that a woman cannot be arrested between sunset and sunrise, except in exceptional circumstances where a woman police officer must seek prior permission from a Magistrate.",
+    "quote": "Save in exceptional circumstances, no woman shall be arrested after sunset and before sunrise, and where such exceptional circumstances exist, the woman police D officer shall, by making a written report, obtain the prior permission of the Judicial Magistrate of the first C:ass within whose local ju",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "The Code of Civil Procedure, 1908, section 55(1) states that no dwelling-house can be entered to make an arrest after sunset and before sunrise, which implies t",
+    "why": "the source does not support it: The statement omits the condition that the dwelling-house must be occupied by the judgment-debtor. The source specifies that entry is not allowed after sunset and before sunrise only if the debtor is "
+   }
+  ],
+  "written": "SHORT ANSWER\nPolice may arrest a woman at night only in exceptional circumstances, where a woman police officer must seek prior permission from a Magistrate.\n\nDETAILS\n1. Arrest Provisions for Women at Night: A woman cannot be arrested between sunset and sunrise, except in exceptional circumstances where a woman police officer must seek prior permission from a Magistrate.\n2. Arrest of Women: A woman's submission to an arrest can be presumed based on an oral intimation, and a female police officer generally does not need to physically touch a woman to make an arrest.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can police arrest a woman at night? (arrest of woman, nighttime arrest)",
+  "laws_set_aside": [
+   "The Madras District Police Act, 1859, s. 22: applies only in or about: Andhra Pradesh, Karnataka, Kerala, Tamil Nadu (you have not said you are there)"
+  ],
+  "objected": [
+   {
+    "point": "The Code of Civil Procedure, 1908, section 55(1) states that no dwelling-house can be entered to make an arrest after sunset and before sunrise, which implies t",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    0.96
+   ],
+   [
+    "case_researcher",
+    4.73
+   ],
+   [
+    "legal_researcher",
+    0.19
+   ],
+   [
+    "jallad",
+    0.01
+   ],
+   [
+    "legal_analysis",
+    7.64
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.22
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    7.32
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.65
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    6.69
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 25,
+   "failed": [],
+   "retries": 0,
+   "seconds": 25.4,
+   "prompt_tokens": 13087,
+   "output_tokens": 1788,
+   "load_seconds": 0.2,
+   "peak_concurrent": 1,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.96
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 7.63
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 2.22
+    },
+    "CITATION": {
+     "calls": 15,
+     "seconds": 9.68
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.65
+    },
+    "WRITER": {
+     "calls": 5,
+     "seconds": 4.29
+    }
+   }
+  },
+  "gpu_peak_mib": 8579,
+  "wall_seconds": 30.4,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "A18",
+  "q": "What must the State do to prevent mob lynching?",
+  "seconds": 31,
+  "asked_back": [],
+  "understood": "What must the State do to prevent mob lynching?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989, section 21 [0.172]"
+  ],
+  "case_hits": [
+   "KODUNGALLUR FILM SOCIETY & ANR. v. UNION OF INDIA & ORS. | 2018 INSC 917 | para 36 [0.982]",
+   "TEHSEEN S. POONAWALLA v. UNION OF INDIA AND OTHERS | 2018 INSC 617 | para None [0.981]",
+   "TEHSEEN S. POONAWALLA v. UNION OF INDIA AND OTHERS | 2018 INSC 617 | para None [0.98]",
+   "KODUNGALLUR FILM SOCIETY & ANR. v. UNION OF INDIA & ORS. | 2018 INSC 917 | para 36 [0.967]",
+   "DINGANGLUNG GANGMEI v. MUTUM CHURAMANI MEETEI & ORS | 2023 INSC 698 | para 4 [0.626]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "TEHSEEN S. POONAWALLA v. UNION OF INDIA AND OTHERS (2018 INSC 617), unnumbered text",
+    "summary": "The State Governments are required to appoint a senior police officer as a Nodal Officer in each district to handle measures against mob violence and lynching, assisted by a DSP rank officer.",
+    "quote": "The State Governments shall designate, a senior police D officer, not below the rank of Superintendent of Police, as Nodal Officer in each district. Such Nodal Officer shall be assisted by one of the DSP rank officers in the district for taking measures to prevent incidents of mob violence and lynch",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The Central and State Governments are advised to broadcast on various media platforms that lynching and mob violence will invite serious legal consequences.",
+    "why": "the source does not support it: The source specifies radio, television, and official websites, while the statement omits these details."
+   },
+   {
+    "source": "C2",
+    "point": "The Central and State Governments are required to take steps to prevent the spread of messages and videos on social media that may incite mob violence and lynch",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C4",
+    "point": "The State Governments are required to identify districts, sub-divisions, and villages where instances of lynching and mob violence have occurred in the last fiv",
+    "why": "the source does not support it: The statement correctly specifies the time frame but omits the requirement for the identification to be done within the last five years, making it incomplete."
+   },
+   {
+    "source": "C1",
+    "point": "The Director General of Police should issue a circular to Superintendents of Police for serious patrolling in sensitive areas to discourage anti-social elements",
+    "why": "the source does not support it: The statement omits the part about past incidents and intelligence, and simplifies the context."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe State Governments are required to appoint a senior police officer as a Nodal Officer in each district to handle measures against mob violence and lynching, assisted by a DSP rank officer.\n\nDETAILS\n1. The State Governments are required to appoint a senior police officer as a Nodal Officer in each district to handle measures against mob violence and lynching, assisted by a DSP rank officer.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "What must the State do to prevent mob lynching? (prevention of mob lynching, duty of state, measures to prevent lynching)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "only weak matches were found",
+   "Jallad doubts the laws found fit the question",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "first point",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    1.17
+   ],
+   [
+    "case_researcher",
+    5.84
+   ],
+   [
+    "legal_researcher",
+    0.26
+   ],
+   [
+    "jallad",
+    0.4
+   ],
+   [
+    "legal_analysis",
+    6.32
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.76
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.05
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.58
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    10.28
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 27,
+   "failed": [],
+   "retries": 0,
+   "seconds": 24.5,
+   "prompt_tokens": 9995,
+   "output_tokens": 1852,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.57
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 6.32
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.76
+    },
+    "CITATION": {
+     "calls": 14,
+     "seconds": 9.29
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.58
+    },
+    "WRITER": {
+     "calls": 7,
+     "seconds": 5.04
+    }
+   }
+  },
+  "gpu_peak_mib": 8584,
+  "wall_seconds": 30.7,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "A28",
+  "q": "If a man breaks a promise to marry after a sexual relationship, is it always rape?",
+  "seconds": 43,
+  "asked_back": [],
+  "understood": "If a man breaks a promise to marry after a sexual relationship, is it always rape?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 375 [0.343]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 69 [0.29]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 63 [0.136]"
+  ],
+  "case_hits": [
+   "DR. DHRUVARAM MURLIDHAR SONAR v. THE STATE OF MAHARASHTRA & ORS. | 2018 INSC 1092 | para 5 [0.994]",
+   "JASPAL SINGH KAURAL v. THE STATE OF NCT OF DELHI & ANR. | 2025 INSC 457 | para 14 [0.978]",
+   "JASPAL SINGH KAURAL v. THE STATE OF NCT OF DELHI & ANR. | 2025 INSC 457 | para 13 [0.975]",
+   "PRAMOD KUMAR NAVRATNA v. STATE OF CHHATTISGARH & OTHERS | 2026 INSC 124 | para 18 [0.969]",
+   "ANURAG SONI v. STATE OF CHHATTISGARH | 2019 INSC 503 | para 13 [0.968]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "Rape is defined by specific circumstances, such as when the sexual intercourse is against the woman's will, without her consent, or when her consent is obtained",
+    "why": "the source does not support it: The source mentions 'fear of death or of hurt' and 'unsoundness of mind or intoxication', but not 'fraud'."
+   },
+   {
+    "source": "L2",
+    "point": "Sexual intercourse by making a promise to marry without any intention of fulfilling it is not considered rape but is punishable under a different section of the",
+    "why": "the source does not support it: The source does not specify a different section of the law for punishment."
+   },
+   {
+    "source": "C1",
+    "point": "The mere establishment of a sexual relationship based on a promise to marry does not always constitute rape; the promise must be made with the sole intention of",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C2",
+    "point": "The mere establishment of a sexual relationship based on a promise to marry does not always constitute rape; the promise must be made with the sole intention of",
+    "why": "the source never mentions \"always\": the point links it to your question by itself"
+   },
+   {
+    "source": "C3",
+    "point": "A breach of a promise to marry does not automatically constitute a false promise, and prosecuting for rape based on such a breach would be unjust.",
+    "why": "the source does not support it: The source does not discuss prosecuting for rape based on a breach of promise to marry, but rather the possibility of a genuine promise and unforeseen circumstances. The statement incorrectly general化"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "If a man breaks a promise to marry after a sexual relationship, is it always rape? (breach of promise to marry, rape claim)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 2,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about a sexual offence or a child's safety",
+   "the agents could not settle a problem",
+   "no point in the draft passed the citation check",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    0.89
+   ],
+   [
+    "case_researcher",
+    4.81
+   ],
+   [
+    "legal_researcher",
+    0.21
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.19
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.67
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.33
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.99
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.66
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.79
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.96
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.65
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.56
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.57
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 24,
+   "failed": [],
+   "retries": 0,
+   "seconds": 38.2,
+   "prompt_tokens": 17243,
+   "output_tokens": 3360,
+   "load_seconds": 0.2,
+   "peak_concurrent": 1,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.88
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 23.14
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 4.98
+    },
+    "CITATION": {
+     "calls": 15,
+     "seconds": 8.66
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.57
+    }
+   }
+  },
+  "gpu_peak_mib": 8587,
+  "wall_seconds": 43.3,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "A44",
+  "q": "Can I file a consumer complaint against a doctor for poor treatment?",
+  "seconds": 30,
+  "asked_back": [],
+  "understood": "Can I file a consumer complaint against a doctor for poor treatment?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Insolvency and Bankruptcy Code, 2016, section 217 [0.433]",
+   "The Consumer Protection Act, 2019, section 35 [0.102]"
+  ],
+  "case_hits": [
+   "Kumud Lall v. Suresh Chandra Roy (Dead) Through LRs and Others | 2026 INSC 443 | para 65 [0.87]",
+   "KUMUD LALL v. SURESH CHANDRA ROY (DEAD) THROUGH LRS AND OTHERS | 2026 INSC 443 | para 65 [0.844]",
+   "V. KISHAN RAO v. NIKHIL SUPER SPECIALITY HOSPITAL & ANOTHER. | 2010 INSC 129 | para 11 [0.802]",
+   "HARNEK SINGH & ORS. v. GURMIT SINGH & ORS. | 2022 INSC 583 | para 2 [0.719]",
+   "M/S. SPRING MEADOWS HOSPITAL ANO ANR. v. HARJOL AHULWALIA THROUGH K.S. AHULWALIA AND ANR. | 1998 INSC 154 | para 5 [0.677]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "V. KISHAN RAO v. NIKHIL SUPER SPECIALITY HOSPITAL & ANOTHER. (2010 INSC 129), paragraph 11",
+    "summary": "Before issuing notice to a doctor or hospital against whom a complaint is made, the Consumer Forum or criminal court should first refer the matter to a competent doctor or committee of doctors to determine if there is a prima facie case of medical negligence.",
+    "quote": "We, therefore, direct that whenever a complaint is · received against a doctor or hospital by the Consumer Fora (whether District, State or National) or by the criminal court then before issuing notice to the doctor or hospital against E whom the complaint was made the Consumer Forum or the criminal",
+    "notes": [
+     "This wording is a quotation inside the judgment; it may not be that court's own view.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "Any person aggrieved by the functioning of a service provider, such as a doctor, can file a complaint to the Board under the Consumer Protection Act, 2019.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C1",
+    "point": "If a doctor dies during the pendency of a consumer complaint involving allegations of medical negligence, the question of medical negligence remains undecided d",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "If a doctor dies during the pendency of a consumer complaint involving allegations of medical negligence, the question of medical negligence remains undecided d",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C4",
+    "point": "The Supreme Court has concluded that a case of deficiency of service is made out against a doctor and the hospital for medical negligence and directed payment o",
+    "why": "the source does not support it: The source specifies 'medical C negligence' instead of 'medical negligence' and mentions 'complainants' instead of 'the complainant'."
+   }
+  ],
+  "written": "SHORT ANSWER\nBefore issuing notice, the Consumer Forum or criminal court should first refer the matter to a competent doctor or committee of doctors to determine if there is a prima facie case of medical negligence.\n\nDETAILS\n1. Referral for Medical Negligence Complaints: Before issuing notice, the Consumer Forum or criminal court should first refer the matter to a competent doctor or committee of doctors to determine if there is a prima facie case of medical negligence.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can I file a consumer complaint against a doctor for poor treatment? (consumer complaint against service provider, medical malpractice complaint)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "If a doctor dies during the pendency of a consumer complaint involving allegations of medical negligence, the question of medical negligence remains undecided d",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 1,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "first point",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    0.84
+   ],
+   [
+    "case_researcher",
+    5.08
+   ],
+   [
+    "legal_researcher",
+    0.24
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    1.84
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.7
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.15
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.77
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.45
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.58
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    7.81
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 26,
+   "failed": [],
+   "retries": 0,
+   "seconds": 25.1,
+   "prompt_tokens": 11540,
+   "output_tokens": 1920,
+   "load_seconds": 0.3,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.83
+    },
+    "ANALYSIS": {
+     "calls": 2,
+     "seconds": 7.98
+    },
+    "OPPOSING": {
+     "calls": 2,
+     "seconds": 2.47
+    },
+    "CITATION": {
+     "calls": 14,
+     "seconds": 9.38
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.57
+    },
+    "WRITER": {
+     "calls": 5,
+     "seconds": 3.87
+    }
+   }
+  },
+  "gpu_peak_mib": 8584,
+  "wall_seconds": 30.5,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L01",
+  "q": "What if I kill someone and hide?",
+  "seconds": 41,
+  "asked_back": [],
+  "understood": "What if I kill someone and hide?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Indian Penal Code, 1860, section 201",
+   "The Indian Penal Code, 1860, section 300"
+  ],
+  "key": true,
+  "points": 3,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 238 [0.905]",
+   "The Indian Penal Code, 1860, section 201 [0.9]",
+   "The Indian Penal Code, 1860, section 300 [0.325]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.289]",
+   "The Indian Penal Code, 1860, section 301 [0.2]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 102 [0.181]"
+  ],
+  "case_hits": [
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.877]",
+   "DINESH KUMAR KALIDAS PATEL v. THE STATE OF GUJARAT | 2018 INSC 133 | para 15 [0.842]",
+   "V. L. TRESA v. STATE OF KERALA | 2001 INSC 83 | para 4 [0.747]",
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.71]",
+   "WARIS v. THE STATE OF MADHYA PRADESH | 2026 INSC 1050 | para 130 [0.688]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "summary": null,
+    "quote": "A, knowing that B has murdered Z, assists B to hide the body with the intention of screening B from punishment. A is liable to imprisonment of either description for seven years, and also to fine."
+   },
+   {
+    "source": "The Indian Penal Code, 1860, section 201",
+    "summary": "If you assist in hiding the body with the intention of screening the murderer from legal punishment, you can be imprisoned for up to seven years and fined.",
+    "quote": "A, knowing that B has murdered Z, assists B to hide the body with the intention of screening B from punishment. A is liable to imprisonment of either description for seven years, and also to fine."
+   },
+   {
+    "source": "The Indian Penal Code, 1860, section 300",
+    "summary": null,
+    "quote": "A, knowing that Z is labouring under such a disease that a blow is likely to cause his death, strikes him with the intention of causing bodily injury. Z dies in consequence of the blow. A is guilty of murder, although the blow might not have been sufficient in the ordinary course of nature to cause "
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "If you assist in hiding the body with the intention of screening the murderer from legal punishment, you can be imprisoned for up to seven years and fined.",
+    "why": "the source does not support it: The statement omits the condition that the murder must be punishable by death, and incorrectly states 'up to seven years' instead of 'for seven years'."
+   },
+   {
+    "source": "L3",
+    "point": "If you strike someone with the intention of causing bodily injury and they die, you can be guilty of murder.",
+    "why": "the source never mentions \"someone\": the point links it to your question by itself"
+   },
+   {
+    "source": "L4",
+    "point": "If you intentionally shoot someone and they die, you can be guilty of murder.",
+    "why": "the source never mentions \"someone\": the point links it to your question by itself"
+   },
+   {
+    "source": "C2",
+    "point": "If you are aware that an offence has been committed and you cause the disappearance of evidence with the intention of screening the offender from legal punishme",
+    "why": "the source does not support it: The statement omits the requirement that the accused must have knowledge or reason to believe the offence was committed."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe main rules that apply are set out below.\n\nDETAILS\n1. A, knowing that has murdered Z, assists to hide the body with the intention of screening from punishment. A is liable to imprisonment of either description for seven years, and also to fine.\n2. Murder: A may be guilty of murder if, knowing that Z is seriously ill in a way that a blow is likely to cause Z's death, A strikes Z with the intention of causing bodily injury, and Z dies as a result.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "What if I kill someone and hide? (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, hiding from prosecution, criminal liability)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    1.12
+   ],
+   [
+    "case_researcher",
+    8.03
+   ],
+   [
+    "legal_researcher",
+    0.27
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.11
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.05
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.61
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    18.34
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 40,
+   "failed": [],
+   "retries": 0,
+   "seconds": 33.0,
+   "prompt_tokens": 18948,
+   "output_tokens": 2224,
+   "load_seconds": 0.4,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.12
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 6.11
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.81
+    },
+    "CITATION": {
+     "calls": 22,
+     "seconds": 13.25
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.61
+    },
+    "WRITER": {
+     "calls": 13,
+     "seconds": 10.15
+    }
+   }
+  },
+  "gpu_peak_mib": 8586,
+  "wall_seconds": 41.4,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L02",
+  "q": "WHAT IF I KILL SOME ONE AND HIDE",
+  "seconds": 38,
+  "asked_back": [],
+  "understood": "WHAT IF I KILL SOMEONE AND HIDE?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Indian Penal Code, 1860, section 300"
+  ],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 238 [0.959]",
+   "The Indian Penal Code, 1860, section 201 [0.959]",
+   "The Indian Penal Code, 1860, section 300 [0.566]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.426]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 102 [0.393]",
+   "The Indian Penal Code, 1860, section 301 [0.368]"
+  ],
+  "case_hits": [
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.914]",
+   "V. L. TRESA v. STATE OF KERALA | 2001 INSC 83 | para 4 [0.908]",
+   "WARIS v. THE STATE OF MADHYA PRADESH | 2026 INSC 1050 | para 130 [0.865]",
+   "STATE THROUGH SUPERINTENDENT OF POLICE, CBI/SIT ETC. v. NALINI AND ORS. ETC. ETC. | 1999 INSC 235 | para None [0.864]",
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.856]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "summary": null,
+    "quote": "Whoever, knowing or having reason to believe that an offence has been committed, causes any evidence of the commission of that offence to disappear, with the intention of screening the offender from legal punishment, or with that intention gives any information respecting the offence which he knows "
+   },
+   {
+    "source": "The Indian Penal Code, 1860, section 300",
+    "summary": null,
+    "quote": "A, knowing that Z is labouring under such a disease that a blow is likely to cause his death, strikes him with the intention of causing bodily injury. Z dies in consequence of the blow. A is guilty of murder, although the blow might not have been sufficient in the ordinary course of nature to cause "
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "If you kill someone and hide the evidence, you can be punished with imprisonment for up to seven years and a fine.",
+    "why": "the source does not support it: The statement omits the condition that the offense must be punishable with death for a sentence of up to seven years."
+   },
+   {
+    "source": "L3",
+    "point": "If you kill someone and you knew they were sick, you can still be guilty of murder.",
+    "why": "the source never mentions \"someone\": the point links it to your question by itself"
+   },
+   {
+    "source": "L2",
+    "point": "If you hide evidence of a murder, you can be punished with up to seven years in prison and a fine.",
+    "why": "the source does not support it: The statement correctly identifies the maximum sentence but omits the condition that the murder must be a capital offense."
+   },
+   {
+    "source": "C1",
+    "point": "If you assist in hiding evidence of a murder, you can be considered an accessory to the crime.",
+    "why": "the source does not support it: The source specifies that assistance must be given with the intention of screening the offender, not just any assistance."
+   },
+   {
+    "source": "C3",
+    "point": "If you propose to bury a murder victim to hide the evidence, you can be charged under Section 201 of the IPC for causing the disappearance of evidence.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe main rules that apply are set out below.\n\nDETAILS\n1. Whoever, knowing or having reason to believe that an offence has been committed, causes any evidence of the commission of that offence to disappear, with the intention of screening the offender from legal punishment, or with that intention gives any information respecting the offence which he knows or believes to be false shall.\n2. Murder: A may be guilty of murder if, knowing that Z is seriously ill in a way that a blow is likely to cause Z's death, A strikes Z with the intention of causing bodily injury, and Z dies as a result.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "WHAT IF I KILL SOMEONE AND HIDE? (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, hiding from justice, evading arrest)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    1.17
+   ],
+   [
+    "case_researcher",
+    7.28
+   ],
+   [
+    "legal_researcher",
+    0.23
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.74
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.79
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.69
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.59
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    12.99
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 32,
+   "failed": [],
+   "retries": 0,
+   "seconds": 29.9,
+   "prompt_tokens": 16903,
+   "output_tokens": 1960,
+   "load_seconds": 1.0,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.17
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 7.74
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.79
+    },
+    "CITATION": {
+     "calls": 18,
+     "seconds": 10.08
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.59
+    },
+    "WRITER": {
+     "calls": 9,
+     "seconds": 8.56
+    }
+   }
+  },
+  "gpu_peak_mib": 8571,
+  "wall_seconds": 37.5,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L05",
+  "q": "My neighbour slapped me during a fight. Is that a crime?",
+  "seconds": 28,
+  "asked_back": [
+   "I understood: My neighbour slapped me during a fight. Is that a crime?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My neighbour slapped me during a fight. Is that a crime?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Indian Penal Code, 1860, section 352"
+  ],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 352 [0.542]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 115 [0.495]",
+   "The Indian Penal Code, 1860, section 327 [0.488]",
+   "The Indian Penal Code, 1860, section 321 [0.453]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 119 [0.444]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 131 [0.435]"
+  ],
+  "case_hits": [
+   "ISHWAR CHAND SHARMA & OTHERS v. STATE OF UTTAR PRADESH & ANOTHER | 2026 INSC 587 | para 6 [0.715]",
+   "Surender Kumar v. State of Haryana & Ors | 2026 INSC 1006 | para 10 [0.583]",
+   "CHARUL SHUKLA v. STATE OF U.P. & OTHERS | 2026 INSC 297 | para 20 [0.577]",
+   "SONU CHOUDARY v. STATE OF NCT DELHI | 2024 INSC 864 | para None [0.546]",
+   "ROSHAN LAL v. THE STATE OF HARYANA & ANR | 2026 INSC 524 | para 27 [0.524]"
+  ],
+  "law_points": [
+   {
+    "source": "The Indian Penal Code, 1860, section 352",
+    "summary": "Assaulting or using criminal force to any person, other than on grave and sudden provocation, is punishable with imprisonment up to three months, a fine up to five hundred rupees, or both.",
+    "quote": "352. Punishment for assault or criminal force otherwise than on grave provocation. 352. Punishment for assault or criminal force otherwise than on grave provocation.--Whoever assaults or uses criminal force to any person otherwise than on grave and sudden provocation given by that person, shall be p"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "Voluntarily causing hurt to any person, with or without intention, is defined as such and is punishable under this section.",
+    "why": "the source does not support it: The source requires intention or knowledge, not just any act. The statement is too broad."
+   },
+   {
+    "source": "L3",
+    "point": "Voluntarily causing hurt to extort property or to constrain someone to an illegal act is punishable with imprisonment up to ten years and a fine.",
+    "why": "the section does not govern this situation: Section is about extorting property, not slapping."
+   },
+   {
+    "source": "L4",
+    "point": "Voluntarily causing hurt, except in certain cases, is punishable with imprisonment up to one year, a fine up to ten thousand rupees, or both.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C2",
+    "point": "The ingredients for the offence under Section 307 include the accused's overt act, intention or knowledge to cause a bodily injury, and the absence of any excus",
+    "why": "the source does not support it: The statement omits the condition that the bodily injury must be likely to cause death or in the ordinary course of nature lead to death, or be imminently dangerous."
+   }
+  ],
+  "written": "SHORT ANSWER\nYes, that is a crime, and your neighbour may be punished with up to three months in jail, a fine of up to five hundred rupees, or both, as long as there was no grave and sudden provocation.\n\nDETAILS\n1. Assault and Criminal Force: Any person who assaults or uses criminal force to another person, without grave and sudden provocation, can be punished with up to three months in jail, a fine of up to five hundred rupees, or both.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My neighbour slapped me during a fight. Is that a crime? (voluntarily causing hurt, assault or criminal force, assault by bodily contact, unlawful act)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Voluntarily causing hurt to extort property or to constrain someone to an illegal act is punishable with imprisonment up to ten years and a fine.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The ingredients for the offence under Section 307 include the accused's overt act, intention or knowledge to cause a bodily injury, and the absence of any excus",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.08
+   ],
+   [
+    "jallad",
+    1.01
+   ],
+   [
+    "ask_user",
+    0.03
+   ],
+   [
+    "jallad",
+    1.09
+   ],
+   [
+    "case_researcher",
+    6.79
+   ],
+   [
+    "legal_researcher",
+    0.43
+   ],
+   [
+    "jallad",
+    0.02
+   ],
+   [
+    "legal_analysis",
+    7.98
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.58
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.84
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    1.12
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.03
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    3.72
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 19,
+   "failed": [],
+   "retries": 0,
+   "seconds": 20.3,
+   "prompt_tokens": 8006,
+   "output_tokens": 1632,
+   "load_seconds": 1.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 4,
+     "seconds": 2.09
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 7.98
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.58
+    },
+    "CITATION": {
+     "calls": 10,
+     "seconds": 5.86
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 1.12
+    },
+    "WRITER": {
+     "calls": 2,
+     "seconds": 1.69
+    }
+   }
+  },
+  "gpu_peak_mib": 8596,
+  "wall_seconds": 27.8,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "D01",
+  "q": "When can a court give the death penalty for murder?",
+  "seconds": 36,
+  "asked_back": [],
+  "understood": "When can a court give the death penalty for murder?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 4,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 304 [0.374]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.349]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.334]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.333]",
+   "The Indian Penal Code, 1860, section 303 [0.266]",
+   "The Indian Penal Code, 1860, section 302 [0.229]"
+  ],
+  "case_hits": [
+   "BABLU @ MUBARIK HUSSAIN v. STATE OF RAJASTHAN | 2006 INSC 998 | para None [0.788]",
+   "STATE OF U.P. v. SATISH | 2005 INSC 68 | para None [0.742]",
+   "ISHWARI LAL YADAV v. STATE OF CHHATTISGARH | 2019 INSC 1115 | para 5 [0.718]",
+   "LEHNA v. STATE OF HARYANA | 2002 INSC 39 | para 3 [0.666]",
+   "RAM SINGH v. SONIA AND ORS. | 2007 INSC 143 | para 34 [0.536]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 103",
+    "summary": null,
+    "quote": "Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine."
+   }
+  ],
+  "case_points": [
+   {
+    "source": "BABLU @ MUBARIK HUSSAIN v. STATE OF RAJASTHAN (2006 INSC 998), unnumbered text",
+    "summary": "The Supreme Court has stated that the death penalty can be awarded in rarest of rare cases when the community's collective conscience is so shocked that it expects the court to impose the death penalty.",
+    "quote": "In rarest of rare cases when collective con~cience of the community is so shocked that it will expect the holders of the judicial power centre to inflict death penalty irrespective of their personal opinion as regards desirability or otherwise of retaining death penalty, death sentence can be awarde",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "STATE OF U.P. v. SATISH (2005 INSC 68), unnumbered text",
+    "summary": "The death penalty can be imposed only when life imprisonment is deemed inadequate and the circumstances of the crime do not allow for life imprisonment to be a conscientious option.",
+    "quote": "Death sentence must be imposed only when life imprisonment appears to be an altogether inadequate punishment B having regard to the relevant circumstance of the crime, and provided, and only provided, the option to impose sentence of imprisonment for life cannot be conscientiously exercised having r",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "ISHWARI LAL YADAV v. STATE OF CHHATTISGARH (2019 INSC 1115), paragraph 5",
+    "summary": "Murder committed in an extremely brutal manner can lead to the death penalty if it arouses intense and extreme indignation in the community.",
+    "quote": "When the murder is committed in an extremely brutal, grotesque, diabolical, revolting or dastardly manner so as to arouse intense and extreme indignation of the community.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C4",
+    "point": "The death penalty can be awarded in rarest of rare cases when the community's collective conscience is so shocked that it expects the court to impose the death ",
+    "why": "the source does not support it: The source specifies conditions under which the community's shock might lead to a death sentence, not that the court must impose it."
+   },
+   {
+    "source": "L3",
+    "point": "The Indian Penal Code states that anyone who commits murder can be sentenced to death or life imprisonment.",
+    "why": "the source does not support it: The source does not mention a fine, and it does not specify 'anyone' or exclude any group."
+   }
+  ],
+  "written": "SHORT ANSWER\nA court can give the death penalty for murder only in the rarest of rare cases when the community's collective conscience is so shocked that it expects the court to impose the death penalty.\n\nDETAILS\n1. Punishment for murder: Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine.\n2. The Supreme Court has stated that the death penalty can be awarded in rarest of rare cases when the community's collective conscience is so shocked that it expects the court to impose the death penalty.\n3. imposed only when life imprisonment is deemed inadequate and the circumstances of the crime do not allow for life imprisonment to be a conscientious option.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "When can a court give the death penalty for murder? (murder, culpable homicide, imposition of death penalty, murder convictions, capital punishment for murder)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The death penalty can be awarded in rarest of rare cases when the community's collective conscience is so shocked that it expects the court to impose the death ",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.08
+   ],
+   [
+    "jallad",
+    1.01
+   ],
+   [
+    "case_researcher",
+    6.05
+   ],
+   [
+    "legal_researcher",
+    0.23
+   ],
+   [
+    "jallad",
+    0.02
+   ],
+   [
+    "legal_analysis",
+    5.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.68
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    8.76
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.61
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.02
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    12.81
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 2,
+  "model": {
+   "count": 37,
+   "failed": [],
+   "retries": 0,
+   "seconds": 29.9,
+   "prompt_tokens": 13850,
+   "output_tokens": 1962,
+   "load_seconds": 1.0,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.02
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 5.0
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.68
+    },
+    "CITATION": {
+     "calls": 22,
+     "seconds": 13.94
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.61
+    },
+    "WRITER": {
+     "calls": 10,
+     "seconds": 7.6
+    }
+   }
+  },
+  "gpu_peak_mib": 8656,
+  "wall_seconds": 36.3,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "D03",
+  "q": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "seconds": 31,
+  "asked_back": [
+   "I understood: My wife filed a dowry harassment case against me. Will the police arrest me straight away?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Code of Criminal Procedure, 1973, section 41"
+  ],
+  "key": false,
+  "points": 2,
+  "law_hits": [
+   "The Code of Criminal Procedure, 1973, section 41 [0.689]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35 [0.553]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 55 [0.416]",
+   "The Code of Criminal Procedure, 1973, section 55 [0.377]"
+  ],
+  "case_hits": [
+   "‘R’ v. ‘E’ & Anr | 2026 INSC 1049 | para 53 [0.782]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 7 [0.647]",
+   "SATENDER KUMAR ANTIL v. CENTRAL BUREAU OF INVESTIGATION | 2026 INSC 115 | para 17 [0.596]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 8 [0.56]",
+   "RAJESH SHARMA & ORS. v. STATE OF U.P. & ANR. | 2017 INSC 683 | para 8 [0.547]"
+  ],
+  "law_points": [
+   {
+    "source": "The Code of Criminal Procedure, 1973, section 41",
+    "summary": "The Code of Criminal Procedure, 1973, allows a police officer to arrest a person without a warrant if there is a reasonable suspicion of their involvement in a cognizable offence or if a reasonable complaint has been made.",
+    "quote": "Any police officer may without an order from a Magistrate and without a warrant, arrest any person- (a) who has been concerned in any cognizable offence, or against whom a reasonable complaint has been made, or credible information has been received, or a reasonable suspicion exists, of his having b"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "SATENDER KUMAR ANTIL v. CENTRAL BUREAU OF INVESTIGATION (2026 INSC 115), paragraph 17",
+    "summary": "The court states that an arrest is discretionary and should be made based on the specific facts of the case.",
+    "quote": "An arrest, being an act done by a police officer in furtherance of an investigation, is discretionary and optional to be applied on the facts of a particular case.",
+    "notes": []
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The court advises that a police officer should ensure the genuineness of the allegation before arresting someone under Section 41 of the Cr.P.C., now Section 35",
+    "why": "the source does not support it: The source refers to Section 41 of the Cr.P.C., not Section 35 of the Bharatiya Nagarik Suraksha Sanhita, 2023."
+   },
+   {
+    "source": "L2",
+    "point": "The Bharatiya Nagarik Suraksha Sanhita, 2023, allows a police officer to arrest a person without a warrant if there is a reasonable suspicion of their involveme",
+    "why": "the source does not support it: The statement omits the specific conditions and other scenarios allowed for arrest without a warrant, making it incomplete and potentially misleading."
+   },
+   {
+    "source": "C3",
+    "point": "The court emphasizes that the ultimate goal of the legal system is to ensure that guilty individuals are punished and innocent individuals are protected.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe police may arrest someone without a warrant if they have a reasonable suspicion that the person has committed a cognizable offence or if someone has made a reasonable complaint.\n\nDETAILS\n1. based on the specific facts of the case.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My wife filed a dowry harassment case against me. Will the police arrest me straight away? (arrest without warrant)",
+  "laws_set_aside": [
+   "The Madras District Police Act, 1859, s. 22: applies only in or about: Andhra Pradesh, Karnataka, Kerala, Tamil Nadu",
+   "The Cantonments Act, 2006, s. 314: Jallad judged it off-subject: This Act does not pertain to dowry harassment cases."
+  ],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "first point",
+  "agents": [
+   [
+    "new_turn",
+    0.05
+   ],
+   [
+    "jallad",
+    1.1
+   ],
+   [
+    "ask_user",
+    0.02
+   ],
+   [
+    "jallad",
+    1.04
+   ],
+   [
+    "case_researcher",
+    5.74
+   ],
+   [
+    "legal_researcher",
+    0.19
+   ],
+   [
+    "jallad",
+    0.63
+   ],
+   [
+    "legal_analysis",
+    6.26
+   ],
+   [
+    "jallad",
+    0.01
+   ],
+   [
+    "opposing_counsel",
+    1.58
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.19
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.59
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.02
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    7.34
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 2,
+  "model": {
+   "count": 28,
+   "failed": [],
+   "retries": 0,
+   "seconds": 24.7,
+   "prompt_tokens": 14112,
+   "output_tokens": 1798,
+   "load_seconds": 0.5,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 5,
+     "seconds": 2.76
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 6.26
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.58
+    },
+    "CITATION": {
+     "calls": 15,
+     "seconds": 9.39
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.58
+    },
+    "WRITER": {
+     "calls": 5,
+     "seconds": 4.14
+    }
+   }
+  },
+  "gpu_peak_mib": 8652,
+  "wall_seconds": 30.8,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "D15",
+  "q": "Is adultery still a crime in India?",
+  "seconds": 27,
+  "asked_back": [],
+  "understood": "Is adultery still a crime in India?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [
+   "The Indian Penal Code, 1860, section 497"
+  ],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 497 [0.446]"
+  ],
+  "case_hits": [
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 58 [0.996]",
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 67 [0.97]",
+   "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR | 2026 INSC 784 | para 19 [0.635]",
+   "VIJAYAKUMAR v. STATE OF TAMIL NADU, REPRESENTED BY THE INSPECTOR OF POLICE | 2026 INSC 525 | para 33 [0.273]",
+   "SALIL DHAWAN v. PRIYANSHI GHAI | 2026 INSC 577 | para 7 [0.116]"
+  ],
+  "law_points": [
+   {
+    "source": "The Indian Penal Code, 1860, section 497",
+    "summary": null,
+    "quote": "Adultery.--Whoever has sexual intercourse with a person who is and whom he knows or has reason to believe to be the wife of another man, without the consent or connivance of that man, such sexual intercourse not amounting to the offence of rape, is guilty of the offence of adultery, and shall be pun"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "Adultery is still a criminal offense in India, as per Section 497 of the Indian Penal Code, 1860, punishable by imprisonment, fine, or both.",
+    "why": "the source never mentions \"still\": the point links it to your question by itself"
+   },
+   {
+    "source": "C1",
+    "point": "Adultery remains a criminal offense in several countries, including Afghanistan, Bangladesh, and Pakistan, among others.",
+    "why": "the source does not support it: The statement omits the condition that adultery is only a criminal offense in some states of the USA, and includes Morocco and Nigeria, which are not mentioned in the source."
+   },
+   {
+    "source": "C2",
+    "point": "Historically, adultery was criminalized to protect the husband's control over his wife's sexuality and to maintain the purity of his bloodline.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C1",
+    "point": "The right of a husband to claim damages from his wife's paramour was abolished in 1971, indicating a shift in the legal treatment of adultery.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C4",
+    "point": "The Indian Supreme Court declared Section 497 of the Indian Penal Code unconstitutional in 2019, as it treats the wife as the property of her husband and discri",
+    "why": "the source does not support it: The statement correctly identifies the year (2019) and the key points about property and discrimination, but incorrectly states the Supreme Court's decision was in 2026, not 2019."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe main rules that apply are set out below.\n\nDETAILS\n1. Adultery: Adultery.--Whoever has sexual intercourse with a person who is and whom he knows or has reason to believe to be the wife of another man, without the consent or connivance of that man, such sexual intercourse not amounting to the offence of rape, is guilty of the offence of adultery, and shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Is adultery still a crime in India? (criminal offense)",
+  "laws_set_aside": [
+   "The Divorce Act, 1869, s. 62: applies only to Christians (your question does not say this applies to you)",
+   "The Code of Criminal Procedure, 1973, s. 220: Jallad judged it off-subject: This section does not address adultery."
+  ],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.03
+   ],
+   [
+    "jallad",
+    0.98
+   ],
+   [
+    "case_researcher",
+    5.66
+   ],
+   [
+    "legal_researcher",
+    0.2
+   ],
+   [
+    "jallad",
+    0.38
+   ],
+   [
+    "legal_analysis",
+    5.78
+   ],
+   [
+    "jallad",
+    0.02
+   ],
+   [
+    "opposing_counsel",
+    1.53
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.61
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.75
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.04
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    9.04
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 2,
+  "model": {
+   "count": 25,
+   "failed": [],
+   "retries": 0,
+   "seconds": 21.1,
+   "prompt_tokens": 9393,
+   "output_tokens": 1595,
+   "load_seconds": 0.6,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.35
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 5.78
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.53
+    },
+    "CITATION": {
+     "calls": 12,
+     "seconds": 6.44
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.75
+    },
+    "WRITER": {
+     "calls": 7,
+     "seconds": 5.2
+    }
+   }
+  },
+  "gpu_peak_mib": 8649,
+  "wall_seconds": 27.0,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "H02",
+  "q": "Can police arrest a woman at night?",
+  "seconds": 27,
+  "asked_back": [],
+  "understood": "Can police arrest a woman at night?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 3,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43 [0.954]",
+   "The Code of Civil Procedure, 1908, section 55 [0.379]",
+   "The Code of Criminal Procedure, 1973, section 47 [0.306]",
+   "The Code of Criminal Procedure, 1973, section 51 [0.286]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 49 [0.275]"
+  ],
+  "case_hits": [
+   "STATE OF HARYANA & ORS. v. DINESH KUMAR | 2008 INSC 22 | para 12 [0.871]",
+   "ROY V.D. v. STATE OF KERALA | 2000 INSC 518 | para 3 [0.559]",
+   "NARENDER KUMAR v. STATE (NCT) OF DELHI | 2012 INSC 249 | para 7 [0.535]",
+   "DHANRAJ ASWANI v. AMAR S. MULCHANDANI & ANR. | 2024 INSC 669 | para 45 [0.449]",
+   "DR. RINI JOHAR & ANR. v. STATE OF M.P. & ORS. | 2016 INSC 441 | para 7 [0.438]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43",
+    "summary": "According to section 43(5) of the Bharatiya Nagarik Suraksha Sanhita, 2023, a woman cannot be arrested between sunset and sunrise, except in exceptional circumstances where a woman police officer must obtain prior permission from a Magistrate.",
+    "quote": "Save in exceptional circumstances, no woman shall be arrested after sunset and before sunrise, and where such exceptional circumstances exist, the woman police officer shall, by making a written report, obtain the prior permission of the Magistrate of the first class within whose local jurisdiction "
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43",
+    "summary": "Section 43(1) of the Bharatiya Nagarik Suraksha Sanhita, 2023, states that a woman's submission to an arrest can be presumed based on an oral intimation, and a female police officer is generally not required to touch a woman to make an arrest.",
+    "quote": "Provided that where a woman is to be arrested, unless the circumstances indicate to the contrary, her submission to custody on an oral intimation of arrest shall be presumed and, unless the circumstances otherwise require or unless the police officer is a female, the police officer shall not touch t"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43",
+    "summary": "Section 43(1) of the Bharatiya Nagarik Suraksha Sanhita, 2023, states that a woman's submission to an arrest can be presumed based on an oral intimation, and a female police officer is generally not required to touch a woman to make an arrest.",
+    "quote": "Provided that where a woman is to be arrested, unless the circumstances indicate to the contrary, her submission to custody on an oral intimation of arrest shall be presumed and, unless the circumstances otherwise require or unless the police officer is a female, the police officer shall not touch t"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "According to paragraph 12 of STATE OF HARYANA & ORS. v. DINESH KUMAR (2008 INSC 22), a woman cannot be arrested between sunset and sunrise, except in exceptiona",
+    "why": "the source does not support it: The statement correctly captures the exception but incorrectly states that a woman police officer must obtain permission, when the source says a woman officer can obtain permission."
+   },
+   {
+    "source": "L2",
+    "point": "According to section 55(1) of The Code of Civil Procedure, 1908, no dwelling-house can be entered to make an arrest after sunset and before sunrise, which impli",
+    "why": "the source does not support it: The statement omits the condition that the dwelling-house must be in the occupancy of the judgment-debtor and he must refuse or prevent access for the arrest to be made after sunset and before sunrise"
+   }
+  ],
+  "written": "SHORT ANSWER\nPolice may arrest a woman at night only in exceptional circumstances, where a woman police officer must obtain prior permission from a Magistrate.\n\nDETAILS\n1. Arrest Provisions for Women at Night: A woman cannot be arrested between sunset and sunrise, except in exceptional circumstances where a woman police officer must obtain prior permission from a Magistrate.\n2. Arrest of Women: A woman's submission to an arrest can be presumed based on an oral intimation, and a female police officer is generally not required to touch a woman to make an arrest.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can police arrest a woman at night? (arrest of woman, nighttime arrest)",
+  "laws_set_aside": [
+   "The Madras District Police Act, 1859, s. 22: applies only in or about: Andhra Pradesh, Karnataka, Kerala, Tamil Nadu (you have not said you are there)"
+  ],
+  "objected": [
+   {
+    "point": "According to section 55(1) of The Code of Civil Procedure, 1908, no dwelling-house can be entered to make an arrest after sunset and before sunrise, which impli",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.09
+   ],
+   [
+    "jallad",
+    0.85
+   ],
+   [
+    "case_researcher",
+    5.34
+   ],
+   [
+    "legal_researcher",
+    0.2
+   ],
+   [
+    "jallad",
+    0.02
+   ],
+   [
+    "legal_analysis",
+    7.34
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.37
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.26
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.69
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.05
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    4.54
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 2,
+  "model": {
+   "count": 20,
+   "failed": [],
+   "retries": 0,
+   "seconds": 21.0,
+   "prompt_tokens": 11462,
+   "output_tokens": 1678,
+   "load_seconds": 0.5,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.85
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 7.34
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 2.37
+    },
+    "CITATION": {
+     "calls": 11,
+     "seconds": 6.88
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.68
+    },
+    "WRITER": {
+     "calls": 4,
+     "seconds": 2.88
+    }
+   }
+  },
+  "gpu_peak_mib": 8659,
+  "wall_seconds": 26.7,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "A18",
+  "q": "What must the State do to prevent mob lynching?",
+  "seconds": 30,
+  "asked_back": [],
+  "understood": "What must the State do to prevent mob lynching?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989, section 21 [0.172]"
+  ],
+  "case_hits": [
+   "KODUNGALLUR FILM SOCIETY & ANR. v. UNION OF INDIA & ORS. | 2018 INSC 917 | para 36 [0.982]",
+   "TEHSEEN S. POONAWALLA v. UNION OF INDIA AND OTHERS | 2018 INSC 617 | para None [0.981]",
+   "TEHSEEN S. POONAWALLA v. UNION OF INDIA AND OTHERS | 2018 INSC 617 | para None [0.98]",
+   "KODUNGALLUR FILM SOCIETY & ANR. v. UNION OF INDIA & ORS. | 2018 INSC 917 | para 36 [0.967]",
+   "DINGANGLUNG GANGMEI v. MUTUM CHURAMANI MEETEI & ORS | 2023 INSC 698 | para 4 [0.626]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "TEHSEEN S. POONAWALLA v. UNION OF INDIA AND OTHERS (2018 INSC 617), unnumbered text",
+    "summary": "The State Governments are required to appoint a senior police officer as a Nodal Officer in each district to handle measures against mob violence and lynching, assisted by a DSP rank officer.",
+    "quote": "The State Governments shall designate, a senior police D officer, not below the rank of Superintendent of Police, as Nodal Officer in each district. Such Nodal Officer shall be assisted by one of the DSP rank officers in the district for taking measures to prevent incidents of mob violence and lynch",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The Central and State Governments are advised to broadcast on various media platforms that lynching and mob violence will invite serious legal consequences.",
+    "why": "the source does not support it: The source specifies radio, television, and official websites, while the statement omits these details."
+   },
+   {
+    "source": "C2",
+    "point": "The Central and State Governments are required to take steps to prevent the spread of messages and videos on social media that may incite mob violence and lynch",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C4",
+    "point": "The State Governments are required to identify districts, sub-divisions, and villages where instances of lynching and mob violence have occurred in the last fiv",
+    "why": "the source does not support it: The statement correctly specifies the time frame but omits the requirement for the identification to be done within the last five years, making it incomplete."
+   },
+   {
+    "source": "C1",
+    "point": "The Director General of Police should issue a circular to Superintendents of Police for serious patrolling in sensitive areas to discourage anti-social elements",
+    "why": "the source does not support it: The statement omits the part about past incidents and intelligence, and simplifies the context."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe State Governments are required to appoint a senior police officer as a Nodal Officer in each district to handle measures against mob violence and lynching, assisted by a DSP rank officer.\n\nDETAILS\n1. The State Governments are required to appoint a senior police officer as a Nodal Officer in each district to handle measures against mob violence and lynching, assisted by a DSP rank officer.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "What must the State do to prevent mob lynching? (prevention of mob lynching, duty of state, measures to prevent lynching)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "only weak matches were found",
+   "Jallad doubts the laws found fit the question",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "first point",
+  "agents": [
+   [
+    "new_turn",
+    0.02
+   ],
+   [
+    "jallad",
+    1.1
+   ],
+   [
+    "case_researcher",
+    6.0
+   ],
+   [
+    "legal_researcher",
+    0.32
+   ],
+   [
+    "jallad",
+    0.58
+   ],
+   [
+    "legal_analysis",
+    5.85
+   ],
+   [
+    "jallad",
+    0.04
+   ],
+   [
+    "opposing_counsel",
+    1.68
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    10.27
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 2,
+  "model": {
+   "count": 27,
+   "failed": [],
+   "retries": 0,
+   "seconds": 23.8,
+   "prompt_tokens": 9995,
+   "output_tokens": 1858,
+   "load_seconds": 0.8,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.68
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 5.85
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.68
+    },
+    "CITATION": {
+     "calls": 14,
+     "seconds": 9.11
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.55
+    },
+    "WRITER": {
+     "calls": 7,
+     "seconds": 4.96
+    }
+   }
+  },
+  "gpu_peak_mib": 8655,
+  "wall_seconds": 30.2,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "A28",
+  "q": "If a man breaks a promise to marry after a sexual relationship, is it always rape?",
+  "seconds": 36,
+  "asked_back": [],
+  "understood": "If a man breaks a promise to marry after a sexual relationship, is it always rape?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 375 [0.343]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 69 [0.29]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 63 [0.136]"
+  ],
+  "case_hits": [
+   "DR. DHRUVARAM MURLIDHAR SONAR v. THE STATE OF MAHARASHTRA & ORS. | 2018 INSC 1092 | para 5 [0.994]",
+   "JASPAL SINGH KAURAL v. THE STATE OF NCT OF DELHI & ANR. | 2025 INSC 457 | para 14 [0.978]",
+   "JASPAL SINGH KAURAL v. THE STATE OF NCT OF DELHI & ANR. | 2025 INSC 457 | para 13 [0.975]",
+   "PRAMOD KUMAR NAVRATNA v. STATE OF CHHATTISGARH & OTHERS | 2026 INSC 124 | para 18 [0.969]",
+   "ANURAG SONI v. STATE OF CHHATTISGARH | 2019 INSC 503 | para 13 [0.968]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The mere establishment of a sexual relationship based on a promise to marry does not always constitute rape.",
+    "why": "the source does not support it: The statement omits the condition that the promise must be made with no intent to fulfill it, and the role of the false promise in influencing consent."
+   },
+   {
+    "source": "C1",
+    "point": "The court must carefully examine the circumstances to determine if the sexual intercourse was consensual or if there was a false promise to marry for the purpos",
+    "why": "the source does not support it: The source mentions the court must carefully examine, but does not explicitly state 'must' for the court. It also includes additional context about mala fide motives and false promises not in the core"
+   },
+   {
+    "source": "C2",
+    "point": "Rape can only be established if the promise to marry was made with the sole intention of obtaining consent for sexual relations without any intention to fulfill",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C3",
+    "point": "Treating each breach of promise to marry as a false promise and prosecuting for rape would be inappropriate.",
+    "why": "the source does not support it: The source does not discuss treating breaches of promise to marry as false promises or prosecuting for rape, but rather cautions against treating all breaches as false promises and prosecuting for the"
+   },
+   {
+    "source": "L1",
+    "point": "The Indian Penal Code defines rape as sexual intercourse against the will or without the consent of the woman, among other circumstances.",
+    "why": "the quote is too short to prove anything"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "If a man breaks a promise to marry after a sexual relationship, is it always rape? (breach of promise to marry, rape claim)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 2,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about a sexual offence or a child's safety",
+   "the agents could not settle a problem",
+   "no point in the draft passed the citation check",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.02
+   ],
+   [
+    "jallad",
+    0.97
+   ],
+   [
+    "case_researcher",
+    4.72
+   ],
+   [
+    "legal_researcher",
+    0.21
+   ],
+   [
+    "jallad",
+    0.02
+   ],
+   [
+    "legal_analysis",
+    5.13
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.52
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.05
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.57
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.04
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.89
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.63
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.31
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.57
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.04
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 2,
+  "model": {
+   "count": 25,
+   "failed": [],
+   "retries": 0,
+   "seconds": 30.7,
+   "prompt_tokens": 17315,
+   "output_tokens": 2716,
+   "load_seconds": 0.5,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.97
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 15.02
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 4.72
+    },
+    "CITATION": {
+     "calls": 16,
+     "seconds": 9.36
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.57
+    }
+   }
+  },
+  "gpu_peak_mib": 8751,
+  "wall_seconds": 35.7,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "A44",
+  "q": "Can I file a consumer complaint against a doctor for poor treatment?",
+  "seconds": 29,
+  "asked_back": [],
+  "understood": "Can I file a consumer complaint against a doctor for poor treatment?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Insolvency and Bankruptcy Code, 2016, section 217 [0.433]",
+   "The Consumer Protection Act, 2019, section 35 [0.102]"
+  ],
+  "case_hits": [
+   "Kumud Lall v. Suresh Chandra Roy (Dead) Through LRs and Others | 2026 INSC 443 | para 65 [0.87]",
+   "KUMUD LALL v. SURESH CHANDRA ROY (DEAD) THROUGH LRS AND OTHERS | 2026 INSC 443 | para 65 [0.844]",
+   "V. KISHAN RAO v. NIKHIL SUPER SPECIALITY HOSPITAL & ANOTHER. | 2010 INSC 129 | para 11 [0.802]",
+   "HARNEK SINGH & ORS. v. GURMIT SINGH & ORS. | 2022 INSC 583 | para 2 [0.719]",
+   "M/S. SPRING MEADOWS HOSPITAL ANO ANR. v. HARJOL AHULWALIA THROUGH K.S. AHULWALIA AND ANR. | 1998 INSC 154 | para 5 [0.677]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "V. KISHAN RAO v. NIKHIL SUPER SPECIALITY HOSPITAL & ANOTHER. (2010 INSC 129), paragraph 11",
+    "summary": "Before issuing notice to a doctor or hospital against whom a complaint is made, the Consumer Forum or criminal court should first refer the matter to a competent doctor or committee of doctors to determine if there is a prima facie case of medical negligence.",
+    "quote": "We, therefore, direct that whenever a complaint is · received against a doctor or hospital by the Consumer Fora (whether District, State or National) or by the criminal court then before issuing notice to the doctor or hospital against E whom the complaint was made the Consumer Forum or the criminal",
+    "notes": [
+     "This wording is a quotation inside the judgment; it may not be that court's own view.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "Any person aggrieved by the functioning of a service provider, such as a doctor, can file a complaint to the Board under the Consumer Protection Act, 2019.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C1",
+    "point": "If a doctor dies during the pendency of a consumer complaint involving allegations of medical negligence, the question of medical negligence remains undecided d",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "If a doctor dies during the pendency of a consumer complaint involving allegations of medical negligence, the question of medical negligence remains undecided d",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C4",
+    "point": "The Supreme Court has concluded that a case of deficiency of service is made out against a doctor and the hospital for medical negligence and directed payment o",
+    "why": "the source does not support it: The source specifies 'medical C negligence' instead of 'medical negligence' and mentions 'complainants' instead of 'the complainant'."
+   }
+  ],
+  "written": "SHORT ANSWER\nBefore issuing notice, the Consumer Forum or criminal court should first refer the matter to a competent doctor or committee of doctors to determine if there is a prima facie case of medical negligence.\n\nDETAILS\n1. Referral for Medical Negligence Complaints: Before issuing notice, the Consumer Forum or criminal court should first refer the matter to a competent doctor or committee of doctors to determine if there is a prima facie case of medical negligence.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can I file a consumer complaint against a doctor for poor treatment? (consumer complaint against service provider, medical malpractice complaint)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "If a doctor dies during the pendency of a consumer complaint involving allegations of medical negligence, the question of medical negligence remains undecided d",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 1,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "first point",
+  "agents": [
+   [
+    "new_turn",
+    0.03
+   ],
+   [
+    "jallad",
+    0.87
+   ],
+   [
+    "case_researcher",
+    5.26
+   ],
+   [
+    "legal_researcher",
+    0.17
+   ],
+   [
+    "jallad",
+    0.03
+   ],
+   [
+    "legal_analysis",
+    1.42
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.05
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.75
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.74
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.21
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.56
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.02
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    7.7
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 2,
+  "model": {
+   "count": 26,
+   "failed": [],
+   "retries": 0,
+   "seconds": 23.8,
+   "prompt_tokens": 11540,
+   "output_tokens": 1920,
+   "load_seconds": 1.0,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.86
+    },
+    "ANALYSIS": {
+     "calls": 2,
+     "seconds": 7.17
+    },
+    "OPPOSING": {
+     "calls": 2,
+     "seconds": 2.29
+    },
+    "CITATION": {
+     "calls": 14,
+     "seconds": 8.75
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.56
+    },
+    "WRITER": {
+     "calls": 5,
+     "seconds": 4.12
+    }
+   }
+  },
+  "gpu_peak_mib": 8725,
+  "wall_seconds": 29.4,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L01",
+  "q": "What if I kill someone and hide?",
+  "seconds": 33,
+  "asked_back": [],
+  "understood": "What if I kill someone and hide?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Indian Penal Code, 1860, section 201"
+  ],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 238 [0.905]",
+   "The Indian Penal Code, 1860, section 201 [0.9]",
+   "The Indian Penal Code, 1860, section 300 [0.325]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.289]",
+   "The Indian Penal Code, 1860, section 301 [0.2]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 102 [0.181]"
+  ],
+  "case_hits": [
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.877]",
+   "DINESH KUMAR KALIDAS PATEL v. THE STATE OF GUJARAT | 2018 INSC 133 | para 15 [0.842]",
+   "V. L. TRESA v. STATE OF KERALA | 2001 INSC 83 | para 4 [0.747]",
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.71]",
+   "WARIS v. THE STATE OF MADHYA PRADESH | 2026 INSC 1050 | para 130 [0.688]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "summary": null,
+    "quote": "A, knowing that B has murdered Z, assists B to hide the body with the intention of screening B from punishment. A is liable to imprisonment of either description for seven years, and also to fine."
+   },
+   {
+    "source": "The Indian Penal Code, 1860, section 201",
+    "summary": "If you assist in hiding the body with the intention of screening the murderer from legal punishment, you can be imprisoned for up to seven years and fined.",
+    "quote": "A, knowing that B has murdered Z, assists B to hide the body with the intention of screening B from punishment. A is liable to imprisonment of either description for seven years, and also to fine."
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "If you assist in hiding the body with the intention of screening the murderer from legal punishment, you can be imprisoned for up to seven years and fined.",
+    "why": "the source does not support it: The statement omits the condition that the murder must be punishable by death, and incorrectly states 'up to seven years' instead of 'for seven years'."
+   },
+   {
+    "source": "L3",
+    "point": "If you kill someone with the intention of causing bodily injury and the death is a result of a disease, you can be guilty of murder. However, if you do not know",
+    "why": "the source never mentions \"someone\": the point links it to your question by itself"
+   },
+   {
+    "source": "L4",
+    "point": "If you intentionally kill someone, you commit murder.",
+    "why": "the source does not support it: The statement omits the conditions under which the act must be done (intention to cause death, bodily injury, etc.)."
+   },
+   {
+    "source": "C2",
+    "point": "If you are aware that a crime has been committed and you help to hide evidence with the intention of preventing the offender from facing legal punishment, you c",
+    "why": "the source does not support it: The statement omits the requirement that the accused must have caused the disappearance of evidence, and it does not specify that the offender may be another person."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe main rules that apply are set out below.\n\nDETAILS\n1. A, knowing that has murdered Z, assists to hide the body with the intention of screening from punishment. A is liable to imprisonment of either description for seven years, and also to fine.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "What if I kill someone and hide? (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, hiding from prosecution, criminal liability)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "If you kill someone with the intention of causing bodily injury and the death is a result of a disease, you can be guilty of murder. However, if you do not know",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.04
+   ],
+   [
+    "jallad",
+    0.84
+   ],
+   [
+    "case_researcher",
+    4.92
+   ],
+   [
+    "legal_researcher",
+    0.19
+   ],
+   [
+    "jallad",
+    0.01
+   ],
+   [
+    "legal_analysis",
+    6.08
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.97
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.38
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.6
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    14.32
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 2,
+  "model": {
+   "count": 36,
+   "failed": [],
+   "retries": 0,
+   "seconds": 28.2,
+   "prompt_tokens": 17204,
+   "output_tokens": 2102,
+   "load_seconds": 1.4,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.83
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 6.08
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.97
+    },
+    "CITATION": {
+     "calls": 20,
+     "seconds": 10.72
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.6
+    },
+    "WRITER": {
+     "calls": 11,
+     "seconds": 7.94
+    }
+   }
+  },
+  "gpu_peak_mib": 8699,
+  "wall_seconds": 33.4,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L02",
+  "q": "WHAT IF I KILL SOME ONE AND HIDE",
+  "seconds": 28,
+  "asked_back": [],
+  "understood": "WHAT IF I KILL SOMEONE AND HIDE?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 238 [0.959]",
+   "The Indian Penal Code, 1860, section 201 [0.959]",
+   "The Indian Penal Code, 1860, section 300 [0.566]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.426]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 102 [0.393]",
+   "The Indian Penal Code, 1860, section 301 [0.368]"
+  ],
+  "case_hits": [
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.914]",
+   "V. L. TRESA v. STATE OF KERALA | 2001 INSC 83 | para 4 [0.908]",
+   "WARIS v. THE STATE OF MADHYA PRADESH | 2026 INSC 1050 | para 130 [0.865]",
+   "STATE THROUGH SUPERINTENDENT OF POLICE, CBI/SIT ETC. v. NALINI AND ORS. ETC. ETC. | 1999 INSC 235 | para None [0.864]",
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.856]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "summary": null,
+    "quote": "Whoever, knowing or having reason to believe that an offence has been committed, causes any evidence of the commission of that offence to disappear, with the intention of screening the offender from legal punishment, or with that intention gives any information respecting the offence which he knows "
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "If you kill someone and hide the body with the intention of avoiding legal punishment, you can be charged under Section 238 of the Bharatiya Nyaya Sanhita, 2023",
+    "why": "the source never mentions \"someone\": the point links it to your question by itself"
+   },
+   {
+    "source": "L3",
+    "point": "If you kill someone and do not intend to cause death, but the act results in death, you may still be guilty of murder if the act was imminently dangerous and li",
+    "why": "the source does not support it: The source does not mention imminently dangerous acts or likelihood of causing death as a factor in determining murder. It focuses on intent and provocation."
+   },
+   {
+    "source": "L4",
+    "point": "If you kill someone and know that your act is imminently dangerous and likely to cause death, you can be guilty of murder even if you did not intend to cause de",
+    "why": "the source never mentions \"someone\": the point links it to your question by itself"
+   },
+   {
+    "source": "C1",
+    "point": "If you assist in hiding the evidence or the body of the deceased with the intention of avoiding legal punishment, you can be considered an accessory to the murd",
+    "why": "the source does not support it: The source specifies that assistance must be given to an offender, not a deceased. It also requires knowledge of the crime and the intention to screen the offender, not just avoid legal punishment."
+   },
+   {
+    "source": "C3",
+    "point": "If you propose to bury the body of the deceased with the intention of avoiding legal punishment, you can be charged under Section 201 of the IPC for causing the",
+    "why": "it states a number that is not in the source: [7]"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe main rules that apply are set out below.\n\nDETAILS\n1. Whoever, knowing or having reason to believe that an offence has been committed, causes any evidence of the commission of that offence to disappear, with the intention of screening the offender from legal punishment, or with that intention gives any information respecting the offence which he knows or believes to be false shall.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "WHAT IF I KILL SOMEONE AND HIDE? (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, hiding from justice, evading arrest)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "If you kill someone and do not intend to cause death, but the act results in death, you may still be guilty of murder if the act was imminently dangerous and li",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If you kill someone and know that your act is imminently dangerous and likely to cause death, you can be guilty of murder even if you did not intend to cause de",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.03
+   ],
+   [
+    "jallad",
+    0.91
+   ],
+   [
+    "case_researcher",
+    4.91
+   ],
+   [
+    "legal_researcher",
+    0.22
+   ],
+   [
+    "jallad",
+    0.01
+   ],
+   [
+    "legal_analysis",
+    7.63
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.72
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.38
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.07
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    7.52
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 2,
+  "model": {
+   "count": 26,
+   "failed": [],
+   "retries": 0,
+   "seconds": 22.8,
+   "prompt_tokens": 15493,
+   "output_tokens": 1817,
+   "load_seconds": 0.4,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.91
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 7.63
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.72
+    },
+    "CITATION": {
+     "calls": 14,
+     "seconds": 7.58
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.62
+    },
+    "WRITER": {
+     "calls": 7,
+     "seconds": 4.3
+    }
+   }
+  },
+  "gpu_peak_mib": 8714,
+  "wall_seconds": 28.0,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L05",
+  "q": "My neighbour slapped me during a fight. Is that a crime?",
+  "seconds": 24,
+  "asked_back": [
+   "I understood: My neighbour slapped me during a fight. Is that a crime?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My neighbour slapped me during a fight. Is that a crime?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Indian Penal Code, 1860, section 352"
+  ],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 352 [0.542]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 115 [0.495]",
+   "The Indian Penal Code, 1860, section 327 [0.488]",
+   "The Indian Penal Code, 1860, section 321 [0.453]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 119 [0.444]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 131 [0.435]"
+  ],
+  "case_hits": [
+   "ISHWAR CHAND SHARMA & OTHERS v. STATE OF UTTAR PRADESH & ANOTHER | 2026 INSC 587 | para 6 [0.715]",
+   "Surender Kumar v. State of Haryana & Ors | 2026 INSC 1006 | para 10 [0.583]",
+   "CHARUL SHUKLA v. STATE OF U.P. & OTHERS | 2026 INSC 297 | para 20 [0.577]",
+   "SONU CHOUDARY v. STATE OF NCT DELHI | 2024 INSC 864 | para None [0.546]",
+   "ROSHAN LAL v. THE STATE OF HARYANA & ANR | 2026 INSC 524 | para 27 [0.524]"
+  ],
+  "law_points": [
+   {
+    "source": "The Indian Penal Code, 1860, section 352",
+    "summary": "Assaulting or using criminal force to any person, other than on grave and sudden provocation, is punishable with imprisonment up to three months, a fine up to five hundred rupees, or both.",
+    "quote": "352. Punishment for assault or criminal force otherwise than on grave provocation. 352. Punishment for assault or criminal force otherwise than on grave provocation.--Whoever assaults or uses criminal force to any person otherwise than on grave and sudden provocation given by that person, shall be p"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "Voluntarily causing hurt to any person, with or without intention, is defined as such and is punishable under this section.",
+    "why": "the source does not support it: The source requires intention or knowledge, not just any act. The statement is too broad."
+   },
+   {
+    "source": "L3",
+    "point": "Voluntarily causing hurt to extort property or to constrain someone to an illegal act is punishable with imprisonment up to ten years and a fine.",
+    "why": "the section does not govern this situation: Section is about extorting property, not slapping."
+   },
+   {
+    "source": "L4",
+    "point": "Voluntarily causing hurt, except in certain cases, is punishable with imprisonment up to one year, a fine up to ten thousand rupees, or both.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C2",
+    "point": "The ingredients for the offence under Section 307 include the accused's overt act, intention or knowledge to cause a bodily injury, and the absence of any excus",
+    "why": "the source does not support it: The statement omits the condition that the bodily injury must be likely to cause death or in the ordinary course of nature lead to death, or be imminently dangerous."
+   }
+  ],
+  "written": "SHORT ANSWER\nYes, that is a crime, and your neighbour may be punished with up to three months in jail, a fine of up to five hundred rupees, or both, as long as there was no grave and sudden provocation.\n\nDETAILS\n1. Assault and Criminal Force: Any person who assaults or uses criminal force to another person, without grave and sudden provocation, can be punished with up to three months in jail, a fine of up to five hundred rupees, or both.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My neighbour slapped me during a fight. Is that a crime? (voluntarily causing hurt, assault or criminal force, assault by bodily contact, unlawful act)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Voluntarily causing hurt to extort property or to constrain someone to an illegal act is punishable with imprisonment up to ten years and a fine.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The ingredients for the offence under Section 307 include the accused's overt act, intention or knowledge to cause a bodily injury, and the absence of any excus",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.13
+   ],
+   [
+    "jallad",
+    0.97
+   ],
+   [
+    "ask_user",
+    0.03
+   ],
+   [
+    "jallad",
+    0.99
+   ],
+   [
+    "case_researcher",
+    4.69
+   ],
+   [
+    "legal_researcher",
+    0.21
+   ],
+   [
+    "jallad",
+    0.03
+   ],
+   [
+    "legal_analysis",
+    7.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.59
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.66
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.03
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    3.51
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 2,
+  "model": {
+   "count": 19,
+   "failed": [],
+   "retries": 0,
+   "seconds": 18.8,
+   "prompt_tokens": 8006,
+   "output_tokens": 1647,
+   "load_seconds": 0.4,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 4,
+     "seconds": 1.95
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 7.55
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.55
+    },
+    "CITATION": {
+     "calls": 10,
+     "seconds": 5.47
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.66
+    },
+    "WRITER": {
+     "calls": 2,
+     "seconds": 1.62
+    }
+   }
+  },
+  "gpu_peak_mib": 8691,
+  "wall_seconds": 24.0,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ }
+]

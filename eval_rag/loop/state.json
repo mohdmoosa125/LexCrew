@@ -1,0 +1,466 @@
+{
+ "next": 22,
+ "runs": [
+  {
+   "run": 1,
+   "set": "lay",
+   "result": "eval_rag\\results\\lay_20261202-014702.json",
+   "markdown": "eval_rag\\loop\\responses\\lay_20261202-014702.md",
+   "started": null,
+   "ended": "2026-12-02 03:35:49",
+   "summary": {
+    "law_found": "11/12",
+    "law_cited": "11/12",
+    "case_found": "11/12",
+    "case_cited": "11/12",
+    "key": "12/12",
+    "errors": 0,
+    "off_topic_answers": 1,
+    "no_checked_point": 1,
+    "median_seconds": 57,
+    "score_pct": 93
+   }
+  },
+  {
+   "run": 2,
+   "set": "holdout",
+   "result": "eval_rag\\results\\holdout_20261202-015931.json",
+   "markdown": "eval_rag\\loop\\responses\\holdout_20261202-015931.md",
+   "started": null,
+   "ended": "2026-12-02 03:35:49",
+   "summary": {
+    "law_found": "10/12",
+    "law_cited": "9/12",
+    "case_found": "10/12",
+    "case_cited": "5/12",
+    "key": "10/12",
+    "errors": 0,
+    "off_topic_answers": 4,
+    "no_checked_point": 0,
+    "median_seconds": 44,
+    "score_pct": 73
+   }
+  },
+  {
+   "run": 3,
+   "set": "areas",
+   "result": "eval_rag\\results\\areas_20261202-022600.json",
+   "markdown": "eval_rag\\loop\\responses\\areas_20261202-022600.md",
+   "started": null,
+   "ended": "2026-12-02 03:35:49",
+   "summary": {
+    "law_found": "46/50",
+    "law_cited": "45/50",
+    "case_found": "29/50",
+    "case_cited": "19/50",
+    "key": "41/50",
+    "errors": 0,
+    "off_topic_answers": 5,
+    "no_checked_point": 1,
+    "median_seconds": 50,
+    "score_pct": 72
+   }
+  },
+  {
+   "run": 4,
+   "set": "dev",
+   "result": "eval_rag\\results\\dev_20261202-033633.json",
+   "markdown": "eval_rag\\loop\\responses\\dev_20261202-033633.md",
+   "started": null,
+   "ended": "2026-12-02 04:05:48",
+   "summary": {
+    "law_found": "24/30",
+    "law_cited": "20/30",
+    "case_found": "21/30",
+    "case_cited": "10/30",
+    "key": "25/30",
+    "errors": 0,
+    "off_topic_answers": 2,
+    "no_checked_point": 2,
+    "median_seconds": 49,
+    "score_pct": 67
+   }
+  },
+  {
+   "run": 5,
+   "set": "areas",
+   "result": "eval_rag\\results\\areas_20261202-040550.json",
+   "markdown": "eval_rag\\loop\\responses\\areas_20261202-040550.md",
+   "started": "2026-12-02 04:05:48",
+   "ended": "2026-12-02 04:48:18",
+   "summary": {
+    "law_found": "46/50",
+    "law_cited": "45/50",
+    "case_found": "29/50",
+    "case_cited": "19/50",
+    "key": "40/50",
+    "errors": 0,
+    "off_topic_answers": 5,
+    "no_checked_point": 2,
+    "median_seconds": 49,
+    "score_pct": 72
+   }
+  },
+  {
+   "run": 6,
+   "set": "lay",
+   "result": "eval_rag\\results\\lay_20261202-044820.json",
+   "markdown": "eval_rag\\loop\\responses\\lay_20261202-044820.md",
+   "started": "2026-12-02 04:48:18",
+   "ended": "2026-12-02 04:59:28",
+   "summary": {
+    "law_found": "11/12",
+    "law_cited": "11/12",
+    "case_found": "12/12",
+    "case_cited": "12/12",
+    "key": "12/12",
+    "errors": 0,
+    "off_topic_answers": 1,
+    "no_checked_point": 0,
+    "median_seconds": 50,
+    "score_pct": 97
+   }
+  },
+  {
+   "run": 7,
+   "set": "holdout",
+   "result": "eval_rag\\results\\holdout_20261202-045929.json",
+   "markdown": "eval_rag\\loop\\responses\\holdout_20261202-045929.md",
+   "started": "2026-12-02 04:59:28",
+   "ended": "2026-12-02 05:09:48",
+   "summary": {
+    "law_found": "10/12",
+    "law_cited": "9/12",
+    "case_found": "10/12",
+    "case_cited": "5/12",
+    "key": "11/12",
+    "errors": 0,
+    "off_topic_answers": 4,
+    "no_checked_point": 0,
+    "median_seconds": 43,
+    "score_pct": 75
+   }
+  },
+  {
+   "run": 8,
+   "set": "dev",
+   "result": "eval_rag\\results\\dev_20261202-050949.json",
+   "markdown": "eval_rag\\loop\\responses\\dev_20261202-050949.md",
+   "started": "2026-12-02 05:09:48",
+   "ended": "2026-12-02 05:35:39",
+   "summary": {
+    "law_found": "24/30",
+    "law_cited": "20/30",
+    "case_found": "21/30",
+    "case_cited": "10/30",
+    "key": "24/30",
+    "errors": 0,
+    "off_topic_answers": 1,
+    "no_checked_point": 3,
+    "median_seconds": 49,
+    "score_pct": 66
+   }
+  },
+  {
+   "run": 9,
+   "set": "areas",
+   "result": "eval_rag\\results\\areas_20261202-053540.json",
+   "markdown": "eval_rag\\loop\\responses\\areas_20261202-053540.md",
+   "started": "2026-12-02 05:35:39",
+   "ended": "2026-12-02 06:17:49",
+   "summary": {
+    "law_found": "46/50",
+    "law_cited": "45/50",
+    "case_found": "29/50",
+    "case_cited": "19/50",
+    "key": "40/50",
+    "errors": 0,
+    "off_topic_answers": 5,
+    "no_checked_point": 2,
+    "median_seconds": 49,
+    "score_pct": 72
+   }
+  },
+  {
+   "run": 10,
+   "set": "lay",
+   "result": "eval_rag\\results\\lay_20261202-061750.json",
+   "markdown": "eval_rag\\loop\\responses\\lay_20261202-061750.md",
+   "started": "2026-12-02 06:17:49",
+   "ended": "2026-12-02 06:28:59",
+   "summary": {
+    "law_found": "11/12",
+    "law_cited": "11/12",
+    "case_found": "12/12",
+    "case_cited": "12/12",
+    "key": "12/12",
+    "errors": 0,
+    "off_topic_answers": 1,
+    "no_checked_point": 0,
+    "median_seconds": 50,
+    "score_pct": 97
+   }
+  },
+  {
+   "run": 11,
+   "set": "holdout",
+   "result": "eval_rag\\results\\holdout_20261202-062900.json",
+   "markdown": "eval_rag\\loop\\responses\\holdout_20261202-062900.md",
+   "started": "2026-12-02 06:28:59",
+   "ended": "2026-12-02 06:39:19",
+   "summary": {
+    "law_found": "10/12",
+    "law_cited": "9/12",
+    "case_found": "10/12",
+    "case_cited": "5/12",
+    "key": "11/12",
+    "errors": 0,
+    "off_topic_answers": 4,
+    "no_checked_point": 0,
+    "median_seconds": 42,
+    "score_pct": 75
+   }
+  },
+  {
+   "run": 12,
+   "set": "dev",
+   "result": "eval_rag\\results\\dev_20261202-063920.json",
+   "markdown": "eval_rag\\loop\\responses\\dev_20261202-063920.md",
+   "started": "2026-12-02 06:39:19",
+   "ended": "2026-12-02 07:05:09",
+   "summary": {
+    "law_found": "24/30",
+    "law_cited": "20/30",
+    "case_found": "21/30",
+    "case_cited": "10/30",
+    "key": "24/30",
+    "errors": 0,
+    "off_topic_answers": 1,
+    "no_checked_point": 3,
+    "median_seconds": 49,
+    "score_pct": 66
+   }
+  },
+  {
+   "run": 13,
+   "set": "areas",
+   "result": "eval_rag\\results\\areas_20261202-070510.json",
+   "markdown": "eval_rag\\loop\\responses\\areas_20261202-070510.md",
+   "started": "2026-12-02 07:05:09",
+   "ended": "2026-12-02 07:47:29",
+   "summary": {
+    "law_found": "46/50",
+    "law_cited": "45/50",
+    "case_found": "29/50",
+    "case_cited": "19/50",
+    "key": "40/50",
+    "errors": 0,
+    "off_topic_answers": 5,
+    "no_checked_point": 2,
+    "median_seconds": 49,
+    "score_pct": 72
+   }
+  },
+  {
+   "run": 14,
+   "set": "lay",
+   "result": "eval_rag\\results\\lay_20261202-074731.json",
+   "markdown": "eval_rag\\loop\\responses\\lay_20261202-074731.md",
+   "started": "2026-12-02 07:47:29",
+   "ended": "2026-12-02 07:58:59",
+   "summary": {
+    "law_found": "11/12",
+    "law_cited": "11/12",
+    "case_found": "12/12",
+    "case_cited": "12/12",
+    "key": "12/12",
+    "errors": 0,
+    "off_topic_answers": 1,
+    "no_checked_point": 0,
+    "median_seconds": 50,
+    "score_pct": 97
+   }
+  },
+  {
+   "run": 15,
+   "set": "holdout",
+   "result": "eval_rag\\results\\holdout_20261202-075900.json",
+   "markdown": "eval_rag\\loop\\responses\\holdout_20261202-075900.md",
+   "started": "2026-12-02 07:58:59",
+   "ended": "2026-12-02 08:09:30",
+   "summary": {
+    "law_found": "10/12",
+    "law_cited": "9/12",
+    "case_found": "10/12",
+    "case_cited": "5/12",
+    "key": "11/12",
+    "errors": 0,
+    "off_topic_answers": 4,
+    "no_checked_point": 0,
+    "median_seconds": 43,
+    "score_pct": 75
+   }
+  },
+  {
+   "run": 16,
+   "set": "dev",
+   "result": "eval_rag\\results\\dev_20261202-080931.json",
+   "markdown": "eval_rag\\loop\\responses\\dev_20261202-080931.md",
+   "started": "2026-12-02 08:09:30",
+   "ended": "2026-12-02 08:35:50",
+   "summary": {
+    "law_found": "24/30",
+    "law_cited": "20/30",
+    "case_found": "21/30",
+    "case_cited": "10/30",
+    "key": "24/30",
+    "errors": 0,
+    "off_topic_answers": 1,
+    "no_checked_point": 3,
+    "median_seconds": 49,
+    "score_pct": 66
+   }
+  },
+  {
+   "run": 17,
+   "set": "areas",
+   "result": "eval_rag\\results\\areas_20261202-083552.json",
+   "markdown": "eval_rag\\loop\\responses\\areas_20261202-083552.md",
+   "started": "2026-12-02 08:35:50",
+   "ended": "2026-12-02 09:18:10",
+   "summary": {
+    "law_found": "46/50",
+    "law_cited": "45/50",
+    "case_found": "29/50",
+    "case_cited": "19/50",
+    "key": "40/50",
+    "errors": 0,
+    "off_topic_answers": 5,
+    "no_checked_point": 2,
+    "median_seconds": 49,
+    "score_pct": 72
+   }
+  },
+  {
+   "run": 18,
+   "set": "lay",
+   "result": "eval_rag\\results\\lay_20261202-091811.json",
+   "markdown": "eval_rag\\loop\\responses\\lay_20261202-091811.md",
+   "started": "2026-12-02 09:18:10",
+   "ended": "2026-12-02 09:29:20",
+   "summary": {
+    "law_found": "11/12",
+    "law_cited": "11/12",
+    "case_found": "12/12",
+    "case_cited": "12/12",
+    "key": "12/12",
+    "errors": 0,
+    "off_topic_answers": 1,
+    "no_checked_point": 0,
+    "median_seconds": 50,
+    "score_pct": 97
+   }
+  },
+  {
+   "run": 19,
+   "set": "holdout",
+   "result": "eval_rag\\results\\holdout_20261202-093751.json",
+   "markdown": "eval_rag\\loop\\responses\\holdout_20261202-093751.md",
+   "started": "2026-12-02 09:37:50",
+   "ended": "2026-12-02 09:48:00",
+   "summary": {
+    "law_found": "10/12",
+    "law_cited": "9/12",
+    "case_found": "11/12",
+    "case_cited": "4/12",
+    "key": "10/12",
+    "errors": 0,
+    "off_topic_answers": 4,
+    "no_checked_point": 0,
+    "median_seconds": 45,
+    "score_pct": 73
+   }
+  },
+  {
+   "run": 20,
+   "set": "dev",
+   "result": "eval_rag\\results\\dev_20261202-094802.json",
+   "markdown": "eval_rag\\loop\\responses\\dev_20261202-094802.md",
+   "started": "2026-12-02 09:48:00",
+   "ended": "2026-12-02 10:14:40",
+   "summary": {
+    "law_found": "27/30",
+    "law_cited": "24/30",
+    "case_found": "22/30",
+    "case_cited": "5/30",
+    "key": "24/30",
+    "errors": 0,
+    "off_topic_answers": 3,
+    "no_checked_point": 3,
+    "median_seconds": 48,
+    "score_pct": 68
+   }
+  },
+  {
+   "run": 21,
+   "set": "areas",
+   "result": "eval_rag\\results\\areas_20261202-102412.json",
+   "markdown": "eval_rag\\loop\\responses\\areas_20261202-102412.md",
+   "started": "2026-12-02 10:24:11",
+   "ended": "2026-12-02 11:08:21",
+   "summary": {
+    "law_found": "47/50",
+    "law_cited": "46/50",
+    "case_found": "29/50",
+    "case_cited": "17/50",
+    "key": "45/50",
+    "errors": 0,
+    "off_topic_answers": 5,
+    "no_checked_point": 1,
+    "median_seconds": 51,
+    "score_pct": 74
+   }
+  },
+  {
+   "run": 22,
+   "set": "lay",
+   "result": "eval_rag\\results\\lay_20261202-110822.json",
+   "markdown": "eval_rag\\loop\\responses\\lay_20261202-110822.md",
+   "started": "2026-12-02 11:08:21",
+   "ended": "2026-12-02 11:20:31",
+   "summary": {
+    "law_found": "12/12",
+    "law_cited": "12/12",
+    "case_found": "11/12",
+    "case_cited": "11/12",
+    "key": "11/12",
+    "errors": 0,
+    "off_topic_answers": 1,
+    "no_checked_point": 0,
+    "median_seconds": 56,
+    "score_pct": 95
+   }
+  },
+  {
+   "run": 23,
+   "set": "holdout",
+   "result": "eval_rag\\results\\holdout_20261202-113033.json",
+   "markdown": "eval_rag\\loop\\responses\\holdout_20261202-113033.md",
+   "started": "2026-12-02 11:30:31",
+   "ended": "2026-12-02 11:40:42",
+   "summary": {
+    "law_found": "10/12",
+    "law_cited": "9/12",
+    "case_found": "10/12",
+    "case_cited": "7/12",
+    "key": "11/12",
+    "errors": 0,
+    "off_topic_answers": 4,
+    "no_checked_point": 0,
+    "median_seconds": 40,
+    "score_pct": 78
+   }
+  }
+ ],
+ "adopt_since": "20261202-033000"
+}

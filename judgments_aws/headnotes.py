@@ -15,7 +15,7 @@ import sqlite3
 import sys
 from pathlib import Path
 
-DB = Path(__file__).resolve().parent / "index" / "judgments.db"
+DB = Path(__file__).resolve().parent.parent / "library" / "judgments" / "judgments.db"
 
 LAW_REPORT = re.compile(                    # "[1987] 1 S.C.R. 1010" or the judges in brackets "[B.C. RAY AND X, JJ.]"
     r"S\.\s?C\.\s?R\.|SUPREME\s+COURT\s+R\w*PORTS"

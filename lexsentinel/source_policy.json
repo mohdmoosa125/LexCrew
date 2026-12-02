@@ -1,0 +1,108 @@
+{
+  "_comment": "Which web sites may supply documents for the law library, and how gaps are ranked. Edit to change the policy.",
+  "official": [
+    "indiacode.nic.in",
+    "indiacode.gov.in",
+    "egazette.gov.in",
+    "egazette.nic.in",
+    "sci.gov.in",
+    "main.sci.gov.in",
+    "api.sci.gov.in",
+    "judgments.ecourts.gov.in",
+    "ecourts.gov.in",
+    "legislative.gov.in",
+    "lddashboard.legislative.gov.in",
+    "mha.gov.in",
+    "meity.gov.in",
+    "mca.gov.in",
+    "indian-supreme-court-judgments.s3.amazonaws.com"
+  ],
+  "official_suffixes": [
+    ".gov.in",
+    ".nic.in"
+  ],
+  "discovery_only": [
+    "indiankanoon.org",
+    "prsindia.org",
+    "livelaw.in",
+    "barandbench.com",
+    "scconline.com",
+    "casemine.com",
+    "advocatekhoj.com",
+    "wikipedia.org"
+  ],
+  "min_documents_for_a_law_gap": 2,
+  "priority_weights": {
+    "kind": {
+      "act": 3.0,
+      "constitution": 3.0,
+      "rule": 1.5,
+      "regulation": 1.5,
+      "case": 1.0,
+      "provision": 1.0,
+      "notification": 0.5
+    },
+    "status": {
+      "potentially_missing": 1.0,
+      "ambiguous": 0.5,
+      "unresolved": 0.25,
+      "unsupported": 0.1,
+      "extraction_failure": 0.0
+    }
+  },
+  "sources": {
+    "indiacode": {
+      "hosts": [
+        "indiacode.gov.in"
+      ],
+      "automated_access_permitted": false,
+      "permission_reference": null,
+      "why": "India Code Terms of Use (read 2026-12-01, https://indiacode.gov.in/info/term-of-use): users must 'Not use any automated means to access the Portal for any purpose without our express written permission'. Official APIs are offered on API Setu (registration needed). Until written permission or an API registration is recorded here, use saved pages: python -m lexsentinel eye scan --snapshots <folder>.",
+      "min_seconds_between_requests": 10,
+      "timeout_seconds": 60,
+      "retries": 2,
+      "max_pages_per_scan": 5,
+      "scan_every_days": 7
+    },
+    "sc_opendata": {
+      "hosts": [
+        "indian-supreme-court-judgments.s3.amazonaws.com"
+      ],
+      "automated_access_permitted": true,
+      "permission_reference": "AWS Registry of Open Data, https://registry.opendata.aws/indian-supreme-court-judgments/ : public bucket for programmatic use, licence CC-BY-4.0 (checked 2026-11-30 when the library was built from it)",
+      "authenticity": "third-party copy of the Supreme Court's PDFs: discovery source; verify against sci.gov.in before relying on a text",
+      "min_seconds_between_requests": 5,
+      "timeout_seconds": 60,
+      "retries": 2,
+      "max_pages_per_scan": 6,
+      "scan_every_days": 7
+    },
+    "egazette": {
+      "hosts": [
+        "egazette.gov.in"
+      ],
+      "automated_access_permitted": false,
+      "permission_reference": null,
+      "why": "Read 2026-12-01: no Terms of Use, Copyright or Hyperlinking page; https://egazette.gov.in/robots.txt is absent (404); the Disclaimer (https://egazette.gov.in/Disclaimer.aspx) says nothing about automated access; no API (API Setu) or RSS. Search and 'Recent Uploads' work through browser sessions and form posts; direct PDFs (WriteReadData/<year>/<n>.pdf) download without a session. Not forbidden, not granted: kept OFF until the owner records a decision here. Mode today: Gazette PDFs already downloaded (eye scan --source egazette --snapshots <folder>).",
+      "min_seconds_between_requests": 10,
+      "timeout_seconds": 60,
+      "retries": 2,
+      "max_pages_per_scan": 3,
+      "scan_every_days": 7
+    },
+    "sci_gov_in": {
+      "hosts": [
+        "www.sci.gov.in",
+        "sci.gov.in",
+        "scr.sci.gov.in"
+      ],
+      "automated_access_permitted": false,
+      "permission_reference": null,
+      "why": "Read 2026-12-01: judgment search (https://www.sci.gov.in/judgements-case-no/) and the SCR portal (https://scr.sci.gov.in/scrsearch/, which replaced digiscr.sci.gov.in on 2025-05-08) are behind CAPTCHAs: never automated. Website Policies allow reproduction with acknowledgement and are silent on automated access; the site refused a plain programmatic request (HTTP 403). No API or RSS. No adapter is built; the Supreme Court is watched through the permitted AWS Open Data copy (sc_opendata). judgments.ecourts.gov.in: also behind a CAPTCHA."
+    }
+  },
+  "library": {
+    "acts_obtained": "2026-11-18",
+    "why": "File dates of the 861 Act PDFs in C:/RAG System/Central laws (checked 2026-12-01). The manifest's corpus_snapshot (2026-06-01) is not the download date: the library holds Acts enacted in August 2026. Update this when Acts are re-downloaded."
+  }
+}

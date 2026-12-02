@@ -22,6 +22,14 @@
 # Recorded demo videos
 /demo_video/
 /vendor/
+/finetune/vendor/
+/docs/demo_video/
+/docs/mindmap/cyber_*
+# All live data (2026-12-01): Acts, judgments, indexes, tickets, chat state
+/library/*
+!/library/judgments/
+/library/judgments/*
+!/library/judgments/overruled.json
 
 # Python
 __pycache__/
@@ -71,3 +79,19 @@ desktop.ini
 /finetune/distill/*.jsonl
 /finetune/distill/__pycache__/
 /traces/
+
+# BMAD helper tools (kept on disk, not part of the app)
+/.claude/
+/_bmad/
+
+# Old copies and backups kept by hand (several GB)
+/_archive/
+
+# 2026-12-02: test copies of other stores (8+ GB, junctions into data/) and a separately cloned repo
+/data_derived/
+/git legal data/
+# benchmark loop run-time files
+/eval_rag/loop/runner.pid
+/eval_rag/loop/current_run.pid
+/eval_rag/loop/STOP
+

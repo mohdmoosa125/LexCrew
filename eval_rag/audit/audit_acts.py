@@ -1,13 +1,13 @@
 """Read-only audit of the Acts store (data_v2): documents, hierarchy, chunks, vector and keyword index."""
 import json, sys, collections, re, hashlib, sqlite3, os, statistics
 sys.stdout.reconfigure(encoding="utf-8")
-R = r"c:/agentic AI/data_v2"
+R = r"c:/agentic AI/library/acts"
 C = collections.Counter
 docs = {d["source_file"]: d for d in map(json.loads, open(f"{R}/documents/documents.jsonl", encoding="utf-8"))}
 diag = {d["source_file"]: d for d in map(json.loads, open(f"{R}/provisions/structure_diagnostics.jsonl", encoding="utf-8"))}
 meta = json.load(open(f"{R}/indexes/full/index_meta.json"))
 chunks = [json.loads(l) for l in open(f"{R}/chunks/{meta['chunker_hash']}/chunks.jsonl", encoding="utf-8")]
-pdfs = sum(f.lower().endswith(".pdf") for f in os.listdir(r"c:/agentic AI/corpus"))
+pdfs = sum(f.lower().endswith(".pdf") for f in os.listdir(r"c:/agentic AI/library/acts_pdfs"))
 print(f"== A. DOCUMENTS: {len(docs)} | corpus PDFs: {pdfs}")
 print(" by type:", dict(C(d["document_type"] for d in docs.values())))
 print(" by hierarchy schema:", dict(C(d["hierarchy_schema"] for d in docs.values())))

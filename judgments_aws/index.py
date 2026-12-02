@@ -9,7 +9,17 @@ Safe to stop and start again: finished bundles are not redone.
 
     "C:/RAG System/.venv/Scripts/python.exe" judgments_aws/index.py build
     "C:/RAG System/.venv/Scripts/python.exe" judgments_aws/index.py report
+    "C:/RAG System/.venv/Scripts/python.exe" judgments_aws/index.py check-lock [seconds]
+
+build takes the library's single-writer lock (library_lock.py, index/library.lock) and refuses to start while
+LexSentinel or another build holds it. report only reads and takes no lock. check-lock takes the lock, prints
+"lock acquired", keeps it for the given seconds (default 0) and lets go, without touching the index.
 """
+import sys as _sys
+from pathlib import Path as _Path
+_HOME = _Path(__file__).resolve().parents[1]
+_sys.path[1:1] = [str(_p) for _p in [_HOME, _HOME / "core", *sorted((_HOME / "agents").glob("*"))]
+                  if _p.is_dir() and str(_p) not in _sys.path]      # the project, core/ and every agents/<name>/
 import json
 import os
 import sqlite3
@@ -27,9 +37,10 @@ import step3_judgment_search as step3                                       # no
 
 sys.path.insert(0, str(HERE))
 import headnotes                                                            # noqa: E402
+import library_lock                                                         # noqa: E402
 
-PARTS = HERE / "processed" / "parts"
-INDEX = HERE / "index"
+PARTS = HERE.parent / "library" / "judgments_processed" / "parts"
+INDEX = HERE.parent / "library" / "judgments"
 DB = INDEX / "judgments.db"
 VECTORS = INDEX / "vectors.f16"
 DIM = 768
@@ -157,8 +168,19 @@ def report():
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     what = sys.argv[1] if len(sys.argv) > 1 else ""
-    if what == "build":
-        build()
+    if what in ("build", "check-lock"):
+        try:
+            lock = library_lock.LibraryLock(what=f"judgments_aws/index.py {what}").acquire()
+        except library_lock.LibraryBusy as busy:
+            raise SystemExit(f"Not now: {busy}. Nothing was changed.")
+        try:
+            if what == "build":
+                build()
+            else:
+                print("lock acquired", flush=True)
+                time.sleep(float(sys.argv[2]) if len(sys.argv) > 2 else 0)
+        finally:
+            lock.release()
     elif what == "report":
         report()
     else:

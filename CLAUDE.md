@@ -18,20 +18,36 @@ computer only: local Ollama models, no paid service.
   (`<AGENT>_MODEL`). `llm.ask(agent, system, user, schema)` returns None when the model cannot be used.
   **`.env` is private: never print its values.**
 
-## Where the law is kept (one library, several stores)
+## Where the law is kept (one folder: `library/`, moved there 2026-12-01)
 
 | Store | Holds | Built by | Read by |
 |---|---|---|---|
-| `data_v2/` (JSONL) | Acts: documents, pages, provisions, chunks | `legal-rag ingest` (C:\RAG System) | `researchers.py` via `legal_rag` |
-| `data_v2/indexes/full/` | Acts vector index (Chroma) and keyword index (bm25s) | `legal-rag index --variant full` | same |
-| `judgments_aws/index/judgments.db` | SQLite: 38,404 Supreme Court cases, 1.15M pieces, keyword index | `judgments_aws/process.py`, `index.py` | `judgments_aws/search.py` (read-only) |
-| `judgments_aws/index/vectors.f16` | judgment vectors | `index.py` | same |
-| `judgments_all/` then `judgments_index/` | earlier 1,017 judgments of 2026 | `step2_judgments.py --all`, `step3_judgment_search.py build` | `AllJudgments` |
-| `review_queue/`, `saved_answers/` | lawyer tickets, approved answers (one JSON file each) | `review_queue.py` | web app |
+| `library/acts/` (JSONL) | Acts: documents, pages, provisions, chunks (was `data_v2/`) | `legal-rag ingest` (C:\RAG System) | `researchers.py` via `legal_rag` |
+| `library/acts/indexes/full/` | Acts vector index (Chroma) and keyword index (bm25s) | `legal-rag index --variant full` | same |
+| `library/acts_pdfs/` | the Act PDFs (was `corpus/`) | | |
+| `library/judgments/judgments.db` | SQLite: 38,404 Supreme Court cases, 1.15M pieces, keyword index, LexSentinel tables (was `judgments_aws/index/`) | `judgments_aws/process.py`, `index.py` | `judgments_aws/search.py` (read-only) |
+| `library/judgments/vectors.f16` | judgment vectors | `index.py` | same |
+| `library/judgments_raw/`, `library/judgments_processed/` | downloaded archives and parsed parts (were in `judgments_aws/`) | `fetch.py`, `process.py` | `index.py` |
+| `library/judgments_2026/` then `library/judgments_2026_index/` | earlier 1,017 judgments of 2026 (PDFs in `library/judgments_2026_pdfs/`) | `step2_judgments.py --all`, `step3_judgment_search.py build` | `AllJudgments` |
+| `library/lawyer_tickets/`, `library/saved_answers/` | lawyer tickets, approved answers (one JSON file each) | `review_queue.py` | web app |
 
 `judgments_v1/` and `data/` are older copies that no code reads. `corpus/` holds the Act PDFs. One embedding
 model (e5-base, from `legal_rag`) serves Acts and judgments. The earlier project in `C:\RAG System` is used as
 a library: treat it as read-only, except the owner-approved parser change listed at the end of this file.
+
+## Folder layout (2026-12-02)
+- Top level: `webapp.py` (the app), `jallad.py` (command line), `start_demo.bat`, `CLAUDE.md`.
+- `agents/<name>/`: each agent's code (nexus, lexscan, casetrace, insight, counterpoint, riskshield, scribe, lawyer_review).
+- `core/`: shared parts (llm, access, activity, tracing, checkpoints, health, settings_pages, coverage_pages, model_catalogue, lawyer).
+- `library/`: ALL data (Acts, judgments, indexes, lawyer tickets, saved answers, chat checkpoints, audit log, traces).
+- `library/source_data/`: the owner's archive, formerly `C:\Data` (its own git repo, INDEX.csv with sha256 per PDF; 11,489 PDFs of Acts, State laws, books, reports). LexSentinel maps old `C:\Data` paths here (`config.relocated`).
+- `library/source_data2/`: the owner's second archive, formerly `C:\gitdata\data2` (its own git repo; pdf/ and text/ about 33,500 PDFs + text, manifest.jsonl). Its exact duplicates were taken out (list: REMOVED_DUPLICATES.csv).
+- Both source archives were quality-filtered on 2026-12-02 (only readable English kept: 10,403 and 29,757 documents; the rest was deleted on the owner's instruction and can be restored from each archive's git history). See `library/README.md` and each archive's `QUALITY.csv`. Neither archive is ingested; `source_data2` is India Code material and waits for the owner's recorded permission (D23).
+- `tests/` (pytest, offline) and `tests/manual/` (older scripts that need Ollama). `judgments_aws/` holds the judgment pipeline scripts, incl. `step2_judgments.py`.
+- Every entry point adds the project, `core/` and every `agents/<name>/` to the import path (5-line snippet at the top). A new script that imports chatbot modules needs the same lines.
+- Models: every agent runs `qwen3:8b` (thinking off in `llm.py`).
+- Benchmark of 2026-12-02 (`eval_rag/benchmark/qwen3_8b_20261202.md`, 104 questions, graded by AI reviewing agents with the baseline's rubric, NOT by a lawyer): fully right 42%, partly right 34%, wrong 15%, refused 9% (baseline `qwen2.5:7b`, developer-graded: 37 / 27 / 12 / 25). Of the 60 not-right answers, 36 had the right source found and used.
+- `judgments_aws/` is CODE the chatbot imports (`search.py`, `leading.py`, `library_lock.py`): it was deleted by hand on 2026-12-02 and restored from the Recycle Bin. Do not remove it.
 
 ## Rules for any work here
 
@@ -49,7 +65,9 @@ a library: treat it as read-only, except the owner-approved parser change listed
   question-vs-point check without the passage (`analysis.answers_question`, yes/partly/no; only "no" fails).
   With the passage in view the model read the question from the passage.
 - Scribe's last step refuses an answer whose checked points do not answer the question (same check on the
-  whole answer). The reason is kept in `written["withheld"]` for the lawyer. Foreign-law questions are refused by code.
+  whole answer). Changed 2026-12-02: only when there is a single checked point; with two or more the answer is
+  kept with a warning (the benchmark showed correct answers refused: A03, A33, A39). Hindu family Acts are now
+  kept with a caution when the question names no religion (`jallad_brain.validate`). See `eval_rag/loop/REVIEW.md`. The reason is kept in `written["withheld"]` for the lawyer. Foreign-law questions are refused by code.
 - Counterpoint's objections are final (a "second look" withdrew only wrong objections). Scribe keeps a stricter
   support prompt than CiteProof. Reason fields have length caps (the model looped: "token repeat limit reached").
 - Regression sets: `run_eval.py lay` (everyday words, wrong country, missing data), `areas` (50 areas of law);
@@ -174,6 +192,19 @@ Any further parser change: test it in a sandbox on the whole corpus first (TESTI
 stop the app, then `legal-rag ingest` and `legal-rag index --variant full` with LEGAL_RAG_DATA_DIR / CORPUS_DIR
 pointed at `data_v2` / `corpus`.
 
+Second owner-approved change (2026-12-01 evening, for State law; not committed; backups `*.bak_before_state_law`):
+
+- `ocr.py` and `extract.py`: a new setting, `extraction.ocr.drop_legacy_indic_layer`, off by default. When it is on and a page's script is Indian but its text layer is Latin letters (a legacy font, or a publisher's English OCR of a Hindi scan), and Hindi OCR is not kept, the page's text is dropped. The page is labelled `legacy_font_layer:<script>`.
+- `structure.py`: a new setting, `layout.bare_number_alone`, off by default. In the headless form, a number alone on its line ("1.") counts as a Section when the next line starts like Section text.
+- `structure.py`: a new setting, `layout.end_of_body_after_enacting_formula`, off by default. When the enacting formula is near the start of a document, the end of the body is looked for only after it. This is for State gazettes, Karnataka especially, that print the Statement of Objects and Reasons before the Act.
+- Tests: 4 new tests in `tests/unit/ingest` (`test_ingest_ocr.py`, `test_ingest_structure.py`).
+- The live `configs/` was not changed, so `library/acts` behaves exactly as before.
+- The settings are switched on only in `_archive/configs_v3_sandbox/`. **That sandbox is the State-law library being prepared** (`_archive/data_v3_sandbox`, `_archive/corpus_v3_sandbox`), so do not delete it. See `docs/INGEST_V3_STATE_LAW.md`.
+  **Checked 2026-12-02: these three folders are no longer on disk** (the whole old `_archive` was removed some time
+  before 00:44 that night; it is not in the Recycle Bin). To rebuild the sandbox: the source PDFs are in
+  `library/source_data`, the duplicate decisions in `library/source_data/dedupe_v3`, the settings in the doc above.
+- Code changes are not part of the stage hash. After changing `structure.py`, bump `layout.sandbox_v3_structure_revision` in the sandbox config.
+
 More tests that must pass:
 - `"C:\RAG System\.venv\Scripts\python.exe" -B -m pytest tests/unit -q` run inside `C:\RAG System` (the parser)
 - `LEXSENTINEL_REAL=1` then `pytest lexsentinel/tests/test_real_library.py` (17 hand-verified cases)
@@ -216,3 +247,22 @@ More tests that must pass:
   `judgments_aws/index.py`, `process.py`, `step2_judgments.py` or `step3_judgment_search.py` runs. Those scripts still
   cannot see LexSentinel's lock: do not start them while LexSentinel runs.
 - Tests: `pytest lexsentinel/tests` (79) + `LEXSENTINEL_REAL=1` real-library set (35): all must pass.
+
+## Milestone 6 (2026-12-01 evening): the autonomous operations engine
+- Modes: `python -m lexsentinel observe | maintain | test [--tier full] | implement | validate [FIX] | cycle | tick | status`
+  and `schedule show|install|remove|enable|disable|run`. Guide: `docs/lexsentinel/AUTONOMOUS_OPERATIONS.md`.
+  Settings: `lexsentinel/ops_policy.json` (it cannot enable a source).
+- The engine observes, tests, and develops fixes in isolation. It never verifies, approves, ingests, changes a
+  standing, enables a source, or merges a patch: those are listed as pending human decisions.
+- Autonomous fixes live on branches `lexsentinel/auto/*` in worktrees under `%LOCALAPPDATA%\LexSentinel\work`. Never
+  merge one without the owner. The scheduled task is not installed unless the owner installs it.
+- `judgments_aws/index.py build` and LexSentinel now take the same lock (`judgments_aws/library_lock.py`).
+- Real-library tests run with `LEXSENTINEL_READONLY=1`. Never let a test run call `testing.run` on the real
+  `lexsentinel/tests` (it would start itself again; a guard variable `LEXSENTINEL_TESTRUN` stops that).
+- Shell heredocs on this machine mangle backslashes: write Python with regexes through the editor tools.
+- Tests: `pytest lexsentinel/tests` (156) + real-library set (35); `python -m lexsentinel test` compares with the baseline.
+- Folder tidy-up (2026-12-01): old trial and backup folders were moved to `_archive/`. On 2026-12-02 those old
+  contents were no longer on disk (including `data_v2_backup_before_parser_fix` and the judgment-database backup of
+  30 Nov). `_archive/` itself was deleted from File Explorer on 2026-12-02 at 02:32 and no longer exists.
+  **The restore point for the live library is `C:\LexCrew_Backups\LexCrew_library_2026-12-01_1629.zip`** (Acts data,
+  Act PDFs, judgment database and vectors as they were on 1 Dec at 16:29, under the old folder names).

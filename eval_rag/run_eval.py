@@ -14,6 +14,11 @@ Scores per question:
   key                      the written answer contains the key fact
   points                   how many checked points the answer has
 """
+import sys as _sys
+from pathlib import Path as _Path
+_HOME = _Path(__file__).resolve().parents[1]
+_sys.path[1:1] = [str(_p) for _p in [_HOME, _HOME / "core", *sorted((_HOME / "agents").glob("*"))]
+                  if _p.is_dir() and str(_p) not in _sys.path]      # the project, core/ and every agents/<name>/
 import json
 import logging
 import os
@@ -76,9 +81,9 @@ class GPU:
 
 def library_fingerprint():
     """Which Acts library and judgment index answered: if this changes inside a run, the run mixed libraries."""
-    meta = ROOT / "data_v2" / "indexes" / "full" / "index_meta.json"
+    meta = ROOT / "library" / "acts" / "indexes" / "full" / "index_meta.json"
     acts = json.loads(meta.read_text(encoding="utf-8")).get("chunks_sha256", "")[:12] if meta.exists() else "none"
-    vectors = ROOT / "judgments_aws" / "index" / "vectors.f16"
+    vectors = ROOT / "library" / "judgments" / "vectors.f16"      # moved from judgments_aws/index on 2026-12-01
     judgments = f"{vectors.stat().st_size}-{int(vectors.stat().st_mtime)}" if vectors.exists() else "none"
     return f"acts:{acts} judgments:{judgments}"
 
@@ -182,6 +187,12 @@ def score(item, state, asked_back, seconds):
     allowed = [a for a, _ in item["law"]] + item["allow"]
     off = [p["source"] for p in law_pts if not any(a.lower() in p["source"].lower() for a in allowed)]
     case_rx = [re.compile(r, re.IGNORECASE) for r in item["cases"]]
+    # 2026-12-02 (benchmark audit): the key was searched in the whole text, so the fixed footer "not legal advice"
+    # passed keys containing "not" even on a refusal. Only the answer itself is searched now.
+    body = re.split(r"\n\s*IMPORTANT\b", written, maxsplit=1)[0]
+    final = (state.get("written") or {})
+    shown = [c["name"] for c in final.get("citations") or []]          # what the person actually sees
+    shown_laws = [re.sub(r"\s+—\s+Section\s+", ", section ", n) for n in shown]
     return {
         "id": item["id"], "q": item["q"], "seconds": round(seconds),
         "asked_back": asked_back, "understood": (state.get("case_file") or {}).get("understood"),
@@ -189,7 +200,12 @@ def score(item, state, asked_back, seconds):
         "law_cited": (not item["law"]) or any(law_match(p["source"], item["law"]) for p in law_pts),
         "case_found": (not item["cases"]) or any(r.search(h["title"] or "") for h in case_hits for r in case_rx),
         "case_cited": (not item["cases"]) or any(r.search(p["source"]) for p in case_pts for r in case_rx),
-        "off_topic": off, "key": bool(re.search(item["key"], written, re.IGNORECASE)),
+        "off_topic": off, "key": bool(re.search(item["key"], body, re.IGNORECASE)) and not final.get("withheld"),
+        "key_loose": bool(re.search(item["key"], written, re.IGNORECASE)),      # the old check, for comparison
+        # cited in the answer the person sees (the old law_cited / case_cited read CiteProof's list, before Scribe)
+        "law_shown": (not item["law"]) or any(law_match(n, item["law"]) for n in shown_laws),
+        "case_shown": (not item["cases"]) or any(r.search(n) for n in shown for r in case_rx),
+        "withheld": final.get("withheld"),
         "points": len(law_pts) + len(case_pts),
         "law_hits": [f"{n} [{h['score']}]" for n, h in zip(hit_names, law_hits)],
         "case_hits": [f"{h['title']} | {h.get('citation')} | para {h['paragraph']} [{h['score']}]" for h in case_hits],

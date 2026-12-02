@@ -15,6 +15,11 @@ Limits on the open calls: at most 3 questions wait behind the one being answered
 3D page's feed (/api/activity) hides what people typed unless a lawyer is logged in; looking up
 ticket numbers that do not exist is limited (/api/ticket). Errors never show file paths or internals.
 """
+import sys as _sys
+from pathlib import Path as _Path
+_HOME = _Path(__file__).resolve().parent
+_sys.path[1:1] = [str(_p) for _p in [_HOME, _HOME / "core", *sorted((_HOME / "agents").glob("*"))]
+                  if _p.is_dir() and str(_p) not in _sys.path]      # the project, core/ and every agents/<name>/
 import importlib.util
 import json
 import logging
@@ -50,7 +55,9 @@ import analysis
 import compliance
 import llm
 import review_queue
+import sources_view
 import saved_answers
+import coverage_pages
 import settings_pages
 from langgraph.types import Command
 
@@ -58,6 +65,7 @@ HOST, PORT = "127.0.0.1", int(os.environ.get("NYAYA_PORT", 8765))
 WEB = Path(__file__).parent / "web"
 app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
 app.include_router(settings_pages.router)       # /settings: which model each agent uses
+app.include_router(coverage_pages.router)       # /coverage: how complete the law library is (read-only)
 one_at_a_time = threading.Lock()                # one graphics card, one set of models
 graph = None
 
@@ -87,7 +95,8 @@ async def only_this_computer(request: Request, call_next):
         return JSONResponse({"detail": "missing header"}, status_code=403)
     response = await call_next(request)
     response.headers["Cache-Control"] = "no-store"
-    response.headers["Content-Security-Policy"] = ("default-src 'self'; style-src 'self' 'unsafe-inline'; "
+    response.headers["Content-Security-Policy"] = ("default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
+                                                   "font-src 'self' https://fonts.gstatic.com; "     # the 3D room's lettering
                                                    "script-src 'self' 'unsafe-inline'; img-src 'self' data:")
     return response
 
@@ -245,14 +254,15 @@ def outcome(config, message, trail):
             return {"type": "ask", "text": held["question"]}
         original = " | ".join(state["case_file"]["facts"])
         has_draft = state.get("draft") and state.get("verification")
-        extra = {"view": analysis.view(state) if has_draft else None, "trail": trail}
+        extra = {"view": analysis.view(state) if has_draft else None, "trail": trail,
+                 "sources": sources_view.build(state)}
         ticket = review_queue.new(original, state["case_file"].get("understood", original), {**held, **extra})
         return {"type": "held", **for_person(ticket)}
     if state.get("saved"):
         saved = state["saved"]
         return {"type": "saved", "note": saved.get("note", ""), "helplines": state.get("helplines") or [],
                 **clean(saved.get("written"), saved.get("answer"))}
-    return {"type": "answer", "helplines": state.get("helplines") or [],
+    return {"type": "answer", "helplines": state.get("helplines") or [], "sources": sources_view.build(state),
             **clean(state.get("written"), state.get("final", ""))}
 
 
@@ -268,6 +278,8 @@ def clean(written, text):
 def for_person(ticket):
     """The draft leaves the server only after a lawyer has approved it."""
     out = {key: ticket.get(key) for key in ("id", "status", "helplines")}
+    if ticket.get("sources"):                   # the law's own words that the search found, never the draft
+        out["sources"] = ticket["sources"]
     if ticket["status"] != "waiting":
         out["note"] = ticket.get("note", "")
     if ticket["status"] == "approved":
@@ -310,6 +322,16 @@ def agents_page():
 @app.get("/agents.js")
 def agents_script():
     return FileResponse(WEB / "agents.js", media_type="text/javascript")
+
+
+@app.get("/computers.js")
+def computers_script():                         # the desks and screens of the 3D room
+    return FileResponse(WEB / "computers.js", media_type="text/javascript")
+
+
+@app.get("/theme.css")
+def theme():                                    # the grey stone theme of the 3D room
+    return FileResponse(WEB / "theme.css")
 
 
 @app.get("/three.module.min.js")
@@ -485,7 +507,7 @@ def main():
     if not access.configured():                 # first time: no password yet, so nobody can use the lawyer's desk
         print("\nNo lawyer password is set yet. To set one, open the Lawyer page and type this setup code:\n\n"
               f"      {access.new_setup_code()}\n\n"
-              "It works once, and only until this window is closed. (Or run: python access.py set-password)", flush=True)
+              "It works once, and only until this window is closed. (Or run: python core/access.py set-password)", flush=True)
     if "--no-browser" not in sys.argv:
         threading.Timer(1.0, webbrowser.open, [address]).start()
     uvicorn.run(app, host=HOST, port=PORT, log_level="warning")

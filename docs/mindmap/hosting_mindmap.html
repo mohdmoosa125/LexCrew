@@ -1,0 +1,233 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Hosting Agents - Mind Map</title>
+<style>
+  @page { size: 420mm 297mm; margin: 0; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { width: 1587px; height: 1122px; overflow: hidden; }
+  svg { display: block; width: 1587px; height: 1122px; }
+  text { font-family: "Segoe Print", "Comic Sans MS", cursive; fill: #1d1d1f; font-size: 13px; }
+  .r { fill: #b3202e; } .b { fill: #17508f; } .g { fill: #1c7a43; } .o { fill: #a84f0c; } .p { fill: #6b3fa0; } .t { fill: #0f6f78; } .s { fill: #555; }
+  .m { text-anchor: middle; }
+  .u { fill: #17508f; font-family: "Segoe UI", sans-serif; font-weight: 700; font-size: 12.5px; }
+  .h { font-size: 17px; }
+  .n { font-size: 19px; }
+  .f { fill: none; stroke-width: 2.8; stroke-linejoin: round; }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1600 1131" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="context-stroke" stroke-width="1.6"/>
+    </marker>
+  </defs>
+  <rect x="8" y="8" width="1584" height="1115" rx="16" fill="#fbfbf9" stroke="#a9adb2" stroke-width="10"/>
+  <g fill="#8d9196"><circle cx="22" cy="22" r="10"/><circle cx="1578" cy="22" r="10"/><circle cx="22" cy="1109" r="10"/><circle cx="1578" cy="1109" r="10"/></g>
+
+  <!-- title -->
+  <text class="b" x="40" y="62" style="font-size:30px">Many Brains</text>
+  <text class="m" x="820" y="56" style="font-size:28px">1 Supervisor + 5 Agents = 1 TEAM <tspan class="r">- COLLABORATION</tspan></text>
+  <text class="m r" x="800" y="98" style="font-size:24px">Hosting Agents : Multi-Agent Team that Runs a Website</text>
+  <path d="M470 112 Q800 107 1130 113" fill="none" stroke="#b3202e" stroke-width="2.5"/>
+  <text class="m s" x="800" y="138" style="font-size:15px">set up the server · connect the name · watch it · protect it · back it up</text>
+
+  <!-- ===== LEFT COLUMN ===== -->
+  <rect x="26" y="80" width="316" height="1030" fill="none" stroke="#9db4cf" stroke-width="1.5"/>
+  <text class="h" x="38" y="108">TOOLS (free software ideas)</text>
+
+  <text class="b" x="38" y="134">Server Setup</text>
+  <text x="38" y="153">Ubuntu Server · Docker</text>
+  <text x="38" y="171">Ansible · Caddy or Nginx</text>
+  <text class="o" x="38" y="198">DNS Manager</text>
+  <text x="38" y="217">Cloudflare DNS (free plan)</text>
+  <text x="38" y="235">Let's Encrypt (HTTPS) · dig</text>
+  <text class="p" x="38" y="262">Monitor</text>
+  <text x="38" y="281">Uptime Kuma · Prometheus</text>
+  <text x="38" y="299">Grafana</text>
+  <text class="g" x="38" y="326">Security</text>
+  <text x="38" y="345">UFW firewall · Fail2ban</text>
+  <text x="38" y="363">Trivy · Lynis</text>
+  <text class="r" x="38" y="390">Backup</text>
+  <text x="38" y="409">restic · rclone · database dump</text>
+
+  <text class="b h" x="38" y="448">WHERE TO LEARN / READ</text>
+  <path d="M38 456 L266 454" stroke="#17508f" stroke-width="2"/>
+  <text x="38" y="480">Server</text><text class="u" x="38" y="497">ubuntu.com/server/docs</text>
+  <text x="38" y="520">Containers</text><text class="u" x="38" y="537">docs.docker.com</text>
+  <text x="38" y="560">Automatic setup</text><text class="u" x="38" y="577">docs.ansible.com</text>
+  <text x="38" y="600">DNS</text><text class="u" x="38" y="617">developers.cloudflare.com/dns</text>
+  <text x="38" y="640">HTTPS certificates</text><text class="u" x="38" y="657">letsencrypt.org/docs</text>
+  <text x="38" y="680">Uptime watching</text><text class="u" x="38" y="697">github.com/louislam/uptime-kuma</text>
+  <text x="38" y="720">Metrics and alerts</text><text class="u" x="38" y="737">prometheus.io/docs</text>
+  <text x="38" y="760">Safe server settings</text><text class="u" x="38" y="777">cisecurity.org/cis-benchmarks</text>
+  <text x="38" y="800">Vulnerability scan</text><text class="u" x="38" y="817">trivy.dev</text>
+  <text x="38" y="840">Backups</text><text class="u" x="38" y="857">restic.net · rclone.org</text>
+
+  <text class="r h" x="38" y="898">3 - 2 - 1 BACKUP RULE</text>
+  <text x="38" y="922">3 copies of the data</text>
+  <text x="38" y="943">2 different kinds of storage</text>
+  <text x="38" y="964">1 copy in another place</text>
+
+  <text class="g h" x="38" y="1004">WORDS IN PLAIN ENGLISH</text>
+  <text x="38" y="1027">Server: the computer that runs the site</text>
+  <text x="38" y="1047">DNS: turns a name into an address</text>
+  <text x="38" y="1067">HTTPS: the lock in the browser</text>
+  <text x="38" y="1087">Firewall: decides who may come in</text>
+
+  <!-- ===== TEAM DIAGRAM ===== -->
+  <g stroke="#555" stroke-width="1.8" fill="none" marker-start="url(#a)" marker-end="url(#a)">
+    <path d="M800 368 L800 346"/>
+    <path d="M766 414 Q660 290 510 244"/>
+    <path d="M834 414 Q940 290 1090 244"/>
+    <path d="M756 460 Q690 490 596 502"/>
+    <path d="M844 460 Q910 490 1004 502"/>
+  </g>
+
+  <!-- supervisor -->
+  <circle class="f" cx="800" cy="389" r="13" stroke="#17508f"/>
+  <path class="f" stroke="#17508f" d="M764 406 L836 404 L802 484 Z"/>
+  <text class="m b" x="800" y="512" style="font-size:25px">SUPERVISOR</text>
+  <text class="m r" x="800" y="534" style="font-size:15px">gives work, checks it, reports</text>
+
+  <!-- DNS manager (top) -->
+  <circle class="f" cx="800" cy="170" r="11" stroke="#a84f0c"/>
+  <path class="f" stroke="#a84f0c" d="M770 185 L830 183 L801 240 Z"/>
+  <text class="m o n" x="800" y="266">② DNS Manager</text>
+  <text class="m" x="800" y="287">points the domain name to the server</text>
+  <text class="m" x="800" y="305">records: A, AAAA, CNAME, MX, TXT</text>
+  <text class="m" x="800" y="323">HTTPS certificate + auto-renew</text>
+  <text class="m s" x="800" y="341">checks the domain expiry date</text>
+
+  <!-- Server setup / architect (upper left) -->
+  <circle class="f" cx="470" cy="206" r="11" stroke="#17508f"/>
+  <path class="f" stroke="#17508f" d="M440 221 L500 219 L471 276 Z"/>
+  <text class="m b n" x="470" y="302">① Server Setup /</text>
+  <text class="m b n" x="470" y="326">Architect</text>
+  <text class="m" x="470" y="348">plans size: CPU, memory, disk</text>
+  <text class="m" x="470" y="366">installs system and Docker</text>
+  <text class="m" x="470" y="384">deploys the website / app</text>
+  <text class="m s" x="470" y="402">keeps the setup written down</text>
+
+  <!-- Monitor / analyst (upper right) -->
+  <circle class="f" cx="1130" cy="206" r="11" stroke="#6b3fa0"/>
+  <path class="f" stroke="#6b3fa0" d="M1100 221 L1160 219 L1131 276 Z"/>
+  <text class="m p n" x="1130" y="302">③ Monitor /</text>
+  <text class="m p n" x="1130" y="326">Analyst</text>
+  <text class="m" x="1130" y="348">is the site up? is it slow?</text>
+  <text class="m" x="1130" y="366">CPU, memory, disk, errors</text>
+  <text class="m" x="1130" y="384">reads logs, finds the cause</text>
+  <text class="m s" x="1130" y="402">alerts and a daily report</text>
+
+  <!-- Backup (lower left) -->
+  <circle class="f" cx="535" cy="446" r="11" stroke="#b3202e"/>
+  <path class="f" stroke="#b3202e" d="M505 461 L565 459 L536 516 Z"/>
+  <text class="m r n" x="535" y="542">⑤ Backup Guy</text>
+  <text class="m" x="535" y="564">copies files and database</text>
+  <text class="m" x="535" y="582">on a fixed timetable</text>
+  <text class="m" x="535" y="600">tests that a restore works</text>
+  <text class="m s" x="535" y="618">backup first, then any change</text>
+
+  <!-- Security (lower right) -->
+  <circle class="f" cx="1065" cy="446" r="11" stroke="#1c7a43"/>
+  <path class="f" stroke="#1c7a43" d="M1035 461 L1095 459 L1066 516 Z"/>
+  <text class="m g n" x="1065" y="542">④ Security / Guard</text>
+  <text class="m" x="1065" y="564">firewall, SSH keys, updates</text>
+  <text class="m" x="1065" y="582">blocks repeated bad logins</text>
+  <text class="m" x="1065" y="600">scans for known weaknesses</text>
+  <text class="m s" x="1065" y="618">guards passwords and keys</text>
+
+  <!-- ===== JOB FLOWS ===== -->
+  <rect x="358" y="638" width="886" height="100" rx="10" fill="none" stroke="#17508f" stroke-width="1.8"/>
+  <text class="b h" x="374" y="664">JOB 1: "Put my website online"</text>
+  <text x="374" y="692">① build the server → ④ lock it → ① deploy the site → ② connect name + HTTPS</text>
+  <text x="374" y="718">→ ⑤ first backup + restore test → ③ start watching → Supervisor sends the final report</text>
+
+  <rect x="358" y="750" width="886" height="100" rx="10" fill="none" stroke="#b3202e" stroke-width="1.8"/>
+  <text class="r h" x="374" y="776">JOB 2: "My website is down!"</text>
+  <text x="374" y="804">③ finds the problem → Supervisor picks who fixes it: ① server · ② DNS / HTTPS · ④ attack · ⑤ lost data</text>
+  <text x="374" y="830">→ human approves the fix → agent fixes → ③ checks again (2 failed tries: a human takes over)</text>
+
+  <!-- ===== BOTTOM ===== -->
+  <text class="b" style="font-size:14.5px" x="360" y="884">SUPERVISOR = ORCHESTRATOR</text>
+  <text x="374" y="910">Who works?</text>
+  <text x="374" y="932">What task, in what order?</text>
+  <text x="374" y="954">Is it safe to do?</text>
+  <text x="374" y="976">Ask a human first?</text>
+  <text x="374" y="998">Did the work really succeed?</text>
+  <path d="M372 1010 L586 1008" stroke="#b3202e" stroke-width="2"/>
+  <text class="r h" x="374" y="1034">final report</text>
+  <text class="b h" x="360" y="1070">Our goal:</text>
+  <text x="360" y="1094">site stays up · safe · data not lost</text>
+
+  <text class="r h" x="636" y="884">SAFETY RULES</text>
+  <text x="636" y="910">• a human approves: delete, restore,</text>
+  <text x="650" y="932">DNS or firewall change, spending</text>
+  <text x="636" y="958">• back up before changing</text>
+  <text x="636" y="984">• keep a way to undo</text>
+  <text x="636" y="1010">• each agent gets only the access</text>
+  <text x="650" y="1032">its own job needs</text>
+  <text x="636" y="1058">• passwords never go to the AI model</text>
+  <text x="636" y="1084">• every command is logged</text>
+
+  <rect x="928" y="866" width="316" height="238" fill="none" stroke="#777" stroke-width="1.8" stroke-dasharray="9 6"/>
+  <text class="h" x="942" y="896">NOT YET</text>
+  <text x="942" y="924">• design only, nothing is built</text>
+  <text x="942" y="948">• no server or domain connected</text>
+  <text x="942" y="972">• tools not installed or tested</text>
+  <text x="942" y="996">• AI model not tested for this work</text>
+  <text x="942" y="1028" class="g">First step:</text>
+  <text x="942" y="1052">practise on a test machine, with</text>
+  <text x="942" y="1074">Monitor only (it reads, it does</text>
+  <text x="942" y="1096">not change anything)</text>
+
+  <!-- ===== RIGHT COLUMN ===== -->
+  <rect x="1262" y="80" width="312" height="1030" fill="none" stroke="#d6bd6a" stroke-width="1.8"/>
+  <text class="h" x="1274" y="110">THE AI BRAIN</text>
+  <text class="r" x="1274" y="142" style="font-size:22px">OLLAMA</text>
+  <text x="1274" y="166">free, no key, runs on our PC</text>
+  <text x="1274" y="187">first model to try: qwen2.5:7b</text>
+  <text class="s" x="1274" y="212">Paid APIs can be added later.</text>
+  <text class="s" x="1274" y="232">Then logs we send leave our PC.</text>
+
+  <text class="b h" x="1274" y="274">AI THINKS, CODE ACTS</text>
+  <path d="M1274 282 L1496 280" stroke="#17508f" stroke-width="2"/>
+  <text x="1274" y="308">AI: reads the request and logs,</text>
+  <text x="1274" y="328">suggests the next step</text>
+  <text x="1274" y="354">Code: runs only commands from</text>
+  <text x="1274" y="374">an allowed list</text>
+  <text x="1274" y="400">Code: checks the real result,</text>
+  <text x="1274" y="420">not what the AI says</text>
+
+  <text class="h" x="1274" y="464">ACCESS EACH AGENT NEEDS</text>
+  <text class="b" x="1274" y="492">① SSH login to the server</text>
+  <text class="o" x="1274" y="518">② DNS key for one domain only</text>
+  <text class="p" x="1274" y="544">③ read-only: logs and numbers</text>
+  <text class="g" x="1274" y="570">④ firewall and update rights</text>
+  <text class="r" x="1274" y="596">⑤ read data, write backups</text>
+  <text class="s" x="1274" y="622">keys stay in a private .env file</text>
+
+  <text class="h" x="1274" y="668">HOW OFTEN (starting idea)</text>
+  <text x="1274" y="696">every minute: is the site up?</text>
+  <text x="1274" y="720">every day: backup, log check</text>
+  <text x="1274" y="744">every week: updates, scan</text>
+  <text x="1274" y="768">every month: restore test</text>
+  <text x="1274" y="792">before expiry: domain, HTTPS</text>
+
+  <text class="r h" x="1274" y="838">WHEN TO WAKE A HUMAN</text>
+  <text x="1274" y="866">• site down</text>
+  <text x="1274" y="890">• disk almost full</text>
+  <text x="1274" y="914">• backup failed</text>
+  <text x="1274" y="938">• strange logins</text>
+  <text x="1274" y="962">• certificate not renewing</text>
+
+  <text class="g h" x="1274" y="1008">COST</text>
+  <text x="1274" y="1034">The tools: free to start.</text>
+  <text x="1274" y="1056">A real server and a domain</text>
+  <text x="1274" y="1078">name cost money. Practice on</text>
+  <text x="1274" y="1098">our own PC does not.</text>
+</svg>
+</body>
+</html>

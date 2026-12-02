@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LexCrew · Coverage</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+<style>
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0 24px; }
+  .tile { border: 1px solid rgba(59,36,22,.15); border-radius: 10px; padding: 12px 14px; background: rgba(255,255,255,.55); }
+  .tile b { display: block; font-size: 1.6em; font-variant-numeric: tabular-nums; }
+  .tile span { font-size: .85em; opacity: .75; }
+  .bar { height: 10px; border-radius: 5px; background: rgba(59,36,22,.12); overflow: hidden; margin: 6px 0 2px; }
+  .bar i { display: block; height: 100%; background: #b0862f; }
+  table.list { width: 100%; border-collapse: collapse; margin: 6px 0 20px; font-size: .95em; }
+  table.list td { padding: 5px 6px; border-bottom: 1px solid rgba(59,36,22,.1); vertical-align: top; }
+  table.list td.n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; width: 7em; }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 0 28px; }
+  .ops-title { margin-top: 34px; }
+  .ops { border: 1px solid rgba(59,36,22,.15); border-left: 6px solid #8a8a8a; border-radius: 10px; padding: 4px 16px 6px; margin: 18px 0; background: rgba(255,255,255,.45); }
+  .ops.done { border-left-color: #4f7a4a; }
+  .ops.advice { border-left-color: #b0862f; }
+  .ops.wait { border-left-color: #a8452f; }
+  .ops h2 em { font: 600 11px/1 system-ui, sans-serif; font-style: normal; letter-spacing: .06em; text-transform: uppercase; color: #fff;
+               background: #8a8a8a; border-radius: 4px; padding: 4px 7px; margin-right: 10px; vertical-align: middle; }
+  .ops.done h2 em { background: #4f7a4a; }
+  .ops.advice h2 em { background: #b0862f; }
+  .ops.wait h2 em { background: #a8452f; }
+  .ops h3 { font-size: 1em; font-weight: 600; margin: 14px 0 2px; }
+  .ops td .fine { margin: 2px 0 0; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 48 48">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+      <path stroke="#3b2416" d="M24 8v31M15 40h18M10 14h28"/>
+      <path stroke="#b0862f" d="M10 14L4 27a6 5 0 0 0 12 0zM38 14l-6 13a6 5 0 0 0 12 0z"/>
+    </g>
+  </symbol>
+</svg>
+<div class="app">
+  <header class="top-bar">
+    <nav class="links left" aria-label="Pages">
+      <a class="link" href="/" target="_blank" rel="noopener">Person's chat</a>
+      <a class="link" href="/lawyer" target="lawyer-desk">Lawyer desk</a>
+      <a class="link" href="/agents" target="agents-3d">Agents in 3D</a>
+      <a class="link" href="/settings">Settings</a>
+      <a class="link on" href="/coverage">Coverage</a>
+    </nav>
+    <a class="mark" href="/coverage"><svg><use href="#logo"/></svg><span>LexCrew</span><small>Coverage</small></a>
+    <div class="links right"><a class="ghost" href="/" target="_blank" rel="noopener">Open chat</a></div>
+  </header>
+  <main class="main"><div class="scroll"><div class="settings">
+    <h1 class="page-title">Law library coverage</h1>
+    <p class="fine">From LexSentinel's latest run. It reads every Act and judgment in the library, finds every law and
+      judgment they cite, and checks whether the library holds it. "Probably missing" is a finding to check, not a fact.</p>
+    <div id="out"><p class="fine">Loading…</p></div>
+  </div></div></main>
+</div>
+<script>
+const fmt = n => (n ?? 0).toLocaleString("en-IN");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const tile = (value, label) => `<div class="tile"><b>${value}</b><span>${label}</span></div>`;
+const list = (rows, name, count) => rows.length
+  ? `<table class="list">${rows.map(r => `<tr><td>${esc(name(r))}</td><td class="n">${count(r)}</td></tr>`).join("")}</table>`
+  : `<p class="fine">None.</p>`;
+const when = s => s ? esc(String(s).replace("T", " ").slice(0, 16)) : "never";
+const words = s => String(s ?? "").replace(/_/g, " ");
+const OUTCOME = {pass: "passed", regression: "got worse than the baseline", fail: "failed", not_run: "could not run",
+                 finished: "finished", failed: "failed", interrupted: "interrupted", running: "running now"};
+const outcome = s => OUTCOME[s] || words(s || "not run yet");
+const CHANGE = {changed: "something new", unchanged: "nothing new", first: "first look", blocked: "not allowed, not fetched", failed: "could not be reached"};
+const group = (kind, tag, title, about, body) => `<section class="ops ${kind}"><h2><em>${tag}</em>${title}</h2><p class="fine">${about}</p>${body}</section>`;
+function operations(o) {
+  if (!o) return "";
+  if (!o.available) return `<h1 class="page-title ops-title">Autonomous operations</h1><p class="note">${esc(o.why)}</p>`;
+  const done = o.completed, rec = o.recommended, obs = done.observation, tests = done.tests, fix = done.repairs, law = done.law, gaps = done.gaps_7_days;
+  const due = x => x.last ? (x.due_now ? "due now" : when(x.next_due)) : "due now (never done)";
+  const src = o.sources;
+  const completed = `<div class="cols">
+      <div><h3>Official sources watched</h3>
+        ${list(src.monitored, r => `${r.source}: watched automatically. Allowed by: ${r.reason}`, r => r.last_look ? `${when(r.last_look)} · ${esc(CHANGE[r.last_change] || words(r.last_change))}` : "not looked at yet")}
+        <h3>Sources not watched automatically (blocked by their own rules)</h3>
+        ${list(src.blocked, r => `${r.source}: ${r.reason}`, r => "blocked")}
+        <h3>Sources switched off after repeated failures</h3>
+        ${list(src.open_circuit_breakers, r => `${r.name}: ${r.last_error || "no reason recorded"}`, r => `${fmt(r.failures)} failures · since ${when(r.opened_at)}`)}</div>
+      <div><h3>Tests run (latest run of each set)</h3>
+        ${list(tests.suites, r => `${words(r.suite)}${r.tier ? ` (${r.tier})` : ""}: ${outcome(r.outcome)}${r.regressions ? `, ${r.regressions} thing(s) worse: ${r.regression_list.join("; ")}` : ""}${r.baseline ? "" : " · no baseline recorded yet, so nothing to compare with"}`, r => when(r.finished))}
+        <p class="fine">${fmt(tests.suites_run)} test sets run, ${fmt(tests.with_regression)} with a failure or a result worse than its baseline. Baselines recorded: ${fmt(tests.baselines)}.</p>
+        <h3>Ingestion and index health</h3>
+        ${list(done.health, r => `${r.label}: ${r.outcome ? outcome(r.outcome) : "not checked yet"}${Object.keys(r.metrics).length ? " (" + Object.entries(r.metrics).slice(0, 4).map(([k, v]) => `${words(k)} ${v}`).join(", ") + ")" : ""}`, r => when(r.finished))}</div>
+      <div><h3>Recorded in the last 7 days</h3>
+        <table class="list">
+          <tr><td>Citation gaps discovered</td><td class="n">${fmt(gaps.discovered)}</td></tr>
+          <tr><td>Citation gaps resolved (now held by the library)</td><td class="n">${fmt(gaps.resolved)}</td></tr>
+          <tr><td>Citation gaps dismissed by a person</td><td class="n">${fmt(gaps.dismissed_by_a_person)}</td></tr>
+          <tr><td>Possible amendments noticed at official sources</td><td class="n">${fmt(law.possible_amendments_found_7_days)}</td></tr>
+          <tr><td>Dated versions of Acts registered (${fmt(law.versions_total)} in all)</td><td class="n">${fmt(law.versions_registered_7_days)}</td></tr>
+          ${law.amendment_events_7_days.map(r => `<tr><td>Timeline entries: ${esc(words(r.event))}</td><td class="n">${fmt(r.n)}</td></tr>`).join("")}
+        </table>
+        <h3>Technical defects and repair attempts</h3>
+        <table class="list">
+          <tr><td>Test sets failing or worse than baseline now</td><td class="n">${fmt(fix.suites_failing_now)}</td></tr>
+          <tr><td>Defects the system tried to repair</td><td class="n">${fmt(fix.defects_taken_up)}</td></tr>
+          <tr><td>Repair attempts made (in a separate copy of the code)</td><td class="n">${fmt(fix.attempts)}</td></tr>
+          <tr><td>… that produced a patch. It is waiting for a person's review and is not applied</td><td class="n">${fmt(fix.produced_a_patch_for_review)}</td></tr>
+          <tr><td>… that did not succeed</td><td class="n">${fmt(fix.unsuccessful)}</td></tr>
+          <tr><td>… still being worked on</td><td class="n">${fmt(fix.still_working)}</td></tr>
+          <tr><td>Changes the system applied to the project by itself</td><td class="n">${fmt(fix.changes_applied_to_the_project)} (never)</td></tr>
+        </table>
+        ${fix.unsuccessful_list.length ? `<p class="fine">Did not succeed:</p>` + list(fix.unsuccessful_list, r => `${r.problem}${r.note ? ". " + r.note : ""}`, r => esc(words(r.status))) : ""}</div>
+      <div><h3>Execution history (last 10 cycles)</h3>
+        ${done.history.length ? `<table class="list">${done.history.map(c => `<tr><td><b>Cycle ${esc(c.cycle_id)}</b>: ${esc(c.mode)}, started ${esc(c.trigger === "schedule" ? "by the schedule" : "by a person")}, ${esc(outcome(c.outcome))}
+            <div class="fine">${c.steps.map(s => `${esc(words(s.name))}: ${esc(outcome(s.outcome))}${s.attempts > 1 ? ` (${esc(s.attempts)} tries)` : ""}`).join(" · ") || "no steps recorded"}</div></td>
+            <td class="n">${when(c.started)}</td></tr>`).join("")}</table>` : `<p class="fine">No cycle has run yet.</p>`}</div>
+    </div>`;
+  const row = r => `${words(r.kind)}: ${r.title || r.key}`;
+  const recommended = `<div class="cols">
+      <div><h3>New since the last observation</h3>
+        <p class="fine">${fmt(rec.new_since_last_observation.count)} new finding(s).</p>
+        ${list(rec.new_since_last_observation.items, row, r => when(r.first_seen))}
+        <h3>Open findings by kind</h3>
+        ${list(rec.open_by_kind, r => words(r.kind), r => `${fmt(r.n)}${r.need_a_person ? ` · ${fmt(r.need_a_person)} need a person` : ""}`)}
+        <p class="fine">${fmt(rec.open_findings)} open in all; ${fmt(rec.resolved_findings_7_days)} went away in the last 7 days.</p></div>
+      <div><h3>Ten most important open findings</h3>
+        ${rec.top.length ? `<table class="list">${rec.top.map(r => `<tr><td>${esc(row(r))}<div class="fine">${r.needs ? "Needs: " + esc(r.needs) : "Needs no decision from a person"}</div></td>
+            <td class="n">${esc(r.confidence || "")}${r.affected ? ` · ${fmt(r.affected)}` : ""}</td></tr>`).join("")}</table>` : `<p class="fine">None.</p>`}</div>
+      <div><h3>Documents whose checks did not pass</h3>
+        ${list(rec.verification_unresolved, r => `item ${r.item_id}: ${r.title || ""} (${r.outcome})`, r => when(r.at))}
+        <h3>Also pointed out</h3>
+        <table class="list">
+          <tr><td>Judgments that later judgments call overruled or not good law (alerts, not rulings)</td><td class="n">${fmt(rec.precedent_alerts)}</td></tr>
+          <tr><td>… of these, without a person's decision yet</td><td class="n">${fmt(rec.precedent_alerts_without_a_decision)}</td></tr>
+          <tr><td>Possible amendments at official sources, not yet looked at</td><td class="n">${fmt(rec.possible_amendments_waiting)}</td></tr>
+          <tr><td>Dated versions of Acts not yet confirmed</td><td class="n">${fmt(law.versions_not_confirmed)}</td></tr>
+        </table></div>
+    </div>`;
+  const waiting = o.pending_decisions.length
+    ? `<table class="list">${o.pending_decisions.map(p => `<tr><td><b>${esc(p.what)}</b><div class="fine">What to do: ${esc(p.how)}</div>
+        ${p.items.length ? `<div class="fine">${p.items.map(esc).join("<br>")}${p.count > p.items.length ? `<br>… and ${fmt(p.count - p.items.length)} more` : ""}</div>` : ""}</td>
+        <td class="n">${fmt(p.count)}</td></tr>`).join("")}</table>`
+    : `<p class="fine">Nothing is waiting for a decision.</p>`;
+  const p = o.policy;
+  return `
+    <h1 class="page-title ops-title">Autonomous operations</h1>
+    <p class="fine">What LexSentinel does without being asked: it looks at the permitted official sources every ${esc(p.observe_every_days)} day(s) and
+      tests itself every ${esc(p.test_every_days)} day(s)${p.schedule_task ? `, woken by the Windows task "${esc(p.schedule_task)}" at ${esc(p.schedule_time)} when that task is installed` : ""}.
+      It never adds a document to the library, never changes a judgment's standing and never applies a code change: those wait for a person.</p>
+    ${o.engine_has_run ? "" : `<p class="note">No autonomous cycle has run yet. The numbers below come from the commands run by hand so far.</p>`}
+    ${o.running.length ? `<p class="note">A cycle is running now (${esc(o.running[0].mode)}, started ${when(o.running[0].started)}).</p>` : ""}
+    <div class="tiles">
+      ${tile(when(obs.last), "last observation of the sources")}
+      ${tile(due(obs), "next observation due")}
+      ${tile(when(tests.last), "last test run")}
+      ${tile(due(tests), "next test run due")}
+      ${tile(fmt(rec.open_findings), "open findings (recommendations)")}
+      ${tile(fmt(o.pending_total), "decisions waiting for a person")}
+    </div>
+    ${group("done", "Completed", "What the system did by itself", "It ran these, measured the result and recorded it. Nothing here changed the law library or the chatbot.", completed)}
+    ${group("advice", "Recommended", "What the system points out", "These are findings and suggestions only. Nothing was changed because of them.", recommended)}
+    ${group("wait", "Waiting for a person", "Decisions only a person can take", "The system stops here on purpose. Each line says what is waiting and what to do.", waiting)}`;
+}
+fetch("/api/coverage").then(r => r.json()).then(d => {
+  const out = document.getElementById("out");
+  if (!d.available) { out.innerHTML = `<p class="note">${esc(d.why)}</p>`; return; }
+  const c = d.citations, run = d.last_run[0] || {};
+  const docs = d.documents, read = s => (docs[s] || {}).documents || 0;
+  out.innerHTML = `
+    <p class="fine">Last run: ${esc(run.command)} finished ${esc((run.finished || "").replace("T", " "))} (${esc(run.outcome)}).</p>
+    <div class="tiles">
+      ${tile(fmt(d.total_documents), `legal documents: ${fmt(read("acts"))} Acts, ${fmt(read("judgments") + read("judgments_2026"))} judgments`)}
+      ${tile(fmt(c.total), "citations found in them")}
+      ${tile(fmt(c.resolved), "point to something the library holds")}
+      ${tile(fmt(c.missing), "probably missing")}
+      ${tile(fmt(c.ambiguous), "could be more than one thing")}
+      ${tile(d.coverage_percent + "%", "coverage of all citations")}
+    </div>
+    <div class="bar"><i style="width:${d.coverage_percent}%"></i></div>
+    <p class="fine">${d.coverage_percent}% of all citations point to something the library holds. Of the citations that are
+      clear enough to check (held or probably missing), ${d.coverage_of_checkable_percent}% are held.
+      Not counted as missing: ${fmt(c.unclear)} too unclear to check, ${fmt(c.outside)} High Court or foreign judgments
+      (outside this library by choice), ${fmt(c.read_wrongly)} read wrongly from the scan.</p>
+    <div class="cols">
+      <div><h2>Missing laws, most cited first</h2>
+        ${list(d.missing_laws, r => r.title, r => fmt(r.citing_docs) + " docs")}</div>
+      <div><h2>Missing judgments, most cited first</h2>
+        ${list(d.missing_judgments, r => r.title, r => fmt(r.citing_docs) + " docs")}</div>
+      <div><h2>Historical Acts (before 1950) not held</h2>
+        <p class="fine">${fmt(d.historical_acts.count)} older Acts are cited but not held. Most cited:</p>
+        ${list(d.historical_acts.top, r => r.title, r => fmt(r.citing_docs) + " docs")}</div>
+      <div><h2>Waiting for a person</h2>
+        <table class="list">
+          <tr><td>References that could be more than one thing</td><td class="n">${fmt(d.pending_review.could_be_more_than_one)}</td></tr>
+          <tr><td>Documents being collected or reviewed</td><td class="n">${fmt(d.pending_review.being_collected)}</td></tr>
+          <tr><td>Model suggestions to look at</td><td class="n">${fmt(d.pending_review.model_suggestions)}</td></tr>
+          ${(d.official_sources || []).map(r => `<tr><td>Official source (${esc(r.source)}): ${esc(r.classification.replace(/_/g, " "))}</td><td class="n">${fmt(r.n)}</td></tr>`).join("")}
+          <tr><td>Neutral citations the library gives to more than one judgment</td><td class="n">${fmt(d.library_data_errors)}</td></tr>
+        </table>
+        <h2>Gaps closed most recently</h2>
+        ${list(d.recently_closed, r => r.title || "", r => esc((r.at || "").slice(0, 10)))}</div>
+      <div><h2>New from official sources</h2>
+        ${list(d.discoveries || [], r => `${r.title || ""} (${r.classification.replace(/_/g, " ")}, ${r.source})`, r => esc(r.enacted || r.updated || ""))}
+        <h2>Source scans</h2>
+        ${list(d.scans || [], r => `${r.source} (${r.mode}): ${r.outcome}`, r => esc((r.finished || "").slice(0, 10)) + (r.failures ? ` · ${r.failures} failed` : ""))}</div>
+      <div><h2>Precedent alerts (court's own words; a person decides)</h2>
+        ${list(d.precedent_alerts || [], r => r.title || r.authority, r => `said by ${fmt(r.said_by)} · cited by ${fmt(r.cited_by)}`)}
+        <p class="fine">${fmt(d.precedent_decisions)} decisions recorded by a person. Details: python -m lexsentinel immune impact &lt;id&gt;</p></div>
+      <div><h2>Legal timeline</h2>
+        ${list(d.timeline || [], r => r.event.replace(/_/g, " "), r => fmt(r.n))}
+        ${list(d.repeals || [], r => `${r.act_title} → ${r.other_title}`, r => "")}
+        <h2>Dated versions of Acts (official copies)</h2>
+        ${list(d.act_versions || [], r => `${r.act_title} (${r.source_class}: ${r.source || ""})`, r => esc("as on " + (r.text_as_on || "")))}</div>
+      <div><h2>Road to the library</h2>
+        <table class="list">
+          <tr><td>Waiting for verification</td><td class="n">${fmt(d.pending_verification)}</td></tr>
+          <tr><td>Waiting for a lawyer's approval</td><td class="n">${fmt(d.pending_approval)}</td></tr>
+          ${(d.pipeline || []).map(r => `<tr><td>Stage: ${esc(r.stage)}</td><td class="n">${fmt(r.items)}</td></tr>`).join("")}
+        </table>
+        <h2>Ingestion history</h2>
+        ${list(d.ingestions || [], r => `item ${r.item}: ${r.result}`, r => esc((r.at || "").slice(0, 10)))}
+        <h2>Freshness</h2>
+        <p class="fine">Act copies obtained: ${esc(d.library_copy_date || "unknown")}. Last LexSentinel run: ${esc((run.finished || "").replace("T", " "))}.</p></div>
+      <div><h2>Recently added to the library</h2>
+        ${list(d.recently_added, r => r.title, r => esc((r.first_seen || "").slice(0, 10)))}</div>
+    </div>`;
+  try { out.insertAdjacentHTML("beforeend", operations(d.operations)); }
+  catch (e) { out.insertAdjacentHTML("beforeend", '<p class="note">The autonomous operations part could not be shown.</p>'); }
+}).catch(() => { document.getElementById("out").innerHTML = '<p class="note">The coverage numbers could not be loaded.</p>'; });
+</script>
+</body>
+</html>

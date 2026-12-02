@@ -1,0 +1,520 @@
+[
+ {
+  "id": "D01",
+  "q": "When can a court give the death penalty for murder?",
+  "seconds": 49,
+  "asked_back": [],
+  "understood": "When can a court give the death penalty for murder?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "points": 6,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.23]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.225]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.225]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.211]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 393 [0.155]"
+  ],
+  "case_hits": [
+   "MUKESH & ANR. v. STATE FOR NCT OF DELHI & ORS. | 2017 INSC 448 | para 10 [0.972]",
+   "STATE OF U.P. v. SATISH | 2005 INSC 68 | para None [0.938]",
+   "BABLU @ MUBARIK HUSSAIN v. STATE OF RAJASTHAN | 2006 INSC 998 | para None [0.93]",
+   "SUSHIL MURMU v. STATE OF JHARKHAND | 2003 INSC 708 | para None [0.915]",
+   "SHIVAJI @ DADYA SHANKAR ALHAT v. THE STATE OF MAHARASHTRA | 2008 INSC 1019 | para 16 [0.91]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Murder is defined as culpable homicide unless one of the exceptions applies.",
+    "quote": "Except in the cases hereinafter excepted, culpable homicide is murder"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "A person can be convicted of murder if they know their actions are imminently dangerous and likely to cause death, without any excuse for the risk.",
+    "quote": "the person committing the act by which the death is caused, knows that it is so imminently dangerous that it must, in all probability, cause death, or such bodily injury as is likely to cause death, and commits such act without any excuse for incurring the risk of causing death or such injury as afo"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "summary": "Under the BNSS, the punishment for murder can be death or imprisonment for life, along with a fine.",
+    "quote": "103(1) Murder. Death or imprisonment for life and fine"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "MUKESH & ANR. v. STATE FOR NCT OF DELHI & ORS. (2017 INSC 448), paragraph 10",
+    "summary": "A court can impose the death penalty only if there are special reasons, which must be recorded in writing.",
+    "quote": "The court can depart from that rule and impose the sentence of death only ifthere are special reasons for doing so",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "STATE OF U.P. v. SATISH (2005 INSC 68), unnumbered text",
+    "summary": "Life imprisonment is the default punishment for murder, and the death sentence is only an exception when life imprisonment is deemed inadequate.",
+    "quote": "Life imprisonment is the rule and death sentence is an exception",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "BABLU @ MUBARIK HUSSAIN v. STATE OF RAJASTHAN (2006 INSC 998), unnumbered text",
+    "summary": "The death penalty can be awarded in the rarest of rare cases where the community is so shocked by the crime that it expects the court to impose the death penalty.",
+    "quote": "In rarest of rare cases when collective con~cience of the community is so shocked that it will expect the holders of the judicial power centre to inflict death penalty irrespective of their personal opinion as regards desirability or otherwise of retaining death penalty, death sentence can be awarde",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [],
+  "written": "SHORT ANSWER\nA court can impose the death penalty only if there are special reasons, which must be recorded in writing.\n\nDETAILS\n1. Murder: Murder is defined as culpable homicide unless one of the exceptions applies.\n2. A person can be convicted of murder if they know their actions are imminently dangerous and likely to cause death, without any excuse for the risk.\n3. 103(1) Murder. Death or imprisonment for life and fine.\n4. A court can impose the death penalty only if there are special reasons, which must be recorded in writing.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "When can a court give the death penalty for murder? (murder, culpable homicide, death penalty for murder under exceptional circumstances, conditions for awarding death penalty, circumstances warranting death sentence)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "only weak matches were found",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 0,
+  "repair_history": [],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    8.91
+   ],
+   [
+    "legal_researcher",
+    0.46
+   ],
+   [
+    "case_researcher",
+    5.61
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.85
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    8.42
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.57
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    16.91
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "4945ed3d35e2",
+  "run": 1,
+  "model": {
+   "count": 52,
+   "failed": [],
+   "retries": 0,
+   "seconds": 42.4,
+   "prompt_tokens": 24654,
+   "output_tokens": 2723,
+   "load_seconds": 8.0,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 8.9
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 5.85
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.81
+    },
+    "CITATION": {
+     "calls": 29,
+     "seconds": 14.58
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.56
+    },
+    "WRITER": {
+     "calls": 18,
+     "seconds": 10.71
+    }
+   }
+  },
+  "gpu_peak_mib": 9435,
+  "wall_seconds": 48.6,
+  "library": "acts:bab422139268 judgments:none"
+ },
+ {
+  "id": "L01",
+  "q": "What if I kill someone and hide?",
+  "seconds": 46,
+  "asked_back": [],
+  "understood": "What if I kill someone and hide?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 6,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 238 [0.917]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.198]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.138]"
+  ],
+  "case_hits": [
+   "DINESH KUMAR KALIDAS PATEL v. THE STATE OF GUJARAT | 2018 INSC 133 | para 15 [0.86]",
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.856]",
+   "V. L. TRESA v. STATE OF KERALA | 2001 INSC 83 | para 4 [0.782]",
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.765]",
+   "RAM SARAN MAHTO AND ANR. v. THE STATE OF BIHAR | 1999 INSC 384 | para 1 [0.72]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Murder is defined as culpable homicide unless one of the exceptions applies.",
+    "quote": "Except in the cases hereinafter excepted, culpable homicide is murder"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Murder occurs if the act causing death is done with the intention of causing death.",
+    "quote": "if the act by which the death is caused is done with the intention of causing death"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Murder occurs if the act causing death is done with the intention of causing bodily injury that the offender knows is likely to cause death.",
+    "quote": "if the act by which the death is caused is done with the intention of causing such bodily injury as the offender knows to be likely to cause the death of the person to whom the harm is caused"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Murder occurs if the act causing death is done with the intention of causing bodily injury that is sufficient in the ordinary course of nature to cause death.",
+    "quote": "if the act by which the death is caused is done with the intention of causing bodily injury to any person and the bodily injury intended to be inflicted is sufficient in the ordinary course of nature to cause death"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Murder occurs if the act causing death is done with knowledge that it is imminently dangerous and likely to cause death, without any excuse for the risk.",
+    "quote": "if the person committing the act by which the death is caused, knows that it is so imminently dangerous that it must, in all probability, cause death, or such bodily injury as is likely to cause death, and commits such act without any excuse for incurring the risk of causing death or such injury as "
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "summary": "If a person knows or has reason to believe an offence has been committed and causes evidence to disappear or gives false information to screen the offender, they are liable to punishment under section 238 of the Bharatiya Nyaya Sanhita, 2023.",
+    "quote": "Whoever, knowing or having reason to believe that an offence has been committed, causes any evidence of the commission of that offence to disappear, with the intention of screening the offender from legal punishment, or with that intention gives any information respecting the offence which he knows "
+   }
+  ],
+  "case_points": [],
+  "rejected": [],
+  "written": "SHORT ANSWER\nMurder is defined as culpable homicide unless one of the exceptions applies.\n\nDETAILS\n1. Murder occurs if the act causing death is done with the intention of causing death.\n2. Murder Definition: Murder happens when someone causes death with knowledge that the act is imminently dangerous and likely to cause death. There must be no excuse for the risk taken. The act must be done with clear awareness of the danger.\n3. Obstructing Justice: A person who knows or has reason to believe an offence has been committed and then causes evidence to disappear or gives false information to screen the offender may be punished under a particular legal provision.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "What if I kill someone and hide? (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, punishment for murder, concealment of crime, arrest and prosecution of accused)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P6r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "SUPPORTED"
+   }
+  ],
+  "short_from": "first point",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.12
+   ],
+   [
+    "case_researcher",
+    3.13
+   ],
+   [
+    "legal_researcher",
+    0.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.25
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.79
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.96
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.28
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.71
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    1.94
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.65
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.79
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.56
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    19.79
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "b4c79cee0738",
+  "run": 1,
+  "model": {
+   "count": 67,
+   "failed": [],
+   "retries": 0,
+   "seconds": 42.6,
+   "prompt_tokens": 38544,
+   "output_tokens": 3545,
+   "load_seconds": 0.5,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.12
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 10.47
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 3.15
+    },
+    "CITATION": {
+     "calls": 37,
+     "seconds": 14.84
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.56
+    },
+    "WRITER": {
+     "calls": 20,
+     "seconds": 12.5
+    }
+   }
+  },
+  "gpu_peak_mib": 9438,
+  "wall_seconds": 46.0,
+  "library": "acts:bab422139268 judgments:none"
+ }
+]

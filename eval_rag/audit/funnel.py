@@ -74,7 +74,7 @@ for r in lost:
 print(f"\n in the {len(lost)} 'found but lost' questions, CiteProof's rejections were:", dict(rr), "| Counterpoint objections:", sum(len(r["objected"]) for r in lost))
 
 print("\n== HOW THE JUDGMENT CHUNKS ARE CUT")
-db = sqlite3.connect(r"file:c:/agentic AI/judgments_aws/index/judgments.db?mode=ro", uri=True)
+db = sqlite3.connect(r"file:c:/agentic AI/library/judgments/judgments.db?mode=ro", uri=True)
 random.seed(2)
 ids = ",".join(map(str, random.sample(range(1, 1150000), 900)))
 sample = [json.loads(d) for (d,) in db.execute(f"select data from chunks where id in ({ids})")]

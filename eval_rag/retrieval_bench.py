@@ -16,6 +16,11 @@ Metrics (per kind, over questions that expect something of that kind):
   mrr        1 / rank of the first expected item (0 if none in the top 10)
   ndcg@10    binary relevance
 """
+import sys as _sys
+from pathlib import Path as _Path
+_HOME = _Path(__file__).resolve().parents[1]
+_sys.path[1:1] = [str(_p) for _p in [_HOME, _HOME / "core", *sorted((_HOME / "agents").glob("*"))]
+                  if _p.is_dir() and str(_p) not in _sys.path]      # the project, core/ and every agents/<name>/
 import json
 import math
 import re

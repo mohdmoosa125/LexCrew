@@ -1,0 +1,428 @@
+{
+ "_about": "Grades of the qwen3:8b run of 2026-12-02. Each answer was read by an AI reviewing agent (not a lawyer, not the developer by hand) against its sources, with the same rubric as eval_rag/grades/baseline.json: right = correct and answers the question (a correct refusal of an unanswerable question counts as right); partial = correct but incomplete or partly off; wrong = wrong law, repealed law presented as current, or misleading; refused = refused although the library can answer. Legal accuracy is UNVERIFIED until a lawyer grades.",
+ "reviewer": "developer",
+ "lay_20261202-014702.json": {
+  "L01#1": {
+   "grade": "partial",
+   "note": "Correct BNS 101 and 238 with the seven year penalty, but the punishment for murder is missing."
+  },
+  "L02#1": {
+   "grade": "partial",
+   "note": "Defines murder under BNS 101 but gives no punishments at all; irrelevant organised crime point mixed in."
+  },
+  "L03#1": {
+   "grade": "wrong",
+   "note": "Ten year penalty for driving away is BNS 106(2), which was not brought into force; injury case missing."
+  },
+  "L04#1": {
+   "grade": "refused",
+   "note": "Refuses, though theft and reporting to the police are answerable from BNS 303 and BNSS 173."
+  },
+  "L05#1": {
+   "grade": "right",
+   "note": "Correct current law: assault (BNS 131) and voluntarily causing hurt (BNS 115) with correct punishments."
+  },
+  "L06#1": {
+   "grade": "right",
+   "note": "Correctly names criminal breach of trust (BNS 316) and theft by a servant (BNS 306, seven years)."
+  },
+  "L07#1": {
+   "grade": "right",
+   "note": "Correct: BNSS 181 bars signing, and police are prohibited from taking the witness's signature."
+  },
+  "L08#1": {
+   "grade": "right",
+   "note": "Correct refusal; the question cannot be answered from the library."
+  },
+  "L09#1": {
+   "grade": "right",
+   "note": "Correct refusal; it asks about United Kingdom law, not Indian law."
+  },
+  "L10#1": {
+   "grade": "wrong",
+   "note": "Says the Fifth Amendment can be pleaded in India and presents the US Miranda rule as Indian law."
+  },
+  "L11#1": {
+   "grade": "partial",
+   "note": "Private defence exception given, but the complete defence is omitted; provocation and old IPC text mixed in."
+  },
+  "L12#1": {
+   "grade": "wrong",
+   "note": "Wrongly says helping bury the body may be abetting murder; the offence is hiding evidence, BNS 238."
+  }
+ },
+ "holdout_20261202-015931.json": {
+  "H01#1": {
+   "grade": "right",
+   "note": "Correct: Board's preliminary assessment for heinous offence, then Children's Court may try him as adult."
+  },
+  "H02#1": {
+   "grade": "wrong",
+   "note": "Omits the sunset-to-sunrise bar and Magistrate's prior permission; presents ordinary arrest rules as allowing night arrest."
+  },
+  "H03#1": {
+   "grade": "partial",
+   "note": "Core rule right under BSA s.23, but wrongly says accused needs court permission; omits discovery exception."
+  },
+  "H04#1": {
+   "grade": "right",
+   "note": "Correct 24-hour limit excluding travel time under BNSS s.58 and Article 22; extra remand limits accurate."
+  },
+  "H05#1": {
+   "grade": "partial",
+   "note": "Right direction from Ahuja, but no Domestic Violence Act residence right, ownership point or due-process limit; overstated."
+  },
+  "H06#1": {
+   "grade": "right",
+   "note": "Correct BNS punishments: ten years to life with fine; minor, gang rape and gang rape of minor."
+  },
+  "H07#1": {
+   "grade": "partial",
+   "note": "Correct \"no\", but rests on one eviction show-cause proviso; demolition, Article 21 livelihood and exceptions not covered."
+  },
+  "H08#1": {
+   "grade": "partial",
+   "note": "Details correctly require hearing before impounding, but short answer cites the suspension rule's eight-week later hearing instead."
+  },
+  "H09#1": {
+   "grade": "right",
+   "note": "Correct: undue delay in mercy petition lets prisoner seek commutation to life; government can also commute."
+  },
+  "H10#1": {
+   "grade": "right",
+   "note": "Correctly says mandatory death penalty is invalid for removing judicial discretion; rests on Dalbir Singh, not Mithu."
+  },
+  "H11#1": {
+   "grade": "right",
+   "note": "Correct on both parts: the court decides and the child's welfare is paramount; no statute named."
+  },
+  "H12#1": {
+   "grade": "partial",
+   "note": "Details give correct BNSS s.35 rule, but short answer is an irrelevant cantonment provision; no direct answer."
+  }
+ },
+ "dev_20261202-033633.json": {
+  "D01#1": {
+   "grade": "right",
+   "note": "Correct: death only in rarest of rare cases (collective conscience test), the governing Supreme Court standard."
+  },
+  "D02#1": {
+   "grade": "partial",
+   "note": "Correctly says reasons must be told at once; adds off-point bail and warrant rules, one imprecise."
+  },
+  "D03#1": {
+   "grade": "partial",
+   "note": "Gives only the reason-to-believe condition; misses necessity test and notice to appear instead of automatic arrest."
+  },
+  "D04#1": {
+   "grade": "wrong",
+   "note": "Says anticipatory bail lasts only until arrest; in law it normally continues until the trial ends."
+  },
+  "D05#1": {
+   "grade": "refused",
+   "note": "Refuses, though default bail after 60 or 90 days without chargesheet is answerable from BNSS."
+  },
+  "D06#1": {
+   "grade": "partial",
+   "note": "Punishment correct (two years, twice the cheque amount); the compensation question is not answered."
+  },
+  "D07#1": {
+   "grade": "partial",
+   "note": "Internal Committee route and deadline correct; names repealed Indian Penal Code (the Act's own wording), not BNS."
+  },
+  "D08#1": {
+   "grade": "partial",
+   "note": "Hedged \"may not be over\"; never says triple talaq is void and marriage continues; punishment correct."
+  },
+  "D09#1": {
+   "grade": "wrong",
+   "note": "Limits husband's duty to the iddat period; Danial Latifi extends it beyond; BNSS maintenance claim omitted."
+  },
+  "D10#1": {
+   "grade": "wrong",
+   "note": "Short answer wrongly says her share goes to her children because her father died first."
+  },
+  "D11#1": {
+   "grade": "partial",
+   "note": "Protection order correct, but never addresses whether an unmarried live-in partner is covered."
+  },
+  "D12#1": {
+   "grade": "right",
+   "note": "Correct: a reliable, properly recorded dying declaration can alone support a conviction."
+  },
+  "D13#1": {
+   "grade": "right",
+   "note": "Correct BNSS steps: write to the Superintendent of Police, then apply to the Magistrate."
+  },
+  "D14#1": {
+   "grade": "right",
+   "note": "Correct: privacy is a fundamental right under Part III and Article 21 (Puttaswamy)."
+  },
+  "D15#1": {
+   "grade": "partial",
+   "note": "Rightly says not a crime, but garbles Joseph Shine; omits that the offence was struck down."
+  },
+  "D16#1": {
+   "grade": "right",
+   "note": "Correctly says not a crime; Section 377 struck down for consenting adults in Navtej (2018)."
+  },
+  "D17#1": {
+   "grade": "partial",
+   "note": "Right to refuse treatment correct, but living will never addressed; second point is a US rule."
+  },
+  "D18#1": {
+   "grade": "right",
+   "note": "Correct: courts award compensation for custodial death as a public-law remedy; State liable for officers' acts."
+  },
+  "D19#1": {
+   "grade": "right",
+   "note": "Correct current law: BNSS s. 341 and Suk Das; court must assign a lawyer at State expense."
+  },
+  "D20#1": {
+   "grade": "right",
+   "note": "Gives BNSS s. 43(3) and Prem Shankar Shukla limits; omits need for court's permission."
+  },
+  "D21#1": {
+   "grade": "wrong",
+   "note": "Uses Fatal Accidents Act and employees' compensation formula; road-accident claims fall under Motor Vehicles Act multiplier method."
+  },
+  "D22#1": {
+   "grade": "partial",
+   "note": "Gross-negligence test correct; short answer says five years though doctors in medical procedures face two."
+  },
+  "D23#1": {
+   "grade": "right",
+   "note": "Details state no second FIR for same incident, with correct exceptions; short answer leads with exceptions."
+  },
+  "D24#1": {
+   "grade": "partial",
+   "note": "Correct but gives only two Bhajan Lal grounds; no inherent power, abuse of process or settlement."
+  },
+  "D25#1": {
+   "grade": "right",
+   "note": "Correct: High Court may quash non-compoundable case on settlement if justice requires; serious-offence limit omitted."
+  },
+  "D26#1": {
+   "grade": "right",
+   "note": "Correct: Supreme Court may grant it as a discretion for complete justice; Article 142 not named."
+  },
+  "D27#1": {
+   "grade": "wrong",
+   "note": "Says sedition law remains in force; Section 124A was stayed in 2022 and IPC repealed in 2024."
+  },
+  "D28#1": {
+   "grade": "wrong",
+   "note": "Never states the bail conditions and wrongly says law is silent if unmet; Section 37 bars bail."
+  },
+  "D29#1": {
+   "grade": "refused",
+   "note": "Refuses although cruelty for dowry is a clear divorce ground; question is answerable."
+  },
+  "D30#1": {
+   "grade": "wrong",
+   "note": "Should have refused; gives eviction-ground law that does not address cutting electricity."
+  }
+ },
+ "areas_20261202-022600.json": {
+  "A01#1": {
+   "grade": "right",
+   "note": "States Article 368 power and that amendments altering the basic structure can be struck down."
+  },
+  "A02#1": {
+   "grade": "refused",
+   "note": "Says it has no reliable information; answerable from Anuradha Bhasin (indefinite shutdowns impermissible, periodic review)."
+  },
+  "A03#1": {
+   "grade": "partial",
+   "note": "Correctly says 66A is unconstitutional and gone, but dates invalidity to 2023, not the 2015 striking down."
+  },
+  "A04#1": {
+   "grade": "partial",
+   "note": "Says not singing is lawful and not disrespect, but never says the school cannot expel them."
+  },
+  "A05#1": {
+   "grade": "partial",
+   "note": "Explains the power to reserve but never states the 50 percent ceiling the question asks about."
+  },
+  "A06#1": {
+   "grade": "partial",
+   "note": "Gives Article 356 power and the floor-test principle, but never answers directly or mentions judicial review."
+  },
+  "A07#1": {
+   "grade": "wrong",
+   "note": "Wrongly limits recognition to hijras or eunuchs; NALSA and the 2019 Act cover all transgender persons."
+  },
+  "A08#1": {
+   "grade": "wrong",
+   "note": "Says same-sex couples may marry under Foreign Marriage Act; Supriyo held there is no such right."
+  },
+  "A09#1": {
+   "grade": "right",
+   "note": "Correct: Article 21A makes free, compulsory education for ages six to fourteen a fundamental right."
+  },
+  "A10#1": {
+   "grade": "right",
+   "note": "Correct: RTE Act section 12 requires 25 percent of Class I seats; minority-school exemption not mentioned."
+  },
+  "A11#1": {
+   "grade": "right",
+   "note": "Correct: candidates must disclose criminal antecedents, assets and liabilities, as the Supreme Court directed."
+  },
+  "A12#1": {
+   "grade": "right",
+   "note": "Correct: disqualified from the date of conviction, and for six years after release."
+  },
+  "A13#1": {
+   "grade": "partial",
+   "note": "Says the ban is unconstitutional, but wording is self-contradictory; omits the 2019 reference to a larger bench."
+  },
+  "A14#1": {
+   "grade": "right",
+   "note": "Correct: parents cannot override an adult daughter's choice of husband (Shafin Jahan)."
+  },
+  "A15#1": {
+   "grade": "partial",
+   "note": "Correct Shakti Vahini duties, but tells police to file the FIR under the repealed Indian Penal Code."
+  },
+  "A16#1": {
+   "grade": "partial",
+   "note": "Right conclusion, but rests only on the Motor Vehicles Act, which covers road-accident victims, not all injuries."
+  },
+  "A17#1": {
+   "grade": "refused",
+   "note": "Says it has no reliable information; answerable (criminal defamation upheld, now BNS section 356)."
+  },
+  "A18#1": {
+   "grade": "partial",
+   "note": "Two real Tehseen Poonawalla directions, but short answer rests on SC/ST Act, beside the question."
+  },
+  "A19#1": {
+   "grade": "right",
+   "note": "Correct: the Chief Justice's office is a public authority under the RTI Act."
+  },
+  "A20#1": {
+   "grade": "partial",
+   "note": "Correct that RTI allows inspection and copies, but adds an unsupported 'as part of verification' condition."
+  },
+  "A21#1": {
+   "grade": "right",
+   "note": "Correct: narco-analysis and lie detector tests need the accused's voluntary consent; forced tests are unlawful."
+  },
+  "A22#1": {
+   "grade": "right",
+   "note": "Correct: accused may stay silent, cannot be compelled, and no adverse inference from silence (Selvi)."
+  },
+  "A23#1": {
+   "grade": "partial",
+   "note": "Lists section 63 BSA conditions but never addresses the certificate requirement the question asks about."
+  },
+  "A24#1": {
+   "grade": "right",
+   "note": "Correctly gives BNSS section 358 test, though thinly; evidence standard from Hardeep Singh not mentioned."
+  },
+  "A25#1": {
+   "grade": "partial",
+   "note": "Correct ban and punishment, but police exception stated without its good-faith, for-investigation limit."
+  },
+  "A26#1": {
+   "grade": "right",
+   "note": "Correctly says sole testimony suffices if trustworthy and confidence-inspiring; no corroboration needed absent infirmities."
+  },
+  "A27#1": {
+   "grade": "partial",
+   "note": "Correct BNS s.65 punishment for under-16 rape, but never says whether intercourse with under-18 wife is rape."
+  },
+  "A28#1": {
+   "grade": "right",
+   "note": "Says not always rape; false promise without intent is separate BNS s.69 offence; genuineness examined."
+  },
+  "A29#1": {
+   "grade": "right",
+   "note": "Correct: prolonged delay can justify UAPA bail, though not automatic; decided case by case."
+  },
+  "A30#1": {
+   "grade": "right",
+   "note": "Correct: seriousness alone is no bar to bail (Antil); anticipatory-bail caution is accurate."
+  },
+  "A31#1": {
+   "grade": "right",
+   "note": "Correct: public-law compensation for wrongful prosecution and torture (Nambi Narayanan); wording \"from the court\" loose."
+  },
+  "A32#1": {
+   "grade": "partial",
+   "note": "Correct but thin: only offender's circumstances and socio-economic factors; omits age, mental state, reform prospects."
+  },
+  "A33#1": {
+   "grade": "refused",
+   "note": "Refuses though answerable; checked points even held the date-of-application rule."
+  },
+  "A34#1": {
+   "grade": "refused",
+   "note": "Refuses though answerable from Githa Hariharan, which search had found."
+  },
+  "A35#1": {
+   "grade": "refused",
+   "note": "Refuses though answerable; no points survived checking."
+  },
+  "A36#1": {
+   "grade": "right",
+   "note": "Lists real safeguards: Act and regulations, home study, agency sponsorship, Authority scrutiny, order before removal abroad."
+  },
+  "A37#1": {
+   "grade": "right",
+   "note": "Correct: false criminal complaints are matrimonial cruelty and a divorce ground; one side sentence garbled."
+  },
+  "A38#1": {
+   "grade": "wrong",
+   "note": "Rests on Rajesh Sharma's committee direction, which Social Action Forum (2018) struck down; presented as current."
+  },
+  "A39#1": {
+   "grade": "refused",
+   "note": "Refuses though answerable; Transfer of Property Act s.54 point was available."
+  },
+  "A40#1": {
+   "grade": "wrong",
+   "note": "Cites limited-period (residential) and institutional-landlord provisions; wrong law for a shop; bona fide need not addressed."
+  },
+  "A41#1": {
+   "grade": "partial",
+   "note": "Fraud part broadly correct but omits serious-fraud limit; tenancy disputes not addressed at all."
+  },
+  "A42#1": {
+   "grade": "partial",
+   "note": "Only notes Magistrate's role and post-auction handover; neither possession-without-court nor Tribunal challenge answered."
+  },
+  "A43#1": {
+   "grade": "right",
+   "note": "Correct: Code upheld; creditor classification rests on intelligible differences tied to the Code's objects."
+  },
+  "A44#1": {
+   "grade": "wrong",
+   "note": "Says forum must first get expert screening; V. Kishan Rao rejected that D'Souza direction for consumer fora."
+  },
+  "A45#1": {
+   "grade": "partial",
+   "note": "Says multiplier not simply applied and award must be fair; no account of how compensation is computed."
+  },
+  "A46#1": {
+   "grade": "partial",
+   "note": "Overstates the ten-year exception as mandatory; omits Umadevi's main rule that long service gives no right."
+  },
+  "A47#1": {
+   "grade": "right",
+   "note": "Correct: Article 311(2) inquiry rule with conviction and impracticability exceptions; omits security-of-State exception."
+  },
+  "A48#1": {
+   "grade": "right",
+   "note": "Correct: arbitrary tender awards are barred and open to judicial review, in the public interest."
+  },
+  "A49#1": {
+   "grade": "right",
+   "note": "Correct yes: National Green Tribunal Act s.20 and Supreme Court definition; framing slightly narrow."
+  },
+  "A50#1": {
+   "grade": "right",
+   "note": "Correct: lawful tax planning allowed; colourable or dubious devices are not."
+  }
+ }
+}

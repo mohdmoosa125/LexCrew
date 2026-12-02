@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SRC = ROOT.parent / "data_v2" / "provisions" / "provisions.jsonl"
+SRC = ROOT.parent / "library" / "acts" / "provisions" / "provisions.jsonl"
 OUT = ROOT / "data"
 
 SYSTEM = (

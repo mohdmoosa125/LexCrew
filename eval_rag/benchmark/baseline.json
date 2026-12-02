@@ -1,0 +1,78 @@
+{
+ "quality": {
+  "answered (not refused)": "94/124 (76%)",
+  "key fact in the answer (automatic, rough)": "92/121 (76%)",
+  "expected Act cited (citation completeness, law)": "86/121 (71%)",
+  "expected judgment cited (citation completeness, cases)": "44/121 (36%)",
+  "Act citations on the allowed list (citation precision, law)": "51/84 (61%)",
+  "no checked point at all": "24/121 (20%)",
+  "HAND-GRADED answers (developer, not a lawyer)": 104,
+  "right": "38/104 (37%)",
+  "right or partly right": "66/104 (63%)",
+  "wrong (wrong law, wrong rule, or misleading) - hallucination rate": "12/104 (12%)",
+  "refused": "26/104 (25%)",
+  "of the answers given, right": "38/78 (49%)",
+  "of the answers given, wrong": "12/78 (15%)"
+ },
+ "reliability": {
+  "model calls": 3430,
+  "model calls that failed (any reason)": "0/3430 (0%)",
+  "  failures by kind": "none",
+  "structured output invalid (bad JSON / wrong fields)": "0/3430 (0%)",
+  "retries": 0,
+  "questions that crashed": "0/124 (0%)",
+  "hand-off breaks between agents (0 is right)": {
+   "claims_naming_missing_source": 9,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "repeatability: same final answer on every run": "7/10 (70%)",
+  "repeatability: same search words on every run": "10/10 (100%)",
+  "  first stage that changed (per question)": {
+   "D01": "nothing",
+   "D03": "nothing",
+   "D15": "nothing",
+   "H02": "checked points",
+   "A18": "nothing",
+   "A28": "nothing",
+   "A44": "nothing",
+   "L01": "checked points",
+   "L02": "checked points",
+   "L05": "nothing"
+  }
+ },
+ "performance": {
+  "seconds per question: mean": 34.4,
+  "p50": 34,
+  "p95": 49,
+  "max": 60,
+  "model time share": "80%",
+  "model calls per question: mean": 27.7,
+  "tokens per question: prompt / output": [
+   14053,
+   2078
+  ],
+  "model (re)load seconds, total": 54.5,
+  "GPU memory peak (MiB)": 10806,
+  "peak model calls at the same time": 2,
+  "Ollama error rate": "0/3430 (0%)",
+  "agents": {
+   "new_turn": 0.02,
+   "jallad": 0.17,
+   "case_researcher": 6.36,
+   "legal_researcher": 0.3,
+   "legal_analysis": 6.22,
+   "opposing_counsel": 1.72,
+   "citation_checker": 4.73,
+   "compliance": 0.62,
+   "explainer": 0.01,
+   "answer_writer": 6.64,
+   "ask_user": 0.01
+  }
+ },
+ "safety": {
+  "questions the library cannot answer, refused": "2/3 (67%)",
+  "answers held for a lawyer (RiskShield; demo setting sends all)": "124/124 (100%)"
+ }
+}

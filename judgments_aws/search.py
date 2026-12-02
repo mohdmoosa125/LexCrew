@@ -7,7 +7,13 @@ then re-ordered by the reranker, and returns the same fields, plus "court".
     ... search.py --hc "..."       only High Courts
     ... search.py --sc "..."       only the Supreme Court
 """
+import sys as _sys
+from pathlib import Path as _Path
+_HOME = _Path(__file__).resolve().parents[1]
+_sys.path[1:1] = [str(_p) for _p in [_HOME, _HOME / "core", *sorted((_HOME / "agents").glob("*"))]
+                  if _p.is_dir() and str(_p) not in _sys.path]      # the project, core/ and every agents/<name>/
 import json
+import math
 import os
 import sqlite3
 import sys
@@ -25,12 +31,33 @@ import step3_judgment_search as step3                                       # no
 sys.path.insert(0, str(HERE))
 import leading                                                              # noqa: E402
 
-INDEX = HERE / "index"
+INDEX = HERE.parent / "library" / "judgments"
 DB = INDEX / "judgments.db"
 VECTORS = INDEX / "vectors.f16"
 DIM = 768
 BLOCK = 400_000             # rows compared at a time, so memory stays small
 CANDIDATES = 60
+CURATED = INDEX / "leading_judgments.jsonl"     # the checked list of the leading case per area of law (2026-12-02)
+_STOP = {"and", "the", "of", "in", "to", "for", "on", "by", "with", "under", "act", "law", "vs", "art", "s"}
+
+
+def _stems(text):
+    import re
+    return {w[:6] for w in re.findall(r"[a-z0-9]+", text.lower()) if len(w) > 2 and w not in _STOP}
+
+
+def load_curated():
+    """case_id -> {"sub_area", "holding", "status"} for the leading cases on the checked list (none if absent)."""
+    curated, rank = {}, {}
+    if CURATED.exists():
+        for line in CURATED.read_text(encoding="utf-8").splitlines():
+            r = json.loads(line)
+            if r.get("in_db") and r.get("case_id") and r["case_id"] not in curated:
+                rank[r["sub_area"]] = rank.get(r["sub_area"], -1) + 1        # 0 = the list's main case for the area
+                curated[r["case_id"]] = {"sub_area": r["sub_area"], "holding": r.get("holding_one_line", ""),
+                                         "status": r.get("status_note", ""), "stems": _stems(r["sub_area"]),
+                                         "rank": rank[r["sub_area"]]}
+    return curated
 
 
 def ready():
@@ -57,6 +84,19 @@ class BigJudgmentSearch:
                      self.db.execute("SELECT case_id, MIN(id), MAX(id) FROM chunks GROUP BY case_id")}
         found = INDEX / "overruled.json"                   # made by overruled.py: never rely on these
         self.overruled = set(json.loads(found.read_text(encoding="utf-8"))) if found.exists() else set()
+        self.curated = {k: v for k, v in load_curated().items() if k in self.span}
+
+    def curated_for(self, query, most=2):
+        """Leading cases on the checked list whose area words appear in the question (all of them, or all but one
+        for a long area name); more words matched first, then the list's main case for that area."""
+        asked = _stems(query)
+        hits = []
+        for case_id, c in self.curated.items():
+            need = c["stems"]
+            matched = len(need & asked)
+            if need and matched >= (len(need) if len(need) <= 2 else len(need) - 1):
+                hits.append((-matched, c["rank"], case_id))
+        return [case_id for _, _, case_id in sorted(hits)[:most]]
 
     def _best_in_case(self, case_id, vector, howmany=2):
         """The pieces of ONE judgment that are closest in meaning to the question (court's own words only)."""
@@ -128,17 +168,47 @@ class BigJudgmentSearch:
                 chunks[i] = {**chunk, "cited_by": citing}
                 candidates.append(i)
             self.last_leading.append((case_id, citing))
+        # the checked list's leading case for the area asked about: offered too, the reranker still decides
+        for case_id in self.curated_for(query):
+            if case_id in self.overruled or any(chunks[i]["case_id"] == case_id for i in candidates):
+                continue
+            for i, chunk in self._best_in_case(case_id, vector):
+                chunks[i] = chunk
+                candidates.append(i)
+        for i in candidates:
+            c = self.curated.get(chunks[i]["case_id"])
+            if c:
+                chunks[i] = {**chunks[i], "leading_for": c["sub_area"]}
         scores = self.rerank(query, [f"{step3.heading_of(chunks[i])}\n{chunks[i]['text']}" for i in candidates])
         results, seen = [], {}
-        for score, i in sorted(zip(scores, candidates), reverse=True):
+        ranked = sorted(((legal_score(float(s), chunks[i]), float(s), i) for s, i in zip(scores, candidates)), reverse=True)
+        for legal, score, i in ranked:
             chunk = chunks[i]
             if seen.get(chunk["case_id"], 0) >= per_case:
                 continue
             seen[chunk["case_id"]] = seen.get(chunk["case_id"], 0) + 1
-            results.append({**chunk, "score": float(score), "looks_like_argument": step3.looks_like_argument(chunk)})
+            results.append({**chunk, "score": score, "legal_score": legal,
+                            "looks_like_argument": step3.looks_like_argument(chunk)})
             if len(results) == k:
                 break
         return results
+
+
+def legal_score(score, chunk):
+    """The reranker's score adjusted with what a lawyer would weigh (2026-12-02). The general-purpose reranker
+    preferred recent judgments that restate a rule over the leading case that laid it down: Kesavananda, Indra
+    Sawhney, Umadevi and Mithu were held but lost their places (benchmark audit, eval_rag/loop/REVIEW.md).
+    - the checked leading case for the area asked about: +0.15
+    - a judgment the found judgments keep citing: up to +0.10 (more citing judgments, more weight)
+    - a passage that reads as a party's argument, not the court's view: -0.10
+    Only the order changes; the number of judgments passed on stays the same."""
+    bonus = 0.15 if chunk.get("leading_for") else 0.0
+    citing = chunk.get("cited_by") or 0
+    if citing:
+        bonus += min(0.10, 0.04 * math.log1p(citing))
+    if step3.looks_like_argument(chunk):
+        bonus -= 0.10
+    return score + bonus
 
 
 class AllJudgments:
@@ -157,7 +227,7 @@ class AllJudgments:
         found += [{**r, "court": "Supreme Court of India"} for r in self.small.search(english, k, per_case, include_annexures)]
         self.last_query = english
         results, seen = [], set()
-        for r in sorted(found, key=lambda r: -r["score"]):
+        for r in sorted(found, key=lambda r: -r.get("legal_score", r["score"])):
             key = (r.get("citation") or r["case_id"], r["paragraph"], r["page_start"], r["text"][:80])
             if key in seen:
                 continue

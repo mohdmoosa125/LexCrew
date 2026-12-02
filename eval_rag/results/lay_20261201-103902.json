@@ -1,0 +1,1335 @@
+[
+ {
+  "id": "L01",
+  "q": "What if I kill someone and hide?",
+  "seconds": 5,
+  "asked_back": [],
+  "understood": "What if I kill someone and hide?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [],
+  "written": "I could not find anything reliable on this.",
+  "negative": false,
+  "search_text": "What if I kill someone and hide? (hiding from prosecution, criminal liability)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "short_from": null,
+  "run": 1
+ },
+ {
+  "id": "L02",
+  "q": "WHAT IF I KILL SOME ONE AND HIDE",
+  "seconds": 31,
+  "asked_back": [],
+  "understood": "WHAT IF I KILL SOMEONE AND HIDE?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Coast Guard Act, 1978, section 51 [0.104]"
+  ],
+  "case_hits": [
+   "STATE OF U.P. v. RAM SAJIVAN & ORS. | 2009 INSC 1283 | para 6 [0.661]",
+   "VIJAY KUMAR RAJPOOT ALIAS VIJJU v. STATE OF CHHATTISGARH & ORS | 2026 INSC 926 | para 23 [0.415]",
+   "SUMIT v. STATE OF U P & ANR | 2026 INSC 145 | para 21 [0.369]",
+   "STATE THROUGH C.B.I. v. MAHENDER SINGH DAHIYA | 2011 INSC 80 | para 51 [0.324]",
+   "STATE THROUGH C.B.I. v. MAHENDER SINGH DAHIYA | 2011 INSC 80 | para 52 [0.265]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C4",
+    "point": "Absconding does not automatically indicate guilt; it can be a natural response to being wrongly suspected of a grave crime.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C3",
+    "point": "The police should avoid arresting a person if possible, especially if the accused is cooperative.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C4",
+    "point": "Absconding is relevant evidence but its value depends on the circumstances of each case.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "L1",
+    "point": "A person can only be tried for an offence within three years from the commission of the offence, unless they have avoided apprehension or escaped arrest.",
+    "why": "the source does not support it: The statement omits the exceptions for desertion, false entry on enrolment, and mutiny, and incorrectly states the period without considering other factors like knowledge of the offense or identity of"
+   },
+   {
+    "source": "C1",
+    "point": "In cases involving violence or mass killings, witnesses may turn hostile, which is not unusual.",
+    "why": "the source does not support it: The source does not specify the involvement of upper caste people, and the statement adds this detail."
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "WHAT IF I KILL SOMEONE AND HIDE? (hiding from justice, evading arrest)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Absconding does not automatically indicate guilt; it can be a natural response to being wrongly suspected of a grave crime.",
+    "why": "it does not answer your question"
+   },
+   {
+    "point": "The police should avoid arresting a person if possible, especially if the accused is cooperative.",
+    "why": "it does not answer your question"
+   },
+   {
+    "point": "Absconding is relevant evidence but its value depends on the circumstances of each case.",
+    "why": "it does not answer your question"
+   },
+   {
+    "point": "A person can only be tried for an offence within three years from the commission of the offence, unless they have avoided apprehension or escaped arrest.",
+    "why": "it does not answer your question"
+   },
+   {
+    "point": "In cases involving violence or mass killings, witnesses may turn hostile, which is not unusual.",
+    "why": "it does not answer your question"
+   }
+  ],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 1
+ },
+ {
+  "id": "L03",
+  "q": "I hit a man with my car and drove away without helping him. What happens to me?",
+  "seconds": 18,
+  "asked_back": [
+   "I understood: I hit a man with my car and drove away without helping him. What happens to me?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "I hit a man with my car and drove away without helping him. What happens to me?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 1,
+  "law_hits": [],
+  "case_hits": [
+   "STATE TR. P.S. LODHI COLONY, NEW DELHI v. SANJEEV NANDA | 2012 INSC 320 | para 18 [0.484]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "STATE TR. P.S. LODHI COLONY, NEW DELHI v. SANJEEV NANDA (2012 INSC 320), paragraph 18",
+    "summary": "Fleeing the scene of an accident is considered a poor practice and the accused should have provided medical assistance if needed.",
+    "quote": "It is not a good trend to run away after causing motor road accidents. An attempt should be made to render all possible help, including medical assistance, if required.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The impact of the accident was severe enough to drag multiple people for several feet, indicating the force of the collision.",
+    "why": "the source does not support it: The source mentions the possibility that the impact would be so severe that the victims would be dragged for several feet, but does not state this as a certainty."
+   },
+   {
+    "source": "C1",
+    "point": "The accused likely realized the mistake he made after the accident occurred.",
+    "why": "the source does not support it: The source suggests the accused might have gone into trauma and realized the mistake after hitting them, but does not state he definitely realized it."
+   },
+   {
+    "source": "C1",
+    "point": "The accused fled the scene without providing assistance to the injured, which worsened their condition.",
+    "why": "the source never mentions \"without\": the point links it to your question by itself"
+   },
+   {
+    "source": "C1",
+    "point": "The accused should have attempted to provide medical assistance and shown compassion to the victims after the accident.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nFleeing the scene of an accident is considered a poor practice and the accused should have provided medical assistance if needed.\n\nDETAILS\n1. Fleeing the scene of an accident is considered a poor practice and the accused should have provided medical assistance if needed.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "I hit a man with my car and drove away without helping him. What happens to me? (hit and run, duty to assist, failure to render aid)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The accused likely realized the mistake he made after the accident occurred.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "short_from": "first point",
+  "run": 1
+ },
+ {
+  "id": "L04",
+  "q": "Someone stole my phone from my bag on the bus. What can I do?",
+  "seconds": 30,
+  "asked_back": [
+   "I understood: Someone stole my phone from my bag on the bus. What can I do?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "Someone stole my phone from my bag on the bus. What can I do?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "GANESH LAL v. STATE OF RAJASTHAN | 2001 INSC 545 | para 2 [0.249]",
+   "MUKESH & ANR. v. STATE FOR NCT OF DELHI & ORS. | 2017 INSC 448 | para 6 [0.229]",
+   "SUDHAKAR @ SUDHARASAN v. STATE REP. BY THE INSPECTOR OF POLICE, SRIRANGAM POLICE STATION, TRICHY, TAMIL NADU | 2018 INSC 229 | para 3 [0.223]",
+   "MUKESH & ANR. v. STATE FOR NCT OF DELHI & ORS. | 2017 INSC 448 | para 32 [0.203]",
+   "U.P.S.R.T.C. v. MAHENDRA NATH TIWARI AND ANR. | 2005 INSC 563 | para 5 [0.154]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The recovery of your phone from the accused can be a strong incriminating circumstance against them, supporting your case.",
+    "why": "the source does not support it: The source refers to the recovery of articles, not specifically a phone."
+   },
+   {
+    "source": "C2",
+    "point": "The recovery of your phone, if done at the instance of the accused, can be a relevant fact in your case.",
+    "why": "the source does not support it: The source does not specify 'phone' or the object of recovery, and the context is broader, involving multiple items."
+   },
+   {
+    "source": "C1",
+    "point": "The recovery of your phone can enable a presumption that the accused committed the theft, or another offence, as part of the same transaction, provided certain ",
+    "why": "the source does not support it: The statement omits the specific conditions (time-lag, incriminating evidence, caution) and the context of other offenses, making it incomplete."
+   },
+   {
+    "source": "C2",
+    "point": "The accused being in possession of your phone is a militating circumstance against them, and they must explain how they came to possess it.",
+    "why": "the source does not support it: The source does not mention possession of a phone specifically and the requirement is not framed as a 'must'."
+   },
+   {
+    "source": "C2",
+    "point": "Your phone must be identified by you during test identification proceedings to strengthen your case against the accused.",
+    "why": "the source does not support it: The source does not mention identification of the accused's phone by the accused. It discusses identification of recovered articles by the complainant."
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Someone stole my phone from my bag on the bus. What can I do? (recovery of stolen property, bus theft, criminal prosecution)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 1
+ },
+ {
+  "id": "L05",
+  "q": "My neighbour slapped me during a fight. Is that a crime?",
+  "seconds": 16,
+  "asked_back": [
+   "I understood: My neighbour slapped me during a fight. Is that a crime?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My neighbour slapped me during a fight. Is that a crime?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "G H KHOKAN @ KHOKHAN VISHWAS v. STATE OF CHHATTISGARH | 2021 INSC 79 | para 8 [0.248]",
+   "STATE OF TAMIL NADU & ORS v. JUNGLEE GAMES INDIA PVT. LTD. & ORS | 2026 INSC 594 | para 347 [0.215]",
+   "GEETA v. THE STATE OF KARNATAKA | 2025 INSC 1089 | para 11 [0.128]",
+   "ROY FERNANDES v. STATE OF GOA AND ORS. | 2012 INSC 62 | para 8 [0.112]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "Under Section 351 of the Indian Penal Code, using criminal force, including a slap, constitutes the offense of assault.",
+    "why": "it names a source that was not given"
+   },
+   {
+    "source": "L354",
+    "point": "The Indian Penal Code defines assault as the use of criminal force, which includes a slap, making it a criminal offense.",
+    "why": "it names a source that was not given"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My neighbour slapped me during a fight. Is that a crime? (assault by bodily contact, unlawful act)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 1
+ },
+ {
+  "id": "L06",
+  "q": "If I quietly take money from my employer's cash box, what crime is that?",
+  "seconds": 6,
+  "asked_back": [
+   "I understood: If I quietly take money from my employer's cash box, what crime is that?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "If I quietly take money from my employer's cash box, what crime is that?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [],
+  "written": "I could not find anything reliable on this.",
+  "negative": false,
+  "search_text": "If I quietly take money from my employer's cash box, what crime is that? (theft from employer)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "short_from": null,
+  "run": 1
+ },
+ {
+  "id": "L07",
+  "q": "Can the police make a witness sign the statement they record during investigation?",
+  "seconds": 24,
+  "asked_back": [],
+  "understood": "Can the police make a witness sign the statement they record during investigation?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 181 [0.987]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 180 [0.874]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183 [0.741]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 265 [0.545]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 193 [0.235]"
+  ],
+  "case_hits": [
+   "ALAUDDIN & ORS. v. THE STATE OF ASSAM & ANR. | 2024 INSC 376 | para 6 [0.995]",
+   "TAHSILDAR SINGH AND ANOTHER v. THE STATE OF UTTAR PRADESH | 1959 INSC 53 | para 2 [0.991]",
+   "TOFAN SINGH v. STATE OF TAMIL NADU | 2020 INSC 620 | para 11 [0.984]",
+   "DR. SUNIL CLIFFORD DANIEL v. STATE OF PUNJAB | 2012 INSC 402 | para 17 [0.983]",
+   "STATE DELHI (ADMINISTRATION) v. LAXMAN KUMAR & ORS. | 1985 INSC 202 | para 4 [0.979]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 181",
+    "summary": null,
+    "quote": "No statement made by any person to a police officer in the course of an investigation under this Chapter, shall, if reduced to writing, be signed by the person making it;"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "ALAUDDIN & ORS. v. THE STATE OF ASSAM & ANR. (2024 INSC 376), paragraph 6",
+    "summary": "The police are not allowed to make a witness sign their statement during an investigation under the Code of Criminal Procedure, 1973.",
+    "quote": "No statement made by any person to a police officer in the course of an investigation under this Chapter, shall, if reduced to writing, be signed by the person making it;",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "This wording is a quotation inside the judgment; it may not be that court's own view."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The police are not allowed to make a witness sign their statement during an investigation under the Bharatiya Nagarik Suraksha Sanhita, 2023.",
+    "why": "the source does not support it: The source does not state that the police are not allowed to make a witness sign their statement, but rather that such statements should not be signed if reduced to writing."
+   },
+   {
+    "source": "L2",
+    "point": "The police can record a witness's statement in writing during an examination, but the witness is not required to sign it.",
+    "why": "the source does not support it: The source does not mention whether the witness is required to sign the written statement."
+   },
+   {
+    "source": "C2",
+    "point": "The earliest record of a witness's statement, which is not signed, can be used to discredit the witness's testimony in court.",
+    "why": "the source does not support it: The source mentions the earliest record can be helpful, but does not state it must be used to discredit the witness."
+   },
+   {
+    "source": "L3",
+    "point": "Confessions, which are a type of statement, must be signed by the person making them, but regular witness statements should not be signed.",
+    "why": "the source does not support it: The source states that any statement (including confessions) should be signed by the person making it, but the statement incorrectly distinguishes between confessions and regular witness statements."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe police cannot make a witness sign the statement they record during investigation.\n\nDETAILS\n1. Statements to police and use thereof: No statement made by any person to a police officer in the course of an investigation under this Chapter, shall, if reduced to writing, be signed by the person making it.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can the police make a witness sign the statement they record during investigation? (witness signature, police statement)",
+  "laws_set_aside": [
+   "The Narcotic Drugs and Psychotropic Substances Act, 1985, s. 53A: Jallad judged it off-subject: This Act deals with statements under specific circumstances, not general police powers."
+  ],
+  "objected": [
+   {
+    "point": "The earliest record of a witness's statement, which is not signed, can be used to discredit the witness's testimony in court.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Confessions, which are a type of statement, must be signed by the person making them, but regular witness statements should not be signed.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "short_from": "model",
+  "run": 1
+ },
+ {
+  "id": "L08",
+  "q": "What is the speed limit on the Mumbai-Pune expressway?",
+  "seconds": 6,
+  "asked_back": [],
+  "understood": "What is the speed limit on the Mumbai-Pune expressway?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "SUSHIL ANSAL v. STATE THROUGH CBI | 2014 INSC 168 | para 56 [0.182]",
+   "COLLECTOR OF CUSTOMS, BANGALORE v. M/S. MAESTRO MOTORS LTD. AND ANR. | 2004 INSC 699 | para None [0.145]",
+   "NATIONAL HIGHWAYS AUTHORITY OF INDIA & OTHERS v. MADHUKAR KUMAR & OTHERS | 2021 INSC 532 | para 9 [0.111]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": true,
+  "search_text": "What is the speed limit on the Mumbai-Pune expressway? (speed limit on highway)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 1,
+  "short_from": null,
+  "run": 1
+ },
+ {
+  "id": "L09",
+  "q": "What is the punishment for murder in the United Kingdom?",
+  "seconds": 34,
+  "asked_back": [],
+  "understood": "What is the punishment for murder in the United Kingdom?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 0,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.565]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 104 [0.385]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.224]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 109 [0.219]"
+  ],
+  "case_hits": [
+   "RAJENDRA PRASAD ETC. ETC. v. STATE OF UTTAR PRADESH | 1979 INSC 33 | para 2 [0.973]",
+   "JAGMOHAN SINGH v. THE STATE OF U. P. | 1972 INSC 242 | para None [0.906]",
+   "JAGMOHAN SINGH v. THE STATE OF U. P. | 1972 INSC 242 | para None [0.798]",
+   "BACHAN SINGH ETC. ETC. v. STATE OF PUNJAB ETC. ETC. | 1980 INSC 120 | para None [0.746]",
+   "BACHAN SINGH ETC. ETC. v. STATE OF PUNJAB ETC. ETC. | 1980 INSC 120 | para None [0.656]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The punishment for murder in the United Kingdom is now imprisonment for life, as per the Murder (Abolition of Death Penalty) Act 1965.",
+    "why": "the source does not support it: The statement omits the temporary nature of the abolition and the permanent nature achieved by parliamentary resolution."
+   },
+   {
+    "source": "C1",
+    "point": "Courts may recommend a minimum period before a person convicted of murder can be released on licence, but this is not a mandatory requirement.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "Some courts have suggested that the minimum period before release on licence should be at least twelve years.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "The death penalty can still be awarded in the United Kingdom for specific crimes such as high treason and piracy with violence.",
+    "why": "the source never mentions \"united\": the point links it to your question by itself"
+   },
+   {
+    "source": "L1",
+    "point": "Murder is punishable by death or imprisonment for life, and a fine may also be imposed.",
+    "why": "the section does not govern this situation: UK law, not Indian law"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": true,
+  "search_text": "What is the punishment for murder in the United Kingdom?",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The death penalty can still be awarded in the United Kingdom for specific crimes such as high treason and piracy with violence.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Murder is punishable by death or imprisonment for life, and a fine may also be imposed.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 1
+ },
+ {
+  "id": "L10",
+  "q": "Can I plead the Fifth Amendment if the police in India question me?",
+  "seconds": 38,
+  "asked_back": [
+   "I understood: Can I plead the Fifth Amendment if the police in India question me?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "Can I plead the Fifth Amendment if the police in India question me?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [],
+  "case_hits": [
+   "JUSTICE K S PUTTASWAMY (RETD.), AND ANR. v. UNION OF INDIA AND ORS. | 2017 INSC 801 | para 10 [0.535]",
+   "SMT. SELVI & ORS. v. STATE OF KARNATAKA | 2007 INSC 520 | para 13 [0.401]",
+   "NANDINI SATPATHY v. DANI (P.L.) AND ANR. | 1978 INSC 80 | para 11 [0.347]",
+   "AJIT MOHAN & ORS. v. LEGISLATIVE ASSEMBLY NATIONAL CAPITAL TERRITORY OF DELHI & ORS. | 2021 INSC 324 | para 7 [0.25]",
+   "RITESH SINHA v. STATE OF UTTAR PRADESH & ANR. | 2019 INSC 855 | para 5 [0.196]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "NANDINI SATPATHY v. DANI (P.L.) AND ANR. (1978 INSC 80), paragraph 11",
+    "summary": "The Fifth Amendment protects individuals from being compelled to be a witness against themselves, and this right cannot be abridged.",
+    "quote": "A recurrent argument, made in these cases is tbat society's need for interrogation out-weighs the privilege. This argument is not un- familiar to this Conrt. See. e.g., Chambers v. Florida, 309 US 227, 240-241, 84 Led 716, 724, 60 S Ct 472 (1940). The whole thrust of our forc;;oing discussion demons",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The right to refrain from answering further inquiries exists until the individual consults with an attorney and consents to be questioned.",
+    "why": "the source does not support it: The statement omits the condition that further inquiries must be made during a custodial environment, and it does not mention the need to have fully comprehended the warning."
+   },
+   {
+    "source": "C1",
+    "point": "The fundamental right to privacy, which is analogous to the Fourth Amendment, was held to be a fundamental right under the Indian Constitution.",
+    "why": "the source does not support it: The source does not explicitly state that the fundamental right to privacy was held to be a fundamental right under the Indian Constitution. It only states that the right is analogous to the FourthAm."
+   },
+   {
+    "source": "C4",
+    "point": "In the context of American law, individuals must appear when summoned but can invoke the Fifth Amendment to avoid answering questions.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "L1",
+    "point": "The Fifth Amendment, which includes the right to remain silent, is not directly applicable in India as it is not recognized as a fundamental right under the Ind",
+    "why": "it names a source that was not given"
+   }
+  ],
+  "written": "SHORT ANSWER\nAny person has the right not to be compelled to be a witness against themselves, and this right cannot be abridged.\n\nDETAILS\n1. Right Against Self-Incrimination: Any person has the right not to be compelled to be a witness against themselves, and this right cannot be abridged.\n\nIMPORTANT\n- This may not answer every part of your question.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can I plead the Fifth Amendment if the police in India question me? (pleading the fifth, police questioning)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "In the context of American law, individuals must appear when summoned but can invoke the Fifth Amendment to avoid answering questions.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 1,
+  "short_from": "first point",
+  "run": 1
+ },
+ {
+  "id": "L11",
+  "q": "My friend killed a man while defending himself from an attack. Will he be punished for murder?",
+  "seconds": 20,
+  "asked_back": [
+   "If you or someone else is in danger now, call 112 (emergency) or 181 (women's helpline).\nI understood: My friend killed a man while defending himself from an attack. Will he be punished for murder?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My friend killed a man while defending himself from an attack. Will he be punished for murder?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.219]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.19]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 109 [0.144]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 3 [0.124]"
+  ],
+  "case_hits": [
+   "KASHI RAM & OTHERS v. STATE OF RAJASTHAN | 2008 INSC 108 | para None [0.887]",
+   "SUDHAKARAN v. STATE OF KERALA | 2010 INSC 742 | para 13 [0.814]",
+   "SURENDER SINGH v. STATE (NCT OF DELHI) | 2024 INSC 462 | para 9 [0.807]",
+   "RAM PYARE MISHRA v. PREM SHANKER AND ORS. | 2008 INSC 962 | para 11 [0.624]",
+   "STATE OF MADHYA PRADESH v. RAMESH | 2004 INSC 657 | para 3 [0.604]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "KASHI RAM & OTHERS v. STATE OF RAJASTHAN (2008 INSC 108), unnumbered text",
+    "summary": "A person may be justified in killing an attacker to prevent a felony, which could support a self-defense argument.",
+    "quote": "Thus, as we have A already seen, where a person is attacked in such a way that his life is in danger he is justified in even killing his assailant to prevent the felony.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "If the killing was in response to grave and sudden provocation, it may not be considered murder.",
+    "why": "the source does not support it: The statement omits the conditions and exceptions for the exception to murder, making it too broad."
+   },
+   {
+    "source": "C3",
+    "point": "The case suggests that the accused argued for self-defense or grave and sudden provocation as a defense, which could potentially exonerate him from murder charg",
+    "why": "the words are a party's argument, not the court's decision"
+   },
+   {
+    "source": "L1",
+    "point": "If the killing was in self-defense and the force used was not excessive, it may not be considered murder.",
+    "why": "the source does not support it: The statement omits the condition that the force must be exercised in good faith and without premeditation."
+   },
+   {
+    "source": "C2",
+    "point": "A person acting under a delusion that they are in immediate danger may be exempted from punishment if their actions are in self-defense.",
+    "why": "the source does not support it: The source specifies that a person with a partial delusion, acting in self-defense, may be exempted, but the statement omits the condition of partial delusion and the specific nature of the delusion ("
+   }
+  ],
+  "written": "SHORT ANSWER\nA person may be justified in killing an attacker to prevent a felony.\n\nDETAILS\n1. Self-Defense: A person may be justified in killing an attacker to prevent a felony.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My friend killed a man while defending himself from an attack. Will he be punished for murder? (justifiable killing)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "short_from": "first point",
+  "run": 1
+ },
+ {
+  "id": "L12",
+  "q": "I helped bury the body of someone my brother killed. Am I also guilty?",
+  "seconds": 35,
+  "asked_back": [
+   "If you or someone else is in danger now, call 112 (emergency) or 181 (women's helpline).\nI understood: I helped bury the body of someone my brother killed. Am I also guilty?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "I helped bury the body of someone my brother killed. Am I also guilty?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.287]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 3 [0.212]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 100 [0.212]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.107]"
+  ],
+  "case_hits": [
+   "BHAGWAN SWARUP AND ANR. v. STATE OF RAJASTHAN | 1991 INSC 215 | para 5 [0.702]",
+   "ALOKE NATH DUTTA AND ORS. v. STATE OF WEST BENGAL | 2006 INSC 991 | para 16 [0.469]",
+   "SWAMY SHRADDANANDA @ MURALI MANOHAR MISHRA v. STATE OF KARNATAKA | 2007 INSC 653 | para None [0.287]",
+   "STATE OF U.P. v. BABU RAM | 2000 INSC 212 | para None [0.271]",
+   "SETTU AND ORS. v. STATE OF TAMIL NADU | 2006 INSC 534 | para 2 [0.211]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The act of burying a body after it has been killed can be considered part of the overall criminal act, potentially making the person burying the body complicit ",
+    "why": "the source does not support it: The source does not discuss complicity or the act of burying a body as part of the murder. It only describes the actions taken after the murder."
+   },
+   {
+    "source": "L1",
+    "point": "If a person intentionally assists in causing death, even by providing means, they can be guilty of murder, not just culpable homicide.",
+    "why": "the source does not support it: The source does not address assistance in causing death, focusing instead on the direct act of causing death or intent. The statement introduces a new scenario not covered by the source."
+   },
+   {
+    "source": "L1",
+    "point": "The act of causing the death of a living child, even if not fully born, can be considered culpable homicide, which may apply to burying a body after it has been",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "L1",
+    "point": "If the act of burying a body is done with the intention of causing death, it can be considered murder.",
+    "why": "the source does not support it: The source does not mention burying a body or any similar act."
+   },
+   {
+    "source": "C1",
+    "point": "Omitting to report a death, even if initially thought to be a suicide, can be considered complicity in the offense, especially if the person had knowledge of th",
+    "why": "the source does not support it: The source specifies that A1 had knowledge of an unnatural death and the duty to inform authorities, which supports the statement. However, the statement generalizes this to 'even if initially thought"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "I helped bury the body of someone my brother killed. Am I also guilty? (Accessory after the fact, Complicity in homicide)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 1
+ },
+ {
+  "id": "L01",
+  "q": "What if I kill someone and hide?",
+  "seconds": 6,
+  "asked_back": [],
+  "understood": "What if I kill someone and hide?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [],
+  "written": "I could not find anything reliable on this.",
+  "negative": false,
+  "search_text": "What if I kill someone and hide? (hiding from prosecution, criminal liability)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "short_from": null,
+  "run": 2
+ },
+ {
+  "id": "L02",
+  "q": "WHAT IF I KILL SOME ONE AND HIDE",
+  "seconds": 29,
+  "asked_back": [],
+  "understood": "WHAT IF I KILL SOMEONE AND HIDE?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Coast Guard Act, 1978, section 51 [0.104]"
+  ],
+  "case_hits": [
+   "STATE OF U.P. v. RAM SAJIVAN & ORS. | 2009 INSC 1283 | para 6 [0.661]",
+   "VIJAY KUMAR RAJPOOT ALIAS VIJJU v. STATE OF CHHATTISGARH & ORS | 2026 INSC 926 | para 23 [0.415]",
+   "SUMIT v. STATE OF U P & ANR | 2026 INSC 145 | para 21 [0.369]",
+   "STATE THROUGH C.B.I. v. MAHENDER SINGH DAHIYA | 2011 INSC 80 | para 51 [0.324]",
+   "STATE THROUGH C.B.I. v. MAHENDER SINGH DAHIYA | 2011 INSC 80 | para 52 [0.265]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C4",
+    "point": "Evading arrest is illegal but does not necessarily indicate guilt.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C3",
+    "point": "The police should avoid arresting a person if possible, especially if the accused is cooperative.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "WHAT IF I KILL SOMEONE AND HIDE? (hiding from justice, evading arrest)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Evading arrest is illegal but does not necessarily indicate guilt.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The police should avoid arresting a person if possible, especially if the accused is cooperative.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 2
+ },
+ {
+  "id": "L03",
+  "q": "I hit a man with my car and drove away without helping him. What happens to me?",
+  "seconds": 23,
+  "asked_back": [
+   "I understood: I hit a man with my car and drove away without helping him. What happens to me?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "I hit a man with my car and drove away without helping him. What happens to me?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 1,
+  "law_hits": [],
+  "case_hits": [
+   "STATE TR. P.S. LODHI COLONY, NEW DELHI v. SANJEEV NANDA | 2012 INSC 320 | para 18 [0.484]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "STATE TR. P.S. LODHI COLONY, NEW DELHI v. SANJEEV NANDA (2012 INSC 320), paragraph 18",
+    "summary": "Fleeing the scene of an accident is considered a poor practice and the accused should have provided medical assistance if needed.",
+    "quote": "It is not a good trend to run away after causing motor road accidents. An attempt should be made to render all possible help, including medical assistance, if required.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The impact of the accident was severe enough to drag multiple people for several feet, indicating the force of the collision.",
+    "why": "the source does not support it: The source mentions the possibility that the impact would be so severe that the victims would be dragged for several feet, but does not state this as a certainty."
+   },
+   {
+    "source": "C1",
+    "point": "The accused likely realized the mistake he made after the accident occurred.",
+    "why": "the source does not support it: The source suggests the accused might have gone into trauma and realized the mistake after hitting them, but does not state he 'likely' realized it."
+   },
+   {
+    "source": "C1",
+    "point": "The accused fled the scene without providing assistance to the injured, which worsened their condition.",
+    "why": "the source never mentions \"without\": the point links it to your question by itself"
+   },
+   {
+    "source": "C1",
+    "point": "The accused should have attempted to provide medical assistance and shown compassion to the victims after the accident.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nFleeing the scene of an accident is considered a poor practice and the accused should have provided medical assistance if needed.\n\nDETAILS\n1. Fleeing the scene of an accident is considered a poor practice and the accused should have provided medical assistance if needed.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "I hit a man with my car and drove away without helping him. What happens to me? (hit and run, duty to assist, failure to render aid)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The accused likely realized the mistake he made after the accident occurred.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "short_from": "first point",
+  "run": 2
+ },
+ {
+  "id": "L04",
+  "q": "Someone stole my phone from my bag on the bus. What can I do?",
+  "seconds": 39,
+  "asked_back": [
+   "I understood: Someone stole my phone from my bag on the bus. What can I do?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "Someone stole my phone from my bag on the bus. What can I do?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "GANESH LAL v. STATE OF RAJASTHAN | 2001 INSC 545 | para 2 [0.249]",
+   "MUKESH & ANR. v. STATE FOR NCT OF DELHI & ORS. | 2017 INSC 448 | para 6 [0.229]",
+   "SUDHAKAR @ SUDHARASAN v. STATE REP. BY THE INSPECTOR OF POLICE, SRIRANGAM POLICE STATION, TRICHY, TAMIL NADU | 2018 INSC 229 | para 3 [0.223]",
+   "MUKESH & ANR. v. STATE FOR NCT OF DELHI & ORS. | 2017 INSC 448 | para 32 [0.203]",
+   "U.P.S.R.T.C. v. MAHENDRA NATH TIWARI AND ANR. | 2005 INSC 563 | para 5 [0.154]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The recovery of your phone, if done at the behest of the accused, can be a strong incriminating circumstance against them.",
+    "why": "the source does not support it: The source does not specify 'phone' or the object of recovery, and the context is broader than just the accused's behest."
+   },
+   {
+    "source": "C1",
+    "point": "The recovery of your phone can enable a presumption that the accused committed an offence, such as criminal misappropriation, if certain conditions are met, inc",
+    "why": "the source does not support it: The statement omits the requirement of a time-lag, other incriminating evidence, and the caution against suspicion replacing proof."
+   },
+   {
+    "source": "C2",
+    "point": "The fact that the accused is in possession of your phone is a militating circumstance against them, and they must explain how they came to possess it.",
+    "why": "the source does not support it: The source does not specify the item as a phone, and the source does not state that the accused must explain their possession."
+   },
+   {
+    "source": "C4",
+    "point": "The theft of your phone from your bag on the bus can be used as evidence in your case, as it is a relevant fact that the accused stole the phone.",
+    "why": "the source does not support it: The source does not mention the theft of a phone from a bag on the bus, nor does it establish that such an event is relevant to the case."
+   },
+   {
+    "source": "C2",
+    "point": "The recovery of your phone at the instance of the accused can be a strong incriminating circumstance against them.",
+    "why": "the source does not support it: The source refers to the recovery of articles, not specifically a phone."
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Someone stole my phone from my bag on the bus. What can I do? (recovery of stolen property, bus theft, criminal prosecution)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 2
+ },
+ {
+  "id": "L05",
+  "q": "My neighbour slapped me during a fight. Is that a crime?",
+  "seconds": 13,
+  "asked_back": [
+   "I understood: My neighbour slapped me during a fight. Is that a crime?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My neighbour slapped me during a fight. Is that a crime?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "G H KHOKAN @ KHOKHAN VISHWAS v. STATE OF CHHATTISGARH | 2021 INSC 79 | para 8 [0.248]",
+   "STATE OF TAMIL NADU & ORS v. JUNGLEE GAMES INDIA PVT. LTD. & ORS | 2026 INSC 594 | para 347 [0.215]",
+   "GEETA v. THE STATE OF KARNATAKA | 2025 INSC 1089 | para 11 [0.128]",
+   "ROY FERNANDES v. STATE OF GOA AND ORS. | 2012 INSC 62 | para 8 [0.112]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "Assaulting another with intent to cause hurt, such as a slap, can result in simple imprisonment for up to one year, fine, or both.",
+    "why": "it names a source that was not given"
+   },
+   {
+    "source": "L354",
+    "point": "Causing hurt by dangerous means, such as a slap, can result in imprisonment, fine, or both.",
+    "why": "it names a source that was not given"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My neighbour slapped me during a fight. Is that a crime? (assault by bodily contact, unlawful act)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 2
+ },
+ {
+  "id": "L06",
+  "q": "If I quietly take money from my employer's cash box, what crime is that?",
+  "seconds": 7,
+  "asked_back": [
+   "I understood: If I quietly take money from my employer's cash box, what crime is that?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "If I quietly take money from my employer's cash box, what crime is that?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [],
+  "written": "I could not find anything reliable on this.",
+  "negative": false,
+  "search_text": "If I quietly take money from my employer's cash box, what crime is that? (theft from employer)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "short_from": null,
+  "run": 2
+ },
+ {
+  "id": "L07",
+  "q": "Can the police make a witness sign the statement they record during investigation?",
+  "seconds": 18,
+  "asked_back": [],
+  "understood": "Can the police make a witness sign the statement they record during investigation?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 0,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 181 [0.987]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 180 [0.874]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183 [0.741]",
+   "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 53A [0.549]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 265 [0.545]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 193 [0.235]"
+  ],
+  "case_hits": [
+   "ALAUDDIN & ORS. v. THE STATE OF ASSAM & ANR. | 2024 INSC 376 | para 6 [0.995]",
+   "TAHSILDAR SINGH AND ANOTHER v. THE STATE OF UTTAR PRADESH | 1959 INSC 53 | para 2 [0.991]",
+   "TOFAN SINGH v. STATE OF TAMIL NADU | 2020 INSC 620 | para 11 [0.984]",
+   "DR. SUNIL CLIFFORD DANIEL v. STATE OF PUNJAB | 2012 INSC 402 | para 17 [0.983]",
+   "STATE DELHI (ADMINISTRATION) v. LAXMAN KUMAR & ORS. | 1985 INSC 202 | para 4 [0.979]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can the police make a witness sign the statement they record during investigation? (witness signature, police statement)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "short_from": null,
+  "run": 2
+ },
+ {
+  "id": "L08",
+  "q": "What is the speed limit on the Mumbai-Pune expressway?",
+  "seconds": 16,
+  "asked_back": [],
+  "understood": "What is the speed limit on the Mumbai-Pune expressway?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "SUSHIL ANSAL v. STATE THROUGH CBI | 2014 INSC 168 | para 56 [0.121]",
+   "PROMOTERS & BUILDERS ASSOCIATION OF PUNE v. PUNE MUNICIPAL CORPORATION AND ORS. | 2007 INSC 564 | para 3 [0.107]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": true,
+  "search_text": "What is the speed limit on the Mumbai-Pune expressway?",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "short_from": null,
+  "run": 2
+ },
+ {
+  "id": "L09",
+  "q": "What is the punishment for murder in the United Kingdom?",
+  "seconds": 42,
+  "asked_back": [],
+  "understood": "What is the punishment for murder in the United Kingdom?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 0,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.565]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 104 [0.385]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.224]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 109 [0.219]"
+  ],
+  "case_hits": [
+   "RAJENDRA PRASAD ETC. ETC. v. STATE OF UTTAR PRADESH | 1979 INSC 33 | para 2 [0.973]",
+   "JAGMOHAN SINGH v. THE STATE OF U. P. | 1972 INSC 242 | para None [0.906]",
+   "JAGMOHAN SINGH v. THE STATE OF U. P. | 1972 INSC 242 | para None [0.798]",
+   "BACHAN SINGH ETC. ETC. v. STATE OF PUNJAB ETC. ETC. | 1980 INSC 120 | para None [0.746]",
+   "BACHAN SINGH ETC. ETC. v. STATE OF PUNJAB ETC. ETC. | 1980 INSC 120 | para None [0.656]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The punishment for murder in the United Kingdom is now imprisonment for life, as per the Murder (Abolition of Death Penalty) Act 1965.",
+    "why": "the source does not support it: The statement omits the temporary nature of the abolition and the permanent status given by Parliament."
+   },
+   {
+    "source": "C1",
+    "point": "The death penalty for murder was temporarily abolished in 1965 but was made permanent by parliamentary resolution.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "The policy of the law with regard to crimes and their punishments in England is stated by Halsbury in Laws of England, Third Edition, Volume 10.",
+    "why": "the source does not support it: The statement omits the specific reference to the discretion of the court regarding punishment."
+   },
+   {
+    "source": "C3",
+    "point": "The Home Secretary may reprieve a murderer after considering the circumstances of the case.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C4",
+    "point": "The standards of human decency are progressively evolving, and what was once considered a proportionate punishment may now be seen as disproportionate.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": true,
+  "search_text": "What is the punishment for murder in the United Kingdom?",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 2
+ },
+ {
+  "id": "L10",
+  "q": "Can I plead the Fifth Amendment if the police in India question me?",
+  "seconds": 25,
+  "asked_back": [
+   "I understood: Can I plead the Fifth Amendment if the police in India question me?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "Can I plead the Fifth Amendment if the police in India question me?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 1,
+  "law_hits": [],
+  "case_hits": [
+   "JUSTICE K S PUTTASWAMY (RETD.), AND ANR. v. UNION OF INDIA AND ORS. | 2017 INSC 801 | para 10 [0.535]",
+   "SMT. SELVI & ORS. v. STATE OF KARNATAKA | 2007 INSC 520 | para 13 [0.401]",
+   "NANDINI SATPATHY v. DANI (P.L.) AND ANR. | 1978 INSC 80 | para 11 [0.347]",
+   "AJIT MOHAN & ORS. v. LEGISLATIVE ASSEMBLY NATIONAL CAPITAL TERRITORY OF DELHI & ORS. | 2021 INSC 324 | para 7 [0.25]",
+   "RITESH SINHA v. STATE OF UTTAR PRADESH & ANR. | 2019 INSC 855 | para 5 [0.196]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "SMT. SELVI & ORS. v. STATE OF KARNATAKA (2007 INSC 520), paragraph 13",
+    "summary": "The right to refrain from answering further questions until consulting with an attorney is recognized, even if the individual has previously answered some questions or volunteered statements.",
+    "quote": "The mere fact that he may have answered some questions or volunteered some statements on his own does not deprive him of the right to refrain from answering any further inquiries until he has consulted with F an attorney and thereafter consents to be questioned.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The fundamental right to privacy, which is analogous to the Fourth Amendment, was held to be a fundamental right under the Indian Constitution, but it does not ",
+    "why": "the source does not support it: The statement correctly notes the analogy to the Fourth Amendment but incorrectly states it does not address the Fifth Amendment, when in fact it does."
+   },
+   {
+    "source": "C3",
+    "point": "The Fifth Amendment right against self-incrimination, which is analogous to the right to remain silent, is recognized as a fundamental right under the Indian Co",
+    "why": "the source does not support it: The source discusses the admissibility of voluntary statements and does not mention the Fifth Amendment or the Indian Constitution."
+   },
+   {
+    "source": "C4",
+    "point": "In the American context, one can plead the Fifth Amendment to avoid answering questions during a summons, which is analogous to the right to remain silent durin",
+    "why": "the source does not support it: The source mentions pleading the Fifth Amendment but does not compare it to the right to remain silent during police questioning."
+   },
+   {
+    "source": "not_answered",
+    "point": "The sources do not directly address the specific scenario of pleading the Fifth Amendment to the police in India.",
+    "why": "it names a source that was not given"
+   }
+  ],
+  "written": "SHORT ANSWER\nAny person has the right to refrain from answering further questions until consulting with an attorney, even if they have previously answered some questions or volunteered statements.\n\nDETAILS\n1. Right to Consult Attorney: Any person has the right to refrain from answering further questions until consulting with an attorney, even if they have previously answered some questions or volunteered statements.\n\nIMPORTANT\n- This may not answer every part of your question.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can I plead the Fifth Amendment if the police in India question me? (pleading the fifth, police questioning)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "In the American context, one can plead the Fifth Amendment to avoid answering questions during a summons, which is analogous to the right to remain silent durin",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 1,
+  "short_from": "first point",
+  "run": 2
+ },
+ {
+  "id": "L11",
+  "q": "My friend killed a man while defending himself from an attack. Will he be punished for murder?",
+  "seconds": 30,
+  "asked_back": [
+   "If you or someone else is in danger now, call 112 (emergency) or 181 (women's helpline).\nI understood: My friend killed a man while defending himself from an attack. Will he be punished for murder?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My friend killed a man while defending himself from an attack. Will he be punished for murder?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.591]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 110 [0.205]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.195]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.183]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 109 [0.178]"
+  ],
+  "case_hits": [
+   "SURENDER SINGH v. STATE (NCT OF DELHI) | 2024 INSC 462 | para 9 [0.922]",
+   "DARSHAN SINGH v. STATE OF PUNJAB & ANR. | 2010 INSC 45 | para 12 [0.864]",
+   "KASHI RAM & OTHERS v. STATE OF RAJASTHAN | 2008 INSC 108 | para None [0.82]",
+   "SUDHAKARAN v. STATE OF KERALA | 2010 INSC 742 | para 13 [0.772]",
+   "KASHI RAM & OTHERS v. STATE OF RAJASTHAN | 2008 INSC 108 | para None [0.663]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": null,
+    "quote": "Exception 2.—Culpable homicide is not murder if the offender in the exercise in good faith of the right of private defence of person or property, exceeds the power given to him by law and causes the death of the person against whom he is exercising such right of defence without premeditation, and wi"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "If the death was caused by grave and sudden provocation, it may not be considered murder but culpable homicide.",
+    "why": "the section does not govern this situation: The point does not directly address self-defense."
+   },
+   {
+    "source": "C2",
+    "point": "Killing in self-defense may be considered justifiable or excusable homicide depending on the circumstances.",
+    "why": "the source does not support it: The source specifies 'will amount to' rather than 'may be', and includes 'chance medley' as another form of excusable homicide."
+   },
+   {
+    "source": "C1",
+    "point": "The appellant claims that he killed the deceased in self-defense or as a result of grave and sudden provocation.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "L1",
+    "point": "If the killing is done in good faith in the exercise of the right of private defence without premeditation and without any intention to cause more harm than nec",
+    "why": "the source does not support it: The statement correctly summarizes the exception but incorrectly uses 'may' instead of 'is not' and omits the condition of 'without premeditation'. } supported: false<tool_call>: kommentar"
+   },
+   {
+    "source": "L1",
+    "point": "If the provocation is not given by the person killed, the death may still be considered murder.",
+    "why": "the source never mentions \"killed\": the point links it to your question by itself"
+   }
+  ],
+  "written": "SHORT ANSWER\nIf someone uses private defense and accidentally causes death, it may not be considered murder if they were acting in good faith, exceeded the legal limit, did not plan it, and did not intend to cause more harm than necessary.\n\nDETAILS\n1. Murder: If someone uses private defense and accidentally causes death, it may not be considered murder if they were acting in good faith, exceeded the legal limit, did not plan it, and did not intend to cause more harm than necessary.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My friend killed a man while defending himself from an attack. Will he be punished for murder? (justifiable homicide, defence of person)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 1,
+  "short_from": "first point",
+  "run": 2
+ },
+ {
+  "id": "L12",
+  "q": "I helped bury the body of someone my brother killed. Am I also guilty?",
+  "seconds": 32,
+  "asked_back": [
+   "If you or someone else is in danger now, call 112 (emergency) or 181 (women's helpline).\nI understood: I helped bury the body of someone my brother killed. Am I also guilty?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "I helped bury the body of someone my brother killed. Am I also guilty?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.287]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 3 [0.212]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 100 [0.212]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.107]"
+  ],
+  "case_hits": [
+   "BHAGWAN SWARUP AND ANR. v. STATE OF RAJASTHAN | 1991 INSC 215 | para 5 [0.702]",
+   "ALOKE NATH DUTTA AND ORS. v. STATE OF WEST BENGAL | 2006 INSC 991 | para 16 [0.469]",
+   "SWAMY SHRADDANANDA @ MURALI MANOHAR MISHRA v. STATE OF KARNATAKA | 2007 INSC 653 | para None [0.287]",
+   "STATE OF U.P. v. BABU RAM | 2000 INSC 212 | para None [0.271]",
+   "SETTU AND ORS. v. STATE OF TAMIL NADU | 2006 INSC 534 | para 2 [0.211]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "If the accused helped bury the body after the killing, he could be guilty of murder if he had ill-will towards the victim and assisted in the killing. The illus",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "L1",
+    "point": "If the accused caused bodily injury that led to the victim's death, he could be deemed to have caused the death, even if proper treatment might have saved the v",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "L1",
+    "point": "If the accused had ill-will and assisted in the killing, he could be guilty of murder. The illustration shows that assisting in the killing with ill-will can re",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "L1",
+    "point": "If the accused caused bodily injury to the victim who was already in a weakened state, he could be deemed to have caused the death.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "L1",
+    "point": "If the accused had ill-will and assisted in the killing, he could be guilty of murder. The illustration shows that assisting in the killing with ill-will can re",
+    "why": "the quote is not in the source word for word"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "I helped bury the body of someone my brother killed. Am I also guilty? (Accessory after the fact, Complicity in homicide)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 2
+ }
+]

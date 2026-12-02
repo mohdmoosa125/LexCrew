@@ -1,0 +1,204 @@
+[
+ {
+  "id": "L05",
+  "q": "My neighbour slapped me during a fight. Is that a crime?",
+  "seconds": 28,
+  "asked_back": [
+   "I understood: My neighbour slapped me during a fight. Is that a crime?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My neighbour slapped me during a fight. Is that a crime?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Indian Penal Code, 1860, section 352"
+  ],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 352 [0.542]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 115 [0.495]",
+   "The Indian Penal Code, 1860, section 327 [0.488]",
+   "The Indian Penal Code, 1860, section 321 [0.453]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 119 [0.444]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 131 [0.435]"
+  ],
+  "case_hits": [
+   "ISHWAR CHAND SHARMA & OTHERS v. STATE OF UTTAR PRADESH & ANOTHER | 2026 INSC 587 | para 6 [0.715]",
+   "Surender Kumar v. State of Haryana & Ors | 2026 INSC 1006 | para 10 [0.583]",
+   "CHARUL SHUKLA v. STATE OF U.P. & OTHERS | 2026 INSC 297 | para 20 [0.577]",
+   "SONU CHOUDARY v. STATE OF NCT DELHI | 2024 INSC 864 | para None [0.546]",
+   "ROSHAN LAL v. THE STATE OF HARYANA & ANR | 2026 INSC 524 | para 27 [0.524]"
+  ],
+  "law_points": [
+   {
+    "source": "The Indian Penal Code, 1860, section 352",
+    "summary": "Assaulting or using criminal force to any person, other than on grave and sudden provocation, is punishable with imprisonment up to three months, a fine up to five hundred rupees, or both.",
+    "quote": "352. Punishment for assault or criminal force otherwise than on grave provocation. 352. Punishment for assault or criminal force otherwise than on grave provocation.--Whoever assaults or uses criminal force to any person otherwise than on grave and sudden provocation given by that person, shall be p"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "Voluntarily causing hurt to any person, with or without intention, is defined as such and is punishable under this section.",
+    "why": "the source does not support it: The source requires intention or knowledge, not just any act. The statement is too broad."
+   },
+   {
+    "source": "L3",
+    "point": "Voluntarily causing hurt to extort property or to constrain someone to an illegal act is punishable with imprisonment up to ten years and a fine.",
+    "why": "the section does not govern this situation: Section is about extorting property, not slapping."
+   },
+   {
+    "source": "L4",
+    "point": "Voluntarily causing hurt, except in certain cases, is punishable with imprisonment up to one year, a fine up to ten thousand rupees, or both.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C2",
+    "point": "The ingredients for the offence under Section 307 include the accused's overt act, intention or knowledge to cause a bodily injury, and the absence of any excus",
+    "why": "the source does not support it: The statement omits the condition that the bodily injury must be likely to cause death or in the ordinary course of nature lead to death, or be imminently dangerous."
+   }
+  ],
+  "written": "SHORT ANSWER\nYes, that is a crime, and your neighbour may be punished with up to three months in jail, a fine of up to five hundred rupees, or both, as long as there was no grave and sudden provocation.\n\nDETAILS\n1. Assault and Criminal Force: Any person who assaults or uses criminal force to another person, without grave and sudden provocation, can be punished with up to three months in jail, a fine of up to five hundred rupees, or both.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My neighbour slapped me during a fight. Is that a crime? (voluntarily causing hurt, assault or criminal force, assault by bodily contact, unlawful act)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Voluntarily causing hurt to extort property or to constrain someone to an illegal act is punishable with imprisonment up to ten years and a fine.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The ingredients for the offence under Section 307 include the accused's overt act, intention or knowledge to cause a bodily injury, and the absence of any excus",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    5.58
+   ],
+   [
+    "ask_user",
+    0.0
+   ],
+   [
+    "jallad",
+    0.76
+   ],
+   [
+    "legal_researcher",
+    1.08
+   ],
+   [
+    "case_researcher",
+    5.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.94
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.45
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.69
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.52
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    2.69
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 19,
+   "failed": [],
+   "retries": 0,
+   "seconds": 21.6,
+   "prompt_tokens": 8006,
+   "output_tokens": 1626,
+   "load_seconds": 4.7,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 4,
+     "seconds": 6.33
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 7.94
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.45
+    },
+    "CITATION": {
+     "calls": 10,
+     "seconds": 4.12
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.52
+    },
+    "WRITER": {
+     "calls": 2,
+     "seconds": 1.24
+    }
+   }
+  },
+  "gpu_peak_mib": 11343,
+  "wall_seconds": 27.9
+ }
+]

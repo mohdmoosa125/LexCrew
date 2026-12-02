@@ -1,0 +1,49 @@
+{
+  "dropped": {
+    "duplicate": 2
+  },
+  "train_test_overlap_removed": 0,
+  "train": {
+    "examples": 4640,
+    "by_task": {
+      "case": 629,
+      "grounded": 1209,
+      "not_in_sources": 731,
+      "relevance": 744,
+      "understand": 123,
+      "risk": 241,
+      "check": 486,
+      "mapping": 472,
+      "explain": 5
+    },
+    "by_origin": {
+      "code": 2422,
+      "sonnet": 2218
+    },
+    "tokens_mean": 807,
+    "tokens_p95": 1323,
+    "tokens_max": 1766,
+    "total_tokens": 3747860
+  },
+  "test": {
+    "examples": 173,
+    "by_task": {
+      "risk": 9,
+      "case": 38,
+      "mapping": 30,
+      "grounded": 41,
+      "relevance": 18,
+      "not_in_sources": 19,
+      "check": 15,
+      "understand": 3
+    },
+    "by_origin": {
+      "code": 94,
+      "sonnet": 79
+    },
+    "tokens_mean": 884,
+    "tokens_p95": 1371,
+    "tokens_max": 1777,
+    "total_tokens": 153039
+  }
+}

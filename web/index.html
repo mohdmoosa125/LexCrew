@@ -24,7 +24,6 @@
       <a class="link on" href="/">Chat</a>
       <a class="link" href="/lawyer" target="lawyer-desk">Lawyer desk</a>
       <a class="link" href="/agents" target="agents-3d">Agents in 3D</a>
-      <a class="link" href="/settings" target="settings">Settings</a>
     </nav>
     <a class="mark" href="/" id="home"><svg><use href="#logo"/></svg><span>LexCrew</span><small>Legal assistant</small></a>
     <div class="links right">
@@ -88,7 +87,6 @@
   <nav class="drawer-links" aria-label="Pages">
     <a class="link" href="/lawyer" target="lawyer-desk">Lawyer desk</a>
     <a class="link" href="/agents" target="agents-3d">Agents in 3D</a>
-    <a class="link" href="/settings" target="settings">Settings</a>
   </nav>
 </aside>
 
@@ -138,6 +136,9 @@ function showAnswer(body, data, animate, reviewed) {
   if (reviewed) body.prepend(el("span", "pill ok", "✓ Reviewed by a lawyer"));
   if (data.note) body.append(noteBox(data.note));
   if (data.helplines && data.helplines.length) body.append(helpBox(data.helplines));
+  // when no answer could be given, the sources are what the person gets: show them open
+  const refused = isWritten(data.written) && !data.written.points.length;
+  if (hasSources(data)) body.append(sourcesBox(data.sources, refused));
   if (animate) typeOut(answer, $("scroll"));
 }
 
@@ -153,6 +154,7 @@ function showTicket(body, ticket, animate) {
     if (ticket.note) body.append(noteBox(ticket.note));
   }
   if (ticket.helplines && ticket.helplines.length) body.append(helpBox(ticket.helplines));
+  if (hasSources(ticket)) body.append(sourcesBox(ticket.sources, true));
 }
 
 // keep asking until the lawyer has decided

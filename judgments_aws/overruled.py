@@ -18,8 +18,8 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import leading                                                              # noqa: E402
 
-DB = HERE / "index" / "judgments.db"
-OUT = HERE / "index" / "overruled.json"
+DB = HERE.parent / "library" / "judgments" / "judgments.db"
+OUT = HERE.parent / "library" / "judgments" / "overruled.json"
 SAID = re.compile(r"\b(was|stands|stand|are|is|has\s+been|had\s+been|were|have\s+been|stood|being|be)\s+"
                   r"((expressly|impliedly|since|later|subsequently|thus|accordingly|hereby|rightly)\s+)?over-?\s?ruled\b",
                   re.IGNORECASE)

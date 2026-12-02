@@ -343,7 +343,7 @@ def test_default_folder_follows_state_dir(tmp_path, monkeypatch):
     assert checkpoints.DiskSaver().folder == tmp_path / "checkpoints"
     assert (tmp_path / "checkpoints").is_dir()
     monkeypatch.delenv("NYAYA_STATE_DIR")
-    assert checkpoints.default_folder() == Path(checkpoints.__file__).parent / "checkpoints"
+    assert checkpoints.default_folder() == Path(checkpoints.__file__).resolve().parents[1] / "library" / "checkpoints"
 
 
 # ---------- Windows: the file is briefly held by a scanner or another reader ----------

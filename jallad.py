@@ -3,6 +3,11 @@
     & "C:\\RAG System\\.venv\\Scripts\\python.exe" jallad.py "when can police arrest without a warrant?"
     & "C:\\RAG System\\.venv\\Scripts\\python.exe" jallad.py          (keep asking; empty line to stop)
 """
+import sys as _sys
+from pathlib import Path as _Path
+_HOME = _Path(__file__).resolve().parent
+_sys.path[1:1] = [str(_p) for _p in [_HOME, _HOME / "core", *sorted((_HOME / "agents").glob("*"))]
+                  if _p.is_dir() and str(_p) not in _sys.path]      # the project, core/ and every agents/<name>/
 import logging
 import sys
 import time

@@ -79,7 +79,7 @@ def main():
 def last_done_count(here):
     """How many finished slices the index already holds."""
     import sqlite3
-    db = here / "index" / "judgments.db"
+    db = here.parent / "library" / "judgments" / "judgments.db"
     if not db.exists():
         return -1
     with sqlite3.connect(db) as c:

@@ -2,7 +2,7 @@
 import json, sys, sqlite3, collections, re, statistics, os, random
 sys.stdout.reconfigure(encoding="utf-8")
 C = collections.Counter
-A = r"c:/agentic AI/judgments_aws/index"
+A = r"c:/agentic AI/library/judgments"
 db = sqlite3.connect(f"file:{A}/judgments.db?mode=ro", uri=True)
 ncase = db.execute("select count(*) from cases").fetchone()[0]
 nchunk, maxid = db.execute("select count(*), max(id) from chunks").fetchone()
@@ -64,10 +64,10 @@ print(" metadata that would mark a HOLDING, RATIO or OUTCOME:", [k for k in samp
 print(" overruled list (whole judgments):", len(json.load(open(f"{A}/overruled.json", encoding="utf-8"))))
 
 print("\n== EARLIER 2026 SET (judgments_index)")
-P = r"c:/agentic AI/judgments_index/chunks.jsonl"
+P = r"c:/agentic AI/library/judgments_2026_index/chunks.jsonl"
 ch = [json.loads(l) for l in open(P, encoding="utf-8")]
 import numpy as np
-v = np.load(r"c:/agentic AI/judgments_index/vectors.npy", mmap_mode="r")
+v = np.load(r"c:/agentic AI/library/judgments_2026_index/vectors.npy", mmap_mode="r")
 print(f" chunks {len(ch)} | vectors {v.shape} | match: {len(ch) == v.shape[0]} | cases {len({c['case_id'] for c in ch})}"
       f" | no paragraph: {sum(c.get('paragraph') is None for c in ch)} | no citation: {sum(not c.get('citation') for c in ch)} | no title: {sum(not c.get('title') for c in ch)}")
 both = {c.get("citation") for c in ch if c.get("citation")} & set(cit)

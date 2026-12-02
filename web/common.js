@@ -96,9 +96,11 @@ function answerBlocks(view, warnings, fallback) {
 
 const isWritten = written => Boolean(written && written.version === 2);
 
-// Citations stay closed until the reader opens them. No page numbers.
+// The citations: each source's name and its exact words. No page numbers.
+let written_has_quotes = false;
 function citationsBox(citations) {
   const details = el("details", "cites");
+  details.open = !written_has_quotes;        // open unless each point already shows its own source and words
   details.append(el("summary", "", `View citations (${citations.length})`));
   for (const source of citations) {
     const entry = el("div", "cite-entry");
@@ -118,6 +120,8 @@ function writtenBlock(written) {
     return node;
   };
   wrap.append(part("h2", "Short answer"), part("p", written.short));
+  if (written.short_quote) wrap.append(el("blockquote", "", written.short_quote));
+  if (written.short_source) wrap.append(el("p", "source", `Source: ${written.short_source}`));
   if (written.points.length) {
     wrap.append(part("h2", "Details"));
     const list = el("ol");
@@ -125,6 +129,8 @@ function writtenBlock(written) {
       const item = part("li");
       if (point.title) item.append(el("strong", "", point.title));
       item.append(el("span", "", point.text));
+      if (point.quote) item.append(el("blockquote", "", point.quote));          // the exact words it rests on
+      if (point.source) item.append(el("p", "source", `Source: ${point.source}`));
       list.append(item);
     }
     wrap.append(list);
@@ -133,6 +139,7 @@ function writtenBlock(written) {
   const cautions = el("ul");
   for (const note of written.important) cautions.append(part("li", note));
   wrap.append(cautions);
+  written_has_quotes = written.points.some(point => point.quote);
   if (written.citations.length) wrap.append(citationsBox(written.citations));
   return wrap;
 }
@@ -176,6 +183,32 @@ function typeOut(root, scroller) {
 }
 
 // What the person sees: the answer and nothing about how it was made.
+// The law and judgments the search found, in their own words. No model wrote any of it.
+function sourcesBox(sources, open) {
+  const details = el("details", "box sources");
+  details.open = Boolean(open);
+  const count = sources.laws.length + sources.cases.length;
+  details.append(el("summary", "", `Sources found in the library (${count})`));
+  details.append(el("p", "fine", "The exact words of the law and of Supreme Court judgments that the search found. "
+    + "This is not an answer and not legal advice."));
+  const group = (title, items) => {
+    if (!items.length) return;
+    details.append(el("h3", "", title));
+    for (const item of items) {
+      const entry = el("div", "cite-entry");
+      entry.append(el("p", "cite-name", item.name));
+      if (item.heading) entry.append(el("p", "source", item.heading));
+      if (item.note) entry.append(el("p", "note", item.note));
+      entry.append(el("blockquote", "", item.text));
+      details.append(entry);
+    }
+  };
+  group("Law", sources.laws);
+  group("Supreme Court judgments", sources.cases);
+  return details;
+}
+const hasSources = data => Boolean(data && data.sources && (data.sources.laws.length || data.sources.cases.length));
+
 function personAnswer(data) {
   return isWritten(data.written) ? writtenBlock(data.written) : el("p", "", data.text || "No answer.");
 }

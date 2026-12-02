@@ -32,7 +32,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-sys.path.insert(0, str(ROOT / "vendor"))
+sys.path.insert(0, str(ROOT / "finetune" / "vendor"))
 import anthropic  # noqa: E402
 
 OUT = HERE.parent / "data"
@@ -41,9 +41,9 @@ REJECTED = OUT / "distill_rejected.jsonl"
 USAGE = OUT / "distill_usage.json"
 CASE_CACHE = HERE / "case_cache.jsonl"
 
-PROVISIONS = ROOT / "data_v2" / "provisions" / "provisions.jsonl"
-STATUTES = Path("C:/Data/law-data-2026-11-30/statutes.jsonl")
-CASE_PARTS = ROOT / "judgments_aws" / "processed" / "parts"
+PROVISIONS = ROOT / "library" / "acts" / "provisions" / "provisions.jsonl"
+STATUTES = ROOT / "library" / "source_data" / "law-data-2026-11-30" / "statutes.jsonl"
+CASE_PARTS = ROOT / "library" / "judgments_processed" / "parts"
 
 MODEL = "claude-sonnet-5-5"
 PRICE_IN, PRICE_OUT, PRICE_CACHE_READ = 2.00, 10.00, 0.10  # $ per 1M tokens
@@ -405,15 +405,24 @@ def t_mapping(rng, D):
     if rng.random() < 0.3:
         items.append(rng.choice(D.codes[new["act"]]))
     rng.shuffle(items)
-    src = sources_block(sec_items(items))
+    word = "nearly identical" if rel == "near-identical" else "closely similar, with changes"
+    note = ("Correspondence table, old to new criminal laws",
+            f"{src_label(old)} corresponds to {src_label(new)} (marked: {word}). The Bharatiya Nyaya Sanhita, "
+            "2023, the Bharatiya Nagarik Suraksha Sanhita, 2023 and the Bharatiya Sakshya Adhiniyam, 2023 "
+            "replaced the Indian Penal Code, 1860, the Code of Criminal Procedure, 1973 and the Indian "
+            "Evidence Act, 1872 with effect from 1 July 2024.")
+    tup = sec_items(items)
+    tup.insert(rng.randrange(len(tup) + 1), note)
+    items = tup
+    src = sources_block(tup)
     style = rng.choice(STYLES[:4] + STYLES[5:6])
-    prompt = (f"SOURCES:\n{src}\n\nThe old provision {src_label(old)} was replaced by {src_label(new)} "
-              f"(database says the match is '{rel}').\n\nTASK: Write a question in the style of {style} "
-              "asking what replaced the old provision, or how the old and new versions differ, or which "
-              "applies now. Then write the ideal answer: name the new provision first, then compare them "
-              "using a verbatim quote from each, with citations. Mention differences ONLY if you can see them "
-              "in the two texts (e.g. changed punishment, new words); if they read the same, say so. Note that "
-              "the new code replaced the old one. 90-230 words.")
+    prompt = (f"SOURCES:\n{src}\n\nTASK: Write a question in the style of {style} asking what replaced the old "
+              "provision, or how the old and new versions differ, or which applies now. Then write the ideal "
+              "answer in English: name the new provision first, citing the correspondence table source for the "
+              "replacement, then compare the two texts using a verbatim English quote from each, with citations. "
+              "Mention differences ONLY if you can see them in the two texts (e.g. changed punishment, new "
+              "words); if they read the same, say so. Do not say anything about which law applies to offences "
+              "before 1 July 2024 beyond what the sources say. 90-230 words.")
 
     def finish(g):
         user = f"Sources:\n{src}\n\nQuestion: {g['question']}"
@@ -510,8 +519,8 @@ def t_risk(rng, D):
                   "triggers": {"type": "array", "items": {"type": "string", "enum": TRIGGERS}}, "reason": STR})
 
     def finish(g):
-        if sorted(g["triggers"]) != sorted(trig) or (need and g["urgency"] == "none") or \
-                (not need and g["urgency"] != "none"):
+        if not set(trig) <= set(g["triggers"]) or (not need and g["triggers"]) or \
+                (need and g["urgency"] == "none") or (not need and g["urgency"] != "none"):
             return "risk label mismatch", []
         out = {"needs_lawyer": need, "urgency": g["urgency"], "triggers": g["triggers"], "reason": g["reason"]}
         return None, [example("risk", SYS_RISK, g["situation"], json.dumps(out, ensure_ascii=False),
@@ -519,20 +528,25 @@ def t_risk(rng, D):
     return prompt, schema, finish
 
 
-AREAS = ["criminal", "family", "property", "contract", "consumer", "employment", "tax", "company",
-         "constitutional", "administrative", "cyber", "banking", "environment", "intellectual property", "other"]
+AREAS = ["criminal", "criminal procedure", "evidence", "family", "property", "contract", "consumer",
+         "employment and labour", "service and armed forces", "tax", "company", "constitutional",
+         "administrative", "cyber", "banking and finance", "environment", "intellectual property",
+         "transport", "land and revenue", "other"]
 
 
 def t_understand(rng, D):
     sec, _ = D.section(rng)
     style = rng.choice(STYLES)
-    vague = rng.random() < 0.3
+    vague = rng.random() < 0.2
     prompt = (f"TOPIC SEED:\n{src_label(sec)}: {clip(sec['text'], 900)}\n\nTASK: Write a user message in the style "
               f"of {style} whose real legal issue is covered by this provision. "
-              + ("Make it genuinely ambiguous so one clarifying question is needed. " if vague else "")
-              + "Then produce search instructions: area, 1-3 legal issues in plain words, 3 short keyword search "
-              f"queries, acts_likely (must include '{sec['act']}'; add others only if you are certain they are "
-              "real Indian Acts that apply), needs_clarification, and the clarifying question (empty string if none).")
+              + ("Make it genuinely ambiguous: leave out one key fact that changes which rule applies, so one clarifying question is truly needed. " if vague else "")
+              + ("Make it specific enough to search without asking anything. " if not vague else "")
+              + "Then produce search instructions: the best-fitting area, 1-3 legal issues in plain words (one "
+              "per distinct thing the user asks), 3 short keyword search queries (no section numbers, dates or "
+              "titles unless the user wrote them), acts_likely (exactly the Act name "
+              f"'{sec['act']}', plus another Act only if the user named it), needs_clarification, and the "
+              "clarifying question (empty string if none).")
     schema = obj({"question": STR, "area": {"type": "string", "enum": AREAS},
                   "issues": {"type": "array", "items": STR}, "search_queries": {"type": "array", "items": STR},
                   "acts_likely": {"type": "array", "items": STR}, "needs_clarification": {"type": "boolean"},
@@ -565,7 +579,9 @@ def t_explain(rng, D):
     else:
         task = ("Write a user message asking to explain this provision or judgment in very simple words (a "
                 "layperson, possibly in Hinglish). Then the ideal answer: a plain explanation a 15-year-old could "
-                "follow, one everyday example, at least one short verbatim quote with citation. 80-170 words.")
+                "follow, at least one short verbatim quote with citation, and optionally one short made-up "
+                "example that is clearly labelled 'for example' and only applies the rule exactly as the source "
+                "states it (no new facts about the law). 80-170 words.")
     prompt = f"SOURCES:\n{src}\n\nTASK: {task}"
 
     def finish(g):
@@ -586,7 +602,11 @@ Fail it (pass=false) if ANY of these hold:
 - it ignores part of the question, or answers a different question
 - it is padded, preachy, or badly organised for its purpose
 - the question is unnatural for a real person in India
-Score 1-5 (5 = exemplary, 4 = good, minor nit). List concrete problems (empty if none)."""
+Score 1-5 (5 = exemplary, 4 = good, minor nit). List concrete problems (empty if none).
+Task-specific rules (read the system prompt to see which task this is):
+- Answer tasks: a short made-up example clearly labelled 'for example' that only applies the source's own rule is allowed. Saying what the sources do not cover is good, not a fault.
+- Lawyer-review task (needs_lawyer JSON): the reply only classifies; it is NOT supposed to answer the legal question. Judge only whether needs_lawyer, urgency, triggers and reason fit the user's message and the rule in the system prompt.
+- Search-instruction task: there are no sources; naming the Act likely to apply is the job and is not outside knowledge. Fail only for invented section numbers, dates or facts, a clearly wrong area, or a needs_clarification value that is clearly wrong."""
 JUDGE_SCHEMA = obj({"pass": {"type": "boolean"}, "score": {"type": "integer"},
                     "problems": {"type": "array", "items": STR}})
 
@@ -629,7 +649,10 @@ async def call(client, usage, system, user, schema, effort, max_tokens):
                 betas=["server-side-fallback-2026-07-01"], fallbacks="default",
             )
             usage.add(r.usage)
-            if r.stop_reason in ("refusal", "max_tokens"):
+            if r.stop_reason == "refusal":
+                sd = getattr(r, "stop_details", None)
+                return None, f"refusal:{getattr(sd, 'category', None)}:{(getattr(sd, 'explanation', '') or '')[:120]}"
+            if r.stop_reason == "max_tokens":
                 return None, r.stop_reason
             text = next((b.text for b in r.content if b.type == "text"), "")
             return json.loads(text), None
@@ -700,6 +723,7 @@ async def run(targets, concurrency):
 
     per_call = {"relevance": 2}
     pending = set()
+    streak = 0
     t0 = time.time()
 
     def launch(task):
@@ -713,9 +737,19 @@ async def run(targets, concurrency):
         inflight = sum(1 for t in pending if t.meta[0] == task) * per_call.get(task, 1)
         return have[task] + inflight < targets[task]
 
-    for task in targets:
-        while want(task) and len(pending) < concurrency * 2:
-            launch(task)
+    def fill():
+        """Keep up to 2x concurrency jobs queued, spread round-robin over every unfinished task."""
+        progress = True
+        while progress and len(pending) < concurrency * 2:
+            progress = False
+            for task in targets:
+                if len(pending) >= concurrency * 2:
+                    break
+                if want(task) and next_idx[task] < targets[task] * 3 + 10:
+                    launch(task)
+                    progress = True
+
+    fill()
     with KEPT.open("a", encoding="utf-8") as fk, REJECTED.open("a", encoding="utf-8") as fr:
         while pending:
             finished, _ = await asyncio.wait(pending, return_when=asyncio.FIRST_COMPLETED)
@@ -726,6 +760,10 @@ async def run(targets, concurrency):
                     _, exs, err = t.result()
                 except Exception as e:  # keep the run alive
                     exs, err = [], f"crash: {type(e).__name__}: {e}"
+                streak = 0 if not err or "refusal:" not in err else streak + 1
+                if streak >= 15:
+                    raise SystemExit(f"STOPPED: {streak} refusals in a row (last: {err}). "
+                                     "Not retrying - check why before running again.")
                 if err:
                     rejected[task] += 1
                     fr.write(json.dumps({"task": task, "idx": idx, "why": err}, ensure_ascii=False) + "\n")
@@ -737,8 +775,7 @@ async def run(targets, concurrency):
                         fk.write(json.dumps(ex, ensure_ascii=False) + "\n")
                         have[task] += 1
                 fk.flush()
-                if want(task) and next_idx[task] < targets[task] * 3 + 10:
-                    launch(task)
+            fill()
             usage.save()
             tot = sum(have.values())
             print(f"\r{time.time() - t0:6.0f}s kept {tot}/{sum(targets.values())} rejected "

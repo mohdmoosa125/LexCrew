@@ -1,0 +1,57 @@
+{
+  "_comment": "How the autonomous operations engine runs. Edit to change the schedule and limits. Nothing here can enable a source: that is source_policy.json.",
+  "observe_every_days": 7,
+  "test_every_days": 1,
+  "schedule": {
+    "task_name": "LexSentinel cycle",
+    "time": "03:30",
+    "tick_every": "DAILY"
+  },
+  "timeouts_seconds": {
+    "step": 3600,
+    "pytest": 1800,
+    "chatbot_test": 900,
+    "developer": 600
+  },
+  "circuit_breaker": {
+    "failures_to_open": 3,
+    "cool_off_days": 7
+  },
+  "resume_within_hours": 12,
+  "local_gazette_folders": [
+    "C:/agentic AI/library/source_data/2 Central Acts"
+  ],
+  "testing": {
+    "chatbot_scripts": [
+      "tests/manual/test_llm_settings.py",
+      "tests/manual/test_answer_writer.py",
+      "tests/manual/test_citation_checker.py",
+      "tests/manual/test_relevance.py"
+    ],
+    "full_fingerprint": true
+  },
+  "implement": {
+    "enabled": true,
+    "developer": "ollama",
+    "max_attempts": 3,
+    "max_problems_per_cycle": 1,
+    "may_edit": [
+      "lexsentinel/*.py",
+      "lexsentinel/sources/*.py"
+    ],
+    "may_add": [
+      "lexsentinel/tests/test_*.py"
+    ],
+    "max_changed_lines": 80,
+    "work_dir": null,
+    "overlay": [
+      "lexsentinel",
+      "agents",
+      "judgments_aws/library_lock.py",
+      "judgments_aws/index.py",
+      "core",
+      "web/coverage.html"
+    ]
+  },
+  "findings_top": 200
+}

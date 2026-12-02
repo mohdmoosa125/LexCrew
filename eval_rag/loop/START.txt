@@ -1,0 +1,23 @@
+LexCrew benchmark loop
+======================
+
+What it does
+  Runs the answer benchmark again and again: lay, holdout, dev, areas, then lay again.
+  One run at a time. It waits while another benchmark runs or Ollama is not answering.
+  Every answer goes into RESPONSES.md (all runs) and responses\<set>_<time>.md (one run).
+  Reviews of the answers go into REVIEW.md.
+
+Start by hand (from c:\agentic AI, in PowerShell)
+  Start-Process -FilePath "C:\RAG System\.venv\Scripts\python.exe" -ArgumentList '-B','eval_rag/loop/bench_loop.py' -WorkingDirectory "c:\agentic AI" -WindowStyle Hidden
+  Add  '--start-at','04:00'  to the list to wait until 4 am first.
+
+Stop
+  1. Create an empty file named STOP in this folder (eval_rag\loop\STOP).
+  2. To stop the question being answered right now as well, end the process whose number is in
+     current_run.pid, and the runner whose number is in runner.pid.
+  Delete STOP before starting again.
+
+Files
+  loop.log          what the runner did and when
+  state.json        which runs are done and which set is next
+  current_run.log   the output of the run in progress

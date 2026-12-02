@@ -1,0 +1,2461 @@
+[
+ {
+  "id": "L01",
+  "q": "What if I kill someone and hide?",
+  "seconds": 32,
+  "asked_back": [],
+  "understood": "What if I kill someone and hide?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Indian Penal Code, 1860, section 201",
+   "The Indian Penal Code, 1860, section 300"
+  ],
+  "key": true,
+  "points": 3,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 238 [0.905]",
+   "The Indian Penal Code, 1860, section 201 [0.9]",
+   "The Indian Penal Code, 1860, section 300 [0.325]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.289]",
+   "The Indian Penal Code, 1860, section 301 [0.2]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 102 [0.181]"
+  ],
+  "case_hits": [
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.877]",
+   "DINESH KUMAR KALIDAS PATEL v. THE STATE OF GUJARAT | 2018 INSC 133 | para 15 [0.842]",
+   "V. L. TRESA v. STATE OF KERALA | 2001 INSC 83 | para 4 [0.747]",
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.71]",
+   "WARIS v. THE STATE OF MADHYA PRADESH | 2026 INSC 1050 | para 130 [0.688]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "summary": null,
+    "quote": "A, knowing that B has murdered Z, assists B to hide the body with the intention of screening B from punishment. A is liable to imprisonment of either description for seven years, and also to fine."
+   },
+   {
+    "source": "The Indian Penal Code, 1860, section 201",
+    "summary": "If you assist in hiding the body with the intention of screening the murderer from legal punishment, you can be imprisoned for up to seven years and fined.",
+    "quote": "A, knowing that B has murdered Z, assists B to hide the body with the intention of screening B from punishment. A is liable to imprisonment of either description for seven years, and also to fine."
+   },
+   {
+    "source": "The Indian Penal Code, 1860, section 300",
+    "summary": null,
+    "quote": "A, knowing that Z is labouring under such a disease that a blow is likely to cause his death, strikes him with the intention of causing bodily injury. Z dies in consequence of the blow. A is guilty of murder, although the blow might not have been sufficient in the ordinary course of nature to cause "
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "If you assist in hiding the body with the intention of screening the murderer from legal punishment, you can be imprisoned for up to seven years and fined.",
+    "why": "the source does not support it: The statement omits the condition that the offense must be punishable with death, and incorrectly states 'up to seven years' instead of 'for seven years'."
+   },
+   {
+    "source": "L3",
+    "point": "If you strike someone with the intention of causing bodily injury and they die, you can be guilty of murder.",
+    "why": "the source never mentions \"someone\": the point links it to your question by itself"
+   },
+   {
+    "source": "L4",
+    "point": "If you intentionally shoot someone and they die, you can be guilty of murder.",
+    "why": "the source never mentions \"someone\": the point links it to your question by itself"
+   },
+   {
+    "source": "C2",
+    "point": "If you are aware that an offence has been committed and you cause the disappearance of evidence with the intention of screening the offender from legal punishme",
+    "why": "the source does not support it: The statement omits the requirement that the accused must have knowledge or reason to believe the offence was committed."
+   }
+  ],
+  "written": "SHORT ANSWER\nThe main rules that apply are set out below.\n\nDETAILS\n1. A, knowing that has murdered Z, assists to hide the body with the intention of screening from punishment. A is liable to imprisonment of either description for seven years, and also to fine.\n2. Murder: A may be guilty of murder if, knowing that Z is seriously ill in a way that a blow is likely to cause Z's death, A strikes Z with the intention of causing bodily injury, and Z dies as a result.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "What if I kill someone and hide? (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, hiding from prosecution, criminal liability)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    0.79
+   ],
+   [
+    "case_researcher",
+    6.32
+   ],
+   [
+    "legal_researcher",
+    0.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.78
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.47
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.98
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.49
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    12.78
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 40,
+   "failed": [],
+   "retries": 0,
+   "seconds": 25.2,
+   "prompt_tokens": 18916,
+   "output_tokens": 2187,
+   "load_seconds": 0.3,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.78
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 5.78
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.47
+    },
+    "CITATION": {
+     "calls": 22,
+     "seconds": 9.71
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.48
+    },
+    "WRITER": {
+     "calls": 13,
+     "seconds": 7.0
+    }
+   }
+  },
+  "gpu_peak_mib": 8841,
+  "wall_seconds": 31.9
+ },
+ {
+  "id": "L02",
+  "q": "WHAT IF I KILL SOME ONE AND HIDE",
+  "seconds": 26,
+  "asked_back": [],
+  "understood": "WHAT IF I KILL SOMEONE AND HIDE?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Indian Penal Code, 1860, section 300"
+  ],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 238 [0.959]",
+   "The Indian Penal Code, 1860, section 201 [0.959]",
+   "The Indian Penal Code, 1860, section 300 [0.566]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.426]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 102 [0.393]",
+   "The Indian Penal Code, 1860, section 301 [0.368]"
+  ],
+  "case_hits": [
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.914]",
+   "V. L. TRESA v. STATE OF KERALA | 2001 INSC 83 | para 4 [0.908]",
+   "WARIS v. THE STATE OF MADHYA PRADESH | 2026 INSC 1050 | para 130 [0.865]",
+   "STATE THROUGH SUPERINTENDENT OF POLICE, CBI/SIT ETC. v. NALINI AND ORS. ETC. ETC. | 1999 INSC 235 | para None [0.864]",
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.856]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "summary": null,
+    "quote": "Whoever, knowing or having reason to believe that an offence has been committed, causes any evidence of the commission of that offence to disappear, with the intention of screening the offender from legal punishment, or with that intention gives any information respecting the offence which he knows "
+   },
+   {
+    "source": "The Indian Penal Code, 1860, section 300",
+    "summary": null,
+    "quote": "A, knowing that Z is labouring under such a disease that a blow is likely to cause his death, strikes him with the intention of causing bodily injury. Z dies in consequence of the blow. A is guilty of murder, although the blow might not have been sufficient in the ordinary course of nature to cause "
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "If you kill someone and hide the evidence, you can be punished with imprisonment for up to seven years and a fine.",
+    "why": "the source does not support it: The statement omits the condition that the offense must be punishable with death for a seven-year sentence, and it does not specify the different penalties based on the severity of the offense."
+   },
+   {
+    "source": "L3",
+    "point": "If you kill someone and you knew they were sick, you can still be guilty of murder.",
+    "why": "the source never mentions \"someone\": the point links it to your question by itself"
+   },
+   {
+    "source": "L2",
+    "point": "If you hide evidence of a murder, you can be punished with up to seven years in prison and a fine.",
+    "why": "the source does not support it: The statement correctly identifies the maximum sentence but omits the condition that the murder must be a capital offense."
+   },
+   {
+    "source": "C1",
+    "point": "If you assist in hiding evidence of a murder, you can be considered an accessory to the crime.",
+    "why": "the source does not support it: The source specifies that assistance must be given with the intention of screening the offender, not just any assistance. The statement omits this crucial intention requirement."
+   },
+   {
+    "source": "C3",
+    "point": "If you propose to bury a murder victim to hide the evidence, you can be charged under Section 201 of the IPC for causing the disappearance of evidence.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe main rules that apply are set out below.\n\nDETAILS\n1. Whoever, knowing or having reason to believe that an offence has been committed, causes any evidence of the commission of that offence to disappear, with the intention of screening the offender from legal punishment, or with that intention gives any information respecting the offence which he knows or believes to be false shall.\n2. Murder: A may be guilty of murder if, knowing that Z is seriously ill in a way that a blow is likely to cause Z's death, A strikes Z with the intention of causing bodily injury, and Z dies as a result.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "WHAT IF I KILL SOMEONE AND HIDE? (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, hiding from justice, evading arrest)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.67
+   ],
+   [
+    "case_researcher",
+    3.6
+   ],
+   [
+    "legal_researcher",
+    0.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.93
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.41
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.11
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.51
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    8.23
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 32,
+   "failed": [],
+   "retries": 0,
+   "seconds": 21.8,
+   "prompt_tokens": 16903,
+   "output_tokens": 1983,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.66
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 6.93
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.4
+    },
+    "CITATION": {
+     "calls": 18,
+     "seconds": 7.32
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.51
+    },
+    "WRITER": {
+     "calls": 9,
+     "seconds": 5.02
+    }
+   }
+  },
+  "gpu_peak_mib": 8843,
+  "wall_seconds": 25.7
+ },
+ {
+  "id": "L03",
+  "q": "I hit a man with my car and drove away without helping him. What happens to me?",
+  "seconds": 29,
+  "asked_back": [
+   "I understood: I hit a man with my car and drove away without helping him. What happens to me?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "I hit a man with my car and drove away without helping him. What happens to me?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 1,
+  "law_hits": [
+   "The Motor Vehicles Act, 1988, section 134 [0.64]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 106 [0.35]",
+   "The Indian Penal Code, 1860, section 304A [0.337]",
+   "The Bharatiya Sakshya Adhiniyam, 2023, section 119 [0.132]"
+  ],
+  "case_hits": [
+   "STATE TR. P.S. LODHI COLONY, NEW DELHI v. SANJEEV NANDA | 2012 INSC 320 | para 18 [0.674]",
+   "RAVI KAPUR v. STATE OF RAJASTHAN | 2012 INSC 333 | para 16 [0.406]",
+   "MOHAMMAD HANIF JAINUM KHALIFA v. THE STATE OF KARNATAKA | 2026 INSC 565 | para 3 [0.348]",
+   "STATE TR. P.S. LODHI COLONY, NEW DELHI v. SANJEEV NANDA | 2012 INSC 320 | para 13 [0.338]",
+   "MOHAMMAD HANIF JAINUM KHALIFA v. THE STATE OF KARNATAKA | 2026 INSC 565 | para 5 [0.328]"
+  ],
+  "law_points": [
+   {
+    "source": "The Motor Vehicles Act, 1988, section 134",
+    "summary": "The driver of a vehicle involved in an accident must take all reasonable steps to secure medical attention for the injured person, unless the injured person or their guardian desires otherwise. This includes conveying the injured person to the nearest medical practitioner or hospital, and the medical practitioner must immediately attend to the injured person without waiting for procedural formalities.",
+    "quote": "When any person is injured or any property of a third party is damaged, as a result of an accident in which a motor vehicle is involved, the driver of the vehicle or other person in charge of the vehicle shall— (a) unless it is not practicable to do so on account of mob fury or any other reason beyo"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L3",
+    "point": "A person who causes the death of another by a rash or negligent act, not amounting to culpable homicide, can be punished with imprisonment for up to two years, ",
+    "why": "the section does not govern this situation: Section does not apply to hit-and-run."
+   },
+   {
+    "source": "C1",
+    "point": "The court suggests that the accused's actions, including not applying the brakes and fleeing the scene, indicate knowledge that his actions could result in deat",
+    "why": "the source does not support it: The source mentions the accused's knowledge of potential death and fleeing, but does not explicitly state the accused's knowledge of causing death. It also does not mention not applying brakes as a单独核"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe driver of a vehicle involved in an accident must take all reasonable steps to secure medical attention for the injured person, unless the injured person or their guardian desires otherwise. The medical practitioner must immediately attend to the injured person without waiting for procedural formalities.\n\nDETAILS\n1. Accident Response Obligations: The driver of a vehicle involved in an accident must take all reasonable steps to secure medical attention for the injured person, unless the injured person or their guardian desires otherwise. The medical practitioner must immediately attend to the injured person without waiting for procedural formalities.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "I hit a man with my car and drove away without helping him. What happens to me? (causing death by negligence, duty of driver in case of accident and injury to a person, hit and run, duty to assist, failure to render aid)",
+  "laws_set_aside": [
+   "The Motor Vehicles Act, 1988, s. 161: Jallad judged it off-subject: This section is about compensation for hit and run accidents, not the legal consequences for the driver."
+  ],
+  "objected": [
+   {
+    "point": "If a person causes death by rash and negligent driving of a vehicle and escapes without reporting it, they can be punished with imprisonment for up to ten years",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "A person who causes the death of another by a rash or negligent act, not amounting to culpable homicide, can be punished with imprisonment for up to two years, ",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Section 304-A of the Indian Penal Code covers any rash or negligent act that causes death, not just driving, and can result in a more serious charge of culpable",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The court suggests that the accused's actions, including not applying the brakes and fleeing the scene, indicate knowledge that his actions could result in deat",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "first point",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.82
+   ],
+   [
+    "ask_user",
+    0.0
+   ],
+   [
+    "jallad",
+    0.82
+   ],
+   [
+    "case_researcher",
+    4.85
+   ],
+   [
+    "legal_researcher",
+    0.18
+   ],
+   [
+    "jallad",
+    0.39
+   ],
+   [
+    "legal_analysis",
+    9.02
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.69
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    4.57
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 27,
+   "failed": [],
+   "retries": 0,
+   "seconds": 23.5,
+   "prompt_tokens": 12463,
+   "output_tokens": 2112,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 5,
+     "seconds": 2.03
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 9.02
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.62
+    },
+    "CITATION": {
+     "calls": 15,
+     "seconds": 8.08
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.55
+    },
+    "WRITER": {
+     "calls": 4,
+     "seconds": 2.18
+    }
+   }
+  },
+  "gpu_peak_mib": 8964,
+  "wall_seconds": 28.5
+ },
+ {
+  "id": "L04",
+  "q": "Someone stole my phone from my bag on the bus. What can I do?",
+  "seconds": 30,
+  "asked_back": [
+   "I understood: Someone stole my phone from my bag on the bus. What can I do?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "Someone stole my phone from my bag on the bus. What can I do?",
+  "law_found": false,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "GANESH LAL v. STATE OF RAJASTHAN | 2001 INSC 545 | para 2 [0.235]",
+   "SUDHAKAR @ SUDHARASAN v. STATE REP. BY THE INSPECTOR OF POLICE, SRIRANGAM POLICE STATION, TRICHY, TAMIL NADU | 2018 INSC 229 | para 3 [0.216]",
+   "MUKESH & ANR. v. STATE FOR NCT OF DELHI & ORS. | 2017 INSC 448 | para 32 [0.165]",
+   "U.P.S.R.T.C. v. MAHENDRA NATH TIWARI AND ANR. | 2005 INSC 563 | para 5 [0.155]",
+   "THIMMAREDDY & ORS. v. STATE OF KARNATAKA | 2014 INSC 298 | para 4 [0.119]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The recovery of the stolen phone from the accused can enable a presumption of involvement in other offenses, provided the offenses are reasonably linked and par",
+    "why": "the source does not support it: The statement omits the time-lag condition and the need for additional incriminating evidence."
+   },
+   {
+    "source": "C2",
+    "point": "The recovery of the stolen phone from the accused can substantiate the commission of the crime.",
+    "why": "the source does not support it: The source discusses the recovery of a 'surukupai' (money bag), not a 'stolen phone'."
+   },
+   {
+    "source": "C3",
+    "point": "The stolen phone was taken from the bag on the bus.",
+    "why": "the source does not support it: The source does not mention the phone being taken from a bag on the bus."
+   },
+   {
+    "source": "L1",
+    "point": "Taking the phone from the bag on the bus constitutes theft under the Indian Penal Code.",
+    "why": "it names a source that was not given"
+   },
+   {
+    "source": "not_answered",
+    "point": "The sources do not provide information on the legal actions or remedies available to the victim in Delhi.",
+    "why": "it names a source that was not given"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Someone stole my phone from my bag on the bus. What can I do? (theft, recovery of stolen property, bus theft, criminal prosecution)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The sources do not provide information on the legal actions or remedies available to the victim in Delhi.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 2,
+  "risk": "high",
+  "risk_reasons": [
+   "the agents could not settle a problem",
+   "no point in the draft passed the citation check",
+   "only weak matches were found",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.82
+   ],
+   [
+    "ask_user",
+    0.0
+   ],
+   [
+    "jallad",
+    0.83
+   ],
+   [
+    "case_researcher",
+    8.08
+   ],
+   [
+    "legal_researcher",
+    0.2
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.75
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.27
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.36
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.41
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.38
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    3.36
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.53
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.43
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.54
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 2,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 21,
+   "failed": [],
+   "retries": 0,
+   "seconds": 21.6,
+   "prompt_tokens": 12565,
+   "output_tokens": 2019,
+   "load_seconds": 0.1,
+   "peak_concurrent": 1,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 4,
+     "seconds": 1.65
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 10.47
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 4.21
+    },
+    "CITATION": {
+     "calls": 10,
+     "seconds": 4.8
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.54
+    }
+   }
+  },
+  "gpu_peak_mib": 9018,
+  "wall_seconds": 30.0
+ },
+ {
+  "id": "L05",
+  "q": "My neighbour slapped me during a fight. Is that a crime?",
+  "seconds": 24,
+  "asked_back": [
+   "I understood: My neighbour slapped me during a fight. Is that a crime?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My neighbour slapped me during a fight. Is that a crime?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Indian Penal Code, 1860, section 352"
+  ],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 352 [0.542]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 115 [0.495]",
+   "The Indian Penal Code, 1860, section 327 [0.488]",
+   "The Indian Penal Code, 1860, section 321 [0.453]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 119 [0.444]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 131 [0.435]"
+  ],
+  "case_hits": [
+   "ISHWAR CHAND SHARMA & OTHERS v. STATE OF UTTAR PRADESH & ANOTHER | 2026 INSC 587 | para 6 [0.715]",
+   "Surender Kumar v. State of Haryana & Ors | 2026 INSC 1006 | para 10 [0.583]",
+   "CHARUL SHUKLA v. STATE OF U.P. & OTHERS | 2026 INSC 297 | para 20 [0.577]",
+   "SONU CHOUDARY v. STATE OF NCT DELHI | 2024 INSC 864 | para None [0.546]",
+   "ROSHAN LAL v. THE STATE OF HARYANA & ANR | 2026 INSC 524 | para 27 [0.524]"
+  ],
+  "law_points": [
+   {
+    "source": "The Indian Penal Code, 1860, section 352",
+    "summary": "Assaulting or using criminal force to any person, other than on grave and sudden provocation, is punishable with imprisonment up to three months, a fine up to five hundred rupees, or both.",
+    "quote": "352. Punishment for assault or criminal force otherwise than on grave provocation. 352. Punishment for assault or criminal force otherwise than on grave provocation.--Whoever assaults or uses criminal force to any person otherwise than on grave and sudden provocation given by that person, shall be p"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "Voluntarily causing hurt to any person, with or without intention, is defined as such and is punishable under this section.",
+    "why": "the source does not support it: The source requires intention or knowledge, not just any act. The statement is too broad."
+   },
+   {
+    "source": "L3",
+    "point": "Voluntarily causing hurt to extort property or to constrain someone to an illegal act is punishable with imprisonment up to ten years and a fine.",
+    "why": "the section does not govern this situation: Section is about extorting property, not slapping."
+   },
+   {
+    "source": "L4",
+    "point": "Voluntarily causing hurt, except in certain cases, is punishable with imprisonment up to one year, a fine up to ten thousand rupees, or both.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C2",
+    "point": "The ingredients for the offence under Section 307 include the accused's overt act, intention or knowledge to cause a bodily injury, and the absence of any excus",
+    "why": "the source does not support it: The statement omits the condition that the bodily injury must be likely to cause death or in the ordinary course of nature lead to death, or be imminently dangerous."
+   }
+  ],
+  "written": "SHORT ANSWER\nYes, that is a crime, and your neighbour may be punished with up to three months in jail, a fine of up to five hundred rupees, or both, as long as there was no grave and sudden provocation.\n\nDETAILS\n1. Assault and Criminal Force: Any person who assaults or uses criminal force to another person, without grave and sudden provocation, can be punished with up to three months in jail, a fine of up to five hundred rupees, or both.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My neighbour slapped me during a fight. Is that a crime? (voluntarily causing hurt, assault or criminal force, assault by bodily contact, unlawful act)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Voluntarily causing hurt to extort property or to constrain someone to an illegal act is punishable with imprisonment up to ten years and a fine.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The ingredients for the offence under Section 307 include the accused's overt act, intention or knowledge to cause a bodily injury, and the absence of any excus",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.94
+   ],
+   [
+    "ask_user",
+    0.0
+   ],
+   [
+    "jallad",
+    0.92
+   ],
+   [
+    "case_researcher",
+    4.09
+   ],
+   [
+    "legal_researcher",
+    0.23
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.14
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.7
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    4.12
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 19,
+   "failed": [],
+   "retries": 0,
+   "seconds": 20.0,
+   "prompt_tokens": 8006,
+   "output_tokens": 1632,
+   "load_seconds": 0.1,
+   "peak_concurrent": 1,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 4,
+     "seconds": 1.87
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 8.13
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.7
+    },
+    "CITATION": {
+     "calls": 10,
+     "seconds": 5.73
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.62
+    },
+    "WRITER": {
+     "calls": 2,
+     "seconds": 1.92
+    }
+   }
+  },
+  "gpu_peak_mib": 8963,
+  "wall_seconds": 24.3
+ },
+ {
+  "id": "L06",
+  "q": "If I quietly take money from my employer's cash box, what crime is that?",
+  "seconds": 20,
+  "asked_back": [
+   "I understood: If I quietly take money from my employer's cash box, what crime is that?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "If I quietly take money from my employer's cash box, what crime is that?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 408 [0.474]",
+   "The Indian Penal Code, 1860, section 381 [0.391]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 306 [0.322]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 316 [0.293]",
+   "The Code of Criminal Procedure, 1973 [0.272]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.268]"
+  ],
+  "case_hits": [
+   "KRISHAN KUMAR v. THE UNION OF INDIA | 1959 INSC 97 | para None [0.338]",
+   "KAILASH KUMAR SANWATIA v. STATE OF BIHAR AND ANR. | 2003 INSC 445 | para 3 [0.173]",
+   "OPERATION ASHA v. SHELLY BATRA & ORS. | 2025 INSC 932 | para 93 [0.153]",
+   "SOM NARTH PURI v. THE STATE OF RAJASTHAN | 1972 INSC 53 | para None [0.125]",
+   "SUPERINTENDENT & REMEMBERANCER OF LEGAL AFFAIRS,WEST BENGAL v. S. K. ROY | 1974 INSC 28 | para None [0.118]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "If you, as an employee, take money from your employer's cash box, you can be charged with theft by a clerk or servant, which is punishable by up to seven years ",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C2",
+    "point": "The act of taking money from your employer's cash box is considered a felony, as it involves misappropriating property for personal gain, rather than acting as ",
+    "why": "the source does not support it: The source does not specify the act of taking money from an employer's cash box, but rather the broader act of misapplying funds for personal gain. The source does not mention a cash box specifically."
+   },
+   {
+    "source": "L1",
+    "point": "If you, as an employee, take money from your employer's cash box, you can also be charged with criminal breach of trust, which is punishable by up to seven year",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C3",
+    "point": "Taking money from your employer's cash box is considered criminal breach of trust, as you were entrusted with the money and misappropriated it for your own use.",
+    "why": "the source does not support it: The source specifies the accused was a servant using the money for a specific purpose, not a general employer-employee relationship."
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "If I quietly take money from my employer's cash box, what crime is that? (criminal breach of trust by clerk or servant, theft from employer)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The act of taking money from your employer's cash box is considered a felony, as it involves misappropriating property for personal gain, rather than acting as ",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Taking money from your employer's cash box can be considered embezzlement, which is a serious offense involving the fraudulent misappropriation of property entr",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    1.08
+   ],
+   [
+    "ask_user",
+    0.01
+   ],
+   [
+    "jallad",
+    1.09
+   ],
+   [
+    "case_researcher",
+    5.26
+   ],
+   [
+    "legal_researcher",
+    0.25
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.99
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.79
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.7
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 12,
+   "failed": [],
+   "retries": 0,
+   "seconds": 14.3,
+   "prompt_tokens": 6809,
+   "output_tokens": 1119,
+   "load_seconds": 0.1,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 4,
+     "seconds": 2.15
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 5.99
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.79
+    },
+    "CITATION": {
+     "calls": 5,
+     "seconds": 3.69
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.62
+    }
+   }
+  },
+  "gpu_peak_mib": 9111,
+  "wall_seconds": 19.8
+ },
+ {
+  "id": "L07",
+  "q": "Can the police make a witness sign the statement they record during investigation?",
+  "seconds": 23,
+  "asked_back": [],
+  "understood": "Can the police make a witness sign the statement they record during investigation?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 0,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 181 [0.987]",
+   "The Code of Criminal Procedure, 1973, section 162 [0.984]",
+   "The Code of Criminal Procedure, 1973, section 161 [0.927]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 180 [0.874]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183 [0.741]"
+  ],
+  "case_hits": [
+   "ALAUDDIN & ORS. v. THE STATE OF ASSAM & ANR. | 2024 INSC 376 | para 6 [0.995]",
+   "TAHSILDAR SINGH AND ANOTHER v. THE STATE OF UTTAR PRADESH | 1959 INSC 53 | para 2 [0.991]",
+   "TOFAN SINGH v. STATE OF TAMIL NADU | 2020 INSC 620 | para 11 [0.984]",
+   "DR. SUNIL CLIFFORD DANIEL v. STATE OF PUNJAB | 2012 INSC 402 | para 17 [0.983]",
+   "STATE DELHI (ADMINISTRATION) v. LAXMAN KUMAR & ORS. | 1985 INSC 202 | para 4 [0.979]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L3",
+    "point": "The police are allowed to record the statements of witnesses during an investigation and make a separate and true record of each statement.",
+    "why": "the source does not support it: The source does not explicitly state that the police are allowed to record statements; it only says they may do so."
+   },
+   {
+    "source": "L1",
+    "point": "The police are not allowed to make witnesses sign their statements during an investigation, and such statements cannot be used for any purpose other than as pro",
+    "why": "the source does not support it: The statement omits the exception for prosecution use and the conditions under which statements can be used in re-examination and contradiction. "
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can the police make a witness sign the statement they record during investigation? (witness signature, police statement)",
+  "laws_set_aside": [
+   "The Narcotic Drugs and Psychotropic Substances Act, 1985, s. 53A: Jallad judged it off-subject: This Act deals with statements under specific circumstances, not general police powers."
+  ],
+  "objected": [
+   {
+    "point": "The police are not allowed to make witnesses sign their statements during an investigation, and such statements cannot be used for any purpose other than as pro",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 1,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    0.98
+   ],
+   [
+    "case_researcher",
+    4.84
+   ],
+   [
+    "legal_researcher",
+    0.22
+   ],
+   [
+    "jallad",
+    0.54
+   ],
+   [
+    "legal_analysis",
+    8.19
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.8
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.59
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.95
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.03
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.57
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 12,
+   "failed": [],
+   "retries": 0,
+   "seconds": 17.6,
+   "prompt_tokens": 10250,
+   "output_tokens": 1482,
+   "load_seconds": 0.1,
+   "peak_concurrent": 1,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.52
+    },
+    "ANALYSIS": {
+     "calls": 2,
+     "seconds": 10.78
+    },
+    "OPPOSING": {
+     "calls": 2,
+     "seconds": 2.75
+    },
+    "CITATION": {
+     "calls": 4,
+     "seconds": 2.02
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.56
+    }
+   }
+  },
+  "gpu_peak_mib": 9166,
+  "wall_seconds": 22.7
+ },
+ {
+  "id": "L08",
+  "q": "What is the speed limit on the Mumbai-Pune expressway?",
+  "seconds": 9,
+  "asked_back": [],
+  "understood": "What is the speed limit on the Mumbai-Pune expressway?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "SUSHIL ANSAL v. STATE THROUGH CBI | 2014 INSC 168 | para 56 [0.182]",
+   "COLLECTOR OF CUSTOMS, BANGALORE v. M/S. MAESTRO MOTORS LTD. AND ANR. | 2004 INSC 699 | para None [0.145]",
+   "NATIONAL HIGHWAYS AUTHORITY OF INDIA & OTHERS v. MADHUKAR KUMAR & OTHERS | 2021 INSC 532 | para 9 [0.111]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": true,
+  "search_text": "What is the speed limit on the Mumbai-Pune expressway? (speed limit on highway)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 1,
+  "risk": "high",
+  "risk_reasons": [
+   "no point in the draft passed the citation check",
+   "only weak matches were found",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    0.96
+   ],
+   [
+    "case_researcher",
+    4.28
+   ],
+   [
+    "legal_researcher",
+    0.22
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    1.84
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.89
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    0.53
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.58
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 6,
+   "failed": [],
+   "retries": 0,
+   "seconds": 4.8,
+   "prompt_tokens": 3881,
+   "output_tokens": 363,
+   "load_seconds": 0.1,
+   "peak_concurrent": 1,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.97
+    },
+    "ANALYSIS": {
+     "calls": 2,
+     "seconds": 2.37
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 0.89
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.58
+    }
+   }
+  },
+  "gpu_peak_mib": 8982,
+  "wall_seconds": 9.3
+ },
+ {
+  "id": "L09",
+  "q": "What is the punishment for murder in the United Kingdom?",
+  "seconds": 17,
+  "asked_back": [],
+  "understood": "What is the punishment for murder in the United Kingdom?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 304 [0.698]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.642]",
+   "The Indian Penal Code, 1860, section 302 [0.626]",
+   "The Code of Criminal Procedure, 1973 [0.442]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.345]",
+   "The Indian Penal Code, 1860, section 303 [0.292]"
+  ],
+  "case_hits": [
+   "RAJENDRA PRASAD ETC. ETC. v. STATE OF UTTAR PRADESH | 1979 INSC 33 | para 2 [0.91]",
+   "MANIKLAL SAHU v. STATE OF CHHATTISGARH | 2025 INSC 1107 | para 25 [0.846]",
+   "JAGMOHAN SINGH v. THE STATE OF U. P. | 1972 INSC 242 | para None [0.738]",
+   "MAHADEV PRASAD KAUSHIK v. STATE OF U.P. & ANR. | 2008 INSC 1172 | para 22 [0.707]",
+   "MATHU ALIAS JAGDISH v. STATE OF UTTARAKHAND | 2026 INSC 658 | para 12 [0.66]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "MANIKLAL SAHU v. STATE OF CHHATTISGARH (2025 INSC 1107), paragraph 25",
+    "summary": "Murder is defined and the punishment is stated to be either death or imprisonment for life, along with a fine.",
+    "quote": "Murder.—Except in the cases hereinafter excepted, culpable homicide is murder, if the act by which the death is caused is done with the intention of causing 2ndly.—If it is done with the intention of causing such bodily injury as the offender knows to be likely to cause the death of the person to wh",
+    "notes": [
+     "This wording is a quotation inside the judgment; it may not be that court's own view."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The punishment for murder in the United Kingdom is now imprisonment for life, as the death penalty was abolished in 1965.",
+    "why": "the source does not support it: The statement omits that the death penalty was temporarily abolished and later made permanent, and does not specify the current sentencing process."
+   },
+   {
+    "source": "L3",
+    "point": "The Indian Penal Code states that the punishment for murder is either death or imprisonment for life, along with a fine.",
+    "why": "the section does not govern this situation: Section is about Indian Penal Code, not UK law."
+   },
+   {
+    "source": "L1",
+    "point": "The Indian Penal Code states that the punishment for murder is either death or imprisonment for life, along with a fine.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "not_answered",
+    "point": "The sources do not provide specific details on how the sentence for murder is determined or the minimum period before release on licence in the UK.",
+    "why": "it names a source that was not given"
+   }
+  ],
+  "written": "SHORT ANSWER\nI can only answer questions about Indian law, and this asks about the law of the United Kingdom.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": true,
+  "search_text": "What is the punishment for murder in the United Kingdom? (murder, culpable homicide)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The Indian Penal Code states that the punishment for murder is either death or imprisonment for life, along with a fine.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    0.83
+   ],
+   [
+    "case_researcher",
+    4.12
+   ],
+   [
+    "legal_researcher",
+    0.2
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.4
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.63
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.44
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 1,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 11,
+   "failed": [],
+   "retries": 0,
+   "seconds": 12.8,
+   "prompt_tokens": 5608,
+   "output_tokens": 1078,
+   "load_seconds": 0.1,
+   "peak_concurrent": 1,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.82
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 6.4
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.63
+    },
+    "CITATION": {
+     "calls": 6,
+     "seconds": 3.43
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.55
+    }
+   }
+  },
+  "gpu_peak_mib": 8909,
+  "wall_seconds": 17.2
+ },
+ {
+  "id": "L10",
+  "q": "Can I plead the Fifth Amendment if the police in India question me?",
+  "seconds": 36,
+  "asked_back": [
+   "I understood: Can I plead the Fifth Amendment if the police in India question me?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "Can I plead the Fifth Amendment if the police in India question me?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "JUSTICE K S PUTTASWAMY (RETD.), AND ANR. v. UNION OF INDIA AND ORS. | 2017 INSC 801 | para 10 [0.535]",
+   "SMT. SELVI & ORS. v. STATE OF KARNATAKA | 2007 INSC 520 | para 13 [0.401]",
+   "NANDINI SATPATHY v. DANI (P.L.) AND ANR. | 1978 INSC 80 | para 11 [0.347]",
+   "AJIT MOHAN & ORS. v. LEGISLATIVE ASSEMBLY NATIONAL CAPITAL TERRITORY OF DELHI & ORS. | 2021 INSC 324 | para 7 [0.25]",
+   "RITESH SINHA v. STATE OF UTTAR PRADESH & ANR. | 2019 INSC 855 | para 5 [0.196]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "You can still invoke the right to remain silent after making some voluntary statements, provided you consult with an attorney first.",
+    "why": "it does not answer the question asked"
+   },
+   {
+    "source": "C3",
+    "point": "The Fifth Amendment right against self-incrimination is protected in India, although not explicitly recognized as a fundamental right.",
+    "why": "the source does not support it: The source discusses the U.S. Fifth Amendment and does not mention India."
+   },
+   {
+    "source": "C1",
+    "point": "The right to privacy, analogous to the Fourth Amendment, cannot be imported into the Fifth Amendment right in India.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C4",
+    "point": "In the context of American law, one can invoke the Fifth Amendment to avoid answering questions after being summoned, which is an analogy to the situation in In",
+    "why": "the source does not support it: The source discusses the Fifth Amendment in the context of American law but does not make an analogy to India."
+   },
+   {
+    "source": "",
+    "point": "The sources do not directly address the specific situation of being questioned by police in Delhi, India, last month.",
+    "why": "it names a source that was not given"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can I plead the Fifth Amendment if the police in India question me? (pleading the fifth, police questioning)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The right to privacy, analogous to the Fourth Amendment, cannot be imported into the Fifth Amendment right in India.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "In the context of American law, one can invoke the Fifth Amendment to avoid answering questions after being summoned, which is an analogy to the situation in In",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The sources do not directly address the specific situation of being questioned by police in Delhi, India, last month.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 2,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "the agents could not settle a problem",
+   "no point in the draft passed the citation check",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    0.91
+   ],
+   [
+    "ask_user",
+    0.0
+   ],
+   [
+    "jallad",
+    0.92
+   ],
+   [
+    "case_researcher",
+    5.37
+   ],
+   [
+    "legal_researcher",
+    0.2
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.34
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.67
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.13
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.87
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.7
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.66
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.63
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.71
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.19
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.64
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 1,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 24,
+   "failed": [],
+   "retries": 0,
+   "seconds": 30.3,
+   "prompt_tokens": 14357,
+   "output_tokens": 2475,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 4,
+     "seconds": 1.82
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 13.84
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 5.07
+    },
+    "CITATION": {
+     "calls": 13,
+     "seconds": 8.99
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.64
+    }
+   }
+  },
+  "gpu_peak_mib": 9007,
+  "wall_seconds": 36.0
+ },
+ {
+  "id": "L11",
+  "q": "My friend killed a man while defending himself from an attack. Will he be punished for murder?",
+  "seconds": 49,
+  "asked_back": [
+   "If you or someone else is in danger now, call 112 (emergency) or 181 (women's helpline).\nI understood: My friend killed a man while defending himself from an attack. Will he be punished for murder?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My friend killed a man while defending himself from an attack. Will he be punished for murder?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.95]",
+   "The Indian Penal Code, 1860, section 300 [0.915]",
+   "The Indian Penal Code, 1860, section 308 [0.658]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 110 [0.598]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.595]",
+   "The Indian Penal Code, 1860, section 304 [0.591]"
+  ],
+  "case_hits": [
+   "SURENDER SINGH v. STATE (NCT OF DELHI) | 2024 INSC 462 | para 9 [0.97]",
+   "BHANWAR SINGH & ORS. v. STATE OF M.P. | 2008 INSC 694 | para 28 [0.957]",
+   "NAGARATHINAM v. STATE THROUGH THE INSPECTOR OF POLICE | 2023 INSC 495 | para 11 [0.925]",
+   "V. SUBRAMANI AND ANR. v. STATE OF TAMIL NADU | 2005 INSC 119 | para 4 [0.919]",
+   "KRISHNA & ANR v. STATE OF U.P | 2007 INSC 720 | para 13 [0.907]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": null,
+    "quote": "Exception 1.—Culpable homicide is not murder if the offender, whilst deprived of the power of self-control by grave and sudden provocation, causes the death of the person who gave the provocation or causes the death of any other person by mistake or accident:"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "If the person defending themselves exceeds the legal limit of force in self-defense and causes death, it may be considered culpable homicide not amounting to mu",
+    "why": "the section does not govern this situation: The section does not directly address self-defense."
+   },
+   {
+    "source": "C2",
+    "point": "If the facts show that the accused and their co-conspirators were planning a serious attack, the right of private defense may not be applicable, and the accused",
+    "why": "the words are a party's argument, not the court's decision"
+   },
+   {
+    "source": "L1",
+    "point": "If the provocation is not given by the person killed, such as a child, the act of killing may be considered murder.",
+    "why": "the source does not support it: The source specifies that the death of the child is not caused by accident or misfortune, making the act murder. The statement omits this condition."
+   },
+   {
+    "source": "C1",
+    "point": "The court may accept the self-defense argument if the incident is seen as a result of grave and sudden provocation, leading to culpable homicide not amounting t",
+    "why": "the source does not support it: The source does not use the word "
+   },
+   {
+    "source": "L1",
+    "point": "If the provocation is grave and sudden, and the death is caused by mistake or accident, the act may not be considered murder.",
+    "why": "the source does not support it: The source specifies that if the provocation is grave and sudden, and the death is caused by mistake or accident, culpable homicide is not murder. The statement omits the conditions involving the law,"
+   }
+  ],
+  "written": "SHORT ANSWER\nIf someone commits culpable homicide while deprived of self-control due to grave and sudden provocation, it may not be considered murder if they kill the person who provoked them or accidentally kill another person.\n\nDETAILS\n1. Murder: If someone commits culpable homicide while deprived of self-control due to grave and sudden provocation, it may not be considered murder if they kill the person who provoked them or accidentally kill another person.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My friend killed a man while defending himself from an attack. Will he be punished for murder? (right of private defence of the body, murder, culpable homicide, justifiable killing)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 1,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "first point",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    1.11
+   ],
+   [
+    "ask_user",
+    0.01
+   ],
+   [
+    "jallad",
+    1.13
+   ],
+   [
+    "case_researcher",
+    5.82
+   ],
+   [
+    "legal_researcher",
+    0.22
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    9.07
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    7.41
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.84
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.1
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.67
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    6.22
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 37,
+   "failed": [],
+   "retries": 0,
+   "seconds": 42.8,
+   "prompt_tokens": 30572,
+   "output_tokens": 3102,
+   "load_seconds": 0.4,
+   "peak_concurrent": 1,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 4,
+     "seconds": 2.23
+    },
+    "ANALYSIS": {
+     "calls": 2,
+     "seconds": 16.62
+    },
+    "OPPOSING": {
+     "calls": 2,
+     "seconds": 3.64
+    },
+    "CITATION": {
+     "calls": 24,
+     "seconds": 16.24
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.67
+    },
+    "WRITER": {
+     "calls": 4,
+     "seconds": 3.42
+    }
+   }
+  },
+  "gpu_peak_mib": 8964,
+  "wall_seconds": 49.0
+ },
+ {
+  "id": "L12",
+  "q": "I helped bury the body of someone my brother killed. Am I also guilty?",
+  "seconds": 40,
+  "asked_back": [
+   "If you or someone else is in danger now, call 112 (emergency) or 181 (women's helpline).\nI understood: I helped bury the body of someone my brother killed. Am I also guilty?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "I helped bury the body of someone my brother killed. Am I also guilty?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "points": 2,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 238 [0.944]",
+   "The Indian Penal Code, 1860, section 201 [0.827]",
+   "The Indian Penal Code, 1860, section 299 [0.46]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.415]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 100 [0.352]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 3 [0.315]"
+  ],
+  "case_hits": [
+   "SUKHRAM v. STATE OF MAHARASHTRA | 2007 INSC 841 | para 4 [0.928]",
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.9]",
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.858]",
+   "WARIS v. THE STATE OF MADHYA PRADESH | 2026 INSC 1050 | para 130 [0.819]",
+   "SOU. VIJAYA @ BABY v. STATE OF MAHARASHTRA | 2003 INSC 449 | para None [0.779]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "summary": "Assisting in the hiding of a body with the intention of screening the offender from legal punishment can result in imprisonment for up to seven years and a fine.",
+    "quote": "A, knowing that B has murdered Z, assists B to hide the body with the intention of screening B from punishment. A is liable to imprisonment of either description for seven years, and also to fine."
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "summary": "The act of causing the disappearance of evidence with the intention of screening the offender from legal punishment is a criminal offense.",
+    "quote": "238. Causing disappearance of evidence of offence, or giving false information to screen offender.—Whoever, knowing or having reason to believe that an offence has been committed, causes any evidence of the commission of that offence to disappear, with the intention of screening the offender from le"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L4",
+    "point": "Intentionally causing death by an act, such as shooting, constitutes murder.",
+    "why": "the source does not support it: The source specifies that intentionally causing death by an act, such as shooting, constitutes murder only if certain conditions are met, such as the act being imminently dangerous and causing death.}"
+   },
+   {
+    "source": "C2",
+    "point": "Remaining silent and indirectly abetting the disappearance of evidence of murder can be considered as aiding the offense, even without direct participation.",
+    "why": "the source does not support it: The source mentions remaining silent as indirectly abetting the offense but does not state it can be considered aiding without direct participation."
+   }
+  ],
+  "written": "SHORT ANSWER\nAssisting in the hiding of a body with the intention of screening the offender from legal punishment can result in imprisonment for up to seven years and a fine.\n\nDETAILS\n1. The act of causing the disappearance of evidence with the intention of screening the offender from legal punishment is a criminal offense.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "I helped bury the body of someone my brother killed. Am I also guilty? (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, Accessory after the fact, Complicity in homicide)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Causing death by an act with the intention of causing death or with knowledge that it is likely to cause death constitutes culpable homicide.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Intentionally causing death by an act, such as shooting, constitutes murder.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Remaining silent and indirectly abetting the disappearance of evidence of murder can be considered as aiding the offense, even without direct participation.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "short_from": "first point",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    1.12
+   ],
+   [
+    "ask_user",
+    0.01
+   ],
+   [
+    "jallad",
+    1.1
+   ],
+   [
+    "case_researcher",
+    7.81
+   ],
+   [
+    "legal_researcher",
+    0.24
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.28
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.71
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.67
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    14.5
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0
+  },
+  "run": 1,
+  "model": {
+   "count": 38,
+   "failed": [],
+   "retries": 0,
+   "seconds": 31.5,
+   "prompt_tokens": 17064,
+   "output_tokens": 2027,
+   "load_seconds": 0.4,
+   "peak_concurrent": 1,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 4,
+     "seconds": 2.22
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 6.18
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 2.28
+    },
+    "CITATION": {
+     "calls": 20,
+     "seconds": 11.61
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.67
+    },
+    "WRITER": {
+     "calls": 11,
+     "seconds": 8.53
+    }
+   }
+  },
+  "gpu_peak_mib": 8846,
+  "wall_seconds": 39.7
+ }
+]

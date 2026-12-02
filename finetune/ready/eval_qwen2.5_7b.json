@@ -1,0 +1,929 @@
+{
+ "model": "qwen2.5:7b",
+ "overall_pct": 73.4,
+ "by_task": {
+  "case": {
+   "n": 38,
+   "pass": 20,
+   "pct": 52.6,
+   "fake_quote": 0,
+   "bad_json": 0
+  },
+  "check": {
+   "n": 15,
+   "pass": 9,
+   "pct": 60.0,
+   "fake_quote": 0,
+   "bad_json": 0
+  },
+  "grounded": {
+   "n": 41,
+   "pass": 31,
+   "pct": 75.6,
+   "fake_quote": 0,
+   "bad_json": 0
+  },
+  "mapping": {
+   "n": 30,
+   "pass": 25,
+   "pct": 83.3,
+   "fake_quote": 0,
+   "bad_json": 0
+  },
+  "not_in_sources": {
+   "n": 19,
+   "pass": 15,
+   "pct": 78.9,
+   "fake_quote": 0,
+   "bad_json": 0
+  },
+  "relevance": {
+   "n": 18,
+   "pass": 18,
+   "pct": 100.0,
+   "fake_quote": 0,
+   "bad_json": 0
+  },
+  "risk": {
+   "n": 9,
+   "pass": 9,
+   "pct": 100.0,
+   "fake_quote": 0,
+   "bad_json": 0
+  },
+  "understand": {
+   "n": 3,
+   "pass": 0,
+   "pct": 0.0,
+   "fake_quote": 0,
+   "bad_json": 0
+  }
+ },
+ "samples": [
+  {
+   "task": "risk",
+   "pass": true,
+   "output": "{\"needs_lawyer\": true, \"urgency\": \"immediate\", \"triggers\": [\"violence or threats\", \"arrest\"], \"reason\": \"The situation involves physical violence, threats to life, and an arrest, which requires immediate legal attention.\"}"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "BHARTI ARORA v. THE STATE OF HARYANA \u0915\u093e \u0905\u0902\u0924\u093f\u092e \u0928\u093f\u0930\u094d\u0923\u092f \u0909\u091a\u094d\u091a \u0928\u094d\u092f\u093e\u092f\u093e\u0932\u092f \u0926\u094d\u0935\u093e\u0930\u093e \u0928\u093f\u0930\u094d\u0923\u0940\u0924 \u091c\u0941\u0930\u0940 \u0928\u0902\u092c\u0930 2194/2008 \u092e\u0947\u0902 \u0935\u093f\u0930\u094b\u0927 \u0926\u093f\u092f\u093e \u0917\u092f\u093e \u0928\u093f\u0930\u094d\u0923\u092f \u0915\u094b \u0930\u0926\u094d\u0926 \u0914\u0930 \u0930\u0926\u094d\u0926 \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0925\u093e\u0964 \u092f\u0939 \u0928\u093f\u0930\u094d\u0923\u092f \u0914\u0930 \u0928\u093f\u0930\u094d\u0923\u092f 14 \u0905\u0915\u094d\u091f\u0942\u092c\u0930 2010 \u0915\u0940 \u0924\u093e\u0930\u0940\u0939 \u092a\u0930 \u091a\u0902\u0921\u0940\u0917\u0922\u093c \u0915\u0947 \u092a\u0902\u091c\u093e\u092c \u0914\u0930 \u0939\u0930\u093f\u092f\u093e\u0923\u093e \u0909\u091a\u094d\u091a \u0928\u094d\u092f\u093e\u092f\u093e\u0932\u092f \u0915\u0947 \u090f\u0915 \u0905\u0915\u0947\u0932\u0947 \u0928\u094d\u092f\u093e\u092f\u093e\u0927\u0940\u0936 \u0926\u094d\u0935\u093e\u0930\u093e \u0928\u093f\u0930\u094d\u0927\u093e\u0930\u093f\u0924 \u0925\u093e\u0964 \u0907\u0938\u0915\u0947 \u0905\u0924\u093f\u0930\u093f\u0915\u094d\u0924, \u0928\u093f\u0930\u094d\u0923\u092f \u0914\u0930 \u0928\u093f\u0930\u094d\u0923\u092f 22/24 \u092b\u0930\u0935\u0930\u0940 2007 \u0915\u0940 \u0924\u093e\u0930\u0940\u0939 \u092a\u0930 \u0926\u093f\u090f \u0917\u090f \u0914\u0930 \u0907\u0938\u0915\u0947 \u0926\u094b\u0928\u094b\u0902 \u0930\u093e\u091c\u094d\u092f \u0914\u0930 \u0930\u093e\u0928 \u0938\u093f\u0902gh \u0915\u0947 \u0926\u094d\u0935\u093e\u0930\u093e \u0926\u093e\u092f\u0930\u093e \u0926\u093f\u090f \u0917\u090f \u0905\u092aPE\u0932 \u0915\u094b \u0932\u0947\u0915\u0930 \u092d\u0940 \u0930\u0926\u094d\u0926 \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0925\u093e\u0964 [S2]"
+  },
+  {
+   "task": "mapping",
+   "pass": false,
+   "output": "The section that now applies is The Bharatiya Sakshya Adhiniyam, 2023, Section 72 (Comparison of signature, writing or seal with others admitted or proved). This section is nearly identical to the old Section 73 of the Indian Evidence Act, 1872, and will be in effect from 1 July 2024."
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "Supreme Court of India decided that the Notification dated 30.5.1986, granting permission to set up integrated plants for manufacturing zip fasteners (metallic and non-metallic) was not violative of the provisions of the Industries (Development and Regulation) Act, 1951 and Article 14 of the Constitution of India. The court also held that the Notification was not arbitrary, irrational, or discriminatory [S1]."
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The appeal in M/S ABCI INFRASTRUCTURES PVT. LTD. v. UNION OF INDIA AND OTHERS was allowed. The Supreme Court directed the Appellant to pay Rs.1 crore to BRO as a consequence of their error. BRO was also directed to return the Appellant\u2019s original bank guarantee or demand draft of Rs.15.04 crores within one week. The impugned judgment was set aside. [S1, S2]"
+  },
+  {
+   "task": "mapping",
+   "pass": false,
+   "output": "The new provision for IPC Section 386, as per The Bharatiya Nyaya Sanhita, 2023, Section 308 (Extortion), is different in a few ways. The key differences are:\n\n1. **Maximum Imprisonment Term**: Under the old IPC Section 386, the maximum imprisonment term is ten years. However, under the new Section 308, the maximum imprisonment term is seven years.\n\n2. **Penalties**: The new provision includes a fine as a possible punishment, which was not explicitly mentioned in the old Section 386.\n\n3. **Scope of Fear**: The new provision includes a broader scope of fear, including fear of injury to any othe"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "Based on the information provided in [S2], you are not eligible to be appointed as a Member of the Monetary Policy Committee. According to Section 45ZC(1)(vi) and (vii), you are not eligible because:\n\n1. You are a Member of a State Legislature, which disqualifies you under clause (v).\n2. You have not been convicted of an offense punishable with imprisonment for a term of 180 days or more, but the clause does not explicitly state that this is a requirement for eligibility, so this does not affect your eligibility.\n\nThe members of the Monetary Policy Committee are appointed by the Central Govern"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The section that now applies is [S1] from The Bharatiya Nagarik Suraksha Sanhita, 2023, Section 464 (Suspension of execution of sentence of imprisonment). This section is nearly identical to [S3] from The Code of Criminal Procedure, 1973, Section 424, which you mentioned is your old matter. However, the new law came into effect on 1 July 2024, so you should refer to [S1] for the current legal provisions."
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The judgment in Khunjamayum Bimoti Devi v. The State of Manipur & Ors. [2024 INSC 733] does not lay down a specific legal principle regarding the recruitment process itself. Instead, the case primarily deals with the delay in the recruitment process and the condonation of that delay. The Supreme Court granted leave to appeal and condoned the delay in the proceedings, dismissing the Special Leave Petition. The judgment does not provide detailed legal principles or rules about the recruitment process or the handling of such processes.\n\nThe key points from the judgment are:\n1. The recruitment pro"
+  },
+  {
+   "task": "risk",
+   "pass": true,
+   "output": "{\"needs_lawyer\": true, \"urgency\": \"immediate\", \"triggers\": [\"police custody\", \"legal deadline\"], \"reason\": \"Your sister's situation requires immediate legal attention due to prolonged police custody, and you need legal advice to respond to the legal notice within the short deadline.\"}"
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": false, \"reason\": \"The source does not address the issue of insurer's interpretation of policy terms.\"}"
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The main point of the judgment in M.D., ARMY WELFARE HOUSING ORGANISATION v. SUMANGAL SERVICES PVT. LTD. is that the award can be set aside due to errors apparent on its face, and the arbitrator's misconduct. Specifically, the arbitrator considered subsequent conduct of the parties, which was irrelevant, and the award did not specify that the parties were entitled to damages. Additionally, the judgment discusses the transfer of land and the conclusion that the title has passed to the Army Welfare Housing Organisation (AWHO) based on the sale deeds, and that the plea of unjust enrichment cannot"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to Section 131 of the Manipur Land Revenue and Land Reforms Act, 1960, a tenant can obtain a certificate declaring him the owner of the land when the compensation or the first instalment of the compensation has been paid by the tenant. The competent authority may issue the certificate suo motu (on its own initiative) and is also obliged to issue it on application made by the tenant. [S2]"
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The final order in TAPAS KUMAR DAS v. HINDUSTAN PETROLEUM CORPORATION LIMITED & ORS. was to allow the appeal. The Supreme Court of India set aside the order of the High Court which had allowed the writ petition of Mr. Tapas Kumar Das and directed Hindustan Petroleum Corporation Limited to proceed with his candidature for LPG distributorship. [S1, S2]"
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "According to Section 6 of the Partition Act, 1893, the court can indeed apply reserved bidding rules during the sale process. This section states that every sale under the Act must be subject to a reserved bidding, and the court can fix the amount of such bidding as it deems fit. Shareholders are allowed to bid at the sale under certain conditions, and if two or more shareholders bid the same sum, it is considered as the bidding of the shareholder [S2].\n\nHowever, the sources provided do not explicitly mention the court's ability to partly divide and partly sell. To determine if the court can p"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "No, Section 2A is no longer part of the Textiles Committee Act, 1963. According to [S1], Section 2A was omitted by the Jammu and Kashmir Reorganization (Adaptation of Central Laws) Order, 2020, effective from the dates specified in the notifications issued on March 18, 2020, and October 23, 2020."
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "CrPC section 50 now corresponds to The Bharatiya Nagarik Suraksha Sanhita, 2023, Section 47 under the new laws that will take effect from 1 July 2024 [S3]. Section 47 of the Bharatiya Nagarik Suraksha Sanhita, 2023, is nearly identical to CrPC section 50 [S1, S2]."
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "CrPC section 173 corresponds to The Bharatiya Nagarik Suraksha Sanhita, 2023, Section 193 [S2]. Section 193 of the Bharatiya Nagarik Suraksha Sanhita, 2023, has provisions that are nearly identical to CrPC section 173 [S1 and S2]."
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": false, \"reason\": \"The source passage discusses bail in criminal cases and is not relevant to the question about property tax.\"}"
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "According to Section 87 of the Manipur Land Revenue and Land Reforms Act, 1960, a revenue officer can hear a case in your absence if you fail to pay the required process fees or if you do not appear on the fixed date. However, the section does not explicitly mention sending a summons with documents. Typically, a summons would be issued to notify you of the hearing, and it would be signed by the revenue officer or an authorized person.\n\nFor your specific questions:\n1. Yes, the revenue officer can summon you and send documents if you are required to be a witness in a land case.\n2. The summons sh"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The new provision for CrPC Section 50 is found in The Bharatiya Nagarik Suraksha Sanhita, 2023, Section 47. This section is nearly identical to the old CrPC Section 50, as indicated in the correspondence table [S1]. There are no significant differences noted between the two provisions. Both require the police to inform the person arrested of the grounds for arrest and their right to bail, if applicable. Therefore, the new provision does not introduce any new elements that differ from the old CrPC Section 50 [S2, S3]."
+  },
+  {
+   "task": "check",
+   "pass": true,
+   "output": "{\"claims\": [{\"claim\": \"Not less than two auditors shall be appointed, and their remuneration fixed, by the Central Government.\", \"verdict\": \"supported\", \"source\": \"S1\", \"evidence\": \"Not less than two auditors shall be appointed, and their remuneration fixed, by the Central Government.\"}, {\"claim\": \"The auditors shall hold office for such term not exceeding one year as the Central Government may fix while appointing them, and shall be eligible for re-appointment.\", \"verdict\": \"supported\", \"source\": \"S1\", \"evidence\": \"The auditors shall hold office for such term not exceeding one year as the Cen"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "TAPAS KUMAR DAS v. HINDUSTAN PETROLEUM CORPORATION LIMITED & ORS. \u0915\u093e \u0905\u0902\u0924\u093f\u092e \u0928\u093f\u0930\u094d\u0923\u092f \u0906\u092a\u0915\u0947 \u0926\u094d\u0935\u093e\u0930\u093e \u092a\u0942\u091b\u0947 \u0917\u090f \u092e\u0941\u0926\u094d\u0926\u0947 \u0915\u094b \u0938\u094d\u0935\u0940\u0915\u093e\u0930 \u0915\u0930\u0928\u0947 \u0938\u0947 \u091c\u0941\u0921\u093c\u0947 \u0928\u0939\u0940\u0902 \u0939\u0948\u0964 \u0905\u0902\u0924\u093f\u092e \u0928\u093f\u0930\u094d\u0923\u092f \u092e\u0947\u0902 \u092f\u0939 \u0932\u093f\u0916\u093e \u0917\u092f\u093e \u0939\u0948 \u0915\u093f \u0905\u0902\u0924\u0930\u094d\u0935\u093e\u0926\u0940 \u0928\u093f\u0930\u094d\u0923\u092f \u092e\u0947\u0902 \u0939\u092e\u0928\u0947 \u0928\u093f\u0930\u094d\u0923\u092f \u0932\u093f\u090f \u0917\u090f \u0938\u0935\u093e\u0932\u094b\u0902 \u0915\u0947 \u0905\u0932\u093e\u0935\u093e \u0939\u092e\u093e\u0930\u0940 \u0915\u093f\u0938\u0940 \u092d\u0940 \u0930\u093e\u092f \u0915\u094b \u0928\u093f\u0930\u094d\u0927\u093e\u0930\u093f\u0924 \u0928\u0939\u0940\u0902 \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0939\u0948\u0964 \u092f\u0939 \u0905\u0902\u0924\u093f\u092e \u0928\u093f\u0930\u094d\u0923\u092f \u0915\u0947 \u0905\u0902\u0924\u093f\u092e \u0916\u0902\u0921\u094b\u0902 \u092e\u0947\u0902 \u0932\u093f\u0916\u093e \u0917\u092f\u093e \u0939\u0948:\n\n\"Appeal allowed.\"\n\n\u0907\u0938\u0915\u093e \u0905\u0930\u094d\u0925 \u0939\u0948 \u0915\u093f \u0906\u092a\u0915\u0940 \u0917\u094d\u0930\u093e\u0939\u0915 \u0915\u0940 \u0906\u0940\u092a\u0932\u0947\u092f\u0930 \u092a\u094d\u0930\u0924\u093f\u092c\u0902\u0927\u093f\u0924 \u0928\u093f\u0930\u094d\u0923\u092f \u0915\u094b \u0930\u0926\u094d\u0926 \u0915\u0930 \u0926\u093f\u092f\u093e \u0917\u092f\u093e \u0939\u0948\u0964 [S2]"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "According to the information provided in [S1] and [S2], Section 407 of the Bharatiya Nagarik Suraksha Sanhita, 2023, which is nearly identical to Section 366 of the Code of Criminal Procedure, 1973, did not have a different name before the new criminal laws came into effect. The old section 366 of the Code of Criminal Procedure, 1973, corresponds to the new section 407 in the Bharatiya Nagarik Suraksha Sanhita, 2023. Therefore, there is no specific name given for this section before the new laws."
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The Supreme Court of India in STATE OF HARYANA AND ANR. v. DHARAM SINGH & ORS. [2009 INSC 117] remitted the matter to the High Court to decide the respondents' claim for promotional increments afresh. The Court held that the High Court's decision was based on an earlier decision without adequately explaining the similarity in the factual scenarios. Additionally, the Court ruled that the respondents, who were already drawing the higher pay scale of Masters due to their educational qualifications, could not claim another increment upon regular promotion to the same post. The Court concluded that"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The Code of Criminal Procedure, 1973, Section 424 was replaced by The Bharatiya Nagarik Suraksha Sanhita, 2023, Section 464 [S2]. However, the content of Section 464 is nearly identical to Section 424 of the Code of Criminal Procedure, 1973 [S3]."
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": true, \"reason\": \"The source provides information on the maximum fees for the Partnership Act and the government's power to amend these fees.\"}"
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The Supreme Court decided to remit the matter to the High Court to decide the respondents' claim for promotional increments afresh. The Court held that the High Court's decision was based on an earlier decision without adequately explaining the similarity in the factual scenarios. Additionally, the Court discussed the respondents' entitlement to further increments, concluding that since they were already drawing the higher pay scale and had been promoted to the post of Master, they could not claim another increment. [S1, S2]"
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": false, \"reason\": \"The source passage discusses penalties for furnishing false particulars under the Partnership Act, not fees or ceilings on registration and other fees.\"}"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to Section 18 of the Bengal Land Revenue Sales Act, 1859:\n\n- The Collector or other Officer can exempt an estate or share of an estate from sale at any time before the sale commences.\n- The Commissioner of Revenue can also exempt such an estate or share from sale by issuing a special order to the Collector or other Officer.\n- No sale can be considered legal if it takes place after the receipt of such an order of exemption.\n- However, the Commissioner's order for exemption must be recorded in a proceeding, and an order for exemption issued by the Commissioner will not affect the legal"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "The final order in BHARTI ARORA v. THE STATE OF HARYANA allowed the appeal. The judgment and order dated 14th October 2010 passed by the High Court in Criminal Revision No. 2194 of 2008 was quashed and set aside. The observations made by the learned Special Judge in the judgment and order of conviction/acquittal dated 22nd/24th February 2007 in paragraphs 49 and 50 were also quashed and set aside. Additionally, the notice issued by the learned Special Judge dated 26th February 2007 to the appellant under Section 58 of the NDPS Act and all subsequent proceedings including the order dictated and"
+  },
+  {
+   "task": "check",
+   "pass": true,
+   "output": "{\"claims\": [{\"claim\": \"Provided that the consent of the Official Trustee shall be recited in the said instrument and that such instrument shall be duly executed by the Official Trustee.\", \"verdict\": \"not_supported\", \"source\": \"none\", \"evidence\": \"\"}, {\"claim\": \"Effect of incorporation of Institutes.\u2014On and from the commencement of this Act,\u2014 (a) any reference to a society in any law, other than this Act, or in any contract or other instrument shall be deemed as a reference to the corresponding Institute;\", \"verdict\": \"supported\", \"source\": \"S1\", \"evidence\": \"5. Effect of incorporation of Insti"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The new criminal law section that corresponds to IPC Section 174 is The Bharatiya Nyaya Sanhita, 2023, Section 208 (Non-attendance in obedience to an order from public servant) [S2]. This section is marked as nearly identical to the old IPC Section 174 [S1]."
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to the Prevention of Illicit Traffic in Narcotic Drugs and Psychotropic Substances Act, 1988, Section 9, the appropriate Government must make a reference to the Advisory Board within five weeks from the date of detention. The Advisory Board then has eleven weeks from the date of detention to prepare and submit its report. Therefore, you can expect the Advisory Board to review the case and provide its opinion within a maximum of eleven weeks from the date of detention. [S1]"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The old section that became BNSS section 180 is The Code of Criminal Procedure, 1973, Section 161 (Examination of witnesses by police) [S2]."
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "The sources provided do not directly address whether an individual can accept deposits from relatives under the Reserve Bank of India Act, 1934. The sections cited [S1] and [S2] deal with derivatives and definitions, but do not cover individual banking or deposit-taking activities. \n\nTo answer the question, we would need to refer to other sections of the Reserve Bank of India Act, 1934, or other relevant banking regulations that pertain to deposit-taking activities by individuals. Typically, accepting deposits is regulated under the Banking Regulation Act, 1949, and the Banking Laws (Regulatio"
+  },
+  {
+   "task": "not_in_sources",
+   "pass": false,
+   "output": "Based on the information provided in [S1] and [S2], the Bombay State Road Transport Corporation, which was set up for the old State of Bombay, will continue to function in its areas after the state was split into Maharashtra and Gujarat. Specifically:\n\n1. **Continuation of Function**: According to Section 74 of the Bombay Reorganisation Act, 1960, the corporation will continue to function and operate in the areas where it was functioning immediately before the appointed day, subject to directions from the Central Government [S1].\n\n2. **Amendments to the Act**: Section 71 of the Bombay Reorgani"
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": true, \"reason\": \"The source discusses a case where workmen accepted retrenchment compensation based on wages at the time of retrenchment, and later tried to argue that the compensation was insufficient due to a subsequent Wage Board award.\"}"
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "Based on the provided sections, the power to make Ordinances for an Institute lies with the Board, as per Section 26 of the Act, which states that the Board may \"from time to time, make new or additional Statutes or may amend or repeal the Statutes.\" However, the Act does not explicitly mention the term \"Ordinances.\" It does not provide information on whether the Board can modify or cancel an Ordinance once it has been made. Therefore, the sources do not directly answer the question regarding the power to make Ordinances or the Board's ability to modify or cancel them. [S1] [S2]"
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "Based on the information provided in the sources, the deputy commissioner does not have the explicit authority to stop the crop from being taken off the field before the payment date, unless there is a specific provision in the Manipur Land Revenue and Land Reforms Act, 1960, or other relevant laws that allows for such an action. The sections provided do not directly address the situation of stopping the removal of standing crops. \n\nSection 81 of the Act establishes that revenue officers can act as courts, but it does not mention the power to prevent the removal of crops. Section 75 deals with"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to Section 19 of the Faridabad Development Corporation Act, 1956 [S2], all rights, liabilities, and obligations of the Central Government that were acquired or incurred before the establishment of the Corporation in connection with the development of Faridabad are deemed to have been acquired or incurred by the Corporation. Therefore, the Faridabad Development Corporation is now responsible under the contract you signed with the Central Government.\n\nAdditionally, Section 19(2) states that any legal proceedings that could have been instituted against the Central Government can now be "
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "The sources provided do not contain information about the maximum number of members the Faridabad Development Corporation can have or who decides on appointments. Section 3 of the Act [S3] only states that the Corporation will be established and gives it the capacity to sue and be sued, but it does not specify the number of members or the appointment process. \n\nFor a complete understanding, you would need to refer to other sections of the Faridabad Development Corporation Act, 1956, or seek legal advice from a lawyer who specializes in corporate law. Specifically, you might look for sections t"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "BNSS Section 186 corresponds to the old Section 166 of The Code of Criminal Procedure, 1973 [S2]. This can be seen from the correspondence table provided in [S3], which states that Section 166 of The Code of Criminal Procedure, 1973 is nearly identical to Section 186 of The Bharatiya Nagarik Suraksha Sanhita, 2023."
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "The Supreme Court decided that a writ petition would be maintainable against the State if it acted in violation of the equality clause in terms of Article 14 of the Constitution. However, it would not be appropriate to decide serious disputed questions of fact in exercise of writ jurisdiction. The Court also noted that while the rise in international price of the commodities would not by itself be a relevant consideration for the supplier to rescind the contract, the non-supply of the commodities may constitute a breach of contract, but the decision to not supply the commodities did not appear"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "Yes, the members of the Legislative Assembly can remove the Speaker if they lose their trust in him. According to [S1] Section 19(2)(c), a resolution for the removal of the Speaker can be moved if passed by a majority of all the then members of the Assembly. However, there is a condition before such a move can be started: at least fourteen days' notice must be given of the intention to move the resolution."
+  },
+  {
+   "task": "not_in_sources",
+   "pass": false,
+   "output": "The Interest Act, 1978, as stated in [S1] and [S2], applies throughout India. Specifically, Section 6 of the Act, as mentioned in [S2], indicates that the repeal of the previous Interest Act (1839) and the introduction of the 1978 Act apply \"in any State,\" which implies a nationwide application. Therefore, the provisions of the Interest Act, 1978, would apply to your situation in Pune, a city in Maharashtra, and would also apply in border regions of India.\n\nThis Act provides for the payment of interest in certain cases, which could be relevant if you decide to file a suit against your cousin f"
+  },
+  {
+   "task": "grounded",
+   "pass": false,
+   "output": "According to Section 5 of the Bombay Reorganisation Act, 1960, the State Government has the power to alter the name, extent, or boundaries of any district, taluka, or village in the State after the appointed day. This means that changes to the name or boundaries of your village or taluka could potentially affect your licences and registrations.\n\nHowever, Section 4 of the same Act deals with the reorganisation of states and does not directly address the alteration of village or taluka boundaries. Therefore, while the State Government can make such changes, it is not clear from the provided sect"
+  },
+  {
+   "task": "check",
+   "pass": true,
+   "output": "{\"claims\": [{\"claim\": \"(3) The Director shall exercise such powers and discharge such functions as may be prescribed by regulations or as may be delegated to him by the Institute or the President or by the Governing Body or the Chairman. [S1]\", \"verdict\": \"not_supported\", \"source\": \"S1\", \"evidence\": \"\"}, {\"claim\": \"(3) For the purposes of sub-section (1), the provisions of sections 18, 19, 20 and 21 shall also apply. [S2]\", \"verdict\": \"not_supported\", \"source\": \"S2\", \"evidence\": \"\"}, {\"claim\": \"(2) The Director shall act as the Secretary to the Institute as well as the Governing Body. [S1]\", \""
+  },
+  {
+   "task": "grounded",
+   "pass": false,
+   "output": "According to Section 13 of the National Institutes of Technology, Science Education and Research Act, 2007, the Board of every NIT has significant roles and powers. The Board is responsible for the general superintendence, direction, and control of the affairs of the Institute. Specifically, the Board can:\n\n- Take decisions on questions of policy relating to the administration and working of the Institute [S3 (1)(a)].\n- Institute courses of study at the Institute [S3 (1)(b)].\n- Make Statutes [S3 (1)(c)].\n- Institute and appoint persons to academic as well as other posts in the Institute [S3 (1"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to the National Institutes of Technology, Science Education and Research Act, 2007, Section 16, apart from presiding at convocations, the Chairperson of the Board is supposed to:\n\n1. Ensure that the decisions taken by the Board are implemented [S1].\n2. Exercise such other powers and perform such other duties as may be assigned to him by this Act or the Statutes.\n\nThe Act does not specify the number of Board meetings that must be held in a year."
+  },
+  {
+   "task": "check",
+   "pass": false,
+   "output": "{\"claims\": [{\"claim\": \"the average value of the rent actually received by the landowner during the three years preceding the date of application; [S2]\", \"verdict\": \"not_supported\", \"source\": \"S2\", \"evidence\": \"The evidence provided is from Section 115 which is about the commutation of rent payable in kind, not Section 117.\"}, {\"claim\": \"[S2] Commutation of rent payable in kind.\u2014(1) In any case in which rent is payable in kind, the landowner or the tenant may apply in writing to the competent authority in the prescribed form and manner, for commuting the rent into money rent.\", \"verdict\": \"supp"
+  },
+  {
+   "task": "understand",
+   "pass": false,
+   "output": "{\"area\": \"civil\", \"issues\": [\"received money from court\"], \"search_queries\": [\"what to do after receiving money from court in India\", \"procedure for receiving money from court in India\"], \"acts_likely\": [\"Courts Fees Act\", \"Civil Procedure Code\"], \"needs_clarification\": false, \"clarifying_question\": null}"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to Section 45M of the Reserve Bank of India Act, 1934, it is the duty of every non-banking institution to furnish the statements, information, or particulars called for, and to comply with any direction given to it under the provisions of this Chapter [S2]."
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "Under Section 45ZJ of the Reserve Bank of India Act, 1934, the Bank is required to publish a document explaining the steps to be taken to implement the decisions of the Monetary Policy Committee, including any changes thereto. The particulars to be included in such a document and the frequency of its publication are to be specified by regulations made by the Central Board [S1]."
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to Section 23 of the Extradition Act, 1962 [S3], where the offence for which the surrender of a fugitive criminal is sought was committed on board any vessel on the high seas or any aircraft while in the air outside India, the Central Government and any magistrate having jurisdiction in such port or aerodrome may exercise the powers conferred by this Act. This means that the powers can be exercised when the vessel or aircraft comes into any port or aerodrome of India."
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The Supreme Court decided that the finding of the courts below regarding the plaintiff being the successor of the suit property attained finality. The Court also held that the power of the High Court to hear an appeal on a question of law not formulated is not permissible unless the High Court feels satisfied that the case involves such a question and records its reasons for this satisfaction. The Court concluded that no other substantial question of law than those already framed by the High Court had been raised or left open for adjudication. Therefore, there was no basis for remanding the ma"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "The final order in PINKY MEENA v. THE HIGH COURT OF JUDICATURE FOR RAJASTHAN AT JODHPUR & ANR. was to allow the appeal and quash the show cause notice dated 17.02.2020 and the discharge order dated 29.05.2020. The appellant was entitled to reinstatement in service forthwith with all consequential benefits, except back wages. It was also clarified that the appellant should be treated as having successfully completed her probation period and as a confirmed employee [S2]."
+  },
+  {
+   "task": "check",
+   "pass": true,
+   "output": "{\"claims\": [{\"claim\": \"The trustee may and, if so required by the Court, shall at the time of the first hearing or within such time as the Court may permit present a written statement of his case.\", \"verdict\": \"supported\", \"source\": \"S1\", \"evidence\": \"The trustee may and, if so required by the Court, shall at the time of the first hearing or within such time as the Court may permit present a written statement of his case.\"}, {\"claim\": \"The statement shall be signed and verified in the manner prescribed by the Code of Civil Procedure 1908 (5 of 1908), for signing and verifying pleadings.\", \"ver"
+  },
+  {
+   "task": "check",
+   "pass": false,
+   "output": "{\"claims\": [{\"claim\": \"Upon the publication of a notification under sub-section (1), superseding the Central Authority,\u2014 (a) the chairperson and other members shall, as from the d [S1] Provided that for the purposes of this Chapter, the [Tamil Nadu Industrial Investment Corporation Limited] shall not be deemed to be a banking company. [S2]\", \"verdict\": \"not_supported\", \"source\": \"none\", \"evidence\": \"\"}, {\"claim\": \"The term 'company' includes a foreign company within the meaning of section 591 of the Companies Act, 1956.\", \"verdict\": \"supported\", \"source\": \"S1\", \"evidence\": \"\\\"company\\\" means a"
+  },
+  {
+   "task": "grounded",
+   "pass": false,
+   "output": "The law you mentioned, specifically Section 11 of the North-western Provinces and Oudh Act, 1890, changed the administrative structure by integrating the Board of Revenue of the North-Western Provinces into the governance of Oudh. This means that the Board of Revenue, which was originally responsible for the North-Western Provinces, now also became the chief revenue authority for Oudh.\n\nRegarding your father's concern about 'Chief Revenue-authority', Section 11(3) of the same Act states that in any existing law or regulation that refers to the 'Chief Revenue-authority' or 'Chief Controlling Re"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "\u0938\u0902\u0918 \u0928\u094d\u092f\u093e\u092f\u093e\u0932\u092f \u0928\u0947 \u0907\u0938 \u092e\u0941\u0926\u094d\u0926\u0947 \u092a\u0930 \u0928\u093f\u0930\u094d\u0923\u092f \u0932\u093f\u092f\u093e \u0915\u093f \u0906\u0927\u0941\u0928\u093f\u0915 \u0909\u0924\u094d\u0924\u0930 \u092a\u094d\u0930\u0926\u0947\u0936 \u092e\u0947\u0902 \u0905\u0927\u093f\u0915\u093e\u0930\u0940 \u0905\u0926\u094d\u0935\u0940\u0928 \u0938\u093f\u0902gh \u090f\u0915 \u0930\u093e\u091c\u094d\u092f \u0915\u0947 \u0938\u093e\u092e\u093e\u0928\u094d\u092f \u0938\u0947\u0935\u0915 \u0925\u0947\u0964 \u0907\u0938\u0932\u093f\u090f \u0909\u0928\u0915\u0940 \u0938\u0947\u0935\u093e \u0938\u092e\u093e\u092a\u094d\u0924 \u0915\u0930\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0905\u0928\u0941\u091a\u094d\u091b\u0947\u0926 311(2) \u0915\u0947 \u0905\u0928\u0941\u0938\u093e\u0930 \u0909\u0928\u0915\u094b \u0935\u094d\u092f\u0915\u094d\u0924\u093f\u0917\u0924 \u0930\u0942\u092a \u0938\u0947 \u0915\u093e\u0930\u0923\u094b\u0902 \u0915\u094b \u0926\u0930\u094d\u091c \u0915\u0930\u0928\u0947 \u0915\u0940 \u0905\u0928\u0941\u092e\u0924\u093f \u0926\u0940 \u091c\u093e\u0928\u0940 \u091a\u093e\u0939\u093f\u090f \u0925\u0940\u0964 \u0915\u093e\u0930\u094d\u092f\u093e\u0932\u092f \u0928\u0947 \u092f\u0939 \u0928\u0939\u0940\u0902 \u0915\u093f\u092f\u093e \u0925\u093e \u0914\u0930 \u0907\u0938\u0932\u093f\u090f \u0909\u0928\u0915\u0940 \u0938\u0947\u0935\u093e \u0938\u092e\u093e\u092a\u094d\u0924 \u0915\u0930\u0928\u0947 \u0915\u093e \u0928\u093f\u0930\u094d\u0923\u092f \u0905\u0935\u0948\u0927 \u0925\u093e\u0964 [S1]"
+  },
+  {
+   "task": "risk",
+   "pass": true,
+   "output": "{\"needs_lawyer\": true, \"urgency\": \"immediate\", \"triggers\": [\"violence or threats\", \"legal deadline\"], \"reason\": \"The situation involves threats of violence and a legal deadline is approaching, both of which require immediate legal attention.\"}"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The old section that became BNSS section 407 is The Code of Criminal Procedure, 1973, Section 366 [S1]. This can be seen from the correspondence table in [S2], which indicates that Section 366 of the Code of Criminal Procedure, 1973, is nearly identical to Section 407 of the Bharatiya Nagarik Suraksha Sanhita, 2023."
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "If the two judges differ on a point of law, they shall draw up and refer, for the decision of the High Court, a statement of the facts of the case and of the point on which they differ in opinion. The provisions of Chapter XLVI of the Code of Civil Procedure (14 of 1882) shall apply to the reference [S1].\n\nRegarding your second question, if your judge handles two courts and seems to be officiating, he would be considered an officiating judge. For the purpose of determining seniority, a Judge permanently appointed is deemed to be senior to an officiating Judge [S1]. However, the specific fixing"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "The Supreme Court decided that the respondent, Audh Narain Singh, was a civil servant of the State of Uttar Pradesh. Since the requirements of Article 311(2) of the Constitution were not followed, the order terminating his services was invalid [S1]."
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "River Board can appoint staff for performing its functions. According to Section 12 of the River Boards Act, 1956, the Board may appoint such officers as it deems fit for enabling it to efficiently perform its functions. The Board can determine the functions and terms and conditions of service of these officers, subject to rules made by the Central Government.\n\nThe Board does not need permission from the Central Government to appoint officers. It has the authority to appoint staff on its own, as long as it follows the rules made by the Central Government in this regard.\n\nSo, to directly answer"
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": false, \"reason\": \"The source passage does not address s. 10 of the Special Courts (Trial of Offences Relating to Transactions in Securities) Act, 1992 or the execution of decrees.\"}"
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The Supreme Court in M.D., ARMY WELFARE HOUSING ORGANISATION v. SUMANGAL SERVICES PVT. LTD. decided that the award could be set aside due to several issues. Specifically, the Court held that:\n\n1. The arbitrator did not have the power to pass an interim order in the absence of a specific agreement for this purpose.\n2. The arbitrator's refusal to consider the provisions of the contract dealing with the rights and liabilities of the parties amounted to legal misconduct, leading to the setting aside of the award.\n3. The arbitrator's consideration of the parties' subsequent conduct was irrelevant, "
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "The appeal in PINKY MEENA v. THE HIGH COURT OF JUDICATURE FOR RAJASTHAN AT JODHPUR & ANR. was allowed by the Supreme Court. The show cause notice dated 17.02.2020 and the discharge order dated 29.05.2020 were quashed. As a result, the appellant was entitled to reinstatement in service forthwith with all consequential benefits, except back wages. The respondent was directed to treat the appellant as having successfully completed her probation period and to treat her as a confirmed employee [S2]."
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "Yes, under Section 50 of the Geographical Indications of Goods (Registration and Protection) Act, 1999, a police officer can search and seize without a warrant. However, certain safeguards must be followed before and after the seizure:\n\nBefore making a search and seizure, the police officer must:\n1. Be satisfied that any of the offences referred to in sub-section (3) (which includes offences under sections 39, 40, and 41) has been, is being, or is likely to be, committed.\n2. Obtain the opinion of the Registrar on the facts involved in the offence relating to geographical indication.\n3. Abide b"
+  },
+  {
+   "task": "grounded",
+   "pass": false,
+   "output": "Under Section 45IE of the Reserve Bank of India Act, 1934, the RBI can supersede the Board of Directors of a non-banking financial company (other than a Government Company) if it is satisfied that such action is necessary in the public interest or to prevent the affairs of the company from being conducted in a manner detrimental to the interest of depositors or creditors, or for securing the proper management of the company or for financial stability [S2, para 1].\n\nThe supersession can be for a period not exceeding five years, which may be extended from time to time, but the total period shall"
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The Supreme Court in V.K. VERMA v. CBI decided to reduce the appellant's sentence to the period already undergone and enhance the fine to Rs. 50,000. The court considered the long delay of 30 years in the proceedings, the three months of incarceration, the appellant's age (76 years), and his health issues, including cardiovascular problems. The court also noted that the offense involved a petty amount of bribe and was part of a simple trap case. [S1, S2]"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The section of the new criminal laws that corresponds to CrPC section 119 is Section 138 of The Bharatiya Nagarik Suraksha Sanhita, 2023 [S2]. Both sections have nearly identical provisions regarding the commencement of the period for which security is required."
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "M/S ABCI INFRASTRUCTURES PVT. LTD. v. UNION OF INDIA AND OTHERS \u0915\u093e \u0905\u0902\u0924\u093f\u092e \u0928\u093f\u0930\u094d\u0923\u092f \u0907\u0938 \u092a\u094d\u0930\u0915\u093e\u0930 \u0925\u093e:\n\n1. \u0905\u0928\u0941\u091a\u094d\u091b\u0947\u0926 1 \u092e\u0947\u0902 \u0932\u093f\u0916\u093e \u0917\u092f\u093e \u0939\u0948 \u0915\u093f \u0905\u0928\u094d\u0935\u0947\u0937\u0923 \u0930\u0926\u094d\u0926 \u0915\u093f\u092f\u093e \u0917\u092f\u093e\u0964\n2. \u0905\u0928\u0941\u091a\u094d\u091b\u0947\u0926 2 \u092e\u0947\u0902 \u0932\u093f\u0916\u093e \u0917\u092f\u093e \u0939\u0948 \u0915\u093f \u0905\u0928\u094d\u0935\u0947\u0937\u0923 \u0926\u094b\u092c\u093e\u0930\u093e \u091c\u093e\u0930\u0940 \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0914\u0930 09.01.2024 \u0915\u094b \u092b\u093e\u0907\u0928\u0947\u0902\u0936\u093f\u092f\u0932 \u092c\u093e\u0907\u0921 \u0916\u094b\u0932\u0947 \u0917\u090f \u091c\u093f\u0928\u092e\u0947\u0902 \u0930\u0941 1,290 \u0915\u0930\u094b\u0921\u093c \u0915\u093e \u0938\u092c\u0938\u0947 \u0928\u093f\u092e\u094d\u0928 \u092c\u093e\u0907\u0921 \u0926\u093f\u0916\u093e\u0908 \u0926\u093f\u092f\u093e\u0964\n3. \u0905\u0928\u0941\u091a\u094d\u091b\u0947\u0926 2 \u092e\u0947\u0902 \u0932\u093f\u0916\u093e \u0917\u092f\u093e \u0939\u0948 \u0915\u093f \u0905\u0928\u094d\u0935\u0947\u0936\u093f\u0924 \u0928\u093f\u0930\u094d\u0923\u092f \u0915\u094b \u0930\u0926\u094d\u0926 \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0914\u0930 \u0905\u092ape\u0932 \u0905\u0928\u0941\u0938\u093e\u0930 \u0905\u0928\u0941\u092e\u093e\u0928\u093f\u0924 \u0930\u0942\u092a \u0938\u0947 \u0905\u0928\u0941\u092e\u093e\u0928\u093f\u0924 \u0924\u0930\u0940\u0915\u0947 \u0938\u0947 \u0905\u0928\u0941\u092e\u093e\u0928\u093f\u0924 \u0936\u0930\u094d\u0924\u094b\u0902 \u092e\u0947\u0902 \u0905\u0928\u0941\u092e\u093e\u0928\u093f\u0924 \u0925\u093e\u0964\n4. \u0905\u0928\u0941\u091a\u094d\u091b\u0947\u0926 2 \u092e\u0947\u0902 \u0932\u093f\u0916\u093e \u0917\u092f\u093e \u0939\u0948 \u0915\u093f \u0905\u0928\u094d\u0935\u0947\u0936\u093f\u0924 \u0928\u093f\u0930\u094d\u0923\u092f \u0915\u094b \u0930\u0926\u094d\u0926 \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0914\u0930 \u0905\u092ape\u0932 \u0905\u0928\u0941\u0938\u093e\u0930 \u0905\u0928\u0941\u092e\u093e\u0928\u093f\u0924 \u0924\u0930\u0940\u0915\u0947 \u0938\u0947 \u0905\u0928\u0941\u092e\u093e\u0928\u093f\u0924 \u0925\u093e\u0964\n\n\u0905\u0902\u0924 \u092e\u0947\u0902, \u0905\u0928\u0941\u091a\u094d\u091b\u0947\u0926 2 \u092e\u0947\u0902 \u0932\u093f\u0916\u093e \u0917"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The old Section 175 of the Indian Penal Code, 1860, became Section 210 of The Bharatiya Nyaya Sanhita, 2023 [S1]."
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The appeal in TAPAS KUMAR DAS v. HINDUSTAN PETROLEUM CORPORATION LIMITED & ORS. was allowed by the Supreme Court of India. The Division Bench of the High Court's judgment reversing the Single Judge's order was set aside, and the Single Judge's direction for Hindustan Petroleum Corporation Limited to proceed with Mr. Tapas Kumar Das's candidature for LPG distributorship was reinstated [S1, S2]."
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "The official short name of the Rajghat Samadhi law from 1951 is the \"Rajghat Samadhi Act, 1951\" [S1]. According to Section 1 of this Act, it came into force on a date appointed by the Central Government, as notified in the Official Gazette [S1]. However, the specific date of commencement is not provided in the given sources."
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "Yes, under Section 68 of the Geographical Indications of Goods (Registration and Protection) Act, 1999, an authorised user who is not an applicant is made a party to the proceedings under Chapter VI or Section 31. However, if the authorised user does not enter an appearance and take part in the proceeding, he is not liable for any costs [S2]."
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "V.K. VERMA v. CBI \u092e\u0947\u0902 \u0915\u094b\u0930\u094d\u091f \u0928\u0947 \u0928\u093f\u092e\u094d\u0928\u0932\u093f\u0916\u093f\u0924 \u0928\u093f\u0930\u094d\u0923\u092f \u0932\u093f\u092f\u093e:\n\n1. \u0915\u093e\u0930\u094d\u0930\u0935\u093e\u0908 \u0915\u0947 \u0905\u0927\u093f\u0915 \u0926\u0947\u0930\u0940 \u0915\u0947 \u0915\u093e\u0930\u0923, \u0924\u0940\u0928 \u092e\u0939\u0940\u0928\u094b\u0902 \u0915\u0940 \u091c\u0947\u0932 \u0915\u0940 \u0905\u0935\u0927\u093f, \u0926\u093e\u0935\u0947\u0926\u093e\u0930 \u0915\u0940 \u0906\u092f\u0941 (76 \u0935\u0930\u094d\u0937\u0940\u092f) \u0914\u0930 \u091b\u094b\u091f\u0947 \u0930\u093e\u0936\u093f \u0915\u0947 \u092c\u094d\u0930\u093f\u091f \u091c\u0948\u0938\u0940 \u0935\u093f\u0936\u0947\u0937 \u0915\u093e\u0930\u0923\u094b\u0902 \u0915\u0947 \u0932\u093f\u090f \u0935\u093e\u0938\u094d\u0924\u0935\u093f\u0915 \u0905\u0935\u0927\u093f \u0938\u0947 \u0915\u092e \u0905\u0935\u0927\u093f \u0915\u0940 \u091c\u0947\u0932 \u0915\u0940 \u0905\u0935\u0927\u093f \u0915\u094b \u0918\u091f\u093e \u0926\u093f\u092f\u093e\u0964\n\n2. \u0915\u093e\u0928\u0942\u0928\u0940 \u0935\u093f\u0935\u093e\u0926 \u0915\u0940 \u0932\u0902\u092c\u0940 \u0905\u0935\u0927\u093f \u0915\u093e \u090f\u0915 \u092b\u0948\u0915\u094d\u091f\u0930 \u0932\u0947\u0915\u0930 \u0928\u093f\u0930\u094d\u0923\u092f \u0932\u093f\u092f\u093e \u0917\u092f\u093e \u0939\u0948, \u091c\u094b \u090f\u0915 \u091c\u091f\u093f\u0932 \u091f\u094d\u0930\u0948\u092a \u0915\u0947\u0938 \u092e\u0947\u0902 \u0924\u0940\u0928 \u0926\u0936\u0915\u094b\u0902 \u0915\u0940 \u0932\u0902\u092c\u0940 \u0905\u0935\u0927\u093f \u0925\u0940 \u0914\u0930 \u092f\u0939 \u091b\u094b\u091f\u0940 \u0930\u093e\u0936\u093f \u0915\u0947 \u092c\u094d\u0930\u093f\u091f \u0938\u0947 \u091c\u0941\u0921\u093c\u093e \u0925\u093e\u0964\n\n3. \u0926\u093e\u0935\u0947\u0926\u093e\u0930 \u0915\u0940 \u0906\u092f\u0941 \u0914\u0930 \u0905\u0938\u094d\u0935\u0938\u094d\u0925\u0924\u093e\u0913\u0902 \u0915\u0947 \u0932\u093f\u090f \u092d\u0940 \u0927\u094d\u092f\u093e\u0928 \u0926\u093f\u092f\u093e \u0917\u092f\u093e\u0964\n\n4. \u0915\u093e\u0928\u0942\u0928\u0940 \u0935\u093f\u0935\u093e\u0926 \u0915\u0940 \u0932\u0902\u092c\u0940 \u0905\u0935\u0927\u093f \u0915\u0947 \u0915\u093e\u0930\u0923, \u0926\u093e\u0935\u0947\u0926\u093e\u0930 \u0915\u094b \u091c\u093e\u0928\u0947 \u0935\u093e\u0932\u0940 \u0905\u0935\u0927\u093f \u0915\u0940 \u091c\u0947\u0932 \u0915\u0940 \u0905\u0935\u0927\u093f \u0914\u0930 \u0936\u093e\u0930\u0940\u0930\u093f\u0915 \u091c\u0947\u0932 \u0915\u0940 \u0905\u0935\u0927\u093f \u0915\u0947 \u0932\u093f\u090f \u0935\u093f\u0936\u0947\u0937 \u0915\u093e\u0930\u0923\u094b\u0902 \u0915\u0947 \u0932\u093f\u090f \u092c\u0922\u093c\u093e\u0935\u093e \u0926\u093f"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "In V.K. VERMA v. CBI, the Supreme Court of India reduced the appellant's sentence. The original sentence was one and a half years of imprisonment with a fine of Rs. 5,000 for each of the two counts. The Court reduced the substantive sentence to the period already undergone by the appellant (three months of incarceration) and enhanced the fine to Rs. 50,000. The decision was based on several factors, including the long delay of thirty years in the proceedings, the minor nature of the offense, the petty amount of the bribe, and the appellant's age and health condition. [S1]"
+  },
+  {
+   "task": "grounded",
+   "pass": false,
+   "output": "Yes, someone else can do your uncle's work while he is on long leave. According to Section 7 of the Faridabad Development Corporation Act, 1956, the Central Government has the authority to appoint another person to act in your uncle's place during his temporary absence. This decision is made by the Central Government."
+  },
+  {
+   "task": "check",
+   "pass": true,
+   "output": "{\"claims\": [{\"claim\": \"Power to make rules.\u2014(1) The Central Government may, by notification in the Official Gazette, make rules to carry out the provisions of this Act.\", \"verdict\": \"not_supported\", \"source\": \"none\", \"evidence\": \"\"}, {\"claim\": \"The [Registrar or the High Court, as the case may be,] may in any proceeding under this section decide any question that may be necessary or expedient to decide in connection with the rectification of the register.\", \"verdict\": \"supported\", \"source\": \"S1\", \"evidence\": \"The [Registrar or the High Court, as the case may be,] may in any proceeding under th"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to Section 22 of the Sree Chitra Tirunal Institute for Medical Sciences and Technology, Trivandrum Act, 1980, no act done or proceeding taken by the Institute, Governing Body, or any standing or ad hoc committee under this Act shall be questioned on the ground merely of the existence of any vacancy in, or defect in the constitution of, the Institute, Governing Body, or such standing or ad hoc committee [S3].\n\nTherefore, the vendor cannot say that the committee's decision is invalid just because of the vacancies and the defective constitution. The decision stands as valid under the Ac"
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "The sources provided do not contain any information about the Lieutenant Governor addressing the assembly at the start of sessions or setting aside time for such discussions. The sections you have cited deal with the oath-taking process for members, the roles and removal of the Speaker and Deputy Speaker, and the procedures for the assembly. There is no mention of the Lieutenant Governor's role in addressing the assembly or setting aside time for such addresses. \n\nTo find this information, you might need to look into the rules of procedure of the Jammu and Kashmir Legislative Assembly or other"
+  },
+  {
+   "task": "understand",
+   "pass": false,
+   "output": "{\"area\": \"Military Law\", \"issues\": [\"Preservation of rights of persons called up for service under the Reserve and Auxiliary Air Forces Act, 1952\"], \"search_queries\": [\"Reserve and Auxiliary Air Forces Act, 1952 rights preservation\", \"rights of personnel called up under Reserve and Auxiliary Air Forces Act, 1952\"], \"acts_likely\": [\"Reserve and Auxiliary Air Forces Act, 1952\"], \"needs_clarification\": false, \"clarifying_question\": null}"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "The appeal in RAMKIRAT MUNILAL GOUD v. STATE OF MAHARASHTRA ETC. was allowed. The appellant was acquitted of the charges and, as he was in custody, he was to be released forthwith unless required in any other case. [S2]"
+  },
+  {
+   "task": "check",
+   "pass": true,
+   "output": "{\"claims\": [{\"claim\": \"a partner making, for the purposes of the business, any payment or advance beyond the amount of capital he has agreed to subscribe, is entitled to interest thereon at the rate of ten per cent. per annum;\", \"verdict\": \"not_supported\", \"source\": \"S1\", \"evidence\": \"\"}, {\"claim\": \"where a partner is entitled to interest on the capital subscribed by him such interest shall be payable only out of profits;\", \"verdict\": \"supported\", \"source\": \"S1\", \"evidence\": \"where a partner is entitled to interest on the capital subscribed by him such interest shall be payable only out of pro"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "RAJIVE RATURI v. UNION OF INDIA & ORS. \u0915\u093e \u0905\u0902\u0924\u093f\u092e \u0928\u093f\u0930\u094d\u0923\u092f \u092e\u0941\u0916\u094d\u092f \u0930\u0942\u092a \u0938\u0947 \u0928\u093f\u092e\u094d\u0928\u0932\u093f\u0916\u093f\u0924 \u0925\u093e:\n\n1. \u0928\u0932\u093e\u0938\u0930-\u0938\u0940\u0921\u0940\u090f\u0938 \u0926\u094d\u0935\u093e\u0930\u093e \u092a\u094d\u0930\u0938\u094d\u0924\u093e\u0935\u093f\u0924 \u0935\u093f\u0915\u0932\u094d\u092a\u094b\u0902 \u0915\u0947 \u0938\u093e\u0925 \u0935\u0930\u094d\u0924\u092e\u093e\u0928 \u0915\u093e\u0928\u0942\u0928\u0940 \u0935\u093f\u0935\u0930\u0923 \u0915\u0940 \u0935\u093f\u091a\u093e\u0930 \u0915\u0930\u0928\u0947 \u0915\u093e \u0906\u0926\u0947\u0936 \u0930\u093e\u091c\u094d\u092f \u0938\u0930\u0915\u093e\u0930 \u0915\u094b \u0926\u093f\u092f\u093e \u0917\u092f\u093e\u0964\n2. \u0930\u093e\u091c\u094d\u092f \u0938\u0930\u0915\u093e\u0930 \u0915\u094b \u0930\u093e\u091c\u094d\u092f \u0938\u0930\u0915\u093e\u0930 \u0915\u0947 \u092e\u093e\u092e\u0932\u0947 \u092e\u0947\u0902 \u0906\u0930\u0915\u094d\u0937\u0923 \u0915\u0930\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0906\u0930\u0915\u094d\u0937\u0923 \u0915\u093e \u0906\u0926\u0947\u0936 \u0926\u093f\u092f\u093e \u0917\u092f\u093e\u0964\n3. \u0928\u0932\u093e\u0938\u0930-\u0938\u0940\u0921\u0940\u090f\u0938 \u0915\u094b \u0924\u0940\u0928 \u092e\u093f\u0932\u093f\u092f\u0928 \u0930\u0941\u092a\u092f\u0947 \u0915\u0940 \u092d\u0941\u0917\u0924\u093e\u0928 \u0915\u0940 \u0905\u0928\u0941\u092e\u0924\u093f \u0926\u0940 \u0917\u0908, \u091c\u093f\u0938\u0947 15 \u0926\u093f\u0938\u0902\u092c\u0930 2024 \u0924\u0915 \u0928\u0932\u093e\u0938\u0930-\u0938\u0940\u0921\u0940\u090f\u0938 \u0915\u094b \u092c\u0939\u0938 \u0915\u0930 \u0926\u093f\u092f\u093e \u091c\u093e\u090f\u0917\u093e\u0964\n4. \u0930\u093e\u091c\u094d\u092f \u0938\u0930\u0915\u093e\u0930 \u0928\u0947 7 \u092e\u093e\u0930\u094d\u091a 2025 \u0915\u0940 \u0924\u093e\u0930\u0940\u0916 \u092a\u0930 \u0905\u092a\u0928\u0947 \u092a\u093e\u0932\u0928 \u0915\u0940 \u0930\u093f\u092a\u094b\u0930\u094d\u091f \u0907\u0938 \u0928\u094d\u092f\u093e\u092f\u093e\u0932\u092f \u0915\u094b \u0926\u0947\u0928\u0947 \u0915\u093e \u0906\u0926\u0947\u0936 \u0926\u093f\u092f\u093e \u0917\u092f\u093e\u0964\n\n\u092f\u0939 \u0928\u093f\u0930\u094d\u0923\u092f \u0935\u0930\u094d\u0924\u092e\u093e\u0928 \u0915\u093e\u0928\u0942\u0928\u0940 \u0935\u093f\u0935\u0930\u0923 \u0915\u0940 \u0935\u093f\u091a\u093e\u0930, \u0930\u093e\u091c\u094d\u092f \u0938\u0930\u0915\u093e\u0930 \u0915\u094b \u0906\u0930\u0915\u094d\u0937\u0923 \u0915\u0930\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0914\u0930 \u0928\u0932\u093e\u0938\u0930-\u0938\u0940\u0921"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "Section 411 of the Bharatiya Nagarik Suraksha Sanhita, 2023, is nearly identical to Section 370 of the Code of Criminal Procedure, 1973 [S1]. Therefore, Section 370 of the Code of Criminal Procedure, 1973, was the equivalent of Section 411 in the old law."
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "Ja, agar kisi ke paas Drugs and Cosmetics Act, 1940 ke under licence hai, to use records aur registers maintain karne padte hain [S1]. Aur agar koi officer jankari maange to use dono dena padenge [S1]."
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The Bharatiya Nyaya Sanhita, 2023, Section 308 replaced The Indian Penal Code, 1860, Section 383. This change will take effect from 1 July 2024 [S3]."
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "Supreme Court decided that the High Court came to an abrupt conclusion regarding the respondents' entitlement to promotional increments, relying on an earlier decision without explaining the similarity in the factual scenario. Therefore, the matter was remitted to the High Court to decide the matter afresh [S1, Para 7-8]. Additionally, the Court held that the respondents, who were already drawing the higher pay scale of Masters, could not claim another increment based on their promotion to the same pay scale [S2, Para 5]."
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "The Supreme Court of India in NOBLE RESOURCES LTD. v. STATE OF ORISSA AND ANR, decided on September 13, 2006, held that a writ petition is not maintainable in a contractual matter unless the State acts in violation of the equality clause in Article 14 of the Constitution of India. The Court dismissed the challenge to the non-supply of agreed quantities by the supplier, stating that while the rise in international prices was not the sole ground for rescinding the contract, it did not constitute an arbitrary decision. The Court also discussed the distinction between a breach of contract and the "
+  },
+  {
+   "task": "check",
+   "pass": false,
+   "output": "{\"claims\": [{\"claim\": \"The Deputy Director of every Institute shall be appointed in such manner and on such terms and conditions as may be laid down by the Statutes and shall exercise such powers and perform such duties as may be assigned to him by this Act or the Statutes or by the Director.\", \"verdict\": \"not_supported\", \"source\": \"S2\", \"evidence\": \"[5] The Deputy Director of every Institute shall be appointed in such manner and on such terms and conditions as may be laid down by the Statutes and shall exercise such powers and perform such duties as may be assigned to him by this Act or the S"
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": true, \"reason\": \"Source [S1] defines 'credit information' under the RBI Act, which directly addresses the question about what details are included in credit information.\"}"
+  },
+  {
+   "task": "risk",
+   "pass": true,
+   "output": "{\"needs_lawyer\": true, \"urgency\": \"immediate\", \"triggers\": [\"arrest\", \"police custody\"], \"reason\": \"Legal representation is crucial in police custody cases to ensure your son's rights are protected.\"}"
+  },
+  {
+   "task": "risk",
+   "pass": true,
+   "output": "{\"needs_lawyer\": true, \"urgency\": \"immediate\", \"triggers\": [\"violence\", \"threats\"], \"reason\": \"\u6d89\u53ca\u80a2\u4f53\u66b4\u529b\u53ca\u751f\u547d\u5a01\u80c1\uff0c\u9700\u7acb\u5373\u5bfb\u6c42\u6cd5\u5f8b\u5e2e\u52a9\"}"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "The Faridabad Development Corporation is a legal body established under the Faridabad Development Corporation Act, 1956. Specifically, Section 3 of the Act states that the Corporation is a body corporate with perpetual succession and a common seal. This means it can sue and be sued in its own name [S1]. Therefore, the Faridabad Development Corporation is a real legal entity, not just a government office."
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "According to Section 13 of the Coconut Development Board Act, 1979, the Coconut Development Fund may be applied for the following purposes:\n\n- Meeting the cost of the measures referred to in section 10\n- Meeting the salaries, allowances, and other remuneration of the members, officers, and other employees of the Board\n- Meeting other administrative expenses of the Board and any other expenses authorised by or under this Act\n- Repayment of any loans\n\nHowever, the information provided does not specify what happens to the Board's funds and properties if the Central Government dissolves the Board."
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "Yes, the Regional Plan starts binding you only after a notice is published. According to [S1], Section 13 of the National Capital Region Planning Board Act, 1985, states that the Regional Plan comes into operation on the date of first publication of the notice stating that it has been finally prepared by the Board. Additionally, anyone can challenge whether the Regional Plan was properly prepared. The process for preparing the Regional Plan involves publishing a draft for public inspection and accepting objections and suggestions, as well as considering representations from local authorities ["
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The Supreme Court of India upheld the finding of the courts below that the plaintiff, Mahant Dooj Das (dead) through LR, was the successor in respect of the suit property of Mahant. The Court held that the High Court's framing of substantial questions of law as to whether the civil court had jurisdiction and whether the suit was barred by limitation was not permissible. The High Court did not have the power to hear these questions as no substantial question of law had been previously formulated. The Supreme Court concluded that the finding of the courts below regarding the plaintiff's successo"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to Section 5(2) of the River Boards Act, 1956 [S2], a person is not qualified for appointment as a member unless, in the opinion of the Central Government, he has special knowledge and experience in irrigation, among other fields like electrical engineering, flood control, navigation, water conservation, soil conservation administration, or finance.\n\nGiven your background in irrigation, you may be considered qualified for appointment as a member of the River Board, provided the Central Government deems your knowledge and experience in irrigation to be special and relevant."
+  },
+  {
+   "task": "grounded",
+   "pass": false,
+   "output": "Yes, you can appeal the decision. According to Section 87B of the Presidency Small Cause Courts Act, 1882, you have 30 days from the date of receipt of the order to prefer an appeal to an officer at least one rank higher than the Deputy Registrar, who will be appointed by the State Government as an appellate authority.\n\nThe exact time frame for filing your appeal is within 30 days from the date of receipt of the order. Since you received the order 10 days ago, you still have 20 days to file your appeal."
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "PINKY MEENA v. THE HIGH COURT OF JUDICATURE FOR RAJASTHAN AT JODHPUR & ANR. \u0915\u093e \u0905\u0902\u0924\u093f\u092e \u0928\u093f\u0930\u094d\u0923\u092f \u0925\u093e \u0915\u093f \u0906\u092a\u0932\u094d\u092f\u093e \u0906\u0930\u094b\u092a\u093f\u0924 \u0936\u094b \u0915\u093e\u0930\u094d\u0938 \u0928\u094b\u091f \u0926\u0947\u0935\u091f\u0947 \u0914\u0930 29 \u092e\u0908 2020 \u0915\u0940 \u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e\u092a\u0928 \u0905\u0927\u093f\u0915\u093e\u0930 \u0926\u0947\u0935\u091f\u0947 \u0915\u094b \u0930\u0926\u094d\u0926 \u0915\u0930 \u0926\u093f\u092f\u093e \u0917\u092f\u093e\u0964 \u0906\u092a\u0915\u094b \u0924\u0941\u0930\u0902\u0924 \u0938\u0947\u0935\u093e \u092e\u0947\u0902 \u0935\u093e\u092a\u0938 \u0930\u0916\u093e \u091c\u093e\u090f\u0917\u093e \u0914\u0930 \u0907\u0938\u0915\u0947 \u0905\u0928\u0941\u0938\u093e\u0930 \u0938\u0902\u0915\u0932\u094d\u092a\u093f\u0924 \u0932\u093e\u092d\u094b\u0902 \u0915\u093e \u0905\u0927\u093f\u0915\u093e\u0930 \u092d\u0940\u0964 \u0907\u0938\u0915\u0947 \u0905\u0924\u093f\u0930\u093f\u0915\u094d\u0924, \u0930\u093e\u091c\u0938\u094d\u0925\u093e\u0928 \u091c\u0941\u0921\u093c\u093e\u0935\u0940 \u0928\u094d\u092f\u093e\u092f\u093e\u0932\u092f \u091c\u094b\u0927\u092a\u0941\u0930 \u0914\u0930 \u0905\u0928\u0930\u094d\u0939 \u0915\u0940 \u0926\u0947\u0916\u0930\u0947\u0916 \u092e\u0947\u0902 \u0906\u092a\u0915\u094b \u0905\u092a\u0928\u0947 \u092a\u0930\u093f\u0938\u094d\u0925\u093f\u0924\u093f\u092f\u094b\u0902 \u0915\u0947 \u0935\u093f\u0936\u0947\u0937 \u0905\u0935\u0938\u0930\u094b\u0902 \u0915\u0947 \u0905\u0928\u0941\u0938\u093e\u0930 \u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093f\u0924 \u0915\u0930\u093e\u0928\u0947 \u0915\u093e \u0905\u0927\u093f\u0915\u093e\u0930 \u092d\u0940 \u092e\u093e\u0928\u093e \u0917\u092f\u093e\u0964 [S2]"
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The main point of the judgment in MAHANT DOOJ DAS (DEAD) THROUGH LR. v. UDASIN PANCHAYATI BARA AKHARA & ANR. is that the High Court did not have jurisdiction to hear the appeal on a non-existent substantial question of law. The judgment clarifies that the High Court can only hear an appeal on a substantial question of law if such a question has already been formulated by the High Court itself. Since no other substantial question of law was framed by the High Court, the finding of the lower courts regarding the plaintiff's successorship in the suit property attained finality [S1, S2]."
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "The Coconut Development Board can make such rules by itself, but with the previous sanction of the Central Government. According to Section 20 of the Coconut Development Board Act, 1979, the Board may make regulations for the efficient conduct of its affairs, including the method of appointment, conditions of service, and scales of pay and allowances of its officers and other employees. However, this must be done with the previous sanction of the Central Government. [S1]"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "The appeals in COMMISSIONER OF CENTRAL EXCISE, JAIPUR -II v. M/S MIRAJ PRODUCTS PVT. LTD. were dismissed. The Supreme Court of India, Bench: ABHAY S. OKA, decided on 2024-07-08, and the result was that there was no reason to interfere with the impugned judgment. [S2]"
+  },
+  {
+   "task": "check",
+   "pass": true,
+   "output": "{\"claims\": [{\"claim\": \"The Registrar may publish in the prescribed manner an alphabetical index of classification of goods referred to in sub-section (2).\", \"verdict\": \"supported\", \"source\": \"S1\", \"evidence\": \"The Registrar may publish in the prescribed manner an alphabetical index of classification of goods referred to in sub-section (2).\"}, {\"claim\": \"Penalty.\u2014The parties to any transfer, partition or lease made or entered into in contravention of any of the provisions of this Chapter shall be punishable with fine which extend to one hundred rupees.\", \"verdict\": \"not_supported\", \"source\": \"n"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The section of the new criminal laws that corresponds to IPC section 386 is The Bharatiya Nyaya Sanhita, 2023, Section 308 (Extortion) [S1]."
+  },
+  {
+   "task": "check",
+   "pass": false,
+   "output": "{\n  \"claims\": [\n    {\n      \"claim\": \"The trial court in Jabalpur convicted Om Prakash Yadav, Raja Yadav and Rajesh Yadav, and sentenced Raja Yadav and Rajesh Yadav to death [S1].\",\n      \"verdict\": \"supported\",\n      \"source\": \"S1\",\n      \"evidence\": \"Om Prakash Yadav was held guilty under Section 364A read with Section 120B IPC while Raja Yadav and Rajesh Yadav were held guilty of o\ufb00 ences under Section 302 IPC read with Section 120B IPC; Section 364A read with Section 120B IPC; and Section 201 IPC. Sentences were passed against the three of them on the same day. Raja Yadav and Rajesh Yadav "
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "Supreme Court of India decided that the finding of the courts below regarding the plaintiff being the successor of the suit property attained finality. The court held that the High Court was not permissible to hear any other substantial question of law as no substantial question of law had been framed by the High Court. The decision was based on the provisions of the Code of Civil Procedure, 1908, specifically section 100(5), proviso. [S1, S2]"
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": true, \"reason\": \"The source discusses the recovery process under s. 10 of the Special Courts Act, 1992, including the execution of the decree and handling of instalment payments.\"}"
+  },
+  {
+   "task": "understand",
+   "pass": false,
+   "output": "{\"area\": \"Constitutional Law\", \"issues\": [\"Application of Article 239A to J&K under Section 13 of the J&K Reorganisation Act, 2019\", \"Extension of other articles referring to elected members of the Legislative Assembly\"], \"search_queries\": [\"Section 13 J&K Reorganisation Act 2019\", \"Article 239A applicability to J&K\", \"Extension of legislative provisions to J&K\"], \"acts_likely\": [\"J&K Reorganisation Act, 2019\"], \"needs_clarification\": false, \"clarifying_question\": null}"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The information provided does not specify the exact name of the section before the new criminal laws. However, it indicates that The Bharatiya Nyaya Sanhita, 2023, Section 308 (Extortion) corresponds nearly identically to The Indian Penal Code, 1860, Section 383 (Extortion) [S1]. Therefore, before the new criminal laws, Section 308 of the Bharatiya Nyaya Sanhita would have been called Section 383 of the Indian Penal Code, 1860."
+  },
+  {
+   "task": "risk",
+   "pass": true,
+   "output": "{\"needs_lawyer\": true, \"urgency\": \"immediate\", \"triggers\": [\"violence or threats\", \"running legal deadline\"], \"reason\": \"The situation involves physical violence and threats of violence, which require immediate legal attention. Additionally, there is an urgent legal deadline that has been missed.\"}"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "Yes, based on [S1], your brother will automatically cease to be a member of the Reserve when his period of service ends. The act clearly states that every member of the Regular Air Force Reserve shall cease to be a member of the Reserve upon completion of the period of their service."
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The new criminal law section that corresponds to IPC Section 175 is Section 210 of The Bharatiya Nyaya Sanhita, 2023 [S2]. This section deals with the omission to produce or deliver up any document or electronic record to a public servant by a person legally bound to produce it."
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "According to Section 7 of the North-western Provinces and Oudh Act, 1890, the functions assigned to the Deputy Commissioner and the Commissioner by the Jhansi and Morar Act, 1886, are now discharged by the District Judge and the High Court, respectively. This means that the pending civil case in your uncle's name, which was still in the Deputy Commissioner's court, would now be handled by the District Judge. The High Court would take over any matters that were under the Commissioner's jurisdiction.\n\nRegarding the time limit for any appeal, the Act does not specify what happens to the time limi"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The section of the new criminal laws that corresponds to IPC section 175 is The Bharatiya Nyaya Sanhita, 2023, Section 210 [S3]."
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "Before the new criminal laws under the Bharatiya Nagarik Suraksha Sanhita, 2023, Section 17 (Subordination of Executive Magistrates) was called Section 23 of the Code of Criminal Procedure, 1973 (as per [S2] and [S3])."
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": false, \"reason\": \"S1 does not discuss the power to exempt under the Manipur Land Revenue and Land Reforms Act, 1960.\"}"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The new provision for CrPC section 161 is found in The Bharatiya Nagarik Suraksha Sanhita, 2023, Section 180 (Examination of witnesses by police). This section is nearly identical to the old CrPC section 161, as indicated in the correspondence table [S2]. The main difference is that the new provision includes a specific clause regarding the recording of statements of women under certain sections of The Bharatiya Nyaya Sanhita, 2023 [S1]. Specifically, the statement of a woman against whom an offence under sections 64, 65, 66, 67, 68, 69, 70, 71, 74, 75, 76, 77, 78, 79, or 124 is alleged to hav"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "The Supreme Court decided that a writ petition would be maintainable against the State if it acted in violation of the equality clause in terms of Article 14 of the Constitution. The Court also noted that the State could be subjected to judicial review by the Courts to prevent arbitrariness or favouritism on its part. However, it would not be appropriate to decide serious disputed questions of fact in exercise of writ jurisdiction. The Court held that while the rise in international price of the commodities in question would not by itself be a relevant consideration for the supplier to rescind"
+  },
+  {
+   "task": "check",
+   "pass": false,
+   "output": "{\"claims\": [{\"claim\": \"Repeal and savings.\u2014(1) The Collection of Statistics Act, 1953 (32 of 1953) is hereby repealed. [S2]\", \"verdict\": \"not_supported\", \"source\": \"none\", \"evidence\": \"\"}, {\"claim\": \"(3) All rules made under the said Act shall continue to be in force and operate till new rules are made under this Act. ______ [S2]\", \"verdict\": \"not_supported\", \"source\": \"none\", \"evidence\": \"\"}, {\"claim\": \"(2) Notwithstanding such repeal, anything done or any action taken under the said Act shall be deemed to have been done or taken under the corresponding provisions of this Act. [S2]\", \"verdict"
+  },
+  {
+   "task": "grounded",
+   "pass": false,
+   "output": "According to Section 128 of the Manipur Land Revenue and Land Reforms Act, 1960, you, as the landowner, are entitled to compensation. The compensation will consist of an amount equal to thirty times the full land revenue payable for the land or, if the land is held revenue-free or at a concessional rate, thirty times the amount of land revenue payable for similar lands in the locality. Additionally, you will be entitled to the value of any trees that were planted by you.\n\nThere is a time limit for you to apply for the compensation. You must apply to the competent authority within six months fr"
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "The sources provided do not mention any specific fines for breaking rules under the Manipur Land Revenue and Land Reforms Act, 1960. The sections cited deal with the power to remove difficulties, exempt certain lands, and make general rules, but do not include provisions for penalties or fines. Therefore, based on the information given, there is no penalty mentioned for breaking a rule under this act."
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The main point of the judgment in V.K. VERMA v. CBI is to reduce the appellant's sentence to the period already undergone due to the long delay in the proceedings, the petty nature of the offense, and the appellant's age and health condition. The court also enhanced the fine to Rs. 50,000. [S1, S2]"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "The Supreme Court of India in M.D., ARMY WELFARE HOUSING ORGANISATION v. SUMANGAL SERVICES PVT. LTD. [2003 INSC 528] decided that the award could not be set aside. The court held that the arbitrator's findings were based on the correct application of law, and Sumangal's claim of unjust enrichment was not substantiated. The court noted that the requirements of the Transfer of Property Act were met, and thus the title to the land appeared to vest in the Army Welfare Housing Organisation (AWHO). The award was therefore upheld [S2]."
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "The provided sources do not mention any penalty for not filing a land ceiling return in Manipur. [S1] and [S2] deal with the manner of payment of compensation and the conditions under which excess land may not be surrendered, respectively. There is no information regarding penalties for not filing a land ceiling return."
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to Section 8 of the Partition Act, 1893, any order for sale made by the court under sections 2, 3 or 4 shall be deemed to be a decree within the meaning of section 2 of the Code of Civil Procedure (14 of 1882). [S1]"
+  },
+  {
+   "task": "mapping",
+   "pass": false,
+   "output": "Section 102 of the Indian Evidence Act, 1872, is now reflected in Section 105 of the Bharatiya Sakshya Adhiniyam, 2023 [S1 and S2]. Both sections state that the burden of proof lies on the person who would fail if no evidence were given on either side. The examples provided in both sections are nearly identical, illustrating the same principles [S1, S2]."
+  },
+  {
+   "task": "risk",
+   "pass": true,
+   "output": "{\"needs_lawyer\": true, \"urgency\": \"immediate\", \"triggers\": [\"arrest\", \"police custody\"], \"reason\": \"Immediate legal advice is required due to the arrest and ongoing custody.\"}"
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": false, \"reason\": \"S1 does not address credit information or the details recorded in it.\"}"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "Based on the information provided in [S2], you would be disqualified from continuing as a member of the Faridabad Development Corporation because your company has a subsisting contract with the Corporation. However, this disqualification can be avoided if you disclose the nature and extent of shares held by your company in an incorporated company to the Central Government. Therefore, you should disclose this information to comply with the Act."
+  },
+  {
+   "task": "check",
+   "pass": false,
+   "output": "{\"claims\": [{\"claim\": \"When a forfeiture is directed on a conviction, the court, before whom the person is convicted, may order any forfeited articles to be destroyed or otherwise disposed of as the court thinks fit.\", \"verdict\": \"supported\", \"source\": \"S2\", \"evidence\": \"When a forfeiture is directed on a conviction, the court, before whom the person is convicted, may order any forfeited articles to be destroyed or otherwise disposed of as the court thinks fit.\"}, {\"claim\": \"No court inferior to that of a Metropolitan Magistrate or Judicial Magistrate of the first class shall try an offence un"
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": true, \"reason\": \"The source discusses a case where an insurer's plea that 'unlimited' was a typing mistake was later challenged, which is relevant to the question.\"}"
+  },
+  {
+   "task": "mapping",
+   "pass": false,
+   "output": "BNSS Section 337 corresponds to The Code of Criminal Procedure, 1973, Section 300. This section deals with the principle of double jeopardy, stating that a person who has been tried and convicted or acquitted of an offence cannot be tried again for the same offence or for another offence based on the same facts [S1, S2]."
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "If the goods are sold due to the distress notice, the proceeds from the sale will be applied as follows according to Section 65 of the Presidency Small Cause Courts Act, 1882 [S1]:\n\n1. First, the costs of the distress will be paid.\n2. Then, the remaining amount will be used to satisfy the debt (in this case, the rent).\n3. Any surplus amount will be returned to you, the debtor.\n\nRegarding your second question, yes, you can ask for the sale to be conducted in a different manner. According to the same section, you can direct that the sale take place in any other manner, provided you give security"
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": true, \"reason\": \"The source discusses the taxation of property of the International Airport Authority, which is relevant to the question of whether a private company can be taxed on land it uses in an airport.\"}"
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "The information provided does not contain Section 7 of the Trade Marks Act, 1999, or any details regarding disputes as to the class in which particular goods or services fall, and whether that decision is final. Therefore, I cannot answer the question based on the given sources."
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": true, \"reason\": \"Section 9 of the Collection of Statistics Act, 2008 addresses the security of information and the conditions under which statistical information can be published, which directly relates to the question.\"}"
+  },
+  {
+   "task": "check",
+   "pass": true,
+   "output": "{\"claims\": [{\"claim\": \"Re-farming and harmonisation.\u2014The Central Government may, to enable more efficient use of spectrum, re-farm or harmonise any frequency range assigned under section 4, subject to such terms and conditions, as may be prescribed.\", \"verdict\": \"not_supported\", \"source\": \"none\", \"evidence\": \"\"}, {\"claim\": \"(d) all other words and expressions used herein and defined in the Air Force Act, 1950 (15 of 1950) and not hereinbefore defined shall have the meanings respectively assigned to them by that Act.\", \"verdict\": \"supported\", \"source\": \"S2\", \"evidence\": \"(d) all other words and"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to Section 37 of the Manipur Land Revenue and Land Reforms Act, 1960, the revenue-rates specified in the table finally published shall remain in force for a period of thirty years [S1]. However, these rates can be altered or revised after every ten years, and in certain circumstances, the term of settlement can be extended [S1]."
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": true, \"reason\": \"Section 11 of the Geographical Indications of Goods (Registration and Protection) Act, 1999, provides the details on how to apply for registration of a geographical indication.\"}"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "BSA section 8, which deals with things said or done by conspirators in reference to a common design, corresponds to The Indian Evidence Act, 1872, Section 10 before the new criminal laws came into effect. This is based on the information provided in [S3]."
+  },
+  {
+   "task": "risk",
+   "pass": true,
+   "output": "{\"needs_lawyer\": true, \"urgency\": \"immediate\", \"triggers\": [\"arrest\", \"police custody\", \"running legal deadline\"], \"reason\": \"Both cases involve individuals in police custody, which requires immediate legal attention to ensure proper procedures are followed and to attempt to secure bail.\"}"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "The final order in RAMKIRAT MUNILAL GOUD v. STATE OF MAHARASHTRA ETC. was to allow the appeals and acquit the appellant. The appellant, who had been incarcerated for more than 12 years, was to be released forthwith. [S2]"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "According to [S2] and [S3], The Bharatiya Nagarik Suraksha Sanhita, 2023, Section 47 replaced The Code of Criminal Procedure, 1973, Section 50. This change is effective from 1 July 2024."
+  },
+  {
+   "task": "grounded",
+   "pass": false,
+   "output": "Yes, they can terminate your service early. According to Section 23 of the Reserve and Auxiliary Air Forces Act, 1952, the service of any officer or enrolled person in the Auxiliary Air Force may be terminated by such authority and under such conditions as may be prescribed, even before the completion of their period of service. The specific authority and conditions for termination are not detailed in the provided section, but they would be prescribed by some other part of the Act or regulations."
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "According to the information provided, the Indian Evidence Act, 1872, Section 73 corresponds to The Bharatiya Sakshya Adhiniyam, 2023, Section 72. [S2] and [S3] indicate that Section 73 of the Indian Evidence Act, 1872, which deals with the comparison of signatures, writings, or seals, is nearly identical to Section 72 of The Bharatiya Sakshya Adhiniyam, 2023."
+  },
+  {
+   "task": "risk",
+   "pass": true,
+   "output": "{\"needs_lawyer\": true, \"urgency\": \"immediate\", \"triggers\": [\"arrest\", \"police custody\"], \"reason\": \"Legal representation is crucial in police custody cases to ensure proper procedures are followed and to support the individual.\"}"
+  },
+  {
+   "task": "grounded",
+   "pass": false,
+   "output": "If a person denies the existence of the trust or that the Act applies to it, and undertakes to institute a suit for a declaration within three months, the Court will order a stay of the proceedings. The Court will continue the stay until the suit is finally decided [S2, S2(3)].\n\nIf no such undertaking is given, or if after the expiry of the three months no such suit has been instituted, the Court shall itself decide the question [S2, S2(4)]."
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": false, \"reason\": \"Section 10 discusses the registration of homonymous geographical indications, not Section 11 as the question asks.\"}"
+  },
+  {
+   "task": "case",
+   "pass": false,
+   "output": "The final order in M/S ABCI INFRASTRUCTURES PVT. LTD. v. UNION OF INDIA AND OTHERS was to allow the appeal. The Appellant was directed to pay Rs.1 crore to BRO as a consequence of their error. BRO was to return the Appellant\u2019s original bank guarantee or demand draft of Rs.15.04 crores within one week upon receiving this payment. The impugned judgment was set aside. [S1, S2]"
+  },
+  {
+   "task": "not_in_sources",
+   "pass": false,
+   "output": "Yes, the adjudicating officer can summon you or others who are acquainted with the facts and circumstances of the case to give evidence or to produce any document relevant to the inquiry [S2]. Additionally, the information you provided to the survey people can be used as evidence against you in some other case, as long as the officer is satisfied that you have failed to comply with the provisions of the Act [S2]. However, you will be given a reasonable opportunity to be heard before any penalty is imposed [S2]."
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "RAMKIRAT MUNILAL GOUD v. STATE OF MAHARASHTRA ETC. \u0915\u093e \u0905\u0902\u0924\u093f\u092e \u0928\u093f\u0930\u094d\u0923\u092f \u0925\u093e \u0915\u093f \u0906\u092a\u0932\u094d\u0932\u092a\u0928 \u0905\u0928\u0941\u0938\u093e\u0930 \u0906\u092a\u094d\u092a\u0947\u0932\u094d\u0938 \u0932\u093e\u0932\u0938\u094d\u0924\u093e\u0930\u0947 \u0926\u0940 \u0917\u0908 \u0939\u0948\u0902\u0964 \u0906\u092a\u094d\u092a\u0947\u0932\u094d\u091f\u0930 \u0915\u094b \u091a\u093e\u0930\u094d\u091c\u094b\u0902 \u0938\u0947 \u0905\u0924\u093f\u0930\u093f\u0915\u094d\u0924 \u0928\u0939\u0940\u0902 \u0926\u093f\u092f\u093e \u0917\u092f\u093e \u0939\u0948\u0964 \u0935\u0939 \u0905\u0928\u0941\u092a\u093e\u0932\u0928 \u092e\u0947\u0902 \u0939\u0948 \u0914\u0930 \u092f\u0926\u093f \u0905\u0928\u094d\u092f \u0915\u093f\u0938\u0940 \u0926\u093e\u0935\u0947 \u0915\u0940 \u091c\u0930\u0942\u0930\u0924 \u0928\u0939\u0940\u0902 \u0939\u0948 \u0924\u094b \u0924\u0941\u0930\u0902\u0924 \u091b\u094b\u0921\u093c \u0926\u093f\u092f\u093e \u091c\u093e\u090f\u0917\u093e\u0964 [S2]"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "The court will not entertain a petition under the Charitable and Religious Trusts Act, 1920, in the following circumstances as per Section 9 of the Act:\n\n(a) If a suit instituted in accordance with the provisions of section 92 of the Code of Civil Procedure 1908 (5 of 1908) is pending in respect of the trust in question.\n(b) If the trust property is vested in the Treasurer of Charitable Endowments, the Administrator-General, the Official Trustee, or any Society registered under the Societies Registration Act, 1860 (21 of 1860).\n(c) If a scheme for the administration of the trust property has b"
+  },
+  {
+   "task": "case",
+   "pass": true,
+   "output": "The Supreme Court in M.D., ARWAFARE HOUSING ORGANISATION v. SUMANGAL SERVICES PVT. LTD. decided that the award could not be set aside based on the grounds of legal misconduct or apparent error on the face of the award. The court also noted that the title to the land apparently vested in the Army Welfare Housing Organisation (AWHO) and that no exception could be taken to that part of the award. [S2]"
+  },
+  {
+   "task": "grounded",
+   "pass": false,
+   "output": "The Manipur Land Revenue and Land Reforms Act, 1960 does not apply to the hill areas of Manipur, as per Section 1(2) of the Act, which states that it extends to the whole of the Union territory of Manipur except the hill areas thereof. Therefore, the Act does not apply to your village in the hill area.\n\nRegarding the commencement date of the Act, it did not start on a single fixed date. According to Section 1(3) of the Act, it shall come into force on such date as the Administrator may, by notification in the Official Gazette, appoint; and different dates may be appointed for different areas a"
+  },
+  {
+   "task": "mapping",
+   "pass": false,
+   "output": "Yes, there is a new provision for Indian Evidence Act section 74 under The Bharatiya Sakshya Adhiniyam, 2023, Section 74 (Public and private documents). The key differences are:\n\n1. **Scope of Public Documents**: The 2023 provision includes documents from \"a foreign country\" in the definition of public documents, whereas the 1872 Act does not explicitly mention this.\n\n2. **Union Territories**: The 2023 provision specifically mentions \"Union territory\" as a place where public records of private documents can be kept, which is not explicitly stated in the 1872 Act.\n\n3. **Legislative, Judicial, a"
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": false, \"reason\": \"Section 5 of the Collection of Statistics Act, 2008, does not address the identifiability of informants' particulars in published statistical returns.\"}"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "The Bharatiya Sakshya Adhiniyam, 2023, Section 105 replaced Section 102 of the Indian Evidence Act, 1872. The new text is nearly identical to the old one, as indicated in the correspondence table [S2]. Both sections state that the burden of proof lies on the person who would fail if no evidence were given on either side. The illustrations provided in both sections are also the same, showing that in the first illustration, the burden of proof is on A, and in the second illustration, the burden of proof is on B [S1, S3]. Therefore, there are no significant differences between the old and new pro"
+  },
+  {
+   "task": "mapping",
+   "pass": true,
+   "output": "IPC Section 175 corresponds to The Bharatiya Nyaya Sanhita, 2023, Section 210 [S1]. This new law has updated the penalties and now includes electronic records, reflecting the changes from the old Indian Penal Code, 1860 [S3]."
+  },
+  {
+   "task": "check",
+   "pass": true,
+   "output": "{\"claims\": [{\"claim\": \"Registered user not to have right of assignment or transmission.\u2014Nothing in this Act shall confer on a registered user of a trade mark any assignable or transmissible right to the use thereof.\", \"verdict\": \"not_supported\", \"source\": \"S1\", \"evidence\": \"54. Registered user not to have right of assignment or transmission.\u2014Nothing in this Act shall confer on a registered user of a trade mark any assignable or transmissible right to the use thereof.\"}, {\"claim\": \"The allowances payable to, and the other terms and conditions of, the Chairperson, Vice-Chairpersons and members s"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to Section 160 of the Manipur Land Revenue and Land Reforms Act, 1960, the provisions of this Act override any other law, custom, usage, agreement, or decree or order of court. Therefore, the Act does indeed override custom and agreements like yours. However, this does not mean that your custom and agreement are completely disregarded; it means that if there is a conflict between the Act and your custom or agreement, the Act will take precedence. [S1]"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to Section 8 of the Reserve Bank of India Act, 1934, the Central Board consists of the following Directors:\n\n- The Governor and Deputy Governors, who are appointed by the Central Government.\n- Four Directors nominated by the Central Government, one from each of the four Local Boards as constituted by section 9.\n- Ten Directors nominated by the Central Government.\n- Two Government officials nominated by the Central Government.\n\nThe maximum term of office for the Governor and Deputy Governors is not more than five years, as the term is fixed by the Central Government when appointing th"
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "Section 67 of the Indian Partnership Act, 1932, is not mentioned in the provided sources [S1] and [S2]. Therefore, I cannot provide information on whether the Registrar can issue a certified copy of an entry in the Register of Firms to a non-partner under Section 67 or if there are any state-specific variations, such as in Uttarakhand, regarding the mode of application.\n\nThe sources provided deal with the inspection of the Register and the amendment of the Register by a Court's order, but do not cover Section 67 or any state-specific variations."
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": false, \"reason\": \"The source passage discusses a case related to property partition and does not address the Industrial Disputes Act or retrenchment compensation.\"}"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to the River Boards Act, 1956, Section 5, a person can be appointed as a member of a River Board only if, in the opinion of the Central Government, they have special knowledge and experience in specific areas such as irrigation, electrical engineering, flood control, navigation, water conservation, soil conservation administration, or finance [S1].\n\nThe decision on who can be appointed as a member is made by the Central Government, not by local authorities or individuals like your uncle [S1]."
+  },
+  {
+   "task": "not_in_sources",
+   "pass": true,
+   "output": "The information provided does not contain Section 40 of the Trade Marks Act, 1999. The sections cited are Section 37, Section 42, and Section 43. Specifically, Section 42 addresses conditions for the assignment of a trade mark not in connection with the goodwill of a business, while Section 43 deals with the assignability and transmissibility of certification trade marks. Section 37 grants the registered proprietor the power to assign the trade mark.\n\nThere is no mention of Section 40 or any provisions regarding assignments that would leave two persons with exclusive rights over identical or d"
+  },
+  {
+   "task": "relevance",
+   "pass": true,
+   "output": "{\"relevant\": true, \"reason\": \"Section [S1] directly addresses the power to exempt certain lands from the operation of specific sections of the Manipur Land Revenue and Land Reforms Act, 1960.\"}"
+  },
+  {
+   "task": "grounded",
+   "pass": true,
+   "output": "According to Section 21 of the Viksit Bharat\u2014Guarantee for Rozgar And Ajeevika Mission (Gramin): Vb\u2014G Ram G (\u0935\u093f\u0915\u0935\u093f\u0924 \u092d\u093e\u0930\u0924\u2014\u091c\u0940 \u0930\u093e\u092e \u091c\u0940) Act, 2025, the State Government is responsible for providing the necessary staff and technical support to the District Programme Coordinator and the Programme Officer for the effective implementation of the Scheme. Therefore, your uncle is correct in thinking that the state government has a duty to provide the required support. [S3]"
+  },
+  {
+   "task": "not_in_sources",
+   "pass": false,
+   "output": "According to Section 5 of the Partition Act, 1893, if one of the co-owners, such as your elder brother or yourself, asks for the sale of the property in a partition case, the court can consider this request. However, the court is not bound to sell the property just because one party requests it. The court will only order a sale if it determines that the sale would be beneficial for the party under disability, if applicable. Since your mother is not under a disability, the court would need to consider the overall benefit and fairness to all parties involved before ordering a sale.\n\nIn summary, "
+  }
+ ]
+}

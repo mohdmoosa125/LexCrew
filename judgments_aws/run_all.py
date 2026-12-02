@@ -22,7 +22,7 @@ def step(*args):
 
 
 def wait_for(name):
-    target = HERE / "raw" / name
+    target = HERE.parent / "library" / "judgments_raw" / name
     while not target.exists():
         time.sleep(60)
 

@@ -1,0 +1,22 @@
+        assert not result["passed"]
+E        +    where <built-in method get of dict object at 0x00000207FF6D2580> = {'passed': [], 'words_only': [], 'rejected': [{'source': 'L1', 'quote': 'No person shall be arrested except by an offi...ector or a higher officer may arrest a person.', 'why': 'it could not be checked: the language model is not running'}]}.get
+________ test_graph_routes_including_missing_results_and_failed_search ________
+case_search_failed         send_backs=0 pauses=[]
+PASSED tests/test_agent_failures.py::test_ollama_unreachable_returns_none_and_is_logged
+PASSED tests/test_agent_failures.py::test_ollama_http_500_retried_once_then_none
+PASSED tests/test_agent_failures.py::test_gpu_out_of_memory_500_then_success
+PASSED tests/test_agent_failures.py::test_retry_is_warmer_than_first_try
+PASSED tests/test_agent_failures.py::test_invalid_json_retried_then_accepted
+PASSED tests/test_agent_failures.py::test_wrong_fields_twice_gives_none
+PASSED tests/test_agent_failures.py::test_cloud_model_never_used
+PASSED tests/test_agent_failures.py::test_counterpoint_objecting_to_everything_sends_insight_back
+PASSED tests/test_agent_failures.py::test_objection_survives_citeproof_label_cleanup
+PASSED tests/test_agent_failures.py::test_scribe_corrupt_rewrite_falls_back_to_checked_statement[{"title": "Arrest}", "text": "The police can arrest a\u5acc\u7591\u4eba."}]
+PASSED tests/test_agent_failures.py::test_scribe_corrupt_rewrite_falls_back_to_checked_statement[{"title": "Arrest", "text": "According to section 5 of the Act, only an inspector may arrest."}]
+PASSED tests/test_agent_failures.py::test_scribe_never_shows_citation_talk_from_a_quote
+PASSED tests/test_agent_failures.py::test_scribe_with_no_checked_point_refuses
+PASSED tests/test_agent_failures.py::test_foreign_law_question_refused_by_code
+PASSED tests/test_agent_failures.py::test_graph_routes_including_missing_results_and_failed_search
+FAILED tests/test_agent_failures.py::test_citeproof_unavailable_is_not_a_legal_rejection
+FAILED tests/test_agent_failures.py::test_insight_model_failure_is_marked - A...
+2 failed, 15 passed in 0.68s

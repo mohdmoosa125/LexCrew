@@ -24,7 +24,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-RAW = ROOT / "raw"
+RAW = ROOT.parent / "library" / "judgments_raw"
 SC = "indian-supreme-court-judgments"
 HC = "indian-high-court-judgments"
 HC_YEARS = range(2021, 2026)
@@ -226,7 +226,7 @@ def run_fast(name):
                 rate = got / max(time.time() - started, 1)
                 print(f"  done {target.relative_to(ROOT)} | {got / 1e9:.2f} / {left / 1e9:.2f} GB "
                       f"({rate / 1e6:.1f} MB/s, about {(left - got) / max(rate, 1) / 60:.0f} min left)", flush=True)
-    manifest = [{"key": k, "file": str(t.relative_to(ROOT)), "bytes": s, "whole_object": True, "object_bytes": s}
+    manifest = [{"key": k, "file": str(Path("raw") / t.relative_to(RAW)), "bytes": s, "whole_object": True, "object_bytes": s}
                 for _, k, t, upto, s in jobs if upto is None]
     (RAW / f"manifest_{name}.json").write_text(json.dumps(manifest, indent=1), encoding="utf-8")
     print(f"{name}: finished", flush=True)
@@ -245,7 +245,7 @@ def run(name):
         complete = upto is None and got == size
         if upto is None and got != size:
             raise OSError(f"{key}: expected {size} bytes, got {got}")
-        return {"key": key, "file": str(target.relative_to(ROOT)), "bytes": got,
+        return {"key": key, "file": str(Path("raw") / target.relative_to(RAW)), "bytes": got,
                 "whole_object": complete, "object_bytes": size if upto is None else None}
 
     with ThreadPoolExecutor(THREADS) as pool:

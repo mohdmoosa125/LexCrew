@@ -1,7 +1,7 @@
 """Which important Acts does the library hold, and are they complete? Read-only."""
 import json, sys, re, collections
 sys.stdout.reconfigure(encoding="utf-8")
-R = r"c:/agentic AI/data_v2"
+R = r"c:/agentic AI/library/acts"
 docs = [json.loads(l) for l in open(f"{R}/documents/documents.jsonl", encoding="utf-8")]
 diag = {d["source_file"]: d for d in map(json.loads, open(f"{R}/provisions/structure_diagnostics.jsonl", encoding="utf-8"))}
 WANT = {

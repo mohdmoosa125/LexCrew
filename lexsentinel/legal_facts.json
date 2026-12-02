@@ -1,0 +1,37 @@
+{
+  "_comment": "Facts about Indian statutes that the rules use when a citation does not say enough. Each entry must be checkable in an official source; add 'source'. LexSentinel never guesses these.",
+  "former_titles": [
+    {
+      "old": "The Commercial Courts, Commercial Division and Commercial Appellate Division of High Courts Act, 2015",
+      "new": "The Commercial Courts Act, 2015",
+      "source": "Short title amended by the Commercial Courts, Commercial Division and Commercial Appellate Division of High Courts (Amendment) Act, 2018 (Act 28 of 2018)"
+    }
+  ],
+  "replaced": [
+    {
+      "old": "The Code of Criminal Procedure, 1898",
+      "new": "The Code of Criminal Procedure, 1973",
+      "old_applied_until": 1974,
+      "source": "CrPC 1973 s.484 repealed the 1898 Code; in force 1 April 1974",
+      "note": "Proceedings begun under the old Code could continue, so a citation without a year is only taken as the 1973 Code in documents dated at least 'margin' years later"
+    }
+  ],
+  "margin_years": 10,
+  "commencements": [
+    {
+      "act": "The Bharatiya Nyaya Sanhita, 2023",
+      "date": "2024-07-01",
+      "source": "Central Government notifications of 23 February 2024 under s.1(2) of each Sanhita/Adhiniyam (Gazette numbers to be confirmed against egazette.gov.in)"
+    },
+    {
+      "act": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "date": "2024-07-01",
+      "source": "Central Government notifications of 23 February 2024 under s.1(2) of each Sanhita/Adhiniyam (Gazette numbers to be confirmed against egazette.gov.in)"
+    },
+    {
+      "act": "The Bharatiya Sakshya Adhiniyam, 2023",
+      "date": "2024-07-01",
+      "source": "Central Government notifications of 23 February 2024 under s.1(2) of each Sanhita/Adhiniyam (Gazette numbers to be confirmed against egazette.gov.in)"
+    }
+  ]
+}

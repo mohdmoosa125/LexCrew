@@ -1,0 +1,542 @@
+[
+ {
+  "id": "D03",
+  "q": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "seconds": 38,
+  "asked_back": [
+   "I understood: My wife filed a dowry harassment case against me. Will the police arrest me straight away?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 1,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35 [0.553]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 55 [0.416]"
+  ],
+  "case_hits": [
+   "‘R’ v. ‘E’ & Anr | 2026 INSC 1049 | para 53 [0.782]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 7 [0.647]",
+   "SATENDER KUMAR ANTIL v. CENTRAL BUREAU OF INVESTIGATION | 2026 INSC 115 | para 17 [0.596]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 8 [0.56]",
+   "RAJESH SHARMA & ORS. v. STATE OF U.P. & ANR. | 2017 INSC 683 | para 8 [0.547]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35",
+    "summary": "The police can arrest without a warrant if they have a reasonable suspicion that a cognizable offence has been committed, but they must have a reason to believe that the offence was committed.",
+    "quote": "35. When police may arrest without warrant.—(1) Any police officer may without an order from a Magistrate and without a warrant, arrest any person— (a) who commits, in the presence of a police officer, a cognizable offence; or (b) against whom a reasonable complaint has been made, or credible inform"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The police have discretion to decide whether to arrest based on the specific circumstances of the case.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "The police can arrest without a warrant under Section 35 of the Bharatiya Nagarik Suraksha Sanhita, 2023, if certain conditions are met.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "The police should follow the requirements of Section 35 of the BNSS carefully to avoid wrongful arrests.",
+    "why": "the source does not support it: The source refers to Section 41 of the Cr.P.C., not Section 35 of the BNSS."
+   },
+   {
+    "source": "not_answered",
+    "point": "The sources do not provide specific information on whether the police will arrest immediately or not, but they do outline the conditions under which a police of",
+    "why": "it names a source that was not given"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe police can arrest without a warrant if they have a reasonable suspicion that a cognizable offence has been committed, but they must have a reason to believe that the offence was committed.\n\nDETAILS\n1. Arrest without Warrant} The police can arrest a嫌疑人: The police can arrest without a warrant if they have a reasonable suspicion that a cognizable offence has been committed, but they must have a reason to believe that the offence was committed.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- This may not answer every part of your question.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My wife filed a dowry harassment case against me. Will the police arrest me straight away? (arrest without warrant)",
+  "laws_set_aside": [
+   "The Madras District Police Act, 1859, s. 22: applies only in or about: Andhra Pradesh, Karnataka, Kerala, Tamil Nadu",
+   "The Madras District Police Act, 1859, s. 41: applies only in or about: Andhra Pradesh, Karnataka, Kerala, Tamil Nadu",
+   "The Essential Services Maintenance (Assam) Act, 1980, s. 8: applies only in or about: Assam",
+   "The Cantonments Act, 2006, s. 314: Jallad judged it off-subject: The Act is about arrests in cantonments, not personal offenses like dowry harassment."
+  ],
+  "objected": [],
+  "send_backs": 2,
+  "short_from": "first point",
+  "run": 1
+ },
+ {
+  "id": "D15",
+  "q": "Is adultery still a crime in India?",
+  "seconds": 32,
+  "asked_back": [],
+  "understood": "Is adultery still a crime in India?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 58 [0.996]",
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 67 [0.97]",
+   "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR | 2026 INSC 784 | para 19 [0.635]",
+   "VIJAYAKUMAR v. STATE OF TAMIL NADU, REPRESENTED BY THE INSPECTOR OF POLICE | 2026 INSC 525 | para 33 [0.273]",
+   "SALIL DHAWAN v. PRIYANSHI GHAI | 2026 INSC 577 | para 7 [0.116]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "According to the Supreme Court judgment in Joseph Shine v. Union of India (2018), international trends show that very few countries continue to treat adultery a",
+    "why": "the source does not support it: The source mentions that few nations continue to treat adultery as a crime, but it does not specify that these are the only reasons for retaining it."
+   },
+   {
+    "source": "C4",
+    "point": "The Supreme Court judgment in Joseph Shine v. Union of India (2019) declared Section 497 of the IPC unconstitutional, as it treats the wife as the property of h",
+    "why": "the source does not support it: Correct, but omits the part about sexual freedom of the wife depending on husband's consent."
+   },
+   {
+    "source": "C1",
+    "point": "Adultery is still a criminal offense in several countries, including Afghanistan, Bangladesh, Indonesia, Iran, Maldives, Nepal, Pakistan, Philippines, United Ar",
+    "why": "the source does not support it: The source does not specify that adultery is still a criminal offense in these countries; it only mentions that these countries retain adultery for divorce laws."
+   },
+   {
+    "source": "C1",
+    "point": "Adultery is still a criminal offense in several countries, including Afghanistan, Bangladesh, Indonesia, Iran, Maldives, Nepal, Pakistan, Philippines, United Ar",
+    "why": "the source does not support it: The source does not specify that adultery is still a criminal offense in these countries; it only mentions that these countries retain adultery for divorce laws."
+   },
+   {
+    "source": "C1",
+    "point": "According to the Supreme Court judgment in Joseph Shine v. Union of India (2018), international trends show that very few countries continue to treat adultery a",
+    "why": "the source does not support it: The source mentions that few nations continue to treat adultery as a crime, but it does not specify that these are the only reasons for retaining it."
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Is adultery still a crime in India? (criminal offense)",
+  "laws_set_aside": [
+   "The Divorce Act, 1869, s. 62: applies only to Christians (your question does not say this applies to you)"
+  ],
+  "objected": [
+   {
+    "point": "Adultery is still a criminal offense in several countries, including Afghanistan, Bangladesh, Indonesia, Iran, Maldives, Nepal, Pakistan, Philippines, United Ar",
+    "why": "it does not answer your question"
+   }
+  ],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 1
+ },
+ {
+  "id": "D17",
+  "q": "Can a terminally ill person make a living will to refuse life support?",
+  "seconds": 30,
+  "asked_back": [],
+  "understood": "Can a terminally ill person make a living will to refuse life support?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "COMMON CAUSE (A REGD. SOCIETY) v. UNION OF INDIA & ANOTHER | 2018 INSC 223 | para 4 [0.953]",
+   "COMMON CAUSE (A REGD. SOCIETY) v. UNION OF INDIA & ANOTHER | 2018 INSC 223 | para 50 [0.95]",
+   "HARISH RANA …APPLICANT v. UNION OF INDIA & ORS | 2026 INSC 222 | para None [0.885]",
+   "HARISH RANA …APPLICANT v. UNION OF INDIA & ORS | 2026 INSC 222 | para None [0.827]",
+   "PYARE LAL v. STATE OF HARYANA | 2020 INSC 457 | para 4 [0.117]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The Supreme Court in Common Cause (2018 INSC 223) recognizes that terminally ill individuals can make a living will to express their wishes in advance regarding",
+    "why": "the source does not support it: The source does not explicitly state that terminally ill individuals can make a living will. It discusses the deprivation of such rights, not their recognition."
+   },
+   {
+    "source": "C2",
+    "point": "The Supreme Court in Common Cause (2018 INSC 223) states that a terminally ill, conscious, and competent patient has the right to refuse medical treatment that ",
+    "why": "the source does not support it: The source does not mention a living will."
+   },
+   {
+    "source": "C3",
+    "point": "The Supreme Court in Common Cause (2018 INSC 223) highlights that keeping a terminally ill patient alive artificially can be against the constitutional ideal of",
+    "why": "it states a number that is not in the source: [223]"
+   },
+   {
+    "source": "C4",
+    "point": "The Supreme Court in Harish Rana (2026 INSC 222) acknowledges that terminally ill individuals are sometimes deprived of their right to refuse unwanted medical t",
+    "why": "the source does not support it: The source does not explicitly mention the Supreme Court in Harish Rana acknowledging this, but rather discusses the issue in the context of learned counsel's arguments."
+   },
+   {
+    "source": "not_answered",
+    "point": "The sources do not explicitly state that a terminally ill person can make a living will to refuse life support, but they support the broader context of a termin",
+    "why": "it names a source that was not given"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can a terminally ill person make a living will to refuse life support? (refusal of life support)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The Supreme Court in Harish Rana (2026 INSC 222) acknowledges that terminally ill individuals are sometimes deprived of their right to refuse unwanted medical t",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 1
+ },
+ {
+  "id": "D18",
+  "q": "My brother died in police custody. Can our family get compensation?",
+  "seconds": 33,
+  "asked_back": [
+   "I understood: My brother died in police custody. Can our family get compensation?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My brother died in police custody. Can our family get compensation?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [
+   "The Delhi Police Act, 1978, section 44"
+  ],
+  "key": true,
+  "points": 1,
+  "law_hits": [
+   "The Delhi Police Act, 1978, section 44 [0.219]"
+  ],
+  "case_hits": [
+   "RE-INHUMAN CONDITIONS IN 1382 PRISONS v. I.A. NO. 68248 OF 2017 | 2017 INSC 955 | para 47 [0.931]",
+   "RE-INHUMAN CONDITIONS IN 1382 PRISONS v. I.A. NO. 68248 OF 2017 | 2017 INSC 955 | para 47 [0.914]",
+   "SMT. NILABATI BEHERA ALIAS LAUT BEHERA (THROUGH THE SUPREME COURT LEGAL AID COMMITTEE) v. STATE OF ORISSA AND ORS. | 1993 INSC 113 | para None [0.903]",
+   "SMT. NILABATI BEHERA ALIAS LAUT BEHERA (THROUGH THE SUPREME COURT LEGAL AID COMMITTEE) v. STATE OF ORISSA AND ORS. | 1993 INSC 113 | para None [0.78]",
+   "D.K. BASU v. STATE OF WEST BENGAL | 1996 INSC 1508 | para None [0.774]"
+  ],
+  "law_points": [
+   {
+    "source": "The Delhi Police Act, 1978, section 44",
+    "summary": "The District Collector can award compensation to the legal heirs of a person who died due to actions taken by the police in the prosecution of an unlawful assembly. This compensation is based on the District Collector's discretion to determine the amount as just and proper.",
+    "quote": "The District Collector shall pay, from the amounts recovered by him as compensation payable under section 41, such amount as he deems just and proper by way of compensation to any person who has suffered loss or damage to property or grievous hurt or to the legal heirs of any person who died, by rea"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The Chhattisgarh High Court has the authority to award compensation in cases where a person dies under unnatural circumstances while in police custody.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "The Kerala High Court can award interim compensation to the next of kin of a deceased person who died in police custody.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "The Himachal Pradesh High Court can award compensation to the next of kin of a deceased person who died in police custody.",
+    "why": "the source does not support it: The source mentions the Himachal Pradesh High Court awarding compensation, but does not specify 'police custody' explicitly."
+   },
+   {
+    "source": "C1",
+    "point": "The Kerala High Court can award interim compensation to the next of kin of a deceased person who died in police custody due to unnatural circumstances, such as ",
+    "why": "the source does not support it: The source mentions interim compensation, not just compensation, and does not specify the court as the Kerala High Court."
+   }
+  ],
+  "written": "SHORT ANSWER\nYour family may get compensation, but the District Collector has discretion to determine the amount as just and proper.\n\nDETAILS\n1. Compensation for Legal Heirs: The District Collector may award compensation to the legal heirs of a person who died due to actions taken by the police in the prosecution of an unlawful assembly, based on the District Collector's discretion to determine the amount as just and proper.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My brother died in police custody. Can our family get compensation? (compensation for death in custody, duty to compensate, death due to police custody)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 2,
+  "short_from": "model",
+  "run": 1
+ },
+ {
+  "id": "D03",
+  "q": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "seconds": 41,
+  "asked_back": [
+   "I understood: My wife filed a dowry harassment case against me. Will the police arrest me straight away?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35 [0.553]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 55 [0.416]"
+  ],
+  "case_hits": [
+   "‘R’ v. ‘E’ & Anr | 2026 INSC 1049 | para 53 [0.782]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 7 [0.647]",
+   "SATENDER KUMAR ANTIL v. CENTRAL BUREAU OF INVESTIGATION | 2026 INSC 115 | para 17 [0.596]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 8 [0.56]",
+   "RAJESH SHARMA & ORS. v. STATE OF U.P. & ANR. | 2017 INSC 683 | para 8 [0.547]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The police can arrest without a warrant if a reasonable complaint has been made, and the police officer believes the person committed a cognizable offence, prov",
+    "why": "the source does not support it: The source requires additional conditions (i-iv) for arrests based on reasonable suspicion, which the statement omits."
+   },
+   {
+    "source": "C1",
+    "point": "The police should follow the provisions of Section 41 (now Section 35) scrupulously to avoid wrongful arrests and reduce cases requiring anticipatory bail.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "The police have discretion to decide whether to arrest based on the specific circumstances of the case.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "L1",
+    "point": "If the police decide not to arrest, they must record the reasons in writing.",
+    "why": "the source does not support it: The source requires recording reasons only when arrest is not required, not when deciding not to arrest."
+   },
+   {
+    "source": "C1",
+    "point": "It is prudent for a police officer to reasonably satisfy himself as to the genuineness of the allegation before making an arrest, to avoid wrongful arrests.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My wife filed a dowry harassment case against me. Will the police arrest me straight away? (arrest without warrant)",
+  "laws_set_aside": [
+   "The Madras District Police Act, 1859, s. 22: applies only in or about: Andhra Pradesh, Karnataka, Kerala, Tamil Nadu",
+   "The Madras District Police Act, 1859, s. 41: applies only in or about: Andhra Pradesh, Karnataka, Kerala, Tamil Nadu",
+   "The Essential Services Maintenance (Assam) Act, 1980, s. 8: applies only in or about: Assam",
+   "The Cantonments Act, 2006, s. 314: Jallad judged it off-subject: The Act is about arrests in cantonments, not personal offenses."
+  ],
+  "objected": [
+   {
+    "point": "The police should follow the provisions of Section 41 (now Section 35) scrupulously to avoid wrongful arrests and reduce cases requiring anticipatory bail.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The police have discretion to decide whether to arrest based on the specific circumstances of the case.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If the police decide not to arrest, they must record the reasons in writing.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "It is prudent for a police officer to reasonably satisfy himself as to the genuineness of the allegation before making an arrest, to avoid wrongful arrests.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 2
+ },
+ {
+  "id": "D15",
+  "q": "Is adultery still a crime in India?",
+  "seconds": 31,
+  "asked_back": [],
+  "understood": "Is adultery still a crime in India?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 58 [0.996]",
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 67 [0.97]",
+   "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR | 2026 INSC 784 | para 19 [0.635]",
+   "VIJAYAKUMAR v. STATE OF TAMIL NADU, REPRESENTED BY THE INSPECTOR OF POLICE | 2026 INSC 525 | para 33 [0.273]",
+   "SALIL DHAWAN v. PRIYANSHI GHAI | 2026 INSC 577 | para 7 [0.116]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "According to the Supreme Court judgment in Joseph Shine v. Union of India (2018), international trends show that very few countries continue to treat adultery a",
+    "why": "the source does not support it: The source mentions that few nations continue to treat adultery as a crime, but it does not specify that these are the only reasons for retaining it."
+   },
+   {
+    "source": "C4",
+    "point": "The Supreme Court judgment in Joseph Shine v. Union of India (2019) declared Section 497 of the IPC unconstitutional, as it treats the wife as the property of h",
+    "why": "the source does not support it: Correct, but omits the part about sexual freedom of the wife depending on husband's consent."
+   },
+   {
+    "source": "C1",
+    "point": "Adultery remains a criminal offense in several countries, including Afghanistan, Bangladesh, Indonesia, Iran, Maldives, Nepal, Pakistan, Philippines, United Ara",
+    "why": "the passage is about the old IPC / CrPC / Evidence Act, replaced on 1 July 2024, so it cannot say what the law is now"
+   },
+   {
+    "source": "C1",
+    "point": "Adultery remains a criminal offense in several countries, including Afghanistan, Bangladesh, Indonesia, Iran, Maldives, Nepal, Pakistan, Philippines, United Ara",
+    "why": "the passage is about the old IPC / CrPC / Evidence Act, replaced on 1 July 2024, so it cannot say what the law is now"
+   },
+   {
+    "source": "C1",
+    "point": "According to the Supreme Court judgment in Joseph Shine v. Union of India (2018), international trends show that very few countries continue to treat adultery a",
+    "why": "the source does not support it: The source mentions that few nations continue to treat adultery as a crime, but it does not specify that these are the only reasons for retaining it."
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Is adultery still a crime in India? (criminal offense)",
+  "laws_set_aside": [
+   "The Divorce Act, 1869, s. 62: applies only to Christians (your question does not say this applies to you)"
+  ],
+  "objected": [],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 2
+ },
+ {
+  "id": "D17",
+  "q": "Can a terminally ill person make a living will to refuse life support?",
+  "seconds": 28,
+  "asked_back": [],
+  "understood": "Can a terminally ill person make a living will to refuse life support?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "COMMON CAUSE (A REGD. SOCIETY) v. UNION OF INDIA & ANOTHER | 2018 INSC 223 | para 4 [0.953]",
+   "COMMON CAUSE (A REGD. SOCIETY) v. UNION OF INDIA & ANOTHER | 2018 INSC 223 | para 50 [0.95]",
+   "HARISH RANA …APPLICANT v. UNION OF INDIA & ORS | 2026 INSC 222 | para None [0.885]",
+   "HARISH RANA …APPLICANT v. UNION OF INDIA & ORS | 2026 INSC 222 | para None [0.827]",
+   "PYARE LAL v. STATE OF HARYANA | 2020 INSC 457 | para 4 [0.117]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The Supreme Court in Common Cause (2018 INSC 223) recognizes that terminally ill individuals can make a living will to express their wishes in advance regarding",
+    "why": "the source does not support it: The source does not explicitly state that terminally ill individuals can make a living will. It discusses the deprivation of such rights, not their recognition."
+   },
+   {
+    "source": "C2",
+    "point": "The Supreme Court in Common Cause (2018 INSC 223) states that a terminally ill, conscious, and competent patient has the right to refuse medical treatment that ",
+    "why": "the source does not support it: The source does not mention a living will."
+   },
+   {
+    "source": "C3",
+    "point": "The Supreme Court in Common Cause (2018 INSC 223) acknowledges the complexity of determining when the continuation of medical treatment for an unconscious or in",
+    "why": "it states a number that is not in the source: [223]"
+   },
+   {
+    "source": "C4",
+    "point": "The Supreme Court in Harish Rana (2026 INSC 222) acknowledges that in cases of irreversible conditions, the continued provision of life support may not be in th",
+    "why": "the quote reads as a party's argument, not the court's view"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can a terminally ill person make a living will to refuse life support? (refusal of life support)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The Supreme Court in Common Cause (2018 INSC 223) acknowledges the complexity of determining when the continuation of medical treatment for an unconscious or in",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 2
+ },
+ {
+  "id": "D18",
+  "q": "My brother died in police custody. Can our family get compensation?",
+  "seconds": 30,
+  "asked_back": [
+   "I understood: My brother died in police custody. Can our family get compensation?\nPlease tell me: in which state or city did this happen? roughly when did it happen (month and year)?"
+  ],
+  "understood": "My brother died in police custody. Can our family get compensation?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "points": 0,
+  "law_hits": [
+   "The Delhi Police Act, 1978, section 44 [0.219]"
+  ],
+  "case_hits": [
+   "RE-INHUMAN CONDITIONS IN 1382 PRISONS v. I.A. NO. 68248 OF 2017 | 2017 INSC 955 | para 47 [0.931]",
+   "RE-INHUMAN CONDITIONS IN 1382 PRISONS v. I.A. NO. 68248 OF 2017 | 2017 INSC 955 | para 47 [0.914]",
+   "SMT. NILABATI BEHERA ALIAS LAUT BEHERA (THROUGH THE SUPREME COURT LEGAL AID COMMITTEE) v. STATE OF ORISSA AND ORS. | 1993 INSC 113 | para None [0.903]",
+   "SMT. NILABATI BEHERA ALIAS LAUT BEHERA (THROUGH THE SUPREME COURT LEGAL AID COMMITTEE) v. STATE OF ORISSA AND ORS. | 1993 INSC 113 | para None [0.78]",
+   "D.K. BASU v. STATE OF WEST BENGAL | 1996 INSC 1508 | para None [0.774]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "The Chhattisgarh High Court has awarded compensation to the next of kin of a deceased person who died in police custody under unnatural circumstances.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "The Kerala High Court has awarded interim compensation to the next of kin of a deceased person who died in police custody under unnatural circumstances, pending",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "L1",
+    "point": "The District Collector can award compensation to the legal heirs of a person who died due to actions taken by the police, including the prosecution of an unlawf",
+    "why": "the source does not support it: The source specifies 'by reason of anything done in the prosecution of the common object of the unlawful assembly', not just police actions."
+   },
+   {
+    "source": "C3",
+    "point": "The Supreme Court considered a case where a person died in police custody, and the next of kin sought compensation for the contravention of the fundamental righ",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C2",
+    "point": "The Himachal Pradesh High Court has awarded compensation to the next of kin of a deceased person who died in police custody under unnatural circumstances.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My brother died in police custody. Can our family get compensation? (compensation for death in custody, duty to compensate, death due to police custody)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The District Collector can award compensation to the legal heirs of a person who died due to actions taken by the police, including the prosecution of an unlawf",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 2,
+  "short_from": null,
+  "run": 2
+ }
+]
