@@ -301,7 +301,7 @@ def test_scribe_drops_a_broken_point_and_keeps_the_good_one(monkeypatch):
               "quote": "Whoever causes any evidence of the offence to disappear shall"}
     monkeypatch.setattr(answer_writer, "view", lambda s: {"points": [], "figures": [], "conditions": [],
                                                           "may_not_answer": False, "set_aside": [], "rejected": {}})
-    monkeypatch.setattr(answer_writer, "facts_of", lambda checked: [good, broken])
+    monkeypatch.setattr(answer_writer, "facts_of", lambda checked, *_: [good, broken])
     monkeypatch.setattr(answer_writer, "ask_model", lambda *a, **k: None)          # every rewrite fails
     monkeypatch.setattr(answer_writer, "answers_question", lambda q, t: True)
     written = answer_writer.rewrite({"case_file": {"question": "who may arrest"}, "warnings": []})

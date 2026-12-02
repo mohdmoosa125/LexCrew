@@ -7,6 +7,7 @@ The file is read again whenever it changes, so no restart is needed after editin
 changing a model on the Settings page.
 """
 import collections
+import copy
 import json
 import os
 import re
@@ -202,11 +203,32 @@ FIRST_TEMPERATURE = 0      # the first attempt is repeatable: the same question 
 FIRST_SEED = 42            # so the effect of a fix can be measured in one run (a caller may pass its own values)
 
 
+_SAME = collections.OrderedDict()   # (model, prompts, schema, temperature, seed) -> the first-attempt reply
+_SAME_MOST = 2048
+_same_lock = threading.Lock()
+REUSED = {"calls": 0}
+
+
+def _same_key(s, system, user, schema, temperature, seed):
+    return (s["model"], s.get("base_url"), system, user, json.dumps(schema, sort_keys=True), temperature, seed)
+
+
 def ask(agent, system, user, schema, temperature=None, seed=None):
-    """One structured answer, or None if the model cannot be used. Callers treat None as unsafe."""
+    """One structured answer, or None if the model cannot be used. Callers treat None as unsafe.
+
+    2026-12-02: a reply to exactly the same request (model, both prompts, schema, temperature, seed) is reused.
+    At temperature 0 with a fixed seed the model gives the same reply anyway; the benchmark audit found 6 of the
+    47 calls per question were such repeats (mostly CiteProof re-checking a repaired point whose text did not
+    change). Only a successful first attempt is kept; retries are never reused."""
     s = settings(agent)
     temperature = FIRST_TEMPERATURE if temperature is None else temperature
     seed = FIRST_SEED if seed is None else seed
+    key = _same_key(s, system, user, schema, temperature, seed)
+    with _same_lock:
+        if key in _SAME:
+            _SAME.move_to_end(key)
+            REUSED["calls"] += 1
+            return copy.deepcopy(_SAME[key])
     for attempt in range(2):            # one retry: a busy graphics card or a malformed reply is often a one-off
         record = {"agent": agent, "start": time.time(), "attempt": attempt + 1}
         if not _slots.acquire(timeout=QUEUE_LIMIT):         # the queue: one model call at a time by default
@@ -220,6 +242,11 @@ def ask(agent, system, user, schema, temperature=None, seed=None):
             value = _reply(s, system, user, schema, max(temperature, 0.3) if attempt else temperature,
                            seed=1 + attempt if attempt else seed, record=record)
             _done(record, "ok")
+            if not attempt:
+                with _same_lock:
+                    _SAME[key] = copy.deepcopy(value)
+                    while len(_SAME) > _SAME_MOST:
+                        _SAME.popitem(last=False)
             return value
         except urllib.error.HTTPError as error:
             _done(record, f"http_{error.code}")

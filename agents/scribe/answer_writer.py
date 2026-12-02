@@ -30,6 +30,7 @@ SUPPORT_SCHEMA = {"type": "object", "properties": {"reason": REASON, "supported"
 VERSION = 2                  # saved answers written in an older shape are not reused
 TRIES = 4
 MAX_POINTS = 6
+JUDGMENTS_KEPT = 2          # judgment points always kept (when there are that many) beside Act points
 
 POINT_SCHEMA = {"type": "object", "properties": {
     "title": {"type": "string", "maxLength": 50}, "text": {"type": "string", "maxLength": 420}},
@@ -68,12 +69,15 @@ NOTHING = "I don't have reliable information to answer this question."
 DISCLAIMER = "This is general information, not legal advice."
 
 
-def facts_of(checked):
-    """The only material the writer may use. Law comes first; judgments add to it, never repeat old codes."""
+def facts_of(checked, left_out=None):
+    """The only material the writer may use. Law comes first; judgments add to it, never repeat old codes.
+    `left_out`: a list that receives {"source", "why"} for every verified point not used (never a silent drop)."""
+    left_out = [] if left_out is None else left_out
     law, other = [], []
     for point in checked["points"]:
         fact = {"summary": point["summary"], "quote": point["quote"], "source": point["source"],
-                "heading": point["heading"], "type": point["type"], "notes": point["notes"]}
+                "heading": point["heading"], "type": point["type"], "notes": point["notes"],
+                "leading_for": point.get("leading_for") or ""}
         (law if point["type"] == "law" else other).append(fact)
     passed_sources = {point["source"] for point in checked["points"]}
     for figure in checked["figures"]:                       # the time limit or punishment the draft missed
@@ -83,8 +87,41 @@ def facts_of(checked):
         law.insert(0, {"summary": None, "quote": found["text"], "source": found["source"], "heading": "",
                        "type": "law", "notes": []})
     if law:
-        other = [f for f in other if not OLD_CODES.search(f"{f['summary']} {f['quote']}")][:2]
-    return (law + other)[:MAX_POINTS]
+        # 2026-12-02 (step 9): a judgment on an old-code section was dropped beside current law even when Insight
+        # had mapped that section to the new code (D03: Arnesh Kumar on 498A IPC, now s.85 BNS, the leading case on
+        # arrest in dowry cases). It is kept when it carries a "NOW:" note (a strong row of the comparison table).
+        for f in [f for f in other if OLD_CODES.search(f"{f['summary']} {f['quote']}") and not mapped(f)]:
+            left_out.append({"source": f["source"], "why": "it is about the old criminal codes, beside current law"})
+        other = [f for f in other if not OLD_CODES.search(f"{f['summary']} {f['quote']}") or mapped(f)]
+    # leading cases first, a judgment later overruled or doubted last; otherwise Insight's order (stable sort).
+    # L10: an overruled judgment ranked first and became the short answer, the leading case was cut.
+    other.sort(key=lambda f: (later_doubt(f), not f.get("leading_for")))
+    # 2026-12-02 (step 8): judgments were cut to 2 whenever an Act point existed, so verified leading cases were
+    # dropped after passing every check (Nandini Satpathy L10, Bachan Singh D01, Shatrughan Chauhan H09, Jacob
+    # Mathew D22: 10 of 54 benchmark questions). Judgments now fill the free places up to MAX_POINTS, and at least
+    # two of them are kept when there are that many (an Act point gives way, laws still come first).
+    judgments = max(min(len(other), JUDGMENTS_KEPT), MAX_POINTS - len(law))
+    used = law[:MAX_POINTS - min(len(other), judgments)] + other[:judgments]
+    for f in law[MAX_POINTS - min(len(other), judgments):] + other[judgments:]:
+        left_out.append({"source": f["source"], "why": f"more than {MAX_POINTS} verified points; lower-ranked"})
+    return used
+
+
+def mapped(fact):
+    return any(isinstance(n, str) and n.startswith("NOW: ") for n in fact.get("notes") or [])
+
+
+def later_doubt(fact):
+    return any(isinstance(n, str) and n.startswith("LATER JUDGMENTS: ") for n in fact.get("notes") or [])
+
+
+# The law's own spelling of its terms: the model writes "self-defense" for "private defence" (L11), and a reader or a
+# search for the statute's term then misses it. Code, not the model.
+SPELLING = re.compile(r"\b(defen|offen)se(s?)\b", re.IGNORECASE)
+
+
+def indian_spelling(text):
+    return SPELLING.sub(lambda m: m[1] + ("CE" if m[1].isupper() else "ce") + m[2], text or "")
 
 
 def sections_named(text):
@@ -182,8 +219,8 @@ def one_point(fact):
                           temperature=0 if attempt == 0 else 0.5, agent="WRITER")   # vary the wording on a retry
         if reply is None:
             break
-        text = " ".join(reply["text"].split()).strip(" {}\"").strip()          # no stray braces or line breaks
-        title = " ".join(reply["title"].split()).strip(" {}[]\"'.:")
+        text = indian_spelling(" ".join(reply["text"].split()).strip(" {}\"").strip())   # no stray braces
+        title = indian_spelling(" ".join(reply["title"].split()).strip(" {}[]\"'.:"))
         why = "it mentions where the information came from" if SOURCE_TALK.search(text) else \
               "it is not all in English" if NOT_ENGLISH.search(text) else \
               ("it is empty" if not text else broken(text, [checked_against]))
@@ -219,7 +256,7 @@ def without_source_talk(text):
     return "" if CITING.search(text) or NOT_ENGLISH.search(text) else text
 
 
-def short_answer(question, points, facts, plain_points, scores=None):
+def short_answer(question, points, facts, plain_points, scores=None, doubted=None):
     """(text, borrowed a point?, how it was made). `plain_points`: which points were put in plain words.
     `scores`: the retrieval score of each point's source (None where unknown), for choosing the point to borrow."""
     listing = "\n".join(f"- {p['text']}" for p in points)
@@ -227,27 +264,31 @@ def short_answer(question, points, facts, plain_points, scores=None):
     for attempt in range(3):
         reply = ask_model(SHORT_SYSTEM, f"QUESTION: {question}\n\nPOINTS:\n{listing}", SHORT_SCHEMA,
                           temperature=0 if attempt == 0 else 0.5, agent="WRITER")
-        text = " ".join((reply or {}).get("text", "").split())
+        text = indian_spelling(" ".join((reply or {}).get("text", "").split()))
         if text and whole_sentence(text) and not SOURCE_TALK.search(text) and not NOT_ENGLISH.search(text) \
                 and not copies_legal_text(text, points, facts) \
                 and not broken(text, material):
             return text, False, "model"
-    best = best_point(points, scores, plain_points)
+    best = best_point(points, scores, plain_points, doubted)
     if best is not None:                                    # never the law's raw words as the short answer
         return points[best]["text"], True, "best point" if scores and any(s is not None for s in scores) \
             else "first point"
     return PLEASE_READ, False, "none"                       # never a sentence cut off in the middle
 
 
-def best_point(points, scores, plain_points):
+def best_point(points, scores, plain_points, doubted=None):
     """The point to borrow as the short answer: among plain, whole-sentence points, the one whose source had the
-    highest retrieval score. Without any score, the first point only (the old behaviour). None if none fits."""
+    highest retrieval score. Without any score, the first point only (the old behaviour). None if none fits.
+    `doubted`: points from a judgment later overruled or doubted, never chosen while another fits (L10, step 9)."""
     fits = [i for i, p in enumerate(points)
             if i < len(plain_points) and plain_points[i] and whole_sentence(p["text"])]
+    sound = [i for i in fits if not (doubted and i < len(doubted) and doubted[i])]
+    skipped = bool(sound) and sound != fits
+    fits = sound or fits
     known = [i for i in fits if scores and i < len(scores) and scores[i] is not None]
     if known:
         return max(known, key=lambda i: (scores[i], -i))
-    return 0 if 0 in fits else None
+    return fits[0] if fits and (fits[0] == 0 or skipped) else None
 
 
 def source_score(state, source):
@@ -646,7 +687,8 @@ def _rewrite(state):
         return {**refusal(f"the question is about the law of {case['foreign']}"),
                 "short": f"I can only answer questions about Indian law, and this asks about the law of {case['foreign']}."}
     checked = view(state)
-    facts = facts_of(checked)
+    left_out = [{"source": s["source"], "why": f"objected: {s['why']}"} for s in checked.get("set_aside") or []]
+    facts = facts_of(checked, left_out)
     if not facts:
         if checking_was_down(state):        # an infrastructure status, not "the law has no answer"
             return {**refusal("the checking model was not available"), "short": NOT_CHECKED}
@@ -656,7 +698,12 @@ def _rewrite(state):
     points, used, lefts = [], [], []
     for fact in facts:
         title, text, left = one_point(fact)
-        if text and not any(says_the_same(text, p["text"]) for p in points):
+        same = next((p for p in points if text and says_the_same(text, p["text"])), None)
+        if not text:
+            left_out.append({"source": fact["source"], "why": "it could not be said without naming its source"})
+        elif same is not None:
+            left_out.append({"source": fact["source"], "why": f"it says the same as the point from {same['source']}"})
+        else:
             if title.casefold() in {p["title"].casefold() for p in points}:      # no repeated headings
                 title = ""
             points.append({"title": title, "text": text, "source": citation_name(fact["source"]),
@@ -664,11 +711,14 @@ def _rewrite(state):
             used.append(fact)
             lefts.append(left)
     if not points:                                        # every checked point needed a source's name to be said
-        return refuse_or_law_words(state, "every checked point needed a source's name to be said")
+        return {**refuse_or_law_words(state, "every checked point needed a source's name to be said"),
+                "left_out": left_out}
     # deterministic output checks: a point that fails is dropped (all points are verified evidence, so dropping
     # one never adds anything unchecked); if none is left, the safe refusal
     keep = [i for i, p in enumerate(points) if not output_problems(p["text"])]
     dropped = [output_problems(points[i]["text"]) for i in range(len(points)) if i not in keep]
+    left_out += [{"source": used[i]["source"], "why": "its wording failed the output checks: "
+                  + ", ".join(output_problems(points[i]["text"]))} for i in range(len(points)) if i not in keep]
     points, used, lefts = [points[i] for i in keep], [used[i] for i in keep], [lefts[i] for i in keep]
     if not points:
         return refuse_or_law_words(state, "every point failed the output checks: "
@@ -678,7 +728,8 @@ def _rewrite(state):
             if not re.match(r"\s*(\(\w+\)\s*)?(Provided|However)\b", f["quote"])] or list(zip(points, used, lefts))
     short, borrowed, made = short_answer(question, [p for p, _, _ in main], [f for _, f, _ in main],
                                          [not left for _, _, left in main],
-                                         [source_score(state, f["source"]) for _, f, _ in main])
+                                         [source_score(state, f["source"]) for _, f, _ in main],
+                                         [later_doubt(f) for _, f, _ in main])
     if short not in (PLEASE_READ, NOTHING) and output_problems(short):
         short, made, borrowed = PLEASE_READ, "none", False
     # which point (by its place in `points`) the short answer borrowed
@@ -687,13 +738,16 @@ def _rewrite(state):
     sources = [f["source"] for f in used] + [citation_name(f["source"]) for f in used]
     short, kept, guard_removed = guard_unsupported_law(short, points, sources, state.get("warnings"))
     keep = [i for i, _ in kept]
+    left_out += [{"source": used[i]["source"], "why": "it named a law that is not among its sources"}
+                 for i in range(len(points)) if i not in keep]
     lead = keep.index(lead) if lead in keep else None
     points, used, lefts = [p for _, p in kept], [used[i] for i in keep], [lefts[i] for i in keep]
     if not points:
         return {**refuse_or_law_words(state, "every point named a law that was not among its sources"),
                 "guard_removed": guard_removed}
     if not short.strip():                                 # the short answer named only unsupported law
-        best = best_point(points, [source_score(state, f["source"]) for f in used], [not left for left in lefts])
+        best = best_point(points, [source_score(state, f["source"]) for f in used], [not left for left in lefts],
+                          [later_doubt(f) for f in used])
         short, made, lead = (points[best]["text"], "best point", best) if best is not None \
             else (PLEASE_READ, "none", None)
     borrowed = lead is not None and short == points[lead]["text"]
@@ -741,7 +795,8 @@ def _rewrite(state):
         return refusal("the answer had no citations")
     return {"version": VERSION, "short": short, "points": points, "important": notes,
             "citations": citations, "unsimplified": sum(lefts), "short_from": made, "short_source": short_source, "short_quote": short_quote,
-            "dropped_points": len(dropped), "coverage": coverage, "guard_removed": guard_removed}
+            "dropped_points": len(dropped), "coverage": coverage, "guard_removed": guard_removed,
+            "left_out": left_out}
 
 
 def parts_covered(case, answer):

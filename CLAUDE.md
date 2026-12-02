@@ -277,3 +277,12 @@ More tests that must pass:
   names an old one; Insight adds "NOW:" notes; weak rows are never stated as "is now". 124A, 377, 497 have no row.
 - LexSentinel reader rules are `roots-8` (voice of "overruled", narrow "modified"): DECISIONS D53, D54.
 - Benchmark set `old` (O01-O11, questions that name old sections): `run_eval.py old`.
+
+## Search model on the NPU (2026-12-02)
+- `core/npu_search.py`: question vectors (e5-base) run on the Intel NPU through OpenVINO (installed in `vendor/openvino`,
+  not in the venv); hooked in `researchers.Researchers.__init__`. Frees about 0.5 GB of the graphics card.
+  Off: `LEXCREW_NPU_SEARCH=0`. Converted model and compile cache: `library/npu_models/` (rebuilt when missing).
+- Start-up compares 3 test questions with the original (cosine >= 0.9995) or stays on the graphics card; errors at
+  question time use the original model, 3 in a row switch the NPU off. Checked on 119 benchmark questions: same first
+  Act and judgment every time, top-10 about 9.9 of 10 the same.
+- The reranker stays on the graphics card: on the NPU it was 20x slower (8.5 s vs 0.4 s for 30 passages).

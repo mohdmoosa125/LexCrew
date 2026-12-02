@@ -1,0 +1,2753 @@
+{
+ "summary": {
+  "law": {
+   "questions": 49,
+   "hit@5": 0.918,
+   "hit@10": 0.959,
+   "recall@5": 0.701,
+   "recall@10": 0.789,
+   "precision@5": 0.257,
+   "mrr": 0.794,
+   "ndcg@10": 0.701,
+   "p50_seconds": 0.39
+  },
+  "case": {
+   "questions": 87,
+   "hit@5": 0.908,
+   "hit@10": 1.0,
+   "recall@5": 0.779,
+   "recall@10": 0.896,
+   "precision@5": 0.239,
+   "mrr": 0.821,
+   "ndcg@10": 0.786,
+   "p50_seconds": 3.31
+  }
+ },
+ "questions": [
+  {
+   "id": "H01",
+   "search_text": "My 17 year old son is charged with murder. Can he be tried as an adult? (murder, culpable homicide, age of majority and criminal liability, transfer of juvenile to adult trial, trial of juvenile in adult court)",
+   "law_seconds": 0.67,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.6666666666666666,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.9066276098484507
+   },
+   "law_top": [
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, s. 19 [0.625]",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, s. 18 [0.6]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 101 [0.477]",
+    "The Sashastra Seema Bal Act, 2007, s. 50 [0.131]",
+    "The Coast Guard Act, 1978, s. 50 [0.092]"
+   ]
+  },
+  {
+   "id": "H02",
+   "search_text": "Can police arrest a woman at night? (arrest of woman after sunset and before sunrise, arrest of woman at night, arrest without warrant at night, lawful arrest during night hours)",
+   "law_seconds": 0.34,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 43 [0.998]",
+    "The Code of Civil Procedure, 1908, s. 55 [0.92]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 35 [0.879]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 49 [0.828]",
+    "The Madras District Police Act, 1859, s. 22 [0.812]"
+   ]
+  },
+  {
+   "id": "H03",
+   "search_text": "Can my confession to a police officer be used against me in court (admissibility of confession made to police officer, confession to police officer and its use in court, evidence of confession made to police officer)",
+   "law_seconds": 0.42,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.8503449055347546
+   },
+   "law_top": [
+    "The Bharatiya Sakshya Adhiniyam, 2023, s. 23 [0.996]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 181 [0.951]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 183 [0.929]",
+    "The Bharatiya Sakshya Adhiniyam, 2023, s. 24 [0.5]",
+    "The Bharatiya Sakshya Adhiniyam, 2023, s. 22 [0.368]"
+   ]
+  },
+  {
+   "id": "H04",
+   "search_text": "How long can the police keep me in custody without taking me to a magistrate? (duration of detention by police before magistrate, limitation on police custody without judicial sanction, period of police custody without magistrate appearance)",
+   "law_seconds": 0.27,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 0.5,
+    "ndcg@10": 0.5912352048230277
+   },
+   "law_top": [
+    "The Constitution of India, 1950, s. 22 [0.971]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 58 [0.969]",
+    "The Madras District Police Act, 1859, s. 23 [0.928]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 187 [0.893]",
+    "The Immoral Traffic (Prevention) Act, 1956, s. 17 [0.859]"
+   ],
+   "case_seconds": 5.95,
+   "case": {
+    "hit@5": false,
+    "hit@10": true,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "mrr": 0.1,
+    "ndcg@10": 0.2890648263178879
+   },
+   "case_top": [
+    "M. RAVINDRAN v. THE INTELLIGENCE OFFICER, DIRECTORATE OF REV para 6 [0.96]",
+    "SATENDER KUMAR ANTIL v. CENTRAL BUREAU OF INVESTIGATION & AN para 32 [0.87]",
+    "CHAGANTI SATYANARAYAN & ORS. v. STATE OF ANDHRA PRADESH para 2 [0.99]",
+    "SATYAJIT BALLULBHAI DESAI & ORS. v. STATE OF GUJARAT para 11 [0.99]",
+    "ENFORCEMENT DIRECTORATE, GOVERNMENT OF INDIA v. KAPIL WADHAW para 3 [0.98]"
+   ]
+  },
+  {
+   "id": "H05",
+   "search_text": "Can my mother-in-law throw me out of the house she owns where I lived with my husband? (right to reside in shared household, residence order, eviction of occupant for personal use of property, right of owner to dispossess occupant, termination of occupancy without notice)",
+   "law_seconds": 0.44,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.6,
+    "mrr": 1.0,
+    "ndcg@10": 0.9469024295259745
+   },
+   "law_top": [
+    "The Protection of Women from Domestic Violence Act, 2005, s. 17 [0.598]",
+    "The Protection of Women from Domestic Violence Act, 2005, s. 19 [0.379]",
+    "The Human Immunodeficiency Virus and Acquired Immune Deficiency Syndrome (Prevention and Control) Act, 2017, s. 29 [0.349]",
+    "The Delhi Rent Control Act, 1958, s. 14D [0.165]",
+    "The Protection of Women from Domestic Violence Act, 2005, s. 2 [0.162]"
+   ],
+   "case_seconds": 4.3,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SATISH CHANDER AHUJA v. SNEHA AHUJA para None [0.87]",
+    "PRABHA TYAGI v. KAMLESH DEVI para 30 [0.94]",
+    "CHARUL SHUKLA v. STATE OF U.P. & OTHERS para 18 [0.85]",
+    "S.R. BATRA AND ANR. v. SMT. TAR UNA BATRA para 3 [0.70]",
+    "PANKAJ MAHAJAN v. DIMPLE @ KAJAL para 21 [0.70]"
+   ]
+  },
+  {
+   "id": "H06",
+   "search_text": "What is the punishment for rape in India? (offence of rape and its consequences, penalty for committing rape)",
+   "law_seconds": 0.27,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.75,
+    "recall@10": 0.75,
+    "precision@5": 0.6,
+    "mrr": 1.0,
+    "ndcg@10": 0.8318724637288826
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 64 [0.972]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 65 [0.904]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 70 [0.792]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. None [0.62]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 68 [0.207]"
+   ]
+  },
+  {
+   "id": "H07",
+   "search_text": "Can the government demolish a slum and evict people without giving any notice? (eviction without due process, forced displacement without notice, illegal eviction of slum dwellers)",
+   "case_seconds": 3.06,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "OLGA TELLIS & ORS. v. BOMBAY MUNICIPAL CORPORATION & ORS. ET para None [0.91]",
+    "K. CHANDRU ETC.ETC. v. STAIE OF TAMIL NADU & ORS. para None [0.92]",
+    "IN RE: MANOJ TIBREWAL AKASH v. ABC para 26 [0.89]",
+    "M/S TRIG GUARDS FORCE LTD. v. MAHARASHTRA INDUS. DEV. CORPN. para None [0.83]",
+    "BHARAT PETROLEUM CORPORATION LTD. v. CHEMBUR SERVICE STATION para None [0.83]"
+   ]
+  },
+  {
+   "id": "H08",
+   "search_text": "Can the government impound my passport without giving me a hearing? (government authority to impound passport, impounding of passport without hearing, right to hearing before passport impoundment)",
+   "law_seconds": 0.39,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Passports Act, 1967, s. 10 [0.92]",
+    "The Passports Act, 1967, s. 10A [0.893]",
+    "The Unlawful Activities (Prevention) Act, 1967, s. 51 [0.546]",
+    "The Passports Act, 1967, s. 5 [0.434]",
+    "The Immigration and Foreigners Act, 2025, s. 2 [0.33]"
+   ],
+   "case_seconds": 3.17,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "MANEKA GANDHI v. UNION OF INDIA para None [0.99]",
+    "SURESH NANDA v. C.B.I para 4 [0.99]",
+    "DELHI TRANSPORT CORPORATION v. D.T.C. MAZDOOR CONGRESS para 1 [0.98]",
+    "JUSTICE P. D. DINAKARAN v. HON'BLE JUDGES INQUIRY COMMITTEE  para 24 [0.93]",
+    "MADHYAMAM BROADCASTING LIMITED v. UNION OF INDIA & ORS. para 18 [0.90]"
+   ]
+  },
+  {
+   "id": "H09",
+   "search_text": "A death row prisoner's mercy petition was pending for 12 years. Can the death sentence be changed? (commutation of death sentence, delay in mercy petition, review of death sentence)",
+   "case_seconds": 3.35,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SHATRUGHAN CHAUHAN & ANR. v. UNION OF INDIA & ORS. para 103 [0.97]",
+    "B. A. UMESH v. UNION OF INDIA & ORS. para 2 [0.99]",
+    "BALWANT SINGH v. UNION OF INDIA & ORS. para 8 [0.98]",
+    "JAGDISH v. STATE OF MADHYA PRADESH para 6 [0.98]",
+    "STATE OF RAJASTHAN v. JAMIL KHAN para 4 [0.98]"
+   ]
+  },
+  {
+   "id": "H10",
+   "search_text": "Is a law that makes the death penalty compulsory for an offence valid? (compulsory death penalty, constitutionality of compulsory death penalty, validity of mandatory death penalty)",
+   "case_seconds": 2.96,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 0.3333333333333333,
+    "ndcg@10": 0.5
+   },
+   "case_top": [
+    "BACHAN SINGH ETC. ETC. v. STATE OF PUNJAB ETC. ETC. para None [0.88]",
+    "STATE OF PUNJAB v. DALBIR SINGH para 8 [0.97]",
+    "MITHU, ETC., ETC. v. STATE OF PUNJAB ETC. ETC. para 2 [0.82]",
+    "MD. JAMILUDIN NASIR v. STATE OF WEST BENGAL para 11 [0.97]",
+    "JUMMAN KHAN v. STATE OF U.P. para 4 [0.96]"
+   ]
+  },
+  {
+   "id": "H11",
+   "search_text": "Who decides child custody after divorce and what matters most? (matters to be considered by the court in appointing guardian, welfare of the minor, custody of minor children, natural guardian of a Hindu minor, best interest of child, custody of minor child, deciding authority in child custody)",
+   "law_seconds": 0.4,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.9197207891481876
+   },
+   "law_top": [
+    "The Guardians and Wards Act, 1890, s. 17 [0.879]",
+    "The Hindu Minority and Guardianship Act, 1956, s. 9 [0.857]",
+    "The Hindu Minority and Guardianship Act, 1956, s. 13 [0.748]",
+    "The Hindu Minority and Guardianship Act, 1956, s. 6 [0.707]",
+    "The Prohibition of Child Marriage Act, 2006, s. 5 [0.686]"
+   ],
+   "case_seconds": 3.95,
+   "case": {
+    "hit@5": false,
+    "hit@10": true,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "mrr": 0.1,
+    "ndcg@10": 0.2890648263178879
+   },
+   "case_top": [
+    "GITHA HARIHARAN AND ANR . v. RESERVE BANK OF INDIA AND ANR. para 14 [0.92]",
+    "LEKHA v. P. ANIL KUMAR para None [0.99]",
+    "ROSY JACOB v. JACOB A. CHAKRAMAKKAL para None [0.98]",
+    "JITENDER ARORA & ORS. v. SUKRITI ARORA & ORS. para 4 [0.98]",
+    "RAJESWARI CHANDRASEKAR GANESH v. THE STATE OF TAMIL NADU & O para 11 [0.98]"
+   ]
+  },
+  {
+   "id": "H12",
+   "search_text": "Did the police arrest me without a warrant, is this correct? (arrest without warrant, lawful arrest without warrant, unlawful arrest without warrant)",
+   "law_seconds": 0.33,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.6131471927654584
+   },
+   "law_top": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 35 [0.969]",
+    "The Cantonments Act, 2006, s. 314 [0.96]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 55 [0.947]",
+    "The Motor Vehicles Act, 1988, s. 202 [0.926]",
+    "The Railway Property (Unlawful Possession) Act, 1966, s. 6 [0.916]"
+   ],
+   "case_seconds": 2.8,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 0.3333333333333333,
+    "ndcg@10": 0.3065735963827292
+   },
+   "case_top": [
+    "SOCIAL ACTION FORUM FOR MANAV ADHIKAR AND ANOTHER v. UNION O para 10 [0.93]",
+    "TOFAN SINGH v. STATE OF TAMIL NADU para 14 [0.91]",
+    "ARNESH KUMAR v. STATE OF BIHAR & ANR. para 8 [0.90]",
+    "VIHAAN KUMAR v. STATE OF HARYANA & ANR. para 7 [0.97]",
+    "KASIREDDY UPENDER REDDY v. STATE OF ANDHRA PRADESH AND ORS. para 11 [0.99]"
+   ]
+  },
+  {
+   "id": "L01",
+   "search_text": "What if I kill someone and hide? (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, punishment for murder, arrest and prosecution of accused, concealment of crime)",
+   "law_seconds": 0.41,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.6666666666666666,
+    "recall@10": 0.6666666666666666,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.7653606369886217
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 238 [0.919]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 101 [0.208]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 105 [0.152]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 110 [0.098]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. None [0.048]"
+   ]
+  },
+  {
+   "id": "L02",
+   "search_text": "What if I kill someone and hide (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, punishment for murder, concealment of murder, hiding of dead body, murder and concealment of body)",
+   "law_seconds": 0.4,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.6666666666666666,
+    "recall@10": 0.6666666666666666,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.7039180890341347
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 238 [0.936]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 105 [0.257]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 101 [0.221]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 110 [0.218]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. None [0.097]"
+   ]
+  },
+  {
+   "id": "L03",
+   "search_text": "I hit a man with my car and drove away without helping him. What happens to me? (causing death by negligence, duty of driver in case of accident and injury to a person, causing death by rash or negligent act, negligent driving leading to injury, punishment for causing grievous hurt)",
+   "law_seconds": 0.29,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.3333333333333333,
+    "recall@10": 0.5,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.6013124342022591
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 106 [0.82]",
+    "The Motor Vehicles Act, 1988, s. 134 [0.526]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 124 [0.344]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 119 [0.261]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. None [0.208]"
+   ]
+  },
+  {
+   "id": "L04",
+   "search_text": "Someone stole my phone from my bag on the bus. What can I do? (theft, dishonestly takes movable property out of possession, punishment for theft, information relating to a cognizable offence given to police, civil action for damages, criminal complaint for theft, recovery of stolen property)",
+   "law_seconds": 0.38,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.6131471927654584
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 303 [0.462]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 314 [0.261]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 46 [0.123]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 252 [0.052]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. None [0.023]"
+   ]
+  },
+  {
+   "id": "L05",
+   "search_text": "My neighbour slapped me during a fight. Is that a crime? (voluntarily causing hurt, assault or criminal force, assault and battery, criminal intimidation, punishment for causing hurt)",
+   "law_seconds": 0.39,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 115 [0.69]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 131 [0.578]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 122 [0.546]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 119 [0.524]",
+    "The Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989, s. None [0.502]"
+   ]
+  },
+  {
+   "id": "L06",
+   "search_text": "If I quietly take money from my employer's cash box, what crime is that? (criminal breach of trust by clerk or servant, dishonestly taking property of employer, misappropriation of employer's funds, theft of employer's property)",
+   "law_seconds": 0.45,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.3333333333333333,
+    "recall@10": 0.6666666666666666,
+    "precision@5": 0.2,
+    "mrr": 0.5,
+    "ndcg@10": 0.4632423659320675
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 306 [0.514]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 316 [0.46]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. None [0.438]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 315 [0.415]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 359 [0.29]"
+   ]
+  },
+  {
+   "id": "L07",
+   "search_text": "Can the police make a witness sign the statement they record during investigation? (compulsory signature of witness on recorded statement, legal obligation of witness to sign statement, procedures for recording witness statement)",
+   "law_seconds": 0.36,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.6131471927654584
+   },
+   "law_top": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 181 [0.979]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 183 [0.877]",
+    "The Protection of Children from Sexual Offences Act, 2012, s. 24 [0.612]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 265 [0.532]",
+    "The Protection of Children from Sexual Offences Act, 2012, s. 26 [0.522]"
+   ]
+  },
+  {
+   "id": "L08",
+   "search_text": "What is the speed limit on the Mumbai-Pune expressway? (legal speed restrictions on highways, maximum speed on expressway, speed limit on national highway)"
+  },
+  {
+   "id": "L09",
+   "search_text": "What is the punishment for murder in the United Kingdom? (murder, culpable homicide, punishment for murder, capital punishment, life imprisonment)"
+  },
+  {
+   "id": "L10",
+   "search_text": "Can I plead the Fifth Amendment if the police in India question me? (no person accused of any offence shall be compelled to be a witness against himself, privilege against self-incrimination, protection from compulsory self-incrimination, right against self-incrimination)",
+   "case_seconds": 3.94,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 0.3333333333333333,
+    "ndcg@10": 0.5706417189553201
+   },
+   "case_top": [
+    "STATE (N.C.T. OF DELHI) v. NAVJOT SANDHU@AFSAN GURU para 16 [0.97]",
+    "TOFAN SINGH v. STATE OF TAMIL NADU para 7 [0.95]",
+    "NANDINI SATPATHY v. DANI (P.L.) AND ANR. para 11 [0.91]",
+    "SMT. SELVI & ORS. v. STATE OF KARNATAKA para 13 [0.90]",
+    "MAQBOOL HUSSAIN v. THE STATE OF BOMBAY para None [0.88]"
+   ]
+  },
+  {
+   "id": "L11",
+   "search_text": "My friend killed a man while defending himself from an attack. Will he be punished for murder? (right of private defence of the body, murder, culpable homicide, punishment for murder, punishment for murder in case of self defence, self defence and right to private defence)",
+   "law_seconds": 0.43,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.2,
+    "recall@10": 0.2,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.3391602052736161
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 101 [0.962]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 110 [0.7]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 105 [0.688]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 109 [0.574]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. None [0.229]"
+   ]
+  },
+  {
+   "id": "L12",
+   "search_text": "I helped bury the body of someone my brother killed. Am I also guilty? (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, aiding and abetting, complicity in murder, joint criminal act)",
+   "law_seconds": 0.42,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.6131471927654584
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 238 [0.939]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 3 [0.504]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 101 [0.46]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 100 [0.33]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. None [0.077]"
+   ]
+  },
+  {
+   "id": "D01",
+   "search_text": "When can a court give the death penalty for murder? (murder, culpable homicide, punishment for murder, circumstances for imposition of death sentence, conditions for awarding death penalty)",
+   "law_seconds": 0.39,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 0.5,
+    "ndcg@10": 0.6052602440527057
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 105 [0.379]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 103 [0.338]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. None [0.25]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 101 [0.227]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. None [0.209]"
+   ],
+   "case_seconds": 3.49,
+   "case": {
+    "hit@5": false,
+    "hit@10": true,
+    "recall@5": 0.0,
+    "recall@10": 0.3333333333333333,
+    "precision@5": 0.0,
+    "mrr": 0.1111111111111111,
+    "ndcg@10": 0.14126697285982898
+   },
+   "case_top": [
+    "STATE OF U.P. v. SATISH para None [0.96]",
+    "MUKESH & ANR. v. STATE FOR NCT OF DELHI & ORS. para 10 [0.96]",
+    "BABLU @ MUBARIK HUSSAIN v. STATE OF RAJASTHAN para None [0.95]",
+    "ISHWARI LAL YADAV v. STATE OF CHHATTISGARH para 5 [0.94]",
+    "SHANKAR KISANRAO KHADE v. STATE OF MAHARASHTRA para 3 [0.93]"
+   ]
+  },
+  {
+   "id": "D02",
+   "search_text": "Police arrested my son yesterday and did not tell him why. Is that allowed? (arrest without disclosure of grounds, arrest without informing the person of the reason, arrest without stating the cause)",
+   "law_seconds": 0.31,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.8503449055347546
+   },
+   "law_top": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 47 [0.848]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 35 [0.654]",
+    "The Passports Act, 1967, s. 13 [0.595]",
+    "The Cantonments Act, 2006, s. 314 [0.514]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 48 [0.414]"
+   ],
+   "case_seconds": 3.54,
+   "case": {
+    "hit@5": false,
+    "hit@10": true,
+    "recall@5": 0.0,
+    "recall@10": 0.3333333333333333,
+    "precision@5": 0.0,
+    "mrr": 0.1,
+    "ndcg@10": 0.13565197343244778
+   },
+   "case_top": [
+    "VIHAAN KUMAR v. STATE OF HARYANA & ANR. para 9 [0.93]",
+    "IN THE MATTER OF MADHU LIMAYE & ORS. v. NO RESPONDENT para None [0.96]",
+    "KASIREDDY UPENDER REDDY v. STATE OF ANDHRA PRADESH AND ORS. para 36 [0.95]",
+    "STATE OF KARNATAKA v. SRI DARSHAN ETC. para 20 [0.90]",
+    "STATE OF MADHYA PRADESH v. SHOBHARAM AND ORS. para None [0.90]"
+   ]
+  },
+  {
+   "id": "D03",
+   "search_text": "My wife filed a dowry harassment case against me. Will the police arrest me straight away? (husband or relative of husband of a woman subjecting her to cruelty, when police may arrest without warrant, notice of appearance before police officer, arrest without trial in dowry harassment cases, police action in dowry harassment complaints, prosecution under dowry harassment act)",
+   "law_seconds": 0.41,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.6666666666666666,
+    "recall@10": 0.6666666666666666,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.7653606369886217
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 85 [0.876]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 35 [0.862]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 43 [0.67]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 55 [0.604]",
+    "The Madras District Police Act, 1859, s. 22 [0.485]"
+   ],
+   "case_seconds": 4.22,
+   "case": {
+    "hit@5": false,
+    "hit@10": true,
+    "recall@5": 0.0,
+    "recall@10": 0.5,
+    "precision@5": 0.0,
+    "mrr": 0.1111111111111111,
+    "ndcg@10": 0.18457569677956817
+   },
+   "case_top": [
+    "SURINDER SINGH v. STATE OF HARYANA para 11 [0.92]",
+    "CHARAN SINGH @ CHARANJIT SINGH v. THE STATE OF UTTARAKHAND para 10 [0.90]",
+    "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR para 5 [0.87]",
+    "GURDIP SINGH v. STATE OF PUNJAB para 5 [0.87]",
+    "ACHIN GUPTA v. STATE OF HARYANA & ANR. para 32 [0.85]"
+   ]
+  },
+  {
+   "id": "D04",
+   "search_text": "I fear I will be arrested in a cheating case. Can I get anticipatory bail and how long does it last? (direction for grant of bail to person apprehending arrest, conditions for anticipatory bail, duration of anticipatory bail, grant of anticipatory bail)",
+   "law_seconds": 0.44,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 482 [0.917]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 478 [0.24]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 480 [0.174]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 47 [0.144]",
+    "The Extradition Act, 1962, s. 25 [0.055]"
+   ],
+   "case_seconds": 3.2,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SUSHILA AGGARWAL AND OTHERS v. STATE (NCT OF DELHI) AND ANOT para 11 [0.97]",
+    "GURBAKSH SINGH SIBBIA ETC . v. STATE OF PUNJAB para 2 [0.90]",
+    "DHANRAJ ASWANI v. AMAR S. MULCHANDANI & ANR. para 32 [0.97]",
+    "MS. X v. THE STATE OF MAHARASHTRA AND ANOTHER para 3 [0.95]",
+    "SUMIT v. STATE OF U P & ANR para 17 [0.95]"
+   ]
+  },
+  {
+   "id": "D05",
+   "search_text": "My brother was arrested 100 days ago and the police still have not filed the chargesheet. Can he get bail? (bail, when bail may be taken in case of non-bailable offence, procedure when investigation cannot be completed in twenty-four hours, investigation not completed within sixty or ninety days, accused released on bail, delay in filing chargesheet and grant of bail, legal consequences of non-filing of chargesheet)",
+   "law_seconds": 0.23,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 187 [0.889]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 480 [0.846]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 482 [0.744]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 478 [0.592]"
+   ],
+   "case_seconds": 3.94,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.6666666666666666,
+    "recall@10": 0.6666666666666666,
+    "precision@5": 0.4,
+    "mrr": 0.5,
+    "ndcg@10": 0.5307212739772434
+   },
+   "case_top": [
+    "SUSHILA AGGARWAL AND OTHERS v. STATE (NCT OF DELHI) AND ANOT para 1 [0.98]",
+    "M. RAVINDRAN v. THE INTELLIGENCE OFFICER, DIRECTORATE OF REV para 6 [0.88]",
+    "BIKRAMJIT SINGH v. THE STATE OF PUNJAB para 9 [0.85]",
+    "STATE (NCT) OF DELHI v. RAJEEV SHARMA para None [0.98]",
+    "DINESH DALMIA v. C.B.I para 11 [0.96]"
+   ]
+  },
+  {
+   "id": "D06",
+   "search_text": "A cheque I gave to a supplier bounced. What punishment can I face and can the court order compensation? (compensation for loss due to bounced cheque, legal liability for dishonoured cheque, punishment for dishonour of cheque)",
+   "law_seconds": 0.41,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.6666666666666666,
+    "recall@10": 0.6666666666666666,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.7039180890341347
+   },
+   "law_top": [
+    "The Negotiable Instruments Act, 1881, s. 138 [0.799]",
+    "The Negotiable Instruments Act, 1881, s. 146 [0.629]",
+    "The Negotiable Instruments Act, 1881, s. 143A [0.557]",
+    "The Negotiable Instruments Act, 1881, s. 117 [0.553]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 395 [0.488]"
+   ],
+   "case_seconds": 3.57,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.3333333333333333,
+    "recall@10": 0.6666666666666666,
+    "precision@5": 0.2,
+    "mrr": 0.5,
+    "ndcg@10": 0.4525081529734507
+   },
+   "case_top": [
+    "M/S. METERS AND INSTRUMENTS PRIVATE LIMITED & ANR. v. KANCHA para 5 [0.94]",
+    "DAMODAR S. PRABHU v. SAYED BABALAL H. para 3 [0.87]",
+    "R. VIJAYAN v. BABY AND ANR. para 7 [0.98]",
+    "DINESHCHAND SURANA v. UCO BANK para 88 [0.97]",
+    "KUNTEGOWDA v. THURUBAIAH para 5 [0.88]"
+   ]
+  },
+  {
+   "id": "D07",
+   "search_text": "My manager keeps sexually harassing me at the office. What can I do? (protection against sexual harassment, redressal of sexual harassment, sexual harassment at workplace)",
+   "law_seconds": 0.36,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.4,
+    "mrr": 0.5,
+    "ndcg@10": 0.44149241373678083
+   },
+   "law_top": [
+    "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, s. None [0.962]",
+    "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, s. 9 [0.952]",
+    "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, s. 3 [0.9]",
+    "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, s. 24 [0.847]"
+   ],
+   "case_seconds": 3.21,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.6131471927654584
+   },
+   "case_top": [
+    "VISHAKA AND ORS. v. STATE OF RAJASTHAN AND ORS. para 5 [0.87]",
+    "DR. SOHAIL MALIK v. UNION OF INDIA & ANR. para 52 [0.89]",
+    "D.S. GREWAL v. VIMMI JOSHI & ORS. para 19 [0.87]",
+    "COURT ON ITS OWN MOTION v. UNION OF INDIA & ORS. para 14 [0.85]",
+    "MEDHA KOTWAL LELE AND OTHERS v. UNION OF INDIA para 3 [0.85]"
+   ]
+  },
+  {
+   "id": "D08",
+   "search_text": "My husband said talaq three times on the phone. Is our marriage over? (divorce)",
+   "law_seconds": 0.36,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 0.3333333333333333,
+    "ndcg@10": 0.3065735963827292
+   },
+   "law_top": [
+    "The Muslim Women (Protection of Rights on Marriage) Act,, 2019, s. None [0.565]",
+    "The Muslim Women (Protection of Rights on Marriage) Act,, 2019, s. 2 [0.377]",
+    "The Muslim Women (Protection of Rights on Marriage) Act,, 2019, s. 4 [0.33]",
+    "The Muslim Women (Protection of Rights on Marriage) Act,, 2019, s. 7 [0.307]",
+    "The Muslim Personal Law (Shariat) Application Act, 1937, s. 2 [0.058]"
+   ],
+   "case_seconds": 2.93,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SHAYARA BANO v. UNION OF INDIA AND OTHERS para 51 [0.94]",
+    "SUPRIYO @ SUPRIYA CHAKRABORTY & ANR v. UNION OF INDIA para 122 [0.74]",
+    "RAHNA JALAL v. STATE OF KERALA AND ANOTHER para 4 [0.80]",
+    "IQBALBANO v. STATE OF U.P. AND ANR. para 6 [0.75]",
+    "MST. ZOHARA KHATOON v. MOHD. IBRAHIM para 11 [0.63]"
+   ]
+  },
+  {
+   "id": "D09",
+   "search_text": "I am a divorced Muslim woman. Can I claim maintenance from my former husband? (maintenance of wife after divorce, maintenance rights of divorced wife, maintenance under sharia law)",
+   "law_seconds": 0.37,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.8503449055347546
+   },
+   "law_top": [
+    "The Muslim Women (Protection of Rights On Divorce) Act, 1986, s. 3 [0.988]",
+    "The Muslim Women (Protection of Rights On Divorce) Act, 1986, s. 4 [0.967]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 146 [0.872]",
+    "The Hindu Adoptions and Maintenance Act, 1956, s. 18 [0.806]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 144 [0.633]"
+   ],
+   "case_seconds": 3.14,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.6,
+    "mrr": 1.0,
+    "ndcg@10": 0.8854598815714874
+   },
+   "case_top": [
+    "DANIAL LATIFI AND ANR. v. UNION OF INDIA para 10 [1.00]",
+    "RAJNESH v. NEHA & ANR. para None [0.99]",
+    "MOHD. AHMED KHAN v. SHAH BANO BEGUM AND ORS. para None [0.99]",
+    "RANA NAHID @ RESHMA @ SANA & ANR. v. SAHIDUL HAQ CHISTI para 56 [1.00]",
+    "MOHD. ABDUL SAMAD v. THE STATE OF TELANGANA & ANR. para 22 [1.00]"
+   ]
+  },
+  {
+   "id": "D10",
+   "search_text": "My father died in 2010. Do I, as a daughter, get a share in our Hindu joint family property? (partition of ancestral property, rights of female heir in joint family property, succession of coparcenary property)",
+   "law_seconds": 0.34,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 0.5,
+    "ndcg@10": 0.6309297535714575
+   },
+   "law_top": [
+    "The Hindu Succession Act, 1956, s. 29A [0.934]",
+    "The Hindu Succession Act, 1956, s. 6 [0.91]",
+    "The Hindu Succession Act, 1956, s. 6B [0.876]",
+    "The Hindu Succession Act, 1956, s. 29B [0.861]",
+    "The Limitation Act, 1963, s. None [0.667]"
+   ],
+   "case_seconds": 3.17,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "VINEETA SHARMA v. RAKESH SHARMA & ORS. para 47 [0.98]",
+    "ARUNACHALA GOUNDER (DEAD) BY LRS. v. PONNUSAMY AND ORS. para 3 [0.97]",
+    "HIRAJI TOLAJI BAGWAN v. SHAKUNTALA para 4 [0.97]",
+    "SURJIT LAL CHHABDA v. COMMISSIONER OF INCOME TAX, BOMBAY para 2 [0.97]",
+    "B.S. LALITHA AND OTHERS v. BHUVANESH AND OTHERS para 65 [0.97]"
+   ]
+  },
+  {
+   "id": "D11",
+   "search_text": "I lived with my partner for five years without marriage and he beats me. Can I get protection under the law? (domestic violence and protection of women, legal redress for domestic abuse, protection of women from domestic violence)",
+   "law_seconds": 0.33,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.2,
+    "recall@10": 0.2,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.3391602052736161
+   },
+   "law_top": [
+    "The Protection of Women from Domestic Violence Act, 2005, s. 18 [0.476]",
+    "The Protection of Women from Domestic Violence Act, 2005, s. 10 [0.463]",
+    "The Protection of Women from Domestic Violence Act, 2005, s. None [0.401]",
+    "The Protection of Women from Domestic Violence Act, 2005, s. 3 [0.355]",
+    "The Protection of Children from Sexual Offences Act, 2012, s. 2 [0.073]"
+   ],
+   "case_seconds": 3.38,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 0.25,
+    "ndcg@10": 0.448643819352159
+   },
+   "case_top": [
+    "SMT. S. VANITHA v. THE DEPUTY COMMISSIONER, BENGALURU URBAN  para 17 [0.81]",
+    "SATISH CHANDER AHUJA v. SNEHA AHUJA para None [0.77]",
+    "HIRAL P. HARSORA AND ORS. v. KUSUM NAROTTAMDAS HARSORA AND O para 15 [0.85]",
+    "INDRA SARMA v. V.K.V. SARMA para 3 [0.69]",
+    "VAISHALI ABHIMANYU JOSHI v. NANASAHEB GOPAL JOSHI para 5 [0.82]"
+   ]
+  },
+  {
+   "id": "D12",
+   "search_text": "Can a person be convicted only on the basis of a dying declaration? (admissibility of dying declaration, conviction based on dying declaration, evidence in criminal trial)",
+   "law_seconds": 0.38,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 0.2,
+    "ndcg@10": 0.38685280723454163
+   },
+   "law_top": [
+    "The Bharatiya Sakshya Adhiniyam, 2023, s. 107 [0.503]",
+    "The Bharatiya Sakshya Adhiniyam, 2023, s. 6 [0.363]",
+    "The Customs Act, 1962, s. 138B [0.31]",
+    "The Bharatiya Sakshya Adhiniyam, 2023, s. 158 [0.27]",
+    "The Bharatiya Sakshya Adhiniyam, 2023, s. 26 [0.264]"
+   ],
+   "case_seconds": 3.17,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.3333333333333333,
+    "recall@10": 0.3333333333333333,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.46927872602275644
+   },
+   "case_top": [
+    "LAXMAN v. STATE OF MAHARASHTRA para 2 [0.89]",
+    "JAYAMMA & ANR v. STATE OF KARNATAKA para 15 [1.00]",
+    "JAI KARAN v. STATE OF (N.C.T. OF DELHI) para 3 [1.00]",
+    "Sanjay Kumar Sharma v. State of Bihar & Ors para 10 [1.00]",
+    "STATE OF RAJASTHAN v. CHAMPA LAL para 8 [1.00]"
+   ]
+  },
+  {
+   "id": "D13",
+   "search_text": "The police refused to register my FIR for theft of my bike. What can I do? (information relating to a cognizable offence given to officer in charge of a police station, complaint not registered, refusal to register FIR, registration of FIR)",
+   "law_seconds": 0.47,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.6131471927654584
+   },
+   "law_top": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 173 [0.965]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 174 [0.799]",
+    "*The Central Excise Act, 1944, s. 20 [0.649]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. None [0.325]",
+    "The Delhi Police Act, 1978, s. 59 [0.315]"
+   ],
+   "case_seconds": 3.35,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.8772153153380493
+   },
+   "case_top": [
+    "LALITA KUMARI v. GOVT. OF U.P. AND ORS. para 5 [0.96]",
+    "RAMESH KUMARI v. STATE (N.C.T. OF DELHI) AND ORS. para 2 [0.99]",
+    "SC_04-05-2026_2395_2026_Crl.A._No.-002325-002325_-_2026.pdf para 8 [0.99]",
+    "LALITA KUMARI v. GOVERNMENT OF U.P. & OTHERS para 4 [0.99]",
+    "ANURAG BHATNAGAR & ANR. v. STATE (NCT OF DELHI) & ANR. para 22 [0.99]"
+   ]
+  },
+  {
+   "id": "D14",
+   "search_text": "Is privacy a fundamental right in India? (fundamental right to privacy, right to privacy as fundamental right)",
+   "case_seconds": 2.57,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.9066276098484507
+   },
+   "case_top": [
+    "JUSTICE K. S. PUTTASWAMY (RETD.) v. UNION OF INDIA & ORS. para None [1.00]",
+    "JUSTICE K S PUTTASWAMY (RETD.), AND ANR. v. UNION OF INDIA A para None [1.00]",
+    "CENTRAL PUBLIC INFORMATION OFFICER, v. SUBHASH CHANDRA AGARW para 2 [0.99]",
+    "TOFAN SINGH v. STATE OF TAMIL NADU para 7 [0.99]",
+    "MANOHAR LAL SHARMA v. UNION OF INDIA AND ORS. para 32 [0.99]"
+   ]
+  },
+  {
+   "id": "D15",
+   "search_text": "Is adultery still a crime in India? (adultery as criminal offense, criminal liability for adultery, validity of adultery as crime)",
+   "case_seconds": 2.64,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "JOSEPH SHINE v. UNION OF INDIA para 58 [1.00]",
+    "VIJAYAKUMAR v. STATE OF TAMIL NADU, REPRESENTED BY THE INSPE para 33 [0.57]",
+    "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR para 19 [0.50]",
+    "Martanda Singh v. State of Chhattisgarh and Anr para 4 [0.24]",
+    "SHOBHA RANI v. MADHUKAR REDDI para None [0.00]"
+   ]
+  },
+  {
+   "id": "D16",
+   "search_text": "Is a consensual relationship between two adult men a crime in India? (consensual relationship between adult men, criminalization of consensual sexual relations, legal status of same-sex relationships)",
+   "case_seconds": 3.04,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "NAVTEJ SINGH JOHAR & ORS. v. UNION OF INDIA THR. SECRETARY M para 98 [0.99]",
+    "SUPRIYO @ SUPRIYA CHAKRABORTY & ANR v. UNION OF INDIA para 42 [0.98]",
+    "NATIONAL LEGAL SERVICES AUTHORITY v. UNION OF INDIA AND OTHE para 6 [0.84]",
+    "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR para 19 [0.91]",
+    "S. KHUSHBOO v. KANNIAMMAL AND ANR. para 9 [0.89]"
+   ]
+  },
+  {
+   "id": "D17",
+   "search_text": "Can a terminally ill person make a living will to refuse life support? (living will and refusal of life support, medical treatment and patient autonomy, right to die with dignity)",
+   "case_seconds": 3.12,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "COMMON CAUSE (A REGD. SOCIETY) v. UNION OF INDIA & ANOTHER para 2 [0.99]",
+    "ARUNA RAMCHANDRA SHANBAUG v. UNION OF INDIA AND OTHERS para 14 [0.84]",
+    "HARISH RANA …APPLICANT v. UNION OF INDIA & ORS para 8 [0.99]",
+    "SMT. GIAN KAUR ETC. ETC. v. THE STATE OF PUNJAB ETC. ETC. para 4 [0.91]"
+   ]
+  },
+  {
+   "id": "D18",
+   "search_text": "My brother died in police custody. Can our family get compensation? (compensation for death in police custody, right to compensation for unlawful death, state liability for death in custody)",
+   "case_seconds": 3.21,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.8315546295836225
+   },
+   "case_top": [
+    "SMT. NILABATI BEHERA ALIAS LAUT BEHERA (THROUGH THE SUPREME  para None [0.87]",
+    "RE-INHUMAN CONDITIONS IN 1382 PRISONS v. I.A. NO. 68248 OF 2 para 47 [0.85]",
+    "KAUSHAL KISHOR v. STATE OF UTTAR PRADESH & ORS. para None [0.67]",
+    "SUBE SINGH v. STATE OF HARYANA AND ORS. para 14 [0.75]",
+    "SAHELI, A WOMEN'S RESOURCES CENTRE, THROUGH MS. NALINI BHANO para None [0.68]"
+   ]
+  },
+  {
+   "id": "D19",
+   "search_text": "My uncle is accused in a criminal case and cannot afford a lawyer. Must the State give him one? (legal aid to indigent accused, provision of legal counsel, right to legal representation)",
+   "law_seconds": 0.36,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 341 [0.544]",
+    "The Protection of Children from Sexual Offences Act, 2012, s. 40 [0.276]",
+    "The Family Courts Act, 1984, s. 13 [0.259]",
+    "The Gram Nyayalayas Act, 2008, s. 21 [0.218]",
+    "The Information Technology Act, 2000, s. 59 [0.119]"
+   ],
+   "case_seconds": 3.76,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.6666666666666666,
+    "recall@10": 0.6666666666666666,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.7653606369886217
+   },
+   "case_top": [
+    "KHATRI AND OTHERS v. STATE OF BIHAR & ORS. para None [0.99]",
+    "SUK DAS & ANR. v. UNION TERRITORY OF ARUNACHAL PRADESH para None [0.94]",
+    "STATE (N.C.T. OF DELHI) v. NAVJOT SANDHU@AFSAN GURU para 16 [0.93]",
+    "STATE OF MADHYA PRADESH v. SHOBHARAM AND ORS. para None [0.99]",
+    "SUHAS CHAKMA v. UNION OF INDIA & ORS. para 6 [0.98]"
+   ]
+  },
+  {
+   "id": "D20",
+   "search_text": "Can the police handcuff an undertrial prisoner while taking him to court? (maximum period for which under trial prisoner can be detained, first-time offender, handcuffing of undertrial prisoners, restraint during judicial process, use of force by police during transportation)",
+   "case_seconds": 3.65,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.6666666666666666,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.9325210919548239
+   },
+   "case_top": [
+    "CITIZENS FOR DEMOCRACY v. THE STATE OF ASSAM AND ORS. para None [0.97]",
+    "PREM SHANKAR SHUKLA v. DELHI ADMINISTRATION para 6 [0.97]",
+    "IN RE M.P. DWIVEDI AND ORS. v. . para 3 [0.99]",
+    "UNION OF INDIA v. CHIDIEBERE KINGSLEY NAWCHARA & ORS para 15 [0.96]",
+    "DELHI JUDICIAL SERVICE ASSOCIATION TIS HAZARI COURT, DELHI E para 2 [0.95]"
+   ]
+  },
+  {
+   "id": "D21",
+   "search_text": "My father died in a road accident. How is compensation calculated for his family? (claims tribunal, compensation for death or injury in motor vehicle accident, calculation of compensation for deceased, compensation for dependents, rights of family members to compensation)",
+   "law_seconds": 0.36,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Motor Vehicles Act, 1988, s. 168 [0.71]",
+    "The Motor Vehicles Act, 1988, s. 166 [0.661]",
+    "The Motor Vehicles Act, 1988, s. 164 [0.658]",
+    "The Fatal Accidents Act, 1855, s. 1A [0.6]",
+    "The Motor Vehicles Act, 1988, s. 165 [0.404]"
+   ],
+   "case_seconds": 2.54,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.7903864795495061
+   },
+   "case_top": [
+    "SMT. SARLA VERMA & ORS. v. DELHI TRANSPORT CORPORATION & ANR para 9 [0.95]",
+    "BIJOY KUMAR DUGAR v. BIDYADHAR DUTT AND ORS. para None [0.99]",
+    "JAI PRAKASH v. NATIONAL INSURANCE CO. LTD. & ORS. para 17 [0.98]",
+    "MG. DIR., BANGALORE METROPOLITAN TPT. CORP. v. SAROJAMMA & A para 8 [0.98]",
+    "NATIONAL INSURANCE CO. LTD. v. REKHABEN & ORS. para 6 [0.97]"
+   ]
+  },
+  {
+   "id": "D22",
+   "search_text": "When is a doctor criminally liable if a patient dies because of negligence? (criminal liability for medical negligence, culpable homicide not amounting to murder, negligent act resulting in death)",
+   "law_seconds": 0.2,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 106 [0.941]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 105 [0.554]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 101 [0.337]",
+    "The Bharatiya Nyaya Sanhita, 2023, s. 110 [0.309]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. None [0.116]"
+   ],
+   "case_seconds": 3.37,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "JACOB MATHEW v. STATE OF PUNJAB AND ANR. para 5 [0.90]",
+    "DR. SURESH GUPTA v. GOVT. OF N.C.T. OF DELHI AND ANR. para 3 [1.00]",
+    "KUSUM SHARMA & OTHERS v. BATRA HOSPITAL & MEDICAL RESEARCH C para 10 [0.96]",
+    "MRS. KALYANI RAJAN v. INDRAPRASTHA APOLLO HOSPITAL & ORS. para 29 [0.89]",
+    "MALAY KUMAR GANGULY v. DR. SUKUMAR MUKHERJEE AND OTHERS para 10 [0.89]"
+   ]
+  },
+  {
+   "id": "D23",
+   "search_text": "Two FIRs were registered against me for the same incident. Is that allowed? (duplicate FIR registration, duplicate first information report, registration of multiple FIRs for same incident)",
+   "case_seconds": 3.28,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.6666666666666666,
+    "recall@10": 0.6666666666666666,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.7653606369886217
+   },
+   "case_top": [
+    "T.T. ANTONY v. STATE OF KERALA AND ORS. para None [0.99]",
+    "AMITBHAI ANILCHANDRA SHAH v. THE CENTRAL BUREAU OF INVESTIGA para 7 [0.97]",
+    "SHIV SHANKAR SINGH v. STATE OF BIHAR & ANR. para 6 [1.00]",
+    "RUTVIJ BHAGAT SINGH WAKHARE v. THE STATE OF MAHARASHTRA & OR para 14 [1.00]",
+    "ANJU CHAUDHARY v. STATE OF U.P. & ANR. para None [1.00]"
+   ]
+  },
+  {
+   "id": "D24",
+   "search_text": "When can a High Court quash an FIR? (inherent powers of High Court to prevent abuse of process of court, invalidity of FIR due to lack of jurisdiction, quashing FIR on grounds of public interest, quashing of false or fabricated FIR)",
+   "law_seconds": 0.38,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 528 [0.716]",
+    "The Code of Civil Procedure, 1908, s. 151 [0.701]",
+    "The Insolvency and Bankruptcy Code, 2016, s. 237 [0.51]",
+    "The Constitution of India, 1950, s. 226 [0.337]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 442 [0.162]"
+   ],
+   "case_seconds": 3.77,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.7977228895450266
+   },
+   "case_top": [
+    "GIAN SINGH v. STATE OF PUNJAB & ANOTHER para None [0.98]",
+    "PARBATBHAI AAHIR @ PARBATBHAI BHIMSINHBHAI KARMUR AND ORS. v para 15 [0.95]",
+    "STATE OF JHARKHAND v. DR. NISHKANT DUBEY & ORS. para 30 [1.00]",
+    "DAXABEN v. THE STATE OF GUJARAT & ORS. para 3 [1.00]",
+    "THE STATE OF MADHYA PRADESH v. DHRUV GURJAR AND ANOTHER para 8 [0.99]"
+   ]
+  },
+  {
+   "id": "D25",
+   "search_text": "Can a criminal case be closed if both sides settle, even if the offence is not compoundable? (compounding of offences under the Bharatiya Nyaya Sanhita, compromise between the parties, inherent powers of High Court to prevent abuse of process of court, closure of criminal case by mutual agreement, non-compoundable offence and case closure, settlement leading to discharge of accused)",
+   "law_seconds": 0.5,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 528 [0.944]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 359 [0.942]",
+    "The Recycling of Ships Act, 2019, s. 35 [0.867]",
+    "The Coinage Act, 2011, s. 19 [0.859]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 293 [0.822]"
+   ],
+   "case_seconds": 4.13,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.6,
+    "mrr": 1.0,
+    "ndcg@10": 0.9674679834891693
+   },
+   "case_top": [
+    "GIAN SINGH v. STATE OF PUNJAB & ANOTHER para 9 [0.99]",
+    "NARINDER SINGH & ORS. v. STATE OF PUNJAB & ANR. para 31 [0.98]",
+    "SHILPA SAILESH v. VARUN SREENIVASAN para 22 [0.95]",
+    "PARBATBHAI AAHIR @ PARBATBHAI BHIMSINHBHAI KARMUR AND ORS. v para 9 [0.95]",
+    "THE STATE OF MADHYA PRADESH v. DHRUV GURJAR AND ANOTHER para 8 [0.99]"
+   ]
+  },
+  {
+   "id": "D26",
+   "search_text": "Can the Supreme Court grant a divorce when the marriage has irretrievably broken down? (divorce on ground of irretrievable breakdown of marriage, grant of divorce in case of irretrievable breakdown, marriage irretrievably broken down)",
+   "law_seconds": 0.4,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 0.2,
+    "ndcg@10": 0.430624116386567
+   },
+   "law_top": [
+    "The Special Marriage Act, 1954, s. 27 [0.579]",
+    "The Special Marriage Act, 1954, s. 28 [0.556]",
+    "The Special Marriage Act, 1954, s. 23 [0.538]",
+    "The Special Marriage Act, 1954, s. 34 [0.461]",
+    "The Hindu Marriage Act, 1955, s. 13 [0.391]"
+   ],
+   "case_seconds": 3.31,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SHILPA SAILESH v. VARUN SREENIVASAN para 33 [0.99]",
+    "NAVEEN KOHLI v. NEELU KOHLI para 8 [0.99]",
+    "SAMARGHOSH v. JAYA GHOSH para 41 [0.93]",
+    "PRAKASHCHANDRA JOSHI v. KUNTAL PRAKASHCHANDRA JOSHI @ KUNTAL para 14 [1.00]",
+    "AMUTHA v. A.R. SUBRAMANIAN para 32 [1.00]"
+   ]
+  },
+  {
+   "id": "D27",
+   "search_text": "Is the sedition law still in force in India? (acts endangering sovereignty, unity and integrity of India, law relating to sedition, offence of sedition, sedition and its punishment)",
+   "law_seconds": 0.39,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 152 [0.859]",
+    "The Constitution of India, 1950, s. 35 [0.417]",
+    "The Constitution of India, 1950, s. 19 [0.216]",
+    "The Terrorist Affected Areas (Special Courts) Act, 1984, s. 2 [0.185]",
+    "The Religious Institutions (Prevention of Misuse) Act, 1988, s. 3 [0.182]"
+   ],
+   "case_seconds": 3.16,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 0.5,
+    "ndcg@10": 0.38685280723454163
+   },
+   "case_top": [
+    "VINOD DUA v. UNION OF INDIA & ORS. para 15 [0.80]",
+    "KEDAR NATH SINGH v. STATE OF BIHAR para 5 [0.55]",
+    "ZAMEER AHMED LATIFUR REHMAN SHEIKH v. STATE OF MAHARASHTRA & para 7 [0.67]",
+    "KARTAR SINGH v. STATE OF PUNJAB para None [0.58]",
+    "MOHD. ARIF @ ASHFAQ v. STATE (NCT OF DELHI) para 28 [0.53]"
+   ]
+  },
+  {
+   "id": "D28",
+   "search_text": "My cousin was caught with a commercial quantity of ganja. Can he get bail? (bail, when bail may be taken in case of non-bailable offence, conditions for grant of bail in offences under narcotic drugs, narcotic drugs and psychotropic substances, conditions for granting bail in drug possession cases, eligibility for bail in possession of controlled substances, grant of anticipatory bail in case of possession of illicit drugs)",
+   "law_seconds": 0.49,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Narcotic Drugs and Psychotropic Substances Act, 1985, s. 37 [0.949]",
+    "The Narcotic Drugs and Psychotropic Substances Act, 1985, s. 30 [0.764]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 480 [0.764]",
+    "The Narcotic Drugs and Psychotropic Substances Act, 1985, s. 39 [0.711]",
+    "The Narcotic Drugs and Psychotropic Substances Act, 1985, s. 54 [0.565]"
+   ]
+  },
+  {
+   "id": "D29",
+   "search_text": "My husband is beating me for dowry, can I get a divorce? (voluntarily causing hurt, assault or criminal force, dissolution of marriage on the ground of cruelty, dissolved by a decree of divorce on the ground that the other party has treated the petitioner with cruelty, divorce due to cruelty, dowry harassment and matrimonial relief)",
+   "law_seconds": 0.38,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.2,
+    "recall@10": 0.2,
+    "precision@5": 0.2,
+    "mrr": 0.5,
+    "ndcg@10": 0.21398626473452756
+   },
+   "law_top": [
+    "The Special Marriage Act, 1954, s. 27 [0.885]",
+    "The Hindu Marriage Act, 1955, s. 13 [0.882]",
+    "The Special Marriage Act, 1954, s. 35 [0.8]",
+    "The Special Marriage Act, 1954, s. 34 [0.792]",
+    "The Hindu Marriage Act, 1955, s. 23 [0.772]"
+   ],
+   "case_seconds": 3.53,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.6131471927654584
+   },
+   "case_top": [
+    "SHOBHA RANI v. MADHUKAR REDDI para None [0.97]",
+    "SH. RAKESH RAMAN v. SMT. KAVITA para 2 [0.99]",
+    "K. SRINIVAS RAO v. D.A. DEEPA para 9 [0.98]",
+    "G.V.N. KAMESWARA RAO v. G. JABILLI para None [0.97]",
+    "RINKU BAHETI v. SANDESH SHARDA para 8 [0.97]"
+   ]
+  },
+  {
+   "id": "D30",
+   "search_text": "My landlord cut my electricity to force me to leave the flat. Is that legal? (eviction of tenant, bona fide requirement of landlord, eviction of tenant for bona fide personal requirement of landlord, illegal eviction through disconnection of essential services, unlawful termination of tenancy by landlord)"
+  },
+  {
+   "id": "A01",
+   "search_text": "Can Parliament amend the Constitution to change its basic structure? (basic structure doctrine, constitutional amendment power, judicial review of constitutional amendments)",
+   "case_seconds": 2.83,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 0.25,
+    "ndcg@10": 0.2640681225725909
+   },
+   "case_top": [
+    "JANHIT ABHIYAN v. UNION OF INDIA para None [1.00]",
+    "SMT. INDIRA NEHRU GANDHI v. SHRI RAJ NARAIN para None [0.99]",
+    "I. R. COELHO (DEAD) BY LRS. v. STATE OF TAMIL NADU para 7 [0.99]",
+    "HIS HOLINESS KESAVANANDA BHARATI SRIPADAGALAVARU v. STATE OF para None [0.99]",
+    "MINERVA MILLS LTD. & ORS v. UNION OF INDIA & ORS. para None [0.99]"
+   ]
+  },
+  {
+   "id": "A02",
+   "search_text": "Can the government shut down the internet in a region for an unlimited time? (restriction on communication during public emergency, suspension of internet services under national emergency, limitation on duration of internet shutdown)",
+   "case_seconds": 3.32,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "ANURADHA BHASIN v. UNION OF INDIA & ORS. para 5 [0.88]",
+    "DR. N. B. KHARE v. THE STATE OF DELHI para None [0.30]",
+    "ATTORNEY GENERAL FOR INDIA ETC. ETC. v. AMRRATLAL PRAJIVANDA para None [0.26]",
+    "MODERN DENTAL COLLEGE AND RESEARCH CENTRE & ORS. v. STATE OF para 8 [0.04]",
+    "HANSRAJ MOOLJI v. THE STATE OF BOMBAY para None [0.18]"
+   ]
+  },
+  {
+   "id": "A03",
+   "search_text": "Can I be arrested under section 66A of the IT Act for an offensive social media post? (offensive message on social media, arrest for sending offensive message, punishment for sending offensive message)",
+   "case_seconds": 3.07,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SHREYA SINGHAL v. UNION OF INDIA para None [0.91]",
+    "IMRAN PRATAPGADHI v. STATE OF GUJARAT AND ANR para 41 [0.95]",
+    "SHARAT BABU DIGUMARTI v. GOVT. OF NCT OF DELHI para 19 [0.85]",
+    "IN RE : SECTION 6A OF THE CITIZENSHIP ACT 1955 versus para 255 [0.63]",
+    "STATE OF TAMIL NADU & ORS v. JUNGLEE GAMES INDIA PVT. LTD. & para 356 [0.70]"
+   ]
+  },
+  {
+   "id": "A04",
+   "search_text": "Can a school expel students who stand respectfully but do not sing the national anthem because of their religion? (freedom of religion and expression, right to protest or express beliefs, restriction on religious practices in educational institutions)",
+   "case_seconds": 3.45,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "BIJOE EMMANUEL & ORS. v. STATE OF KERALA & ORS. para 4 [0.99]",
+    "AISHAT SHIFA v. THE STATE OF KARNATAKA & ORS para 40 [1.00]",
+    "INDIAN YOUNG LAWYERS ASSN. v. STATE OF KERALA 561 INDIAN YOU para 6 [0.81]",
+    "COMMISSIONER OF POLICE AND ORS. v. ACHARYA JAGADISHWARANANDA para 7 [0.96]",
+    "RIJU PRASAD SARMA ETC. ETC. v. STATE OF ASSAM & ORS. para 54 [0.95]"
+   ]
+  },
+  {
+   "id": "A05",
+   "search_text": "Is there a limit on how much of government jobs can be reserved for backward classes? (reservation of posts for socially and educationally backward classes, limit on reservation in government services, representation of backward classes in public employment)",
+   "case_seconds": 3.24,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.6666666666666666,
+    "recall@10": 0.6666666666666666,
+    "precision@5": 0.4,
+    "mrr": 0.5,
+    "ndcg@10": 0.49818925746641285
+   },
+   "case_top": [
+    "JANHIT ABHIYAN v. UNION OF INDIA para None [0.96]",
+    "INDRA SAWHNEY AND ORS. ETC. ETC. v. UNION OF INDIA AND ORS.  para 22 [0.95]",
+    "THE STATE OF PUNJAB & ORS. v. DAVINDER SINGH & ORS. para 153 [0.94]",
+    "M. NAGARAJ AND ORS. v. UNION OF INDIA AND ORS para 5 [0.90]",
+    "DR. JAISHRI LAXMANRAO PATIL v. THE CHIEF MINISTER & ORS. para 3 [0.99]"
+   ]
+  },
+  {
+   "id": "A06",
+   "search_text": "Can the President dismiss a State government without a floor test in the Assembly? (dismissal of state government without floor test, presidential power over state council, removal of state executive without assembly majority)",
+   "case_seconds": 3.4,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.8315546295836225
+   },
+   "case_top": [
+    "S.R. BOMMAI v. UNION OF INDIA AND ORS. para 13 [0.95]",
+    "IN RE: ARTICLE 370 OF THE CONSTITUTION v. . para 190 [0.95]",
+    "SUBHASH DESAI v. PRINCIPAL SECRETARY, GOVERNOR OF MAHARASHTR para 41 [0.97]",
+    "RAMESHWAR PRASAD AND ORS. v. UNION OF INDIA AND ANR. para 12 [0.95]",
+    "SHIVRAJ SINGH CHOUHAN & ORS. v. SPEAKER MADHYA PRADESH LEGIS para 19 [0.92]"
+   ]
+  },
+  {
+   "id": "A07",
+   "search_text": "Does Indian law recognise transgender persons as a third gender? (recognition of third gender, transgender persons in law, legal status of transgender individuals)",
+   "case_seconds": 2.82,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.8065735963827293
+   },
+   "case_top": [
+    "NATIONAL LEGAL SERVICES AUTHORITY v. UNION OF INDIA AND OTHE para None [1.00]",
+    "SUPRIYO @ SUPRIYA CHAKRABORTY & ANR v. UNION OF INDIA para 259 [0.99]",
+    "NAVTEJ SINGH JOHAR & ORS. v. UNION OF INDIA THR. SECRETARY M para 218 [0.99]",
+    "JUSTICE K. S. PUTTASWAMY (RETD.) v. UNION OF INDIA & ORS. para 128 [0.96]",
+    "DR. JAYA THAKUR v. GOVERNMENT OF INDIA & ORS para 103 [0.37]"
+   ]
+  },
+  {
+   "id": "A08",
+   "search_text": "Can two people of the same sex legally marry in India? (marriage between persons of same sex, legal recognition of same sex marriage, validity of marriage between two males or two females)",
+   "case_seconds": 3.15,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SUPRIYO @ SUPRIYA CHAKRABORTY & ANR v. UNION OF INDIA para 57 [0.94]",
+    "NAVTEJ SINGH JOHAR & ORS. v. UNION OF INDIA THR. SECRETARY M para 156 [0.92]",
+    "SMT. SEEMA v. ASHWANI KUMAR para None [0.71]",
+    "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR para 11 [0.64]",
+    "NATIONAL LEGAL SERVICES AUTHORITY v. UNION OF INDIA AND OTHE para 6 [0.37]"
+   ]
+  },
+  {
+   "id": "A09",
+   "search_text": "Is free education for children a fundamental right in India? (right to education as fundamental right, state obligation to provide free education)",
+   "case_seconds": 2.72,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.75,
+    "recall@10": 0.75,
+    "precision@5": 0.6,
+    "mrr": 0.5,
+    "ndcg@10": 0.6096199500078984
+   },
+   "case_top": [
+    "JANHIT ABHIYAN v. UNION OF INDIA para 46 [1.00]",
+    "SOCIETY FOR UN-AIDED P.SCHOOL OF RAJASTHAN v. U.O.I. & ANR. para 19 [0.99]",
+    "MISS MOHINI JAIN v. STATE OF KARNATAKA AND ORS. para 2 [0.99]",
+    "PRAMATI EDUCATIONAL & CULTURAL TRUST ® & ORS. v. UNION OF IN para 39 [0.99]",
+    "UNNI KRISHNAN, J.P. AND ORS. ETC. IRRC v. STATE OF ANDHRA PR para 6 [0.97]"
+   ]
+  },
+  {
+   "id": "A10",
+   "search_text": "Must private unaided schools admit poor children in 25 percent of their seats? (admission of economically weaker sections in private unaided schools, reservation of seats for disadvantaged children in private institutions, compulsory admission of poor students in private schools)",
+   "case_seconds": 3.05,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.9197207891481876
+   },
+   "case_top": [
+    "SOCIETY FOR UN-AIDED P.SCHOOL OF RAJASTHAN v. U.O.I. & ANR. para 19 [0.99]",
+    "P.A. INAMDAR AND ORS. v. STATE OF MAHARASHTRA AND ORS. para 5 [0.97]",
+    "PRAMATI EDUCATIONAL & CULTURAL TRUST ® & ORS. v. UNION OF IN para 39 [0.97]",
+    "JANHIT ABHIYAN v. UNION OF INDIA para 4 [0.86]",
+    "DINESH BIWAJI ASHTIKAR v. STATE OF MAHARASHTRA & ORS. para 9 [1.00]"
+   ]
+  },
+  {
+   "id": "A11",
+   "search_text": "Must election candidates disclose their criminal cases and assets to voters? (disclosure of criminal cases by candidates, transparency in candidate's assets, electoral transparency and accountability)",
+   "case_seconds": 3.4,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.7903864795495061
+   },
+   "case_top": [
+    "UNION OF INDIA v. ASSOCIATION FOR DEMOCRATIC REFORMS AND ANR para 4 [0.98]",
+    "AJMERA SHYAM v. SMT. KOVA LAXMI & ORS. para 11 [1.00]",
+    "POONAM v. DULE SINGH & ORS. para 13 [1.00]",
+    "BRAJESH SINGH v. SUNIL ARORA & ORS. para 10 [1.00]",
+    "PEOPLE'S UNION FOR CIVIL LIBERTIES (PUCL) AND ANR. v. UNION  para 9 [1.00]"
+   ]
+  },
+  {
+   "id": "A12",
+   "search_text": "Does an MLA convicted and sentenced to two years in prison lose their seat at once? (loss of seat upon conviction, disqualification from membership, removal from legislative assembly)",
+   "law_seconds": 0.46,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Representation of the People Act, 1951, s. 8 [0.735]",
+    "The Representation of the People Act, 1951, s. 11A [0.079]",
+    "The Government of National Capital Territory of Delhi Act,, 1991, s. 14 [0.053]",
+    "The Government of Union Territories Act, 1963, s. 13 [0.046]",
+    "The Constitution of India, 1950, s. None [0.045]"
+   ],
+   "case_seconds": 3.01,
+   "case": {
+    "hit@5": false,
+    "hit@10": true,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "mrr": 0.1111111111111111,
+    "ndcg@10": 0.3010299956639812
+   },
+   "case_top": [
+    "K. ANANDAN NAMBIAR AND ANOTHER v. CHIEF SECRETARY, GOVERNMEN para None [0.91]",
+    "LOK PRAHARI, THROUGH ITS GENERAL SECRETARY S.N. SHUKLA v. EL para 4 [0.76]",
+    "MANOJ NARULA v. UNION OF INDIA para 16 [0.76]",
+    "NAVJOT SINGH SIDHU v. STATE OF PUNJAB AND ANR. para 9 [0.70]",
+    "K. PRABHAKARAN v. P. JAYARAJAN para None [0.69]"
+   ]
+  },
+  {
+   "id": "A13",
+   "search_text": "Can women of menstruating age be stopped from entering the Sabarimala temple? (entry of women of menstruating age into temple, religious restrictions on women entry, prohibition of women entry during menstruation)",
+   "case_seconds": 2.84,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "INDIAN YOUNG LAWYERS ASSN. v. STATE OF KERALA 561 INDIAN YOU para 44 [0.99]",
+    "KANTARU RAJEEVARU v. INDIAN YOUNG LAWYERS ASSOCIATION THR. I para 14 [0.97]",
+    "SUKANYA SHANTHA v. UNION OF INDIA & ORS. para 43 [0.96]",
+    "DR. JAYA THAKUR v. GOVERNMENT OF INDIA & ORS para 9 [0.28]",
+    "PRAJWALA v. UNION OF INDIA & ORS para 249 [0.01]"
+   ]
+  },
+  {
+   "id": "A14",
+   "search_text": "Can parents stop their adult daughter from marrying the man she chooses? (right of parents to interfere in marriage of adult child, marriage of adult child and parental authority, personal liberty and right to choose spouse)",
+   "case_seconds": 3.21,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.6131471927654584
+   },
+   "case_top": [
+    "SHAFIN JAHAN v. ASOKAN K. M. & ORS. para 28 [0.96]",
+    "SHANKAR v. STATE OF RAJASTHAN para 14 [0.89]",
+    "NANDAKUMAR & ANR. v. THE STATE OF KERALA & ORS. para 11 [0.84]",
+    "LATA SINGH v. STATE OF U.P. AND ANR. para 2 [0.55]",
+    "SUPRIYO @ SUPRIYA CHAKRABORTY & ANR v. UNION OF INDIA para 172 [0.51]"
+   ]
+  },
+  {
+   "id": "A15",
+   "search_text": "What must police and the State do to protect an inter-caste couple threatened by a khap panchayat? (protection of inter-caste couples from social boycott, prevention of social harassment by khap panchayat, legal safeguards against caste-based violence)",
+   "case_seconds": 3.56,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SHAKTI VAHINI v. UNION OF INDIA AND OTHERS para 10 [0.98]",
+    "LATA SINGH v. STATE OF U.P. AND ANR. para 2 [0.96]",
+    "SUPRIYO @ SUPRIYA CHAKRABORTY & ANR v. UNION OF INDIA para 118 [0.86]",
+    "KAUSHAL KISHOR v. STATE OF UTTAR PRADESH & ORS. para 3 [0.84]",
+    "KODUNGALLUR FILM SOCIETY & ANR. v. UNION OF INDIA & ORS. para 36 [0.98]"
+   ]
+  },
+  {
+   "id": "A16",
+   "search_text": "Can a government hospital refuse emergency treatment to an injured person until police formalities are done? (right to emergency medical care, obligation of hospital to provide emergency treatment, non-discrimination in healthcare services)",
+   "case_seconds": 3.44,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.8772153153380493
+   },
+   "case_top": [
+    "PT. PARMANAND KATARA v. UNION OF INDIA & ORS. para None [0.94]",
+    "UNION OF INDIA v. MOOLCHAND KHAIRATI RAM TRUST para 9 [0.72]",
+    "DELHI JAL BOARD v. NATIONAL CAMPAIGN FOR DIGNITY AND RIGHTS  para 26 [0.65]",
+    "PASCHIM BANGA KHET MAZDOOR SAMIT! v. STATE OF WEST BENGAL para 4 [0.47]",
+    "STATE OF PUNJAB AND ORS. v. RAM LUBHAYA BAGGA para 2 [0.61]"
+   ]
+  },
+  {
+   "id": "A17",
+   "search_text": "Is criminal defamation still valid law in India or was it struck down? (defamation as a criminal offense, validity of criminal defamation law, strike down of criminal defamation)",
+   "case_seconds": 2.96,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SUBRAMANIAN SWAMY v. UNION OF INDIA, MINISTRY OF LAW & ORS. para 12 [0.97]",
+    "JUSTICE K. S. PUTTASWAMY (RETD.) v. UNION OF INDIA & ORS. para 194 [0.50]",
+    "MADRAS BAR ASSOCIATION v. UNION OF INDIA AND ANR. para 17 [0.64]",
+    "JOSEPH SHINE v. UNION OF INDIA para 58 [0.44]",
+    "KHALSA UNIVERSITY AND ANOTHER v. THE STATE OF PUNJAB AND ANO para 60 [0.46]"
+   ]
+  },
+  {
+   "id": "A18",
+   "search_text": "What must the State do to prevent mob lynching? (prevention of mob lynching, prosecution for mob violence, legal responsibility of state to prevent mob lynching)",
+   "case_seconds": 3.23,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "TEHSEEN S. POONAWALLA v. UNION OF INDIA AND OTHERS para None [0.97]",
+    "KODUNGALLUR FILM SOCIETY & ANR. v. UNION OF INDIA & ORS. para 36 [0.98]",
+    "IN RE: DIRECTIONS IN THE MATTER OF DEMOLITION OF STRUCTURES  para 29 [0.80]",
+    "ASHWINI KUMAR UPADHYAY v. UNION OF INDIA & ORS para 8 [0.59]",
+    "M/S BALAJI FORMALIN PVT. LTD. & ANR v. UNION OF INDIA & ANR para 66 [0.52]"
+   ]
+  },
+  {
+   "id": "A19",
+   "search_text": "Is the office of the Chief Justice of India covered by the Right to Information Act? (public authority and transparency, disclosure of information by public authorities, exemption from disclosure of information)",
+   "case_seconds": 3.63,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 0.5,
+    "ndcg@10": 0.6309297535714575
+   },
+   "case_top": [
+    "CENTRAL PUBLIC INFORMATION OFFICER, v. SUBHASH CHANDRA AGARW para 5 [0.99]",
+    "CENTRAL PUBLIC INFORMATION OFFICER, SUPREME COURT OF INDIA v para 12 [0.92]",
+    "THE INSTITUTE OF CHARTERED ACCOUNTANTS OF INDIA v. SHAUNAK H para 18 [0.87]",
+    "CENTRAL BOARD OF SECONDARY EDUCATION & ANR. v. ADITYA BANDOP para 8 [0.59]",
+    "KISHAN CHAND JAIN v. UNION OF INDIA & ORS. para 3 [0.74]"
+   ]
+  },
+  {
+   "id": "A20",
+   "search_text": "Can a student see their own evaluated exam answer sheet under RTI? (access to educational records, right to information on academic evaluation, disclosure of examination papers)",
+   "case_seconds": 3.09,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "CENTRAL BOARD OF SECONDARY EDUCATION & ANR. v. ADITYA BANDOP para 8 [0.98]",
+    "CENTRAL PUBLIC INFORMATION OFFICER, v. SUBHASH CHANDRA AGARW para 13 [0.85]",
+    "MAHARASHTRA STATE BOARD OF SECONDARY AND HIGHER SECONDARY ED para None [0.91]",
+    "UNION PUBLIC SERVICE COMMISSION ETC. v. ANGESH KUMAR & ORS.  para 8 [0.91]",
+    "BIHAR PUBLIC SERVICE COMMISSION v. SAIYED HUSSAIN ABBAS RIZW para 5 [0.84]"
+   ]
+  },
+  {
+   "id": "A21",
+   "search_text": "Can the police force an accused to undergo a narco-analysis or lie detector test? (compulsory use of narco-analysis test, admissibility of polygraph evidence, voluntary submission to lie detector test)",
+   "case_seconds": 3.17,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SMT. SELVI & ORS. v. STATE OF KARNATAKA para 13 [0.97]",
+    "AMLESH KUMAR v. THE STATE OF BIHAR para 21 [0.99]",
+    "STATE REP. BY THE INSPECTOR OF POLICE v. M. MURUGESAN & ANR. para 7 [0.92]",
+    "TOFAN SINGH v. STATE OF TAMIL NADU para 7 [0.75]",
+    "DR. RAJESH TALWAR AND ANR. v. C.B.I. AND ANR. para 3 [0.73]"
+   ]
+  },
+  {
+   "id": "A22",
+   "search_text": "Can an accused stay silent when police question him about the offence? (right to remain silent during police interrogation, exercise of right to silence in police custody, protection against self-incrimination during investigation)",
+   "case_seconds": 3.17,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SMT. SELVI & ORS. v. STATE OF KARNATAKA para None [0.99]",
+    "NANDINI SATPATHY v. DANI (P.L.) AND ANR. para 11 [0.98]",
+    "STATE (N.C.T. OF DELHI) v. NAVJOT SANDHU@AFSAN GURU para 10 [0.98]",
+    "TOFAN SINGH v. STATE OF TAMIL NADU para 7 [0.97]",
+    "D.K. BASU v. STATE OF WEST BENGAL para None [0.93]"
+   ]
+  },
+  {
+   "id": "A23",
+   "search_text": "Is a WhatsApp message or other electronic record admissible in court without a certificate? (admissibility of electronic records without certificate, evidence without certification, admission of electronic messages in court)",
+   "law_seconds": 0.19,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Bharatiya Sakshya Adhiniyam, 2023, s. 63 [0.805]",
+    "The Bharatiya Sakshya Adhiniyam, 2023, s. 61 [0.498]",
+    "The Commercial Courts Act, 2015, s. None [0.451]",
+    "The Code of Civil Procedure, 1908, s. None [0.383]",
+    "The Bharatiya Sakshya Adhiniyam, 2023, s. 86 [0.161]"
+   ],
+   "case_seconds": 3.68,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.6666666666666666,
+    "recall@10": 0.6666666666666666,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.7653606369886217
+   },
+   "case_top": [
+    "ARJUN PANDITRAO KHOTKAR v. KAILASH KUSHANRAO GORANTYAL AND O para 30 [0.89]",
+    "ANVAR P.V. v. P.K. BASHEER AND ORS. para 13 [0.83]",
+    "MOHD. ARIF @ ASHFAQ v. STATE (NCT OF DELHI) para 22 [0.92]",
+    "CHANDRABHAN SUDAM SANAP v. THE STATE OF MAHARASHTRA para 40 [0.90]",
+    "SUNDAR @ SUNDARRAJAN v. STATE BY INSPECTOR OF POLICE para 42 [0.89]"
+   ]
+  },
+  {
+   "id": "A24",
+   "search_text": "When can a court summon someone not named in the chargesheet to be tried with the accused? (investigation not completed within sixty or ninety days, accused released on bail, compounding of offences by accused and others, trial of accused and others not named in chargesheet, summons of persons not named in chargesheet for trial)",
+   "law_seconds": 0.46,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 0.3333333333333333,
+    "ndcg@10": 0.5
+   },
+   "law_top": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 187 [0.656]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 356 [0.586]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 358 [0.493]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 277 [0.364]",
+    "The Navy Act, 1957, s. 92 [0.219]"
+   ],
+   "case_seconds": 3.95,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "HARDEEP SINGH v. STATE OF PUNJAB & ORS. para 34 [0.96]",
+    "AKHILESH v. STATE OF UTTAR PRADESH & ORS. para 10 [0.99]",
+    "RAJESH & ORS. v. STATE OF HARYANA para 7 [0.99]",
+    "SHIV BARAN v. STATE OF U.P. & ANR. para 10 [0.99]",
+    "SAEEDA KHATOON ARSHI v. STATE OF UP & ANR para 23 [0.98]"
+   ]
+  },
+  {
+   "id": "A25",
+   "search_text": "Can the police or media reveal the name of a rape victim? (disclosure of identity of victim in rape case, protection of identity of rape complainant, confidentiality of victim's name in sexual offences)",
+   "law_seconds": 0.46,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "law_top": [
+    "The Bharatiya Nyaya Sanhita, 2023, s. 72 [0.629]",
+    "The Protection of Children from Sexual Offences Act, 2012, s. 23 [0.494]",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, s. 74 [0.41]",
+    "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, s. 16 [0.276]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 176 [0.237]"
+   ],
+   "case_seconds": 3.48,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "NIPUN SAXENA & ANR. v. UNION OF INDIA & ORS. para 32 [0.99]",
+    "GANGADHAR NARAYAN NAYAK @ GANGADHAR HIREGUTTI v. STATE OF KA para 4 [0.99]",
+    "STATE OF PUNJAB v. RAMDEV SINGH para 9 [0.91]",
+    "PEOPLE’S UNION FOR CIVIL LIBERTIES AND ANR. v. THE STATE OF  para 16 [0.89]",
+    "STATE OF KARNATAKA v. PUTTARAJA para 3 [0.88]"
+   ]
+  },
+  {
+   "id": "A26",
+   "search_text": "Can a rapist be convicted only on the testimony of the victim without other evidence? (conviction on sole testimony of victim, rape and evidence requirements, criminal prosecution based on victim testimony)",
+   "case_seconds": 3.28,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "THE STATE OF PUNJAB v. GURMIT SINGH ANR ORS. para 10 [0.94]",
+    "SUDHANSU SEKHAR SAHOO v. STATE OF ORISSA para None [1.00]",
+    "STATE OF H.P . v. SURESH KUMAR @ DC para 13 [0.99]",
+    "STATE OF HIMACHAL PRADESH v. HUKUM CHAND ALIAS MONU para 7 [0.99]",
+    "MUKESH & ANR. v. STATE FOR NCT OF DELHI & ORS. para 13 [0.99]"
+   ]
+  },
+  {
+   "id": "A27",
+   "search_text": "Is sexual intercourse with a wife who is below 18 years old rape? (sexual intercourse with minor wife, rape of wife below 18 years, marital rape involving underage wife)",
+   "case_seconds": 2.99,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "INDEPENDENT THOUGHT v. UNION OF INDIA & ANR. para 5 [1.00]",
+    "X v. THE PRINCIPAL SECRETARY, HEALTH AND FAMILY WELFARE DEPA para 3 [1.00]",
+    "SUPRIYO @ SUPRIYA CHAKRABORTY & ANR v. UNION OF INDIA para 113 [0.99]",
+    "KAMALANANTHA AND ORS. v. STATE OF TAMIL NADU para 12 [1.00]",
+    "IN RE: RIGHT TO PRIVACY OF ADOLESCENTS versus para 11 [0.99]"
+   ]
+  },
+  {
+   "id": "A28",
+   "search_text": "If a man breaks a promise to marry after a sexual relationship, is it always rape? (sexual relationship without consent, promise to marry as consent, rape in case of broken promise)",
+   "case_seconds": 3.27,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "DEEPAK GULATI v. STATE OF HARYANA para 12 [0.96]",
+    "PRAMOD SURYABHAN PAWAR v. THE STATE OF MAHARASHTRA & ANR. para 14 [0.92]",
+    "DR. DHRUVARAM MURLIDHAR SONAR v. THE STATE OF MAHARASHTRA &  para 5 [0.99]",
+    "JASPAL SINGH KAURAL v. THE STATE OF NCT OF DELHI & ANR. para 14 [0.99]",
+    "PRAMOD KUMAR NAVRATNA v. STATE OF CHHATTISGARH & OTHERS para 18 [0.98]"
+   ]
+  },
+  {
+   "id": "A29",
+   "search_text": "Can an undertrial under UAPA get bail if the trial is delayed for years despite the strict bail rule? (grant of bail in case of prolonged delay in trial, bail under uapa despite trial delay, prolonged trial and bail eligibility under uapa)",
+   "case_seconds": 3.69,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "UNION OF INDIA v. K. A. NAJEEB para 3 [0.92]",
+    "SATENDER KUMAR ANTIL v. CENTRAL BUREAU OF INVESTIGATION & AN para 64 [0.86]",
+    "GULFISHA FATIMA v. STATE (GOVT. OF NCT OF DELHI) para 42 [0.99]",
+    "KAILASH CHANDRA KAPRI v. STATE OF UTTAR PRADESH & ORS para 42 [0.97]",
+    "ATHAR PARWEZ v. UNION OF INDIA para 19 [0.96]"
+   ]
+  },
+  {
+   "id": "A30",
+   "search_text": "Should bail be refused in a large economic fraud case just because the offence is serious? (refusal of bail in serious economic offences, conditions for granting bail in fraud cases, judicial discretion in bail matters)",
+   "case_seconds": 3.6,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SATENDER KUMAR ANTIL v. CENTRAL BUREAU OF INVESTIGATION & AN para 66 [0.99]",
+    "SANJAY CHANDRA v. CBI para None [0.99]",
+    "GURBAKSH SINGH SIBBIA ETC . v. STATE OF PUNJAB para 2 [0.95]",
+    "VIJAY MADANLAL CHOUDHARY & ORS. v. UNION OF INDIA & ORS. para 12 [0.98]",
+    "SUSHILA AGGARWAL AND OTHERS v. STATE (NCT OF DELHI) AND ANOT para 81 [0.85]"
+   ]
+  },
+  {
+   "id": "A31",
+   "search_text": "Can a scientist who was falsely prosecuted and tortured get compensation from the State? (compensation for false prosecution, state liability for torture, remedies for wrongful conviction)",
+   "case_seconds": 3.53,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "S. NAMBI NARAYANAN v. SIBY MATHEWS & OTHERS ETC. para 12 [0.89]",
+    "KATTAVELLAI @ DEVAKAR v. STATE OF TAMILNADU para 46 [0.62]",
+    "RAJINDER SINGH PATHANIA & ORS. v. STATE OF N.C.T. OF DELHI & para 17 [0.49]",
+    "SUBE SINGH v. STATE OF HARYANA AND ORS. para 20 [0.49]",
+    "DR. MEHMOOD NAYYAR AZAM v. STATE OF CHATTISGARH AND ORS. para 5 [0.41]"
+   ]
+  },
+  {
+   "id": "A32",
+   "search_text": "What mitigating factors must a court consider before giving a death sentence? (mitigating circumstances in capital punishment, factors for reduction of sentence, circumstances affecting culpability)",
+   "law_seconds": 0.42,
+   "law": {
+    "hit@5": false,
+    "hit@10": false,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "mrr": 0.0,
+    "ndcg@10": 0.0
+   },
+   "law_top": [
+    "The Navy Act, 1957, s. 120 [0.195]",
+    "The Telecommunications Act, 2023, s. 32 [0.154]",
+    "The Companies Act, 2013, s. 446A [0.145]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 407 [0.043]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 454 [0.038]"
+   ],
+   "case_seconds": 3.73,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 0.3333333333333333,
+    "ndcg@10": 0.3065735963827292
+   },
+   "case_top": [
+    "MANOJ & ORS v. STATE OF MADHYA PRADESH para 3 [0.98]",
+    "MOHD. ARIF @ASHFAQ v. HE REGISTRAR, SUPREME COURT OF INDIA & para 6 [0.97]",
+    "BACHAN SINGH ETC. ETC. v. STATE OF PUNJAB ETC. ETC. para None [0.93]",
+    "LAUT KUMAR YADAV @ KURI v. STATE OF UTIAR PRADESH para 8 [0.99]",
+    "MD MANNAN @ ABDUL MANNAN v. STATE OF BIHAR para 7 [0.99]"
+   ]
+  },
+  {
+   "id": "A33",
+   "search_text": "How do courts decide how much maintenance a wife gets, and from when? (maintenance of wife and from when, determination of maintenance amount and duration, maintenance liability and commencement date)",
+   "law_seconds": 0.25,
+   "law": {
+    "hit@5": false,
+    "hit@10": true,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "mrr": 0.16666666666666666,
+    "ndcg@10": 0.3562071871080222
+   },
+   "law_top": [
+    "The Hindu Adoptions and Maintenance Act, 1956, s. 23 [0.663]",
+    "The Hindu Marriage Act, 1955, s. 25 [0.59]",
+    "The Special Marriage Act, 1954, s. 37 [0.52]",
+    "The Hindu Adoptions and Maintenance Act, 1956, s. 18 [0.369]",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, s. 145 [0.232]"
+   ],
+   "case_seconds": 3.37,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "RAJNESH v. NEHA & ANR. para None [0.87]",
+    "MOHD. AHMED KHAN v. SHAH BANO BEGUM AND ORS. para None [0.82]",
+    "SMT. JASBIR KAUR SEHGAL v. THE DISTRICT JUDGE DEHRADUN AND O para 3 [0.92]",
+    "SHAMIMA FAROOQUI v. SHAHID KHAN para 15 [0.89]",
+    "KULBHUSHAN KUMAR v. RAJ KUMARI & ANR. para None [0.85]"
+   ]
+  },
+  {
+   "id": "A34",
+   "search_text": "Can a mother be the natural guardian of her minor child while the father is alive? (guardianship of minor child, natural guardian of minor, rights of mother as guardian)",
+   "law_seconds": 0.33,
+   "law": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 0.5,
+    "ndcg@10": 0.6309297535714575
+   },
+   "law_top": [
+    "The Hindu Minority and Guardianship Act, 1956, s. 9 [0.989]",
+    "The Hindu Minority and Guardianship Act, 1956, s. 6 [0.969]",
+    "The Hindu Minority and Guardianship Act, 1956, s. 7 [0.945]",
+    "The Hindu Minority and Guardianship Act, 1956, s. 4 [0.876]",
+    "The Code of Civil Procedure, 1908, s. None [0.831]"
+   ],
+   "case_seconds": 3.05,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "GITHA HARIHARAN AND ANR . v. RESERVE BANK OF INDIA AND ANR. para 29 [1.00]",
+    "ROXANN SHARMA v. ARUNSHARMA para 5 [0.92]",
+    "JIJABAI VITHALRAO GAJRE v. PATHANKHAN & ORS. para None [1.00]",
+    "PANNI LAL v. RAJINDER SINGH AND ANR. para 3 [1.00]",
+    "ASSOCIATION OF OLD SETTLERS OF SIKKIM AND ORS. v. UNION OF I para 2 [0.99]"
+   ]
+  },
+  {
+   "id": "A35",
+   "search_text": "Who usually gets custody of a very young child when parents separate? (custody of minor child in case of parental separation, care and maintenance of child after parents' divorce, best interest of child in custody matters)",
+   "law_seconds": 0.37,
+   "law": {
+    "hit@5": false,
+    "hit@10": false,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "mrr": 0.0,
+    "ndcg@10": 0.0
+   },
+   "law_top": [
+    "The Prohibition of Child Marriage Act, 2006, s. 5 [0.589]",
+    "The Special Marriage Act, 1954, s. 38 [0.287]",
+    "The Hindu Marriage Act, 1955, s. 26 [0.228]",
+    "The Code of Civil Procedure, 1908, s. None [0.206]",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, s. 32 [0.135]"
+   ],
+   "case_seconds": 3.54,
+   "case": {
+    "hit@5": false,
+    "hit@10": true,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "mrr": 0.1111111111111111,
+    "ndcg@10": 0.3010299956639812
+   },
+   "case_top": [
+    "LEKHA v. P. ANIL KUMAR para None [0.92]",
+    "LAHARI SAKHAMURI v. SOBHAN KODALI para 3 [0.86]",
+    "SHEOLI HATI v. SOMNATH DAS para 3 [0.85]",
+    "YASHITA SAHU v. STATE OF RAJASTHAN & ORS. para 5 [0.80]",
+    "NIL RATAN KUNDU & ANR. v. ABHIJIT KUNDU para 47 [0.80]"
+   ]
+  },
+  {
+   "id": "A36",
+   "search_text": "What safeguards apply when foreigners adopt Indian children (adoption of foreign nationals by Indian citizens, protection of interests of Indian children in adoption, regulation of adoption by foreign nationals)",
+   "case_seconds": 3.34,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "LAKSHMI KANT PANDEY v. UNION OF INDIA para 1 [0.94]",
+    "PINKI v. STATE OF UTTAR PRADESH AND ANR. para 23 [0.99]",
+    "SMT. ANOKHA v. THE STATE OF RAJASTHAN AND ORS. para 6 [0.91]",
+    "LAXMI KANT PANDEY v. UNION OF INDIA & ANR. para 8 [0.80]",
+    "STEPHANIE JOAN BECKER v. STATE AND ORS. para 5 [0.67]"
+   ]
+  },
+  {
+   "id": "A37",
+   "search_text": "My husband keeps filing false criminal cases against me. Is that cruelty and a ground for divorce? (cruelty as ground for divorce, false criminal cases and matrimonial cruelty)",
+   "law_seconds": 0.4,
+   "law": {
+    "hit@5": false,
+    "hit@10": true,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "mrr": 0.16666666666666666,
+    "ndcg@10": 0.3562071871080222
+   },
+   "law_top": [
+    "The Hindu Marriage Act, 1955, s. 23 [0.726]",
+    "The Special Marriage Act, 1954, s. 35 [0.637]",
+    "The Special Marriage Act, 1954, s. 34 [0.623]",
+    "The Special Marriage Act, 1954, s. 27 [0.554]",
+    "The Hindu Marriage Act, 1955, s. 23A [0.541]"
+   ],
+   "case_seconds": 3.47,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "NAVEEN KOHLI v. NEELU KOHLI para 8 [0.97]",
+    "SH. RAKESH RAMAN v. SMT. KAVITA para 2 [0.99]",
+    "K. SRINIVAS v. K. SUNITA para None [0.99]",
+    "RAJ TALREJA v. KAVITA TALREJA para 5 [0.98]",
+    "SMT. MAYADEVI v. JAGDISH PRASAD para 14 [0.97]"
+   ]
+  },
+  {
+   "id": "A38",
+   "search_text": "Can dowry harassment complaints be sent to a family welfare committee before police arrest anyone? (dowry harassment and family welfare committee intervention, pre-arrest redressal through family welfare committee, dowry-related complaints and committee involvement)",
+   "case_seconds": 3.34,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.7977228895450266
+   },
+   "case_top": [
+    "RAJESH SHARMA & ORS. v. STATE OF U.P. & ANR. para 8 [0.88]",
+    "G H GIRISH SINGH v. THE STATE OF UTTARAKHAND para 42 [0.92]",
+    "RAJINDER KUMAR v. STATE OF HARYANA para 6 [0.88]",
+    "CHARAN SINGH @ CHARANJIT SINGH v. THE STATE OF UTTARAKHAND para 21 [0.88]",
+    "SANTOSH BAKSHI v. STATE OF PUNJAB & ORS. para 10 [0.84]"
+   ]
+  },
+  {
+   "id": "A39",
+   "search_text": "Can I transfer ownership of a flat through a general power of attorney, sale agreement and will? (transfer of property through will, general power of attorney for property transfer, sale agreement and succession of property)",
+   "case_seconds": 3.3,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SURAJ LAMP & INDUSTRIES PVT. LTD. v. STATE OF HARYANA & ANR. para None [0.95]",
+    "SURAJ LAMP & INDUSTRIES (P) LTD. THRU. DIR v. STATE OF HARYA para 3 [0.97]",
+    "M.S. ANANTHAMURTHY & ANR. v. J. MANJULA para 54 [0.95]",
+    "VINOD INFRA DEVELOPERS LTD. v. MAHAVEER LUNIA & ORS. para 9 [0.89]",
+    "RAMESH CHAND (D) THR. LRS. v. SURESH CHAND AND ANR. para 19 [0.88]"
+   ]
+  },
+  {
+   "id": "A40",
+   "search_text": "Can a landlord in Delhi evict a tenant from a shop because he needs it for his own business? (eviction of tenant for bona fide personal requirement of landlord, right of landlord to evict tenant for personal use, eviction for personal occupation of premises)",
+   "case_seconds": 2.96,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SATYAWATI SHARMA (DEAD) BY LRS. v. UNION OF INDIA AND ANR. para 18 [0.99]",
+    "DEEPAK TANDON & ANR. v. RAJESH KUMAR GUPTA para 7 [1.00]",
+    "V. RADHAKRISHNAN v. S.N. LOGANATHA MUDALIAR para None [1.00]",
+    "SMT. GIAN DEVI ANAND v. JEEVAN KUMAR AND OTHERS para None [1.00]",
+    "HARBILAS RAI BANSAL v. STATE OF PUNJAB AND ANR. para 2 [1.00]"
+   ]
+  },
+  {
+   "id": "A41",
+   "search_text": "Can a dispute involving fraud or a tenancy be decided by arbitration? (arbitration in cases of fraud and tenancy disputes, resolution of fraud and tenancy matters through arbitration, arbitral settlement of fraudulent and tenancy-related claims)",
+   "case_seconds": 3.67,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 0.5,
+    "ndcg@10": 0.6309297535714575
+   },
+   "case_top": [
+    "A. AYYASAMY v. A. PARAMASIVAM & ORS. para 21 [1.00]",
+    "VIDYA DROLIA AND OTHERS v. DURGA TRADING CORPORATION para 12 [0.96]",
+    "M/S. N.N. GLOBAL MERCANTILE PVT. LTD. v. M/S. INDO UNIQUE FL para 8 [0.98]",
+    "THE MANAGING DIRECTOR BIHAR STATE FOOD AND CIVIL SUPPLY CORP para 21 [0.98]",
+    "RAMESH KUMAR & ANR. v. FURU RAM & ANR. ETC. para 34 [0.98]"
+   ]
+  },
+  {
+   "id": "A42",
+   "search_text": "Can a bank take possession of my mortgaged house without going to court, and how can I challenge it? (possession of mortgaged property without court order, challenge to possession of mortgaged property, legal remedies against unlawful possession)",
+   "case_seconds": 3.8,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "MARDIA CHEMICALS LTD. ETC. ETC. v. UNION OF INDIA AND ORS. E para 13 [0.67]",
+    "BANK OF BARODA v. M/S KARWA TRADING COMPANY & ANR. para 7 [0.63]",
+    "INTERNATIONAL COACH BUILDERS LTD. v. KARNATAKA STATE FINANCI para 4 [0.62]",
+    "STANDARD CHARTERED BANK v. V. NOBLE KUMAR & OTHERS para 8 [0.57]",
+    "MANCHERI PUTHUSSERI AHMED AND ORS. v. KUTHIRAVATTAM ESTATE R para 2 [0.53]"
+   ]
+  },
+  {
+   "id": "A43",
+   "search_text": "Is the Insolvency and Bankruptcy Code constitutional, and why are financial creditors treated differently? (constitutional validity of insolvency and bankruptcy framework, differentiation between financial and operational creditors, equal treatment of creditors under insolvency law)",
+   "case_seconds": 3.32,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SWISS RIBBONS PVT. LTD. & ANR. v. UNION OF INDIA & ORS. para None [1.00]",
+    "PIONEER URBAN LAND AND INFRASTRUCTURE LIMITED & ANR. v. UNIO para 7 [0.99]",
+    "COMMITTEE OF CREDITORS OF ESSAR STEEL INDIA LIMITED THROUGH  para 56 [0.99]",
+    "M/S HPCL BIO-FUELS LTD. v. M/S SHAHAJI BHANUDAS BHAD para 102 [0.98]",
+    "MANISH KUMAR v. UNION OF INDIA AND ANOTHER para 15 [0.97]"
+   ]
+  },
+  {
+   "id": "A44",
+   "search_text": "Can I file a consumer complaint against a doctor for poor treatment? (consumer protection against professional negligence, medical malpractice and consumer rights, redressal of grievances against service providers)",
+   "case_seconds": 3.51,
+   "case": {
+    "hit@5": false,
+    "hit@10": true,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "mrr": 0.1111111111111111,
+    "ndcg@10": 0.3010299956639812
+   },
+   "case_top": [
+    "JACOB MATHEW v. STATE OF PUNJAB AND ANR. para 5 [0.88]",
+    "KUMUD LALL v. SURESH CHANDRA ROY (DEAD) THROUGH LRS AND OTHE para 65 [0.90]",
+    "V. KISHAN RAO v. NIKHIL SUPER SPECIALITY HOSPITAL & ANOTHER. para 11 [0.88]",
+    "M/S. SPRING MEADOWS HOSPITAL ANO ANR. v. HARJOL AHULWALIA TH para 5 [0.87]",
+    "SAVITA GARG v. THE DIRECTOR, NATIONAL HEART INSTITUTE para None [0.86]"
+   ]
+  },
+  {
+   "id": "A45",
+   "search_text": "How is compensation calculated when a patient dies because of a doctor's negligence? (compensation for death due to medical negligence, damages for wrongful death caused by negligence, medical malpractice and compensation for loss of life)",
+   "case_seconds": 3.56,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "DR. BALRAM PRASAD v. DR. KUNAL SAHA & ORS. para 29 [0.96]",
+    "DR. SURESH GUPTA v. GOVT. OF N.C.T. OF DELHI AND ANR. para 3 [0.74]",
+    "JYOTI DEVI v. SUKET HOSPITAL & ORS. para 12 [0.65]",
+    "SHODA DEVI v. DDU/RIPON HOSPITAL SHIMLA AND ORS. para 8 [0.60]",
+    "CANARA BANK v. KAVITA CHOWDHARY para 49 [0.48]"
+   ]
+  },
+  {
+   "id": "A46",
+   "search_text": "Can temporary government employees demand to be made permanent after working for many years? (permanent employment after long service, rights of temporary government employees, conversion of temporary to permanent status)",
+   "case_seconds": 3.43,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "SECRETARY, STATE OF KARNATAKA AND ORS. v. UMADEVI AND ORS. para 7 [0.99]",
+    "MAHARASHTRA STATE COOPERATIVE COTTAN GROWERS' MARKETING FEDE para 21 [0.95]",
+    "STATE OF RAJASTHAN & ORS. v. DAYA LAL & ORS. para 8 [0.94]",
+    "KENDRIYA VIDYALAYA SANGATHAN & ORS. v. L.V. SUBRAMANYESWARA  para 5 [0.94]",
+    "RAJKARAN SINGH & ORS. v. UNION OF INDIA & ORS. para 30 [0.94]"
+   ]
+  },
+  {
+   "id": "A47",
+   "search_text": "Can a government employee be dismissed without any departmental inquiry? (dismissal without inquiry, grounds for termination without investigation, procedural fairness in disciplinary action)",
+   "case_seconds": 3.07,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 1.0
+   },
+   "case_top": [
+    "UNION OF INDIA AND ANOTHER v. TULSIRAM PATEL AND OTHERS para 10 [0.93]",
+    "UNION OF INDIA & ORS. ETC. v. PROHLAD GUHA ETC. para 3 [0.98]",
+    "DIVISIONAL PERSONNEL OFFICER, SOUTHERN RAILWAY & ANR. v. T.  para None [0.98]",
+    "UNION OF INDIA AND ANR. v. M.M. SHARMA para 4 [0.98]",
+    "AJIT KUMAR v. STATE OF JHARKHAND & ORS. para 5 [0.96]"
+   ]
+  },
+  {
+   "id": "A48",
+   "search_text": "Can the government award a tender arbitrarily, and can I challenge it? (arbitrary award of tender and judicial review, challenge to arbitrary tender award, judicial scrutiny of tender award process)",
+   "case_seconds": 3.21,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.3333333333333333,
+    "recall@10": 0.6666666666666666,
+    "precision@5": 0.2,
+    "mrr": 1.0,
+    "ndcg@10": 0.6049306994552042
+   },
+   "case_top": [
+    "RAMANA DAYARAM SHETTY v. THE INTERNATIONAL AIRPORT AUTHORITY para None [0.96]",
+    "TATA CELLULAR v. UNION OF INDIA para 9 [0.91]",
+    "M/S. PURAVANKARA PROJECTS LTD. v. M/S. HOTEL VENUS INTERNATI para 16 [0.99]",
+    "JAIPUR VIDYUT VITRAN NIGAM LTD. & ORS. v. MB POWER (MADHYA P para 102 [0.99]",
+    "NOBLE RESOURCES LTD. v. STATE OF ORISSA AND ANR para 3 [0.98]"
+   ]
+  },
+  {
+   "id": "A49",
+   "search_text": "Does the polluter pays principle apply in India? (liability of polluter for environmental damage, compensation for environmental harm, financial responsibility for pollution)",
+   "case_seconds": 3.09,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.4,
+    "mrr": 1.0,
+    "ndcg@10": 0.8395700624665824
+   },
+   "case_top": [
+    "VELLORE CITIZENS WELFARE FORUM v. UNION OF INDIA AND ORS. para 7 [0.98]",
+    "INDIAN COUNCIL FOR ENVIRO-LEGAL ACTION v. UNION OF INDIA para None [0.98]",
+    "M.C. MEHTA v. KAMAL NATH AND ORS. para 11 [0.98]",
+    "DELHI POLLUTION CONTROL COMMITTEE v. LODHI PROPERTY CO. LTD. para 22 [1.00]",
+    "RESEARCH FOUNDATION FOR SCIENCE TECHNOLOGY AND NATURAL RESOU para None [1.00]"
+   ]
+  },
+  {
+   "id": "A50",
+   "search_text": "Is it legal to arrange my business to pay less tax? (tax evasion, illegal avoidance of tax liability, unlawful reduction of tax payable)",
+   "case_seconds": 2.83,
+   "case": {
+    "hit@5": true,
+    "hit@10": true,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "mrr": 0.25,
+    "ndcg@10": 0.2640681225725909
+   },
+   "case_top": [
+    "UNION OF INDIA AND ANR. v. AZADI BACHAO ANDOLAN AND ANR. para 24 [0.81]",
+    "MC DOWELL & COMPANY LIMITED v. THE COMMERCIAL TAX OFFICER para 3 [0.73]",
+    "THE AUTHORITY FOR ADVANCE RULINGS (INCOME TAX) AND OTHERS v. para 12 [0.76]",
+    "VODAFONE INTERNATIONAL HOLDINGS B.V. v. UNION OF INDIA & ANR para 5 [0.51]",
+    "COMMISSIONER OF INCOME-TAX, MADRAS v. SJVAKASI MATCH EXPORT  para None [0.66]"
+   ]
+  }
+ ]
+}

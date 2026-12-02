@@ -1,6 +1,7 @@
 """Opposing Counsel attacks the draft.
 
-Model: for each point, name who it is limited to, then say whether it fits this person and question.
+Model: for each point, name who it is limited to, say whether this person fits that limit (yes / maybe / no),
+       then label it. Code: "wrong situation" stands only when the person does not fit (step 6, 2026-12-02).
 Code : what the draft left out - provisos in the cited sections, and time limits or punishments the
        person asked about that no point mentions.
 Nothing is deleted. Objected points are moved to their own list so the person can judge.
@@ -13,18 +14,90 @@ from jallad_brain import ask_model
 
 ITEM = {"type": "object", "properties": {
     "number": {"type": "integer"}, "limit": {"type": "string", "maxLength": 100},
+    "fits": {"type": "string", "enum": ["yes", "maybe", "no"]},
     "label": {"type": "string", "enum": ["answers", "related", "wrong_situation", "off_topic"]}},
-    "required": ["number", "limit", "label"]}
+    "required": ["number", "limit", "fits", "label"]}
 SCHEMA = {"type": "object", "properties": {"verdicts": {"type": "array", "items": ITEM}}, "required": ["verdicts"]}
 
-SYSTEM = ("You are Opposing Counsel, attacking a draft answer to the QUESTION. First, for each point, write in "
-          "'limit' who or what the point is restricted to (for example: only people not yet arrested; only prisoners "
-          "serving life; only the media), or 'none'. Then label it:\n"
-          "answers = directly helps answer the question;\nrelated = useful background for this person;\n"
-          "wrong_situation = its limit does not match what the question describes;\n"
-          "off_topic = about something not asked.")
+# 2026-12-02 (step 6): the model called correct points "wrong_situation" when their limit MATCHED the question
+# (arrest of a woman for "can police arrest a woman at night", default bail for "no chargesheet after 100 days"),
+# and when the point stated its own condition ("if the offence is punishable with ten years ..."). It now says
+# first whether the person fits the limit ("fits"), and only "no" can make a "wrong_situation" objection.
+SYSTEM = ("You are Opposing Counsel, checking each point of a draft answer against the QUESTION.\n"
+          "1. 'limit': who or what the point is restricted to (for example: only people not yet arrested; only "
+          "prisoners serving life; only the media; only Tamil Nadu), or 'none'.\n"
+          "2. 'fits': does the person in the QUESTION fall within that limit?\n"
+          "yes = the question's person or situation is the one the limit names (a point on arresting women, for a "
+          "question on arresting a woman), or the limit is 'none';\n"
+          "maybe = the limit is a detail of the case the question does not give and the person may well meet (how "
+          "serious the offence is, how much time has passed, what the court or police did, whether a condition "
+          "applies). A point that states its own condition ('if ...', 'unless ...', 'for offences punishable "
+          "with ...') is 'maybe' when the question does not say;\n"
+          "no = the question's own facts put the person outside the limit (the question says he was already "
+          "arrested and the point is only for people not yet arrested; the person is a man and the point is only "
+          "for women), or the limit is a special role, status, "
+          "place or relationship (public servant, carrier, banker, child marriage, one State, a foreign country) "
+          "that the question gives no sign of. A point about the law of another country is 'no' for a question "
+          "about India.\n"
+          "Read the question's facts with ordinary legal sense before you say 'no': a sixteen-year-old is a child "
+          "in law, a tenant renting a flat is a lessee, theft is an offence against property.\n"
+          "3. 'label':\nanswers = directly helps answer the question;\nrelated = useful background for this person;\n"
+          "wrong_situation = 'fits' is no;\noff_topic = about a different legal question than the one asked, even "
+          "if the point is true and its limit fits ('fits' is only about the limit).\n"
+          "A court judgment that states the rule the question asks about answers it.")
 OBJECTIONS = {"wrong_situation": "it is for a different kind of person or situation",
-              "off_topic": "it does not answer your question"}
+              "off_topic": "it does not answer your question",
+              "foreign": "it is about the law of other countries, not India"}
+
+# A point that reports other countries' law (a judgment's survey of foreign law, not its holding). The model gave
+# such points "fits: yes" (limit "none"), so code catches them, unless the question itself asks about foreign law.
+FOREIGN_POINT = re.compile(
+    r"\b(several|other|many|some|various|certain) (other )?(countries|nations|jurisdictions)\b|\bforeign (countries|"
+    r"jurisdictions|law)\b|\b(in|of) (britain|england|the united kingdom|the uk|the united states|the u\.s\.|america|"
+    r"canada|australia)\b|\b(american|u\.s\.|british|english) (constitution|law|courts?|statute)", re.IGNORECASE)
+FOREIGN_ASKED = re.compile(r"\b(abroad|foreign|other countries|international|amendment|miranda|united kingdom|uk|"
+                           r"england|britain|british|united states|usa|u\.s\.|america|american|canada|australia|"
+                           r"pakistan|bangladesh|nepal|uae|dubai|singapore)\b", re.IGNORECASE)
+
+
+def about_foreign_law(point, question):
+    """True when the point reports other countries' law and the question does not ask about any foreign law."""
+    return bool(FOREIGN_POINT.search(point)) and not FOREIGN_ASKED.search(question)
+
+
+FILLER = {"only", "people", "persons", "person", "those", "who", "whom", "which", "with", "that", "have", "been",
+          "under", "where", "when", "from", "into", "their", "they", "them", "some", "such", "case", "cases", "none"}
+UNDER_18 = re.compile(r"\b(1[0-7]|[1-9])[- ]?(years?|yrs?)[- ]?old\b|\b(minor|juvenile|child|son|daughter) (aged|of) "
+                      r"(1[0-7]|[1-9])\b", re.IGNORECASE)
+ACCUSED = re.compile(r"\b(charged|accused|arrested|booked|caught|committed|FIR)\b", re.IGNORECASE)
+
+
+def limit_in_question(limit, question):
+    """True when every significant word of the point's limit is in the question itself ("a woman" for "Can police
+    arrest a woman at night?"): then the point is about the very person the question names. A stated age under 18
+    counts as "child / minor / juvenile"."""
+    words = {w for w in re.findall(r"[a-z]{4,}", (limit or "").lower()) if w not in FILLER}
+    if not words:
+        return False
+    asked = {w[:5] for w in re.findall(r"[a-z]{4,}", question.lower())}
+    if UNDER_18.search(question):
+        asked |= {"child", "minor", "juven"}
+        if ACCUSED.search(question):          # the law's own words for a child accused of an offence
+            asked |= {"confl", "found", "alleg"}
+    return all(w[:5] in asked for w in words)
+
+
+def objection(verdict, question=""):
+    """One model verdict -> the objection ("" for none). "wrong_situation" stands only when the model also said the
+    person does not fit the point's limit (its own "fits: yes / maybe" contradicts the label), and the limit is not
+    simply the person the question names (step 6)."""
+    if not verdict:
+        return ""
+    label = verdict.get("label")
+    if label == "wrong_situation" and (verdict.get("fits") in ("yes", "maybe")
+                                       or limit_in_question(verdict.get("limit"), question)):
+        return ""
+    return OBJECTIONS.get(label, "")
 
 
 def judge(question, points):
@@ -34,10 +107,10 @@ def judge(question, points):
     reply = ask_model(SYSTEM, f"QUESTION: {question}\n\nPOINTS:\n{listing}", SCHEMA, agent="OPPOSING")
     if reply is None:
         return [None] * len(points)
-    # Note: "limit: none" with "wrong_situation" looks self-contradictory, but the model uses it for "not relevant"
-    # and is mostly right then (test_opposing_counsel.py lost 4 catches when it was ignored), so it is kept.
-    found = {v["number"]: v["label"] for v in reply["verdicts"]}
-    return [OBJECTIONS.get(found.get(i), "") for i in range(1, len(points) + 1)]
+    found = {v.get("number"): v for v in reply["verdicts"]}
+    return [objection(found.get(i), question)
+            or (OBJECTIONS["foreign"] if about_foreign_law(point, question) else "")
+            for i, (_, point) in enumerate(points, 1)]
 
 
 # ------------------------------------------------------------------ what did the draft leave out? (code)

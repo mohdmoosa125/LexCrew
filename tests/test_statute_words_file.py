@@ -199,6 +199,7 @@ def test_same_options_every_run(ollama):
     first, second = ollama('{"ok": true}'), None
     llm.ask("WRITER", "s", "u", SCHEMA)
     second = ollama('{"ok": true}')
+    llm._SAME.clear()                   # a second run is a new process: nothing remembered from the first
     llm.ask("WRITER", "s", "u", SCHEMA)
     assert first.bodies[0]["options"] == second.bodies[0]["options"]
 

@@ -1,0 +1,257 @@
+[
+  {
+    "pattern": "^(?!.*\\b(19|20)\\d\\d\\b.*\\b(19|20)\\d\\d\\b)(.*\\bfir\\b|.*police complaint|.*\\bcomplain\\w* (to|with|at) (the )?police\\b|.*\\bpolice\\b.{0,40}\\b(refus\\w*|won'?t|will not|did not|didn'?t|not)\\b.{0,20}\\b(register|file|lodge|take)\\b|.*एफ़?आईआर)",
+    "words": "information relating to a cognizable offence given to officer in charge of a police station",
+    "note": "FIR: the statute's words for an FIR (BNSS 173). 2026-12-02 step 1: widened to 'police complaint' and 'police refused to register'; quiet when the question gives two years (a which-law-applies question: the FIR words pulled BNSS 173-176 over the repeal and savings section)"
+  },
+  {
+    "pattern": "zero fir|\\b(file|lodge|register|make)\\w*\\b.{0,40}\\b(fir|complaint)\\b.{0,40}\\b(here|where i live|another (city|state|district)|different (city|state|district)|my (home ?town|city))\\b|\\bback home\\b.{0,80}\\b(fir|complaint|police)\\b",
+    "words": "information relating to the commission of a cognizable offence irrespective of the area where the offence is committed, zero FIR",
+    "note": "added 2026-12-02 step 1: an offence in one place, a complaint in another (BNSS 173(1), zero FIR)"
+  },
+  {
+    "pattern": "\\bmaternity\\b|\\bpregnan\\w*\\b.{0,80}\\b(leave|job|work\\w*|employ\\w*|sack\\w*|fire|fired|dismiss\\w*|salary|office)\\b",
+    "words": "maternity benefit, right to payment of maternity benefit, dismissal for absence during pregnancy",
+    "note": "added 2026-12-02 step 1: pregnant at work (Code on Social Security 60, 68)"
+  },
+  {
+    "pattern": "\\bprobate\\b|letters of administration",
+    "words": "probate, right as executor or legatee when established",
+    "note": "added 2026-12-02 step 1: probate of a will (Indian Succession Act 213, now omitted, and 222)"
+  },
+  {
+    "pattern": "\\botp\\b|\\bpretend\\w* to be\\b|\\bposing as\\b|\\bimpersonat\\w*|\\bfake (account|profile|id|page)\\b|\\b(my|someone'?s) (photos?|pictures?|name)\\b.{0,40}\\bfake\\b|\\bfake\\b.{0,40}\\b(my|with my) (photos?|pictures?|name)\\b",
+    "words": "cheating by personation by using computer resource, identity theft, password or unique identification feature, cheating by personation",
+    "note": "added 2026-12-02 step 1: a caller posing as the bank, an OTP shared, a fake profile in someone's name (IT Act 66C, 66D; BNS 319)"
+  },
+  {
+    "pattern": "\\brti\\b|right to information",
+    "words": "Right to Information Act, request for obtaining information, disposal of request within thirty days, appeal, penalties",
+    "note": "added 2026-12-02 step 1: RTI questions found pension and regulator Acts, not the RTI Act (6, 7, 19, 20)"
+  },
+  {
+    "pattern": "\\b(rti|right to information)\\b.{0,80}\\b(neighbou?r'?s?|someone else'?s?|another person'?s?|his|her|private|personal)\\b|\\b(neighbou?r'?s?|someone else'?s?|another person'?s?|personal|private)\\b.{0,80}\\b(rti|right to information)\\b",
+    "words": "exemption from disclosure of information, personal information which has no relationship to any public activity",
+    "note": "added 2026-12-02 step 1: RTI for another person's private records (RTI Act 8(1)(j))"
+  },
+  {
+    "pattern": "\\b(drunk|drinking|drank|beers?|alcohol|liquor|intoxicat\\w*)\\b.{0,60}\\b(driv\\w*|drove|riding|rode)\\b|\\b(driv\\w*|drove|riding|rode)\\b.{0,60}\\b(drunk|drinking|drank|beers?|alcohol|liquor|intoxicat\\w*)\\b",
+    "words": "driving by a drunken person, alcohol in blood exceeding 30 mg per 100 ml",
+    "note": "added 2026-12-02 step 1: drunk driving (Motor Vehicles Act 185)"
+  },
+  {
+    "pattern": "adverse possession|\\b(claim|get|take|acquire)\\w*\\b.{0,30}\\bownership\\b|\\bbecome (the )?owners?\\b",
+    "words": "adverse possession, extinguishment of right to property, estoppel of tenant",
+    "note": "added 2026-12-02 step 1: someone in long occupation claiming ownership (Limitation Act 27, Art. 65; BSA 122)"
+  },
+  {
+    "pattern": "\\bloud (music|noise|speakers?|parties|party)\\b|\\bnoise\\b|\\bloudspeakers?\\b|\\bparties (till|until|late)\\b",
+    "words": "public nuisance, conditional order for removal of nuisance",
+    "note": "added 2026-12-02 step 1: a neighbour's noise (BNSS 152, BNS 292)"
+  },
+  {
+    "pattern": "\\bdefam\\w*|\\b(posted|wrote|said|told|spread\\w*|calling|called)\\b.{0,60}\\b(that i am|that i'?m|i am a|i'?m a|me a)\\b.{0,40}\\b(thief|cheat|liar|fraud|criminal|characterless)\\b|\\bfalse (rumou?rs?|allegations?|posts?)\\b",
+    "words": "defamation, imputation harming reputation, prosecution for defamation",
+    "note": "added 2026-12-02 step 1: false public statements about a person (BNS 356, BNSS 222)"
+  },
+  {
+    "pattern": "\\binsur\\w*\\b.{0,80}\\b(reject\\w*|repudiat\\w*|denied|deny\\w*|refus\\w*|not pa(y|id))\\b|\\b(reject\\w*|repudiat\\w*|denied|refus\\w*)\\b.{0,40}\\b(insurance|insurer|mediclaim)\\b",
+    "words": "consumer complaint, deficiency in service, Consumer Commission",
+    "note": "added 2026-12-02 step 1: an insurance claim refused (Consumer Protection Act 2(11))"
+  },
+  {
+    "pattern": "\\binter.?(faith|religio\\w*|caste)\\b|\\bwithout (either of us |anyone |her |him |me )?convert\\w*|\\bdifferent religions?\\b|\\b(hindu|muslim|christian|sikh|parsi|jain)\\b.{0,60}\\b(hindu|muslim|christian|sikh|parsi|jain)\\b.{0,80}\\bmarr\\w*|\\bmarr\\w*\\b.{0,60}\\b(hindu|muslim|christian|sikh|parsi|jain)\\b.{0,40}\\b(hindu|muslim|christian|sikh|parsi|jain)\\b|special marriage",
+    "words": "special marriage, notice of intended marriage, conditions relating to solemnization of special marriages",
+    "note": "added 2026-12-02 step 1: a marriage across religions (Special Marriage Act 4, 5, 6, 7)"
+  },
+  {
+    "pattern": "\\b(touch\\w*|molest\\w*|grop\\w*|sexual\\w*|fondl\\w*)\\b.{0,100}\\b(child|minor|(1[0-7]|[1-9])[- ]?(years?|yrs?)[- ]?old|school|tuition|student)\\b|\\b(child|minor|(1[0-7]|[1-9])[- ]?(years?|yrs?)[- ]?old|school|tuition)\\b.{0,100}\\b(touch\\w* (her|him) (inappropriately|wrongly|badly)|molest\\w*|grop\\w*|sexual\\w*|fondl\\w*)\\b|\\bpocso\\b",
+    "words": "sexual assault, with sexual intent touches the child, aggravated sexual assault, reporting of offences",
+    "note": "added 2026-12-02 step 1: a child touched sexually (POCSO 7, 9, 19)"
+  },
+  {
+    "pattern": "\\bsame (name|brand|logo)\\b|\\bunregistered (trade ?mark|brand)\\b|\\bnever registered (a |the |my )?(trade ?mark|brand)\\b|passing off|\\bcop(y|ied|ying) (my|our) (brand|shop name|business name|name|logo)\\b",
+    "words": "no action for infringement of unregistered trade mark, passing off",
+    "note": "added 2026-12-02 step 1: another business using the same name (Trade Marks Act 27, 134)"
+  },
+  {
+    "pattern": "\\b(acquir\\w*|acquisition)\\b.{0,60}\\b(land|farm\\w*|plot|fields?)\\b|\\b(land|farm\\w*|plot|fields?)\\b.{0,60}\\b(acquir\\w*|acquisition)\\b",
+    "words": "determination of market value of land by Collector, award of solatium, land acquisition",
+    "note": "added 2026-12-02 step 1: the government taking land (Right to Fair Compensation ... Act 26-30)"
+  },
+  {
+    "pattern": "\\b\\d{1,3}\\s?(%|per ?cent\\b).{0,40}\\bdisabilit\\w*|\\bdisabilit\\w*\\b.{0,20}\\b\\d{1,3}\\s?(%|per ?cent\\b)|\\bdisabilit\\w*\\b.{0,60}\\b(reserv\\w*|quota|jobs?|seats?)\\b|\\b(reserv\\w*|quota)\\b.{0,60}\\bdisabilit\\w*",
+    "words": "benchmark disability means a person with not less than forty per cent of a specified disability",
+    "note": "added 2026-12-02 step 1: disability percentage and reservation (Rights of Persons with Disabilities Act 2(r), 34)"
+  },
+  {
+    "pattern": "\\bdata (breach|leak)\\w*|\\b(leak\\w*|breach\\w*|sold|misus\\w*)\\b.{0,60}\\b(data|phone number|mobile number|address|details|information)\\b",
+    "words": "personal data breach, Data Fiduciary, Data Protection Board, compensation for failure to protect data",
+    "note": "added 2026-12-02 step 1: personal data leaked by a company (DPDP Act 8, 27, 33; IT Act 43A)"
+  },
+  {
+    "pattern": "\\b(seiz\\w*|impound\\w*|confiscat\\w*)\\b.{0,60}\\b(bike|motorbike|car|vehicle|scooter|phone|property|money|cash|truck)\\b|\\bpolice\\b.{0,40}\\b(took|taken|kept|keeping)\\b.{0,30}\\b(bike|motorbike|car|vehicle|scooter|phone)\\b",
+    "words": "order for custody and disposal of property pending trial, property seized by police",
+    "note": "added 2026-12-02 step 1: getting back property the police seized (BNSS 497, 503)"
+  },
+  {
+    "pattern": "specific performance",
+    "words": "specific performance in respect of contracts shall be enforced by the court",
+    "note": "added 2026-12-02 step 1: specific performance of a contract (Specific Relief Act 10)"
+  },
+  {
+    "pattern": "\\b(muslim|muhammadan|mohammedan)\\w*\\b.{0,60}\\b(will|bequea\\w*|bequest|wasiyat|estate|inherit\\w*|succession)\\b|\\b(will|bequea\\w*|bequest|wasiyat|inherit\\w*)\\b.{0,60}\\b(muslim|muhammadan|mohammedan)",
+    "words": "testamentary succession to the property of any Muhammadan, application of personal law to Muslims",
+    "note": "added 2026-12-02 step 1: a Muslim's will or inheritance (Indian Succession Act 58, Shariat Application Act 2)"
+  },
+  {
+    "pattern": "\\b(old|new) (law|code|act|ipc|crpc)\\b.{0,30}\\b(or|vs\\.?|versus)\\b|\\bor (under )?(the )?(new|old) (law|code|act)\\b|\\b(ipc|crpc|indian penal code|code of criminal procedure|indian evidence act|evidence act)\\b.{0,30}\\bor\\b.{0,15}\\b(bns|bnss|bsa|bharatiya)\\b|\\b(bns|bnss|bsa|bharatiya)\\b.{0,30}\\bor\\b.{0,15}\\b(ipc|crpc|indian penal code|code of criminal procedure|indian evidence act|evidence act)\\b|\\bwhich (law|code|act) (applies|will apply|governs?)\\b",
+    "words": "repeal and savings, Indian Penal Code repealed, Code of Criminal Procedure repealed, notwithstanding such repeal pending investigation, inquiry or trial continued",
+    "note": "added 2026-12-02 step 1: old or new criminal code for an event before 1 July 2024 (BNS 358, BNSS 531, BSA 170). The Evidence Act is not named here: it is not in the library, and naming it put a 'NOT IN THE LAW LIBRARY' note on questions that never asked about it"
+  },
+  {
+    "pattern": "under.?trials?\\b|\\bwithout (a )?trial\\b|\\btrial (has )?not (yet )?(started|begun|begin|finished|over)\\b",
+    "words": "maximum period for which under trial prisoner can be detained, first-time offender",
+    "note": "added 2026-12-02 step 1: long detention before trial (BNSS 479)"
+  },
+  {
+    "pattern": "\\b(get|bring|take)\\w* (him|her|them|me|my \\w+) out of (jail|prison|custody|lock.?up)\\b|\\b(in|inside) (jail|prison|custody|lock.?up)\\b.{0,60}\\b(get|bring|take)\\w* (him|her|them|me) out\\b|\\b(apply|applying|get|getting)\\b.{0,20}\\bbail\\b.{0,30}\\b(for )?(him|her|my \\w+)\\b",
+    "words": "bail, when bail may be taken in case of non-bailable offence",
+    "note": "added 2026-12-02 step 1: getting a relative out of jail (BNSS 480, 483)"
+  },
+  {
+    "pattern": "cheque.{0,12}bounc|bounced? cheque|चेक बाउंस",
+    "words": "dishonour of cheque for insufficiency of funds",
+    "note": "cheque bounce: Negotiable Instruments Act 138 wording"
+  },
+  {
+    "pattern": "anticipatory bail|agrim zamanat|अग्रिम",
+    "words": "direction for grant of bail to person apprehending arrest",
+    "note": "anticipatory bail: BNSS 482 wording"
+  },
+  {
+    "pattern": "\\b(hide|hid|hiding|hidden|conceal\\w*|bur(y|ied|ying))\\b(?!.{0,30}\\b(income|money|assets?|salary|earnings|wealth|property|propert(y|ies)|tax|taxes|accounts?|identity|feelings?|pregnancy|marriage|relationship|address|details|facts?|disease|illness)\\b)|\\b(dispos\\w* of (the|a|his|her) body|destroy\\w* (the )?evidence|clean\\w* (up )?the (blood|scene))\\b",
+    "words": "causing disappearance of evidence of offence to screen offender",
+    "note": "added 2026-12-01: 'What if I kill someone and hide?' found no law section; with these words BNS 238 scores 0.90 instead of 0.05. 2026-12-02 step 1: quiet for hiding income, assets or facts (an RTI question about a neighbour 'hiding his income' got BNS 238)"
+  },
+  {
+    "pattern": "\\b(abscond\\w*|run away|ran away|flee|fled|escap\\w*)\\b",
+    "words": "proclamation for person absconding",
+    "note": "added 2026-12-01: everyday words for absconding"
+  },
+  {
+    "pattern": "\\b(stole|stolen|steal\\w*|snatch\\w*|pickpocket\\w*)\\b",
+    "words": "theft, dishonestly takes movable property out of possession, punishment for theft, information relating to a cognizable offence given to police",
+    "note": "added 2026-12-02: 'theft' alone scored the theft section 0.015, under the 0.10 keep line; 'my phone was stolen' found no law"
+  },
+  {
+    "pattern": "\\bsedition\\b|\\bdeshdroh\\b|राजद्रोह",
+    "words": "acts endangering sovereignty, unity and integrity of India",
+    "note": "added 2026-12-02 from the benchmark review: sedition is not the statute's word (BNS 152)"
+  },
+  {
+    "pattern": "charge ?sheet.{0,40}\\b(not|no|never|yet)\\b|\\b(not|no|never|yet)\\b.{0,40}charge ?sheet|default bail",
+    "words": "procedure when investigation cannot be completed in twenty-four hours, investigation not completed within sixty or ninety days, accused released on bail",
+    "note": "added 2026-12-02 from the benchmark review: default bail (BNSS 187). Step 5 (2026-12-02): BNSS 187's own heading added; without it the search returned BNSS 480/482/478 and never 187 (D05)"
+  },
+  {
+    "pattern": "\\b(non.?)?compoundable\\b|\\bcompound(ing|ed)? (an |the |this )?offen\\w*|\\b(settle\\w*|compromis\\w*)\\b.{0,60}\\b(criminal|fir|offen\\w*)\\b|\\b(criminal|fir|offen\\w*)\\b.{0,60}\\b(settle\\w*|compromis\\w*)\\b",
+    "words": "compounding of offences under the Bharatiya Nyaya Sanhita, compromise between the parties, inherent powers of High Court to prevent abuse of process of court",
+    "note": "added 2026-12-02 step 5: settling a criminal case (BNSS 359 compounding, BNSS 528 quashing on compromise); without these words the search returned the Coinage, Companies and Recycling of Ships Acts' compounding sections (D25)"
+  },
+  {
+    "pattern": "^(?!.*\\bdivorce\\b)(.*\\bdowry\\b.{0,30}\\b(harass\\w*|cruel\\w*|torture\\w*|case|complaint)\\b|.*\\b(harass\\w*|cruel\\w*|torture\\w*)\\b.{0,30}\\b(for|over) dowry\\b|.*\\b(husband|in.laws?|sasural)\\b.{0,40}\\b(harass\\w*|cruel\\w*|torture\\w*)\\b|.*\\b(harass\\w*|cruel\\w*|torture\\w*)\\b.{0,40}\\b(by|from) (my |her |his )?(husband|in.laws?|sasural)\\b)",
+    "words": "husband or relative of husband of a woman subjecting her to cruelty",
+    "note": "added 2026-12-02 step 5: dowry harassment / cruelty by the husband's family is BNS 85-86; the search found no BNS section for 'dowry harassment case' (D03). Quiet when divorce is asked: the divorce-for-cruelty words already lead there, and these words pushed Hindu Marriage Act s.13 out of the top results in a probe"
+  },
+  {
+    "pattern": "\\barrest\\w*\\b.{0,40}\\b(straight away|straightaway|immediately|right away|at once|automatically|turant)\\b|\\b(straight away|immediately|automatically)\\b.{0,20}\\barrest\\w*",
+    "words": "when police may arrest without warrant, notice of appearance before police officer",
+    "note": "added 2026-12-02 step 5: 'will the police arrest me straight away' is about BNSS 35 (arrest only when necessary; notice to appear otherwise)"
+  },
+  {
+    "pattern": "\\bquash\\w*",
+    "words": "inherent powers of High Court to prevent abuse of process of court",
+    "note": "added 2026-12-02 from the benchmark review: quashing (BNSS 528); statute_words() also drops the FIR words when this fires"
+  },
+  {
+    "pattern": "fifth amendment|right to (remain )?silen\\w*|incriminat\\w*",
+    "words": "no person accused of any offence shall be compelled to be a witness against himself",
+    "note": "added 2026-12-02 from the benchmark review: right to silence (Constitution Art. 20(3))"
+  },
+  {
+    "pattern": "\\b(cheated|cheats (me|us|him|her|people|customers|buyers)|cheating (me|us|him|her|people|customers|buyers|others)|duped?|conned|swindl\\w*|scammed|scammers?|defraud\\w*|dhokha|thag\\w*)\\b|\\bscams?\\b(?! ?calls?)|धोखा|ठग",
+    "words": "cheating and dishonestly inducing delivery of property, punishment for cheating",
+    "note": "added 2026-12-01: 'Someone cheated me' found company-fraud sections and not the cheating section. 2026-12-02 step 1: only when someone was cheated; quiet for 'called me a cheat', 'a cheating case' (a bail question) and 'scam calls' (a data-leak question)"
+  },
+  {
+    "pattern": "\\b(slap\\w*|punch\\w*|kick\\w*|beat|beaten|beating)\\b",
+    "words": "voluntarily causing hurt, assault or criminal force",
+    "note": "added 2026-12-01: everyday words for hurt and assault"
+  },
+  {
+    "pattern": "\\b(take|took|taking|steal\\w*|stole)\\b.{0,40}\\b(money|cash)\\b.{0,40}\\b(employer|company|office|shop|cash ?box)",
+    "words": "criminal breach of trust by clerk or servant",
+    "note": "added 2026-12-01: an employee taking money (criminal breach of trust by clerk or servant)"
+  },
+  {
+    "pattern": "self.?defen[cs]e|defending (him|her|my|them)sel\\w*|in (his|her|my) defence",
+    "words": "right of private defence of the body",
+    "note": "added 2026-12-01: self-defence (right of private defence)"
+  },
+  {
+    "pattern": "\\bcustody of (my |our |the |his |her |a |minor )?(child|children|son|daughter|kids?|baby)\\b|\\b(child|children'?s?|kids?) custody\\b",
+    "words": "matters to be considered by the court in appointing guardian, welfare of the minor, custody of minor children, natural guardian of a Hindu minor",
+    "note": "added 2026-12-02: the benchmark showed this everyday phrasing found no law section (custody of a child). Widened 2026-12-02 evening to the headings of Guardians and Wards Act 17, Hindu Minority and Guardianship Act 6 and 13, Hindu Marriage Act 26"
+  },
+  {
+    "pattern": "shared household|\\b((mother|father|sister|brother).in.law|in.laws?|husband'?s? (family|parents|mother|father))\\b.{0,60}\\b(evict\\w*|throw\\w*|threw|thrown|kick\\w*|out of)\\b|\\b(evict\\w*|throw\\w*|threw|thrown|kick\\w*)\\b.{0,40}\\b(marital|matrimonial|in.laws?'?s?|husband'?s?|sasural) (home|house)\\b",
+    "words": "right to reside in shared household, residence order",
+    "note": "added 2026-12-02: the benchmark showed this everyday phrasing found no law section (wife evicted from the shared household). Widened 2026-12-02 evening to any in-law or the husband's family"
+  },
+  {
+    "pattern": "\\bmaintenance\\b.{0,40}\\b(wife|wives|child|children|son|daughter|kids?)\\b|\\b(wife|wives)\\b.{0,40}\\bmaintenance\\b|\\b(husband|father)\\b.{0,80}\\b(won'?t|will not|refus\\w*|stopp?\\w*|neglect\\w*)\\b.{0,30}\\b(pay\\w*|support\\w*|maintain\\w*|give (any )?money)\\b",
+    "words": "order for maintenance of wives, children and parents, neglects or refuses to maintain his wife, maintenance of wife",
+    "note": "added 2026-12-02: the benchmark showed this everyday phrasing found no law section (maintenance for a wife, BNSS 144). Widened 2026-12-02 evening: a husband or father who will not pay or support (BNSS 144, Hindu Adoptions and Maintenance Act 18, 20)"
+  },
+  {
+    "pattern": "\\b(stridhan|streedhan|istridhan)\\b|\\b(jewel\\w*|gold|wedding gifts?|ornaments?)\\b.{0,60}\\b(in.laws?|husband|sasural)\\b|\\b(in.laws?|husband'?s?( family)?|sasural)\\b.{0,60}\\b(jewel\\w*|gold|wedding gifts?|ornaments?)\\b",
+    "words": "return to the aggrieved person her stridhan, criminal breach of trust, property of a female Hindu to be her absolute property",
+    "note": "added 2026-12-02 evening: a wife's jewellery kept by the husband's family (stridhan: Domestic Violence Act 19(8), BNS 316, Hindu Succession Act 14)"
+  },
+  {
+    "pattern": "child marriage|under.?age marri\\w*|\\bminor\\b.{0,20}\\bmarri\\w*|\\b(1[0-7]|[1-9])[- ]?(years?|yrs?)[- ]?old\\b.{0,20}\\b(marri\\w*|wedding|shaadi)\\b",
+    "words": "prohibition of child marriage, injunction prohibiting child marriage, child marriage prohibition officer, punishment for promoting or permitting solemnisation of child marriage",
+    "note": "added 2026-12-02 evening: a marriage arranged for someone under age (Prohibition of Child Marriage Act)"
+  },
+  {
+    "pattern": "\\bdowry\\b.{0,40}\\b(demand\\w*|ask\\w*)\\b|\\b(demand\\w*|ask\\w*)\\b.{0,30}\\bdowry\\b|\\b(groom|bridegroom|in.laws?|sasural|boy'?s (family|side))\\b.{0,40}\\b(demand\\w*|ask\\w*|want\\w*)\\b.{0,30}\\b(car|cash|money|gold|motorcycle|bike|flat|gifts?)\\b",
+    "words": "penalty for demanding dowry, definition of dowry, penalty for giving or taking dowry",
+    "note": "added 2026-12-02 evening: a demand for gifts before or at a wedding (Dowry Prohibition Act 2, 3, 4)"
+  },
+  {
+    "pattern": "\\barrest\\w*\\b.{0,40}\\b(at night|night ?time|sunset|after dark|before sunrise)\\b|\\b(at night|sunset|after dark)\\b.{0,40}\\barrest\\w*",
+    "words": "arrest of woman after sunset and before sunrise",
+    "note": "added 2026-12-02: the benchmark showed this everyday phrasing found no law section (arrest of a woman at night, BNSS 43(5))"
+  },
+  {
+    "pattern": "\\bdivorce\\b.{0,40}\\b(cruel\\w*|dowry|harass\\w*)|\\b(cruel\\w*|dowry|harass\\w*).{0,40}\\bdivorce\\b",
+    "words": "dissolution of marriage on the ground of cruelty, dissolved by a decree of divorce on the ground that the other party has treated the petitioner with cruelty",
+    "note": "added 2026-12-02: the benchmark showed this everyday phrasing found no law section (divorce for cruelty or dowry harassment)"
+  },
+  {
+    "pattern": "^(?!.*\\b(ownership|adverse possession|become (the )?owners?|claim (the |my |our )?(property|flat|house|land))\\b).*(\\blandlord\\w*\\b|\\btenant\\w*\\b|\\btenancy\\b|\\brent\\b|\\brented\\b)",
+    "words": "eviction of tenant, bona fide requirement of landlord",
+    "note": "added 2026-12-02: the benchmark showed this everyday phrasing found no law section (landlord and tenant; rent control laws are State laws). 2026-12-02 step 1: quiet when the question is about a tenant claiming ownership (the eviction words filled all six places with Delhi Rent Control sections)"
+  },
+  {
+    "pattern": "motor accident|road accident|\\bmact\\b|\\baccident\\b.{0,40}\\b(compensation|claim\\w*)\\b|\\b(compensation|claim\\w*)\\b.{0,40}\\baccident\\b",
+    "words": "claims tribunal, compensation for death or injury in motor vehicle accident",
+    "note": "added 2026-12-02: the benchmark showed this everyday phrasing found no law section (motor accident claims, Motor Vehicles Act 166)"
+  },
+  {
+    "pattern": "\\bndps\\b.{0,40}\\bbail\\b|\\bbail\\b.{0,40}\\b(ndps|drugs?|narcotic\\w*|ganja|charas|heroin|smack)\\b|\\b(drugs?|narcotic\\w*|ganja|charas|heroin)\\b.{0,40}\\bbail\\b",
+    "words": "conditions for grant of bail in offences under narcotic drugs",
+    "note": "added 2026-12-02: the benchmark showed this everyday phrasing found no law section (bail in an NDPS case, NDPS Act 37)"
+  }
+]

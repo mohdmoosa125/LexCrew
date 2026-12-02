@@ -151,8 +151,23 @@
   },
   {
     "pattern": "charge ?sheet.{0,40}\\b(not|no|never|yet)\\b|\\b(not|no|never|yet)\\b.{0,40}charge ?sheet|default bail",
-    "words": "investigation not completed within sixty or ninety days, accused released on bail",
-    "note": "added 2026-12-02 from the benchmark review: default bail (BNSS 187)"
+    "words": "procedure when investigation cannot be completed in twenty-four hours, investigation not completed within sixty or ninety days, accused released on bail",
+    "note": "added 2026-12-02 from the benchmark review: default bail (BNSS 187). Step 5 (2026-12-02): BNSS 187's own heading added; without it the search returned BNSS 480/482/478 and never 187 (D05)"
+  },
+  {
+    "pattern": "\\b(non.?)?compoundable\\b|\\bcompound(ing|ed)? (an |the |this )?offen\\w*|\\b(settle\\w*|compromis\\w*)\\b.{0,60}\\b(criminal|fir|offen\\w*)\\b|\\b(criminal|fir|offen\\w*)\\b.{0,60}\\b(settle\\w*|compromis\\w*)\\b",
+    "words": "compounding of offences under the Bharatiya Nyaya Sanhita, compromise between the parties, inherent powers of High Court to prevent abuse of process of court",
+    "note": "added 2026-12-02 step 5: settling a criminal case (BNSS 359 compounding, BNSS 528 quashing on compromise); without these words the search returned the Coinage, Companies and Recycling of Ships Acts' compounding sections (D25)"
+  },
+  {
+    "pattern": "^(?!.*\\bdivorce\\b)(.*\\bdowry\\b.{0,30}\\b(harass\\w*|cruel\\w*|torture\\w*|case|complaint)\\b|.*\\b(harass\\w*|cruel\\w*|torture\\w*)\\b.{0,30}\\b(for|over) dowry\\b|.*\\b(husband|in.laws?|sasural)\\b.{0,40}\\b(harass\\w*|cruel\\w*|torture\\w*)\\b|.*\\b(harass\\w*|cruel\\w*|torture\\w*)\\b.{0,40}\\b(by|from) (my |her |his )?(husband|in.laws?|sasural)\\b)",
+    "words": "husband or relative of husband of a woman subjecting her to cruelty",
+    "note": "added 2026-12-02 step 5: dowry harassment / cruelty by the husband's family is BNS 85-86; the search found no BNS section for 'dowry harassment case' (D03). Quiet when divorce is asked: the divorce-for-cruelty words already lead there, and these words pushed Hindu Marriage Act s.13 out of the top results in a probe"
+  },
+  {
+    "pattern": "\\barrest\\w*\\b.{0,40}\\b(straight away|straightaway|immediately|right away|at once|automatically|turant)\\b|\\b(straight away|immediately|automatically)\\b.{0,20}\\barrest\\w*",
+    "words": "when police may arrest without warrant, notice of appearance before police officer",
+    "note": "added 2026-12-02 step 5: 'will the police arrest me straight away' is about BNSS 35 (arrest only when necessary; notice to appear otherwise)"
   },
   {
     "pattern": "\\bquash\\w*",

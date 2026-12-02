@@ -348,7 +348,7 @@ def test_scribe_writes_the_limitation_into_the_notes(monkeypatch):
             "source": "Some Act, 1881, section 138", "heading": "Dishonour", "type": "law", "notes": []}
     monkeypatch.setattr(answer_writer, "view", lambda s: {"points": [], "figures": [], "conditions": [],
                                                           "may_not_answer": False, "set_aside": [], "rejected": {}})
-    monkeypatch.setattr(answer_writer, "facts_of", lambda checked: [fact])
+    monkeypatch.setattr(answer_writer, "facts_of", lambda checked, *_: [fact])
     monkeypatch.setattr(answer_writer, "ask_model", lambda *a, **k: None)
     monkeypatch.setattr(answer_writer, "answers_question", lambda q, a: "compensation" not in q)
     written = answer_writer.rewrite({"case_file": {"question": "q", "parts": ["What punishment can I face?",

@@ -215,7 +215,9 @@ class Researchers:
 
     def __init__(self):
         self.law = wiring.build_runtime("full", wiring.load_settings())
-        library = aws_judgments.AllJudgments if aws_judgments.ready() else JudgmentSearch
+        import npu_search                   # question vectors on the NPU when present; off: LEXCREW_NPU_SEARCH=0
+        npu_search.apply(self.law)          # before the judgment search copies embed_query
+        library =aws_judgments.AllJudgments if aws_judgments.ready() else JudgmentSearch
         self.judgments = library(embed_query=self.law.embedder.embed_query, rerank=self.law.reranker.rerank)
         self.gpu = threading.Lock()         # both researchers run together but share one graphics card
         self.meta = MetadataFilter()        # inactive unless LEXCREW_STORE_META names the store's chunk file

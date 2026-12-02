@@ -30,6 +30,12 @@ Developer's automatic checks and Claude's grading, not a lawyer's. Same question
 | claude_writer_mcp_multisearch_new74 | 61 | 12 | 1 |
 | step3_before_blind | 4 | 6 | 2 |
 | step3_after_blind | 3 | 8 | 1 |
+| step4_citeproof_before_blind_54 | 32 | 22 | 0 |
+| step4_citeproof_after_blind_54 (reverted) | 31 | 21 | 2 |
+| step5_nexus_before_blind_54 | 29 | 24 | 1 |
+| step5_nexus_after_blind_54 (kept) | 30 | 21 | 3 |
+| step6_counterpoint_before_blind_54 | 30 | 19 | 5 |
+| step6_counterpoint_after_blind_54 (kept) | 37 | 13 | 4 |
 
 # Grading notes: claude_writer
 

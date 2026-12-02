@@ -226,13 +226,33 @@ def score(item, state, asked_back, seconds):
         "coverage": (state.get("written") or {}).get("coverage") or [],
         "parts": (state.get("case_file") or {}).get("parts") or [],
         "evidence_dropped": len(((state.get("draft") or {}).get("left_out")) or []),
+        # why each was left out: by design (a party's argument, an overruled judgment) or lost (no reading room)
+        "evidence_left_out": [x.get("why", "")[:80] for x in ((state.get("draft") or {}).get("left_out")) or []],
+        "model_calls_reused": llm.REUSED["calls"],
         "repairs": state.get("repairs", 0),
         "repair_history": [{k: h.get(k) for k in ("id", "stage", "outcome", "new_id")}
                            for h in ((state.get("draft") or {}).get("history") or [])],
         "claim_statuses": [{"id": c.get("id"), "status": c.get("status")} for bucket in ("passed", "rejected", "unavailable")
                            for c in (state.get("verification") or {}).get(bucket, [])],
         "short_from": (state.get("written") or {}).get("short_from"),
+        # verified points Scribe did not use, each with its reason (step 9: never a silent drop)
+        "scribe_left_out": [{"source": x.get("source", "")[:90], "why": x.get("why", "")[:120]}
+                            for x in (state.get("written") or {}).get("left_out") or []],
     }
+
+
+def capture(item, state):
+    """EVAL_CAPTURE=<file.jsonl>: keep Scribe's exact input (the checked points) and output, so another writer can
+    be compared on the SAME verified points (step 9 model comparison). Off unless the variable is set."""
+    path = os.environ.get("EVAL_CAPTURE")
+    if not path or not state.get("verification"):
+        return
+    case = state.get("case_file") or {}
+    row = {"id": item["id"], "q": item["q"], "understood": case.get("understood"), "parts": case.get("parts") or [],
+           "warnings": state.get("warnings") or [], "checked": analysis.view(state),
+           "written": state.get("written") or {}}
+    with open(path, "a", encoding="utf-8") as out:
+        out.write(json.dumps(row, ensure_ascii=False, default=str) + "\n")
 
 
 def main():
@@ -263,6 +283,7 @@ def main():
             r["agents"] = list(RUN_STEPS)
             r["checks"] = handoff_checks(state)
             r["trace"] = tracing.save(tracing.build(tracing.new_id(), item["q"], state, RUN_STEPS, started)).stem
+            capture(item, state)
         except Exception as error:                                     # one failure must not stop the run
             r = {"id": item["id"], "q": item["q"], "error": repr(error)}
         r.update(run=run, model=model_calls(started), gpu_peak_mib=gpu.peak(started),

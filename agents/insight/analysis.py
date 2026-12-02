@@ -475,29 +475,11 @@ misleading_without_it: true if a person relying on the statement could be misled
 reason: at most 20 words."""
 
 
-MISSING_STOP = set("a an the that this these those it its is are was were be been being of to in on at by for from "
-                   "with as or and not no any only also statement point source leaves out omits omitted mention "
-                   "mentions mentioned says said does do can could may must shall should which who whom whose "
-                   "if unless when where".split())
-
-
-def already_said(missing, point):
-    """True when what the checker calls 'left out' is already in the point (most of its words are there).
-    The model sometimes 'misses' the very condition the point states (H03 2026-12-02: 'leaves out: ... unless
-    made in the immediate presence of a Magistrate' for a point that says exactly that)."""
-    stems = lambda text: {w[:5] for w in re.findall(r"[a-z0-9]+", plain(text)) if w not in MISSING_STOP and len(w) > 2}
-    want = stems(missing)
-    return len(want) >= 3 and len(want & stems(point)) >= 0.85 * len(want)
-
-
-def support_verdict(reply, point=""):
+def support_verdict(reply):
     """(passes?, why not, status) from CiteProof's reply. A true point that only leaves out detail passes; one
-    that leaves out a condition, exception or limit does not, and says what to add (so Insight can repair it).
-    A 'left out' part that the point already states is not left out (`already_said`)."""
+    that leaves out a condition, exception or limit does not, and says what to add (so Insight can repair it)."""
     verdict, missing = reply["verdict"], reply["missing"].strip()
     if verdict == "supported" or (verdict == "partially_supported" and not reply["misleading_without_it"]):
-        return True, "", "SUPPORTED"
-    if verdict == "partially_supported" and point and already_said(missing, point):
         return True, "", "SUPPORTED"
     if verdict == "partially_supported":
         return False, "it leaves out something a person needs: " + (missing or reply["reason"]), "PARTIALLY_SUPPORTED"
@@ -529,11 +511,9 @@ HOLDING_SCHEMA = {"type": "object", "properties": {
     "answers": {"type": "boolean"}, "reason": REASON}, "required": ["kind", "answers", "reason"]}
 HOLDING_SYSTEM = """You check one point taken from an Indian court judgment before it is shown to a person.
 Read the PASSAGE and decide what the QUOTED WORDS are:
- rule = the court ITSELF states the law or principle that it applies or lays down. This includes directions or
-        guidelines the court lays down for the authorities (often numbered (1), (2) ...), and the court restating
-        in its own words a settled rule of law, or a rule of an earlier judgment, that it accepts and applies;
+ rule = the court ITSELF states the law or principle that it applies or lays down;
  description = the court describes facts, history, foreign or older law, a religious practice, or what another
-               court, authority or report said without adopting it, or copies out the words of a statute;
+               court, authority or report said;
  argument = what a party or counsel argued;
  this_case_only = an order or finding about these particular parties (for example "the appeal is allowed",
                "the High Court erred", "the accused is acquitted");
@@ -581,9 +561,6 @@ def fit_check(question, point, source):
                           HOLDING_SCHEMA, agent="CITATION")
         if reply is None:
             return UNAVAILABLE
-        if reply["kind"] == "description" and role_of_quote(source["text"], point["quote"]) == "holding":
-            reply = {**reply, "kind": "rule"}   # the sentence carries the court's own holding words ("we hold",
-            # "it is well settled"): the model's "describing" was wrong (D.K. Basu's directions, 2026-12-02)
         if reply["kind"] != "rule":
             return {"description": "the judgment is only describing something here, not stating its own rule",
                     "argument": "the words are a party's argument, not the court's decision",
@@ -707,7 +684,7 @@ def check_claim(claim, evidence, question=""):
                                         f"STATEMENT: {claim['point']}", SUPPORT_SCHEMA, agent="CITATION")
     if verdict is None:
         return None, UNAVAILABLE
-    passes, why, _ = support_verdict(verdict, claim["point"])
+    passes, why, _ = support_verdict(verdict)
     if not passes:
         return None, why
     missing = topic_not_in_source(question, claim["point"], source)
@@ -736,16 +713,8 @@ COMMON = set("about after against allowed answer before being between can could 
              # grammar and general legal words of a question, never the topic itself (2026-12-02)
              "valid validly invalid legal legally illegal illegally lawful lawfully unlawful unlawfully legality "
              "right courts police policeman permitted permission possible matter happens action actions "
-             "cases case's law's laws "
-             # the people in a person's story and plain verbs: the point says "your friend" or "when deciding"
-             # because the question did, not to add a topic (L11 "friend": 4 correct BNS s.101 points rejected in
-             # 3 rounds; H11 "deciding", L07 "during", H05 "mother"-in-law; 2026-12-02 benchmark)
-             "friend friends mother father brother sister daughter cousin uncle neighbour neighbor colleague "
-             "during decide decides deciding decided".split())
+             "cases case's law's laws".split())
 COMMON_STEMS = {w[:5] for w in COMMON if len(w) >= 5}
-# everyday words and the words a statute uses for them, for the topic check only
-EVERYDAY_WORDS = {"throw": ("evict", "exclu", "remov", "dispo"), "kicke": ("evict", "exclu", "remov", "dispo"),
-                  "priso": ("convi", "custo", "accus", "impri"), "jaile": ("impri", "custo", "deten")}
 
 
 try:                                    # everyday word -> the statute's own words (agents/nexus/statute_words.json)
@@ -778,8 +747,7 @@ def topic_not_in_source(question, point, source):
     have = {w[:5] for w in re.findall(r"[a-z]{5,}", where)}
     asked = {w[:5] for w in re.findall(r"[a-z]{5,}", plain(question)) if w not in COMMON} - COMMON_STEMS
     for word in re.findall(r"[a-z]{5,}", plain(point)):
-        if word not in COMMON and word[:5] in asked and word[:5] not in have and not statute_synonym_in(word, have) \
-                and not any(s in have for s in EVERYDAY_WORDS.get(word[:5], ())):
+        if word not in COMMON and word[:5] in asked and word[:5] not in have and not statute_synonym_in(word, have):
             return f'"{word}"'
     return ""
 
@@ -890,7 +858,8 @@ def view(state):
         if source.get("coarse"):
             notes.append("Paragraph number may be coarse; check the page.")
         points.append({"summary": item.get("point"), "quote": quote, "source": source["name"],
-                       "heading": source["heading"], "page": source["page"], "type": source["kind"], "notes": notes})
+                       "heading": source["heading"], "page": source["page"], "type": source["kind"], "notes": notes,
+                       "leading_for": source.get("leading_for") or ""})
 
     reasons = [r["why"].split(":")[0] for r in checked["rejected"]]
     return {

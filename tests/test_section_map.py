@@ -196,7 +196,7 @@ def test_short_answer_leads_with_the_table_sentence(table, monkeypatch):
     fact = _fact([])
     monkeypatch.setattr(answer_writer, "view", lambda s: {"points": [], "figures": [], "conditions": False,
                                                           "may_not_answer": False})
-    monkeypatch.setattr(answer_writer, "facts_of", lambda c: [fact])
+    monkeypatch.setattr(answer_writer, "facts_of", lambda c, *_: [fact])
     monkeypatch.setattr(answer_writer, "one_point", lambda f: (point["title"], point["text"], False))
     monkeypatch.setattr(answer_writer, "short_answer", lambda *a: (point["text"], False, "model"))
     monkeypatch.setattr(answer_writer, "answers_question", lambda *a: True)
@@ -221,7 +221,7 @@ def test_short_answer_leads_with_the_table_sentence(table, monkeypatch):
 
 def test_table_only_answer_when_no_point_passed(table, monkeypatch):
     monkeypatch.setattr(answer_writer, "view", lambda s: {"points": [], "figures": []})
-    monkeypatch.setattr(answer_writer, "facts_of", lambda c: [])
+    monkeypatch.setattr(answer_writer, "facts_of", lambda c, *_: [])
     monkeypatch.setattr(answer_writer, "checking_was_down", lambda s: False)
     ask = {"facts": ["Which section of the BNS is 420 IPC now?"], "question": "Which section of the BNS is 420 IPC now?"}
     written = answer_writer.rewrite({"case_file": ask})

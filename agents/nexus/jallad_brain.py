@@ -87,6 +87,9 @@ MONTHS = {m: i for i, m in enumerate(
     "january february march april may june july august september october november december".split(), 1)}
 RECENT = (r"\b(today|yesterday|last (night|week|month)|this (week|month)|(?:\d+ )?days? ago|(?:\d+ )?weeks? ago|aaj|kal|parso|"
           r"abhi|pichle (hafte|mahine)|din pehle|hafte pehle|mahine pehle)\b|आज|कल|पिछले (हफ्ते|महीने)")
+NUMBER_WORDS = {"a": 1, "an": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7,
+                "eight": 8, "nine": 9, "ten": 10, "ek": 1, "do": 2, "teen": 3, "char": 4, "paanch": 5}
+AGO = (r"\b(\d{1,2}|" + "|".join(NUMBER_WORDS) + r") (years?|months?|saal|mahine|mahina) (ago|pehle|pahle)\b")
 
 
 def find_date(text, answering=False):
@@ -103,6 +106,13 @@ def find_date(text, answering=False):
     if found:
         number = next(i for name, i in MONTHS.items() if name.startswith(found[2][:3]))
         return date(int(found[3]), number, min(int(found[1] or 1), 28)), found[0]
+    found = re.search(AGO, low)
+    if found:                   # "3 years ago" is before 1 July 2024: the old codes may apply (step 5, 2026-12-02)
+        count = int(found[1]) if found[1].isdigit() else NUMBER_WORDS[found[1]]
+        months = count * (1 if found[2].startswith(("month", "mahin")) else 12)
+        today = date.today()
+        year, month = divmod(today.year * 12 + today.month - 1 - months, 12)
+        return date(year, month + 1, min(today.day, 28)), found[0]
     found = re.search(RECENT, low)
     if found:
         return date.today(), found[0]
@@ -197,7 +207,9 @@ def statute_words(text):
 
 # "what if I kill ...", "what happens to me", "how many years": the person wants the punishment too. Without these
 # words the search found what murder IS (BNS 101) but not its punishment (BNS 103), and the answer left it out.
-CONSEQUENCE = re.compile(r"\bwhat (if|happens|will happen)\b|\bpunish\w*|\bsentence\w*|\bjail\b|\bprison\b|"
+# "death penalty" too (step 5, 2026-12-02: "When can a court give the death penalty for murder?" found BNS 101 and
+# 105 but not BNS 103, the section that gives the death penalty).
+CONSEQUENCE = re.compile(r"\bwhat (if|happens|will happen)\b|\bpunish\w*|\bsentence\w*|\bpenalt\w*|\bjail\b|\bprison\b|"
                          r"\bhow (many|long)\b|\bwill (i|he|she|they|my)\b.{0,30}\b(get|go|be)\b|\bconsequence\w*|\bsaza\b")
 
 
@@ -298,20 +310,45 @@ PARTS_SCHEMA = {"type": "object", "properties": {
     "parts": {"type": "array", "maxItems": 4, "items": {"type": "string", "maxLength": 140}}}, "required": ["parts"]}
 PARTS_SYSTEM = """Split the QUESTION into the separate things the person asks, at most 4.
 Write each part as a short question in the person's own words. If the person asks only one thing, give one part.
-Do not add any law, section number, fact, advice or answer. Do not split one question into its details."""
+Do not add any law, section number, fact, advice or answer. Do not split one question into its details.
+A fact the person tells ("My father died in 2010", "I lived with him for five years") or a condition ("even if
+the offence is not compoundable") is part of the question it belongs to, never a part of its own."""
+
+# Step 5 (2026-12-02): the model made facts and conditions into parts ("My father died in 2010.", "I lived with my
+# partner for five years without marriage.", "Is the offence not compoundable?" from "... even if the offence is
+# not compoundable?"). Insight was then told to "cover" a fact, and a condition was asked as a question of its own.
+QUESTION_START = re.compile(r"^(can|could|is|are|am|was|were|do|does|did|will|would|shall|should|must|may|might|has|"
+                            r"have|had|what|who|whom|whose|when|where|why|how|which|whether|kya|kaun|kaise|kab|kitna|"
+                            r"kitni|kyun|kahan)\b", re.IGNORECASE)
+CONDITION = re.compile(r"\b(?:even if|even though|although|though|unless|whether or not)\b([^?.;]*)", re.IGNORECASE)
+PART_FILLER = {"is", "are", "am", "was", "were", "be", "the", "a", "an", "not", "it", "this", "that", "if", "can",
+               "do", "does", "did", "will", "would", "what", "my", "i", "me", "of", "to", "in", "and", "or"}
+
+
+def is_question(part):
+    """A part is a question when it ends with '?' or starts like one; a told fact is not."""
+    return part.rstrip().endswith("?") or bool(QUESTION_START.search(part.strip()))
+
+
+def only_a_condition(part, english):
+    """The part only repeats a condition of the question ("even if X" -> "Is X?")."""
+    words = set(re.findall(r"[a-z]+", part.casefold())) - PART_FILLER
+    return bool(words) and any(words <= set(re.findall(r"[a-z]+", m[1].casefold())) for m in CONDITION.finditer(english))
 
 
 def question_parts(english, allowed):
     """The separate questions inside one message ("what punishment can I face AND can the court order
     compensation?"), so that no part is skipped silently later. [] when there is only one, or the model
-    cannot be asked, or a part adds a law or number the person never wrote (code checks that)."""
+    cannot be asked, or a part adds a law or number the person never wrote (code checks that). A told fact
+    or a repeated condition is not a part (code checks that too)."""
     if not re.search(r"\band\b|\bor\b|\balso\b|[?,;].*\S", english, re.IGNORECASE):
         return []
     reply = ask_model(PARTS_SYSTEM, f"QUESTION: {english}", PARTS_SCHEMA)
     parts = []
     for part in (reply or {}).get("parts", []):
         part = " ".join(str(part).split())
-        if len(part.split()) >= 3 and not adds_law(allowed, part) and part.casefold() not in {p.casefold() for p in parts}:
+        if (len(part.split()) >= 3 and not adds_law(allowed, part) and is_question(part)
+                and not only_a_condition(part, english) and part.casefold() not in {p.casefold() for p in parts}):
             parts.append(part)
     return parts if len(parts) > 1 else []
 
@@ -532,6 +569,14 @@ def validate(case_file, result):
             kept.append(hit)
         else:
             doubtful.append({**hit, "why": "Jallad judged it off-subject: " + verdict["reason"]})
+    # The fit check asks whether an ACT is limited to another subject. When another section of the same Act was
+    # kept, the Act is on the question's subject, so the model's "off-subject" for its other sections is not
+    # trusted (step 5, 2026-12-02: 27 of 65 removals in the 54-question runs were of this kind, e.g. the Domestic
+    # Violence Act's definition of "shared household" for a question about the shared household, and a Public
+    # Premises Act section rejected "because it requires notice before eviction" for a notice question).
+    kept_acts = {h.get("act") for h in kept if h.get("act")}
+    kept += [{key: value for key, value in hit.items() if key != "why"} for hit in doubtful if hit["act"] in kept_acts]
+    doubtful = [hit for hit in doubtful if hit["act"] not in kept_acts]
     notes = list(result.get("notes", [])) + notes_extra
     if doubtful and not kept:           # it would have removed everything: do not trust that
         kept = [{key: value for key, value in hit.items() if key != "why"} for hit in doubtful]
