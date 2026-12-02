@@ -4,6 +4,8 @@ Model: for each point, name who it is limited to, then say whether it fits this 
 Code : what the draft left out - provisos in the cited sections, and time limits or punishments the
        person asked about that no point mentions.
 Nothing is deleted. Objected points are moved to their own list so the person can judge.
+Objections are final. (2026-12-02: an advisory mode was tried and reverted: blind grading showed it kept
+wrong-law points, H03/H07.)
 """
 import re
 

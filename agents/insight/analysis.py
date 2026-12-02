@@ -11,6 +11,66 @@ import re
 from jallad_brain import ask_model
 from step3_judgment_search import ARGUMENT, role_of_quote
 
+try:                                    # is a judgment still good law? (core/judgment_standing.py; reads only)
+    import judgment_standing
+except Exception:                       # analysis works without it
+    judgment_standing = None
+_section_map = None
+
+
+def section_map():
+    """core/section_map.py (old IPC / CrPC / Evidence Act sections -> new ones), or None when it is not there."""
+    global _section_map
+    if _section_map is None:
+        try:
+            import section_map as module
+            _section_map = module
+        except Exception:
+            return None
+    return _section_map
+
+
+def standing(source_file):
+    """What later judgments or a person said about this judgment (None when nothing is known)."""
+    try:
+        return judgment_standing.standing_of(judgment_standing.case_id_of(source_file)) if judgment_standing else None
+    except Exception:
+        return None
+
+
+STRONG_DEFAULT = ("near-identical", "close")
+
+
+def _strong(module, m):
+    """Only a near-identical or close match may be told to the person ("376D IPC is now BNS 68" was a weak row)."""
+    strong = getattr(module, "STRONG", STRONG_DEFAULT) or STRONG_DEFAULT
+    return isinstance(m, dict) and m.get("relation") in strong
+
+
+def now_is(act, section):
+    """The new code's section for an old IPC / CrPC / Evidence Act section (strong matches only), or None."""
+    try:
+        module = section_map()
+        m = module.now_is(act, section) if module and act and section else None
+        return m if _strong(module, m) else None
+    except Exception:
+        return None
+
+
+def mapped_in(text, most=2):
+    """The old sections named in this text with what they are now (at most `most`, each new section once)."""
+    try:
+        module = section_map()
+        found = (module.mapped_in(text) or []) if module and text else []
+    except Exception:
+        return []
+    out, seen = [], set()
+    for m in found:
+        if _strong(module, m) and m.get("note") and m["note"] not in seen:
+            seen.add(m["note"])
+            out.append(m)
+    return out[:most]
+
 STRONG_LAW = 0.30           # a section scoring below this (and not named by the person) is only a weak match
 # Every source the researchers kept reaches Insight (there used to be a cut at 4 Acts and 4 judgments, which
 # silently dropped the 5th and 6th). What is limited is the TEXT, by a budget shared fairly between sources, so
@@ -18,13 +78,15 @@ STRONG_LAW = 0.30           # a section scoring below this (and not named by the
 LAW_BUDGET, CASE_BUDGET = 20000, 7000
 LAW_CHARS, CASE_CHARS = 6000, 1600        # the most any one source may take
 MIN_QUOTE = 25
-MAX_CLAIMS = 6              # was 5; 8 was too slow on qwen2.5:14b (7 minutes per answer, 2026-12-01)
+MAX_CLAIMS = 6              # was 5; 8 was too slow on qwen2.5:14b (7 minutes per answer, 2026-12-01).
+                            # 8 was tried again on 2026-12-02 and reverted (blind grading: worse answers)
 
 
 # ------------------------------------------------------------------ the sources
 
 def fair_shares(lengths, budget, most):
-    """How many characters each source may use: short ones in full, the long ones share what is left equally."""
+    """How many characters each source may use: short ones in full, the long ones share what is left equally.
+    (A score-priority split was tried on 2026-12-02 and reverted: blind grading showed it harmed answers.)"""
     allowed = [min(n, most) for n in lengths]
     while sum(allowed) > budget:
         top = max(allowed)
@@ -34,6 +96,35 @@ def fair_shares(lengths, budget, most):
             break
         allowed = [min(a, level) for a in allowed]
     return allowed
+
+
+def _law_rooms(laws):
+    return fair_shares([len(h["text"]) for h in laws], LAW_BUDGET, LAW_CHARS)
+
+
+def _case_rooms(usable):
+    return fair_shares([len(h["text"]) for h in usable], CASE_BUDGET, CASE_CHARS)
+
+
+def _case_rank(h):
+    """legal_score (relevance plus the leading-case bonus) when the search gave one, else the plain score."""
+    value = h.get("legal_score") if h.get("legal_score") is not None else h.get("score")
+    try:
+        return float(value or 0)
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def _usable_cases(state):
+    """Judgments Insight may use, best first by legal score (step 3, 2026-12-02: the leading case is C1, not C4)."""
+    usable = [h for h in state["case_result"]["hits"] if not h.get("looks_like_argument") and not _never(h)]
+    return sorted(usable, key=_case_rank, reverse=True)
+
+
+def _ordered_laws(state):
+    case = state.get("case_file") or {}
+    asked = " ".join([case.get("question", ""), case.get("understood", "")])
+    return sorted(state["legal_result"]["hits"], key=lambda h: not main_section(h.get("heading"), asked)), asked
 
 
 def main_section(heading, asked):
@@ -47,11 +138,9 @@ def evidence_of(state):
     """The only text Analysis may use. One structured record per source, kept through every later agent:
     id (label), kind, name, heading, page, paragraph, text, score, and what gives it authority."""
     found = {}
-    laws = state["legal_result"]["hits"]
-    case = state.get("case_file") or {}
-    asked = " ".join([case.get("question", ""), case.get("understood", "")])
-    laws = sorted(laws, key=lambda h: not main_section(h.get("heading"), asked))      # the general rule first
-    for number, (h, room) in enumerate(zip(laws, fair_shares([len(h["text"]) for h in laws], LAW_BUDGET, LAW_CHARS)), 1):
+    laws, asked = _ordered_laws(state)                                                 # the general rule first
+    kept = [(h, room) for h, room in zip(laws, _law_rooms(laws)) if room or not h["text"]]   # 0 = left out (listed)
+    for number, (h, room) in enumerate(kept, 1):
         found[f"L{number}"] = {
             "id": f"L{number}", "kind": "law",
             "name": f"{h['act']}, section {h['section']}" if h.get("section") else h["act"],
@@ -63,10 +152,11 @@ def evidence_of(state):
             "strong": h.get("score", 0) >= STRONG_LAW or h.get("exact_reference", False) or h.get("named_act", False),
             "authority": {"type": "Act", "replaced": h.get("replaced", False),
                           "named_by_person": bool(h.get("exact_reference") or h.get("named_act"))},
+            "now": now_is(h.get("act"), h.get("section")) if h.get("replaced") else None,
         }
-    usable = [h for h in state["case_result"]["hits"] if not h.get("looks_like_argument")]
-    shares = fair_shares([len(h["text"]) for h in usable], CASE_BUDGET, CASE_CHARS)
-    for number, (h, room) in enumerate(zip(usable, shares), 1):
+    usable = _usable_cases(state)
+    kept = [(h, room) for h, room in zip(usable, _case_rooms(usable)) if room or not h["text"]]
+    for number, (h, room) in enumerate(kept, 1):
         para = f"paragraph {h['paragraph']}" if h["paragraph"] is not None else "unnumbered text"
         found[f"C{number}"] = {
             "id": f"C{number}", "kind": "case",
@@ -75,21 +165,46 @@ def evidence_of(state):
             "segments": h.get("segments", []), "score": h.get("score"), "origin": h.get("origin", "pdf"),
             "citation": h.get("citation"), "date": h.get("date"), "file": h.get("source_file"),
             "coarse": not h["paragraph_reliable"], "cited_by": h.get("cited_by", 0),
-            "leading_for": h.get("leading_for", ""),
+            "leading_for": h.get("leading_for", ""), "legal_score": h.get("legal_score"),
             "shortened": len(h["text"]) > room,
             "role": h.get("role", ""), "has_holding": h.get("has_holding", False),
             "argument_share": h.get("argument_share", 0),
             "authority": {"type": "judgment", "court": h.get("court", "Supreme Court of India"), "date": h.get("date"),
                           "followed_by": h.get("cited_by", 0)},
+            "standing": standing(h.get("source_file")),
         }
     return found
 
 
+def _never(hit):
+    """A judgment a person (or the chatbot's overruled list) marked overruled: never relied on."""
+    s = standing(hit.get("source_file"))
+    return bool(s and s.get("action") == "hide")
+
+
 def sources_left_out(state):
     """Retrieved sources that Insight does not get, each with the reason: nothing is dropped silently."""
-    return [{"name": f"{h.get('title') or h.get('source_file')} para {h.get('paragraph')}", "score": h.get("score"),
-             "why": "the passage is mostly a party's argument, not the court's view"}
-            for h in state["case_result"]["hits"] if h.get("looks_like_argument")]
+    out = []
+    for h in state["case_result"]["hits"]:
+        name = f"{h.get('title') or h.get('source_file')} para {h.get('paragraph')}"
+        if h.get("looks_like_argument"):
+            out.append({"name": name, "score": h.get("score"),
+                        "why": "the passage is mostly a party's argument, not the court's view"})
+        elif _never(h):
+            out.append({"name": name, "score": h.get("score"),
+                        "why": "marked overruled: " + standing(h.get("source_file"))["note"]})
+    no_room = "no room left in the reading budget after higher-scored sources"
+    laws, _ = _ordered_laws(state)
+    for h, room in zip(laws, _law_rooms(laws)):
+        if not room and h["text"]:
+            name = f"{h.get('act')}, section {h.get('section')}" if h.get("section") else f"{h.get('act')}"
+            out.append({"name": name, "score": h.get("score"), "why": no_room})
+    usable = _usable_cases(state)
+    for h, room in zip(usable, _case_rooms(usable)):
+        if not room and h["text"]:
+            out.append({"name": f"{h.get('title') or h.get('source_file')} para {h.get('paragraph')}",
+                        "score": h.get("score"), "why": no_room})
+    return out
 
 
 def source_blocks(evidence):
@@ -97,7 +212,13 @@ def source_blocks(evidence):
     for label, e in evidence.items():
         note = " [this law began AFTER the event date]" if e.get("newer") else ""
         if e.get("replaced"):
-            note += " [REPEALED: replaced on 1 July 2024 by the new criminal codes; say so if you use it]"
+            now = e.get("now") or {}
+            same = (f"; the same rule is now {now['new_short']} section {now['new_section']}"
+                    if now.get("new_short") and now.get("new_section") else "")
+            note += f" [REPEALED: replaced on 1 July 2024 by the new criminal codes{same}; say so if you use it]"
+        if (e.get("standing") or {}).get("note"):
+            note += (f" [LATER JUDGMENTS: {e['standing']['note']} Do not present this judgment's rule as "
+                     "current law.]")
         if e.get("main"):
             note += " [MAIN SECTION: the general rule for what was asked. Use it first]"
         if e["kind"] == "law" and not e.get("strong"):
@@ -105,7 +226,7 @@ def source_blocks(evidence):
         if e.get("cited_by"):
             note += f" [LEADING CASE: followed by {e['cited_by']} of the other judgments found]"
         if e.get("leading_for"):
-            note += f" [LEADING AUTHORITY on {e['leading_for']} (checked list)]"
+            note += f" [LEADING CASE on {e['leading_for']}: the Supreme Court's settled rule on this topic]"
         if e.get("has_holding"):
             note += " [THE COURT'S OWN RULING is in this passage]"
         elif e.get("role") in ("facts", "procedural history"):
@@ -126,7 +247,7 @@ ANALYSIS_SCHEMA = {"type": "object", "properties": {
 
 ANALYSIS_SYSTEM = """You are the Legal Analysis agent of an Indian legal help desk.
 Answer the QUESTION using only the SOURCES. Do not use anything you remember.
-Give up to 6 claims, the most useful first. Be thorough: where the SOURCES say it, give separate claims for
+Give up to """ + str(MAX_CLAIMS) + """ claims, the most useful first. Be thorough: where the SOURCES say it, give separate claims for
 what the rule is, who it applies to, the punishment or consequence, the conditions and exceptions, the time
 limits, and the steps the person can take. Never invent a claim to fill the list. For each claim:
  source: the label of ONE source, such as L1 or C2.
@@ -143,6 +264,10 @@ Rules:
   for example, a rule about extradited fugitives does not answer a question about sentencing for murder.
 - A source marked WEAK MATCH probably does not fit; use it only if it plainly answers the question.
 - A source marked LEADING CASE is a judgment that the other judgments follow; prefer its words.
+- A C source marked THE COURT'S OWN RULING or LEADING CASE states a rule the courts apply. When it adds what the
+  sections do not say (a condition, a limit, how long relief lasts, guidelines the police or courts must follow),
+  it may be a claim of its own, even when an Act's section is also given.
+- Spread the claims over the sources that answer the question: give at most 3 claims from one source.
 How an Indian lawyer chooses the law:
 - Put the section that DEFINES or PUNISHES the offence or right asked about first. Use a special or aggravated
   form (theft in a dwelling house, cheating by personation, grievous hurt) only when the facts fit that form.
@@ -161,18 +286,66 @@ How an Indian lawyer chooses the law:
 - not_answered: say what part of the question the sources do not answer. Write "" if they answer it fully."""
 
 
+def _score(e):
+    try:
+        return float(e.get("score") or 0)
+    except (TypeError, ValueError):
+        return 0.0
+
+
+# Forced claims from the top-2 law sources and the top judgment (with one extra model call for a skipped top
+# source) were tried on 2026-12-02 and reverted: blind grading showed they harmed answers. What stays: when a
+# strong law section answers the question and no court is asked about, the law's points lead (statute_first).
+STATUTE_LEADS = 0.6        # a law section this good answers the question itself (owner's v4 design, 2026-12-02)
+# the question asks about courts or case law: "what did the Supreme Court hold", "case law on", "X v. Y"
+ASKS_COURTS = re.compile(r"\bsupreme court\b|\bhigh court\b|\bheld\b|\bjudgments?\b|\bcase[- ]?laws?\b|\brulings?\b"
+                         r"|\bprecedents?\b", re.I)
+PARTY_NAMES = re.compile(r"\b[A-Z][\w.&]*\s+(?:v\.|vs\.?|versus|V\.)\s+[A-Z]")   # "Maneka Gandhi v. Union of India"
+
+
+STATUTE_FIRST_NOTE = ("\n\nAn Act's section answers this question directly: give the claims from the Act's sections "
+                      "first. Then, if a judgment marked THE COURT'S OWN RULING or LEADING CASE adds something the "
+                      "sections do not say about this question, give one claim from it.")
+
+
+def asks_about_courts(question):
+    return bool(ASKS_COURTS.search(question or "") or PARTY_NAMES.search(question or ""))
+
+
+def _best_law_score(evidence):
+    return max((_score(e) for e in evidence.values() if e["kind"] == "law"), default=0.0)
+
+
+def statute_first(evidence, question):
+    """A strong law section and no case asked about: the law leads the answer, not a judgment."""
+    return _best_law_score(evidence) >= STATUTE_LEADS and not asks_about_courts(question)
+
+
+def case_question(case):
+    """Every wording of the question, to look for court words in."""
+    return " ".join([case.get("question") or "", case.get("understood") or "", *(case.get("parts") or [])])
+
+
 def analyse(state):
     case, evidence = state["case_file"], evidence_of(state)
     left_out = sources_left_out(state)
     prompt = question_block(case) + "\n\nSOURCES:\n\n" + "\n\n".join(source_blocks(evidence))
+    asked = case_question(case)
+    lead_law = statute_first(evidence, asked)
+    if lead_law:
+        prompt += STATUTE_FIRST_NOTE
     if state.get("feedback"):
         prompt += "\n\nYour last attempt was rejected. Do not repeat these mistakes:\n" + "\n".join(state["feedback"])
     reply = ask_model(ANALYSIS_SYSTEM, prompt, ANALYSIS_SCHEMA, agent="ANALYSIS")
     if reply is None:                   # an infrastructure status, never a legal finding
         return {"claims": [], "not_answered": "The language model is not running.", "evidence": evidence,
                 "status": "model_unavailable", "left_out": left_out, "history": []}
+    drafted = list(reply["claims"][:MAX_CLAIMS])
+    if lead_law:                                    # statute first: law points lead, so the short answer is law
+        kind = lambda c: (evidence.get((c.get("source") or "").strip().strip("[]").upper()) or {}).get("kind")
+        drafted.sort(key=lambda c: kind(c) != "law")
     # every claim gets a stable id: Counterpoint and CiteProof match on it, never on the (edited) wording
-    claims = [{**c, "id": f"P{n}"} for n, c in enumerate(reply["claims"][:MAX_CLAIMS], 1)]
+    claims = [{**c, "id": f"P{n}"} for n, c in enumerate(drafted[:MAX_CLAIMS], 1)]
     return {"claims": claims, "not_answered": reply["not_answered"].strip(), "evidence": evidence, "status": "ok",
             "left_out": left_out, "history": []}
 
@@ -302,11 +475,29 @@ misleading_without_it: true if a person relying on the statement could be misled
 reason: at most 20 words."""
 
 
-def support_verdict(reply):
+MISSING_STOP = set("a an the that this these those it its is are was were be been being of to in on at by for from "
+                   "with as or and not no any only also statement point source leaves out omits omitted mention "
+                   "mentions mentioned says said does do can could may must shall should which who whom whose "
+                   "if unless when where".split())
+
+
+def already_said(missing, point):
+    """True when what the checker calls 'left out' is already in the point (most of its words are there).
+    The model sometimes 'misses' the very condition the point states (H03 2026-12-02: 'leaves out: ... unless
+    made in the immediate presence of a Magistrate' for a point that says exactly that)."""
+    stems = lambda text: {w[:5] for w in re.findall(r"[a-z0-9]+", plain(text)) if w not in MISSING_STOP and len(w) > 2}
+    want = stems(missing)
+    return len(want) >= 3 and len(want & stems(point)) >= 0.85 * len(want)
+
+
+def support_verdict(reply, point=""):
     """(passes?, why not, status) from CiteProof's reply. A true point that only leaves out detail passes; one
-    that leaves out a condition, exception or limit does not, and says what to add (so Insight can repair it)."""
+    that leaves out a condition, exception or limit does not, and says what to add (so Insight can repair it).
+    A 'left out' part that the point already states is not left out (`already_said`)."""
     verdict, missing = reply["verdict"], reply["missing"].strip()
     if verdict == "supported" or (verdict == "partially_supported" and not reply["misleading_without_it"]):
+        return True, "", "SUPPORTED"
+    if verdict == "partially_supported" and point and already_said(missing, point):
         return True, "", "SUPPORTED"
     if verdict == "partially_supported":
         return False, "it leaves out something a person needs: " + (missing or reply["reason"]), "PARTIALLY_SUPPORTED"
@@ -338,9 +529,11 @@ HOLDING_SCHEMA = {"type": "object", "properties": {
     "answers": {"type": "boolean"}, "reason": REASON}, "required": ["kind", "answers", "reason"]}
 HOLDING_SYSTEM = """You check one point taken from an Indian court judgment before it is shown to a person.
 Read the PASSAGE and decide what the QUOTED WORDS are:
- rule = the court ITSELF states the law or principle that it applies or lays down;
+ rule = the court ITSELF states the law or principle that it applies or lays down. This includes directions or
+        guidelines the court lays down for the authorities (often numbered (1), (2) ...), and the court restating
+        in its own words a settled rule of law, or a rule of an earlier judgment, that it accepts and applies;
  description = the court describes facts, history, foreign or older law, a religious practice, or what another
-               court, authority or report said;
+               court, authority or report said without adopting it, or copies out the words of a statute;
  argument = what a party or counsel argued;
  this_case_only = an order or finding about these particular parties (for example "the appeal is allowed",
                "the High Court erred", "the accused is acquitted");
@@ -388,6 +581,9 @@ def fit_check(question, point, source):
                           HOLDING_SCHEMA, agent="CITATION")
         if reply is None:
             return UNAVAILABLE
+        if reply["kind"] == "description" and role_of_quote(source["text"], point["quote"]) == "holding":
+            reply = {**reply, "kind": "rule"}   # the sentence carries the court's own holding words ("we hold",
+            # "it is well settled"): the model's "describing" was wrong (D.K. Basu's directions, 2026-12-02)
         if reply["kind"] != "rule":
             return {"description": "the judgment is only describing something here, not stating its own rule",
                     "argument": "the words are a party's argument, not the court's decision",
@@ -463,6 +659,27 @@ def repair(claim, evidence):
     return claim
 
 
+FIT_CAUTION = "This may not fit your situation exactly: the relevance check was unsure."
+UNFIT = ("the section does not govern", "it does not answer")
+LEADING_BONUS = 0.10        # judgments_aws/search.legal_score: +0.15 leading case, up to +0.10 for being much cited
+
+
+def privileged(label, evidence):
+    """The best-scored Act section (or one the person named), or a leading case. A relevance ("fit") failure on
+    these gives a caution, not a rejection: CiteProof rejected the very section or case the question was about
+    (A12 RP Act s.8, H07 Olga Tellis; 2026-12-02). Quote, number, argument and headnote checks stay strict."""
+    source = evidence.get(label)
+    if not source:
+        return False
+    if source["kind"] == "case":
+        bonus = (_score({"score": source.get("legal_score")}) - _score(source)) if source.get("legal_score") is not None else 0
+        return bool(source.get("leading_for")) or bonus >= LEADING_BONUS - 1e-9
+    if (source.get("authority") or {}).get("named_by_person"):
+        return True
+    laws = [e for e in evidence.values() if e["kind"] == "law" and (e.get("text") or "").strip()]
+    return bool(laws) and _score(source) >= max(_score(e) for e in laws) and _score(source) > 0
+
+
 def check_claim(claim, evidence, question=""):
     """Return (verified claim, "") or (None, why it was rejected)."""
     label = claim["source"].strip().strip("[]").upper()
@@ -490,7 +707,7 @@ def check_claim(claim, evidence, question=""):
                                         f"STATEMENT: {claim['point']}", SUPPORT_SCHEMA, agent="CITATION")
     if verdict is None:
         return None, UNAVAILABLE
-    passes, why, _ = support_verdict(verdict)
+    passes, why, _ = support_verdict(verdict, claim["point"])
     if not passes:
         return None, why
     missing = topic_not_in_source(question, claim["point"], source)
@@ -500,6 +717,8 @@ def check_claim(claim, evidence, question=""):
         return None, ("the passage is about the old IPC / CrPC / Evidence Act, replaced on 1 July 2024, "
                       "so it cannot say what the law is now")
     why = fit_check(question, claim, source)
+    if why.startswith(UNFIT) and privileged(label, evidence):
+        return {**claim, "source": label, "voice": voice, "caution": FIT_CAUTION, "fit_doubt": why}, ""
     if why:
         return None, why
     return {**claim, "source": label, "voice": voice}, ""
@@ -513,17 +732,54 @@ COMMON = set("about after against allowed answer before being between can could 
              # everyday question words that rejected correct points ("the source never mentions 'named'"; 8 such
              # rejections in benchmark areas A21-A30, 2026-12-02)
              "named tried without victim questioning someone somebody another anyone person's people other "
-             "allowed using taken taking getting asked asking really still".split())
+             "allowed using taken taking getting asked asking really still "
+             # grammar and general legal words of a question, never the topic itself (2026-12-02)
+             "valid validly invalid legal legally illegal illegally lawful lawfully unlawful unlawfully legality "
+             "right courts police policeman permitted permission possible matter happens action actions "
+             "cases case's law's laws "
+             # the people in a person's story and plain verbs: the point says "your friend" or "when deciding"
+             # because the question did, not to add a topic (L11 "friend": 4 correct BNS s.101 points rejected in
+             # 3 rounds; H11 "deciding", L07 "during", H05 "mother"-in-law; 2026-12-02 benchmark)
+             "friend friends mother father brother sister daughter cousin uncle neighbour neighbor colleague "
+             "during decide decides deciding decided".split())
+COMMON_STEMS = {w[:5] for w in COMMON if len(w) >= 5}
+# everyday words and the words a statute uses for them, for the topic check only
+EVERYDAY_WORDS = {"throw": ("evict", "exclu", "remov", "dispo"), "kicke": ("evict", "exclu", "remov", "dispo"),
+                  "priso": ("convi", "custo", "accus", "impri"), "jaile": ("impri", "custo", "deten")}
+
+
+try:                                    # everyday word -> the statute's own words (agents/nexus/statute_words.json)
+    from jallad_brain import STATUTE_WORDS
+except Exception:
+    STATUTE_WORDS = {}
+
+
+def statute_synonym_in(word, have):
+    """True when the statute's own words for this everyday word ('kill' -> 'murder', 'culpable homicide') are in
+    the source, so a point that uses the everyday word is not rejected for it."""
+    for pattern, words in (STATUTE_WORDS or {}).items():
+        try:
+            if not re.search(pattern, word):
+                continue
+        except re.error:
+            continue
+        text = " ".join(words) if isinstance(words, (list, tuple)) else str(words)
+        if any(w[:5] in have for w in re.findall(r"[a-z]{5,}", text.casefold())):
+            return True
+    return False
 
 
 def topic_not_in_source(question, point, source):
     """A word of the question that the point uses but the source never does ('sedition' added to a passage
-    about laws in general). Five-letter stems, so 'dishonour' / 'dishonoured' still agree."""
+    about laws in general). Five-letter stems, so 'dishonour' / 'dishonoured' still agree. Grammar and general
+    legal words ('allowed', 'legally', 'rights') never count, and neither does an everyday word whose statute
+    words (STATUTE_WORDS) the source uses."""
     where = plain(f"{source['text']} {source['name']} {source.get('heading', '')}")
     have = {w[:5] for w in re.findall(r"[a-z]{5,}", where)}
-    asked = {w[:5] for w in re.findall(r"[a-z]{5,}", plain(question)) if w not in COMMON}
+    asked = {w[:5] for w in re.findall(r"[a-z]{5,}", plain(question)) if w not in COMMON} - COMMON_STEMS
     for word in re.findall(r"[a-z]{5,}", plain(point)):
-        if word not in COMMON and word[:5] in asked and word[:5] not in have:
+        if word not in COMMON and word[:5] in asked and word[:5] not in have and not statute_synonym_in(word, have) \
+                and not any(s in have for s in EVERYDAY_WORDS.get(word[:5], ())):
             return f'"{word}"'
     return ""
 
@@ -617,12 +873,20 @@ def view(state):
         if source.get("replaced"):
             notes.append("This law was replaced on 1 July 2024 by the new criminal codes; it applies only to "
                          "events before that date.")
+            if (source.get("now") or {}).get("note"):
+                notes.append("NOW: " + source["now"]["note"])
+        if source["kind"] == "case":
+            if (source.get("standing") or {}).get("note"):
+                notes.append("LATER JUDGMENTS: " + source["standing"]["note"])
+            notes += ["NOW: " + m["note"] for m in mapped_in(f"{quote} {item.get('point') or ''}")]
         if source.get("shortened"):
             notes.append("The section is long and only part of it was read.")
         if source["kind"] == "case" and OLD_CODES.search(source["text"]):
             notes.append("This paragraph discusses the older codes. Check what the new law says.")
         if item.get("voice"):
             notes.append(item["voice"])
+        if item.get("caution"):
+            notes.append(item["caution"])
         if source.get("coarse"):
             notes.append("Paragraph number may be coarse; check the page.")
         points.append({"summary": item.get("point"), "quote": quote, "source": source["name"],

@@ -180,7 +180,7 @@ QUOTE = "The daughter would hold property to which she is entitled as a coparcen
 
 
 def library_hit():
-    return {"score": 0.62, "title": "DANAMMA @ SUMAN SURPUR & ANR. v. AMAR AND ORS.", "citation": "[2018] 1 S.C.R. 1",
+    return {"score": 0.72, "title": "DANAMMA @ SUMAN SURPUR & ANR. v. AMAR AND ORS.", "citation": "[2018] 1 S.C.R. 1",
             "date": "2018-02-01", "paragraph": 23, "page_start": 12, "source_file": "danamma.pdf", "text": DANAMMA,
             "quoted_share": 0.0, "looks_like_argument": False, "paragraph_reliable": True,
             "segments": [{"kind": "court", "text": DANAMMA}]}

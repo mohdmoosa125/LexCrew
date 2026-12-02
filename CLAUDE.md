@@ -68,7 +68,7 @@ a library: treat it as read-only, except the owner-approved parser change listed
   whole answer). Changed 2026-12-02: only when there is a single checked point; with two or more the answer is
   kept with a warning (the benchmark showed correct answers refused: A03, A33, A39). Hindu family Acts are now
   kept with a caution when the question names no religion (`jallad_brain.validate`). See `eval_rag/loop/REVIEW.md`. The reason is kept in `written["withheld"]` for the lawyer. Foreign-law questions are refused by code.
-- Counterpoint's objections are final (a "second look" withdrew only wrong objections). Scribe keeps a stricter
+- Counterpoint's objections are final (a "second look" withdrew only wrong objections) (2026-12-02: advisory mode was tried and reverted: blind grading showed it kept wrong-law points, H03/H07). Scribe keeps a stricter
   support prompt than CiteProof. Reason fields have length caps (the model looped: "token repeat limit reached").
 - Regression sets: `run_eval.py lay` (everyday words, wrong country, missing data), `areas` (50 areas of law);
   CiteProof relevance: `test_relevance.py`.
@@ -266,3 +266,14 @@ More tests that must pass:
   30 Nov). `_archive/` itself was deleted from File Explorer on 2026-12-02 at 02:32 and no longer exists.
   **The restore point for the live library is `C:\LexCrew_Backups\LexCrew_library_2026-12-01_1629.zip`** (Acts data,
   Act PDFs, judgment database and vectors as they were on 1 Dec at 16:29, under the old folder names).
+
+## LexSentinel connected to the chatbot (2026-12-02)
+- `core/judgment_standing.py`: the chatbot reads (read-only, never imports `lexsentinel`) a person's decisions
+  (`lexsentinel_precedent_status`), `overruled.json`, LexSentinel alerts (each sentence re-checked; strong evidence only)
+  and the curated list's status notes. Hide = overruled.json + a person's overruled/reversed; everything else is a
+  caution ("LATER JUDGMENTS:" note in Insight, a caution for the person, a note in Sources). Only a person hides more.
+- `core/section_map.py`: old IPC / CrPC / Evidence Act section -> BNS / BNSS / BSA from `lexsentinel_section_map`
+  (a computed comparison table, never called official). Nexus pins the new section ("Section 318 BNS") when the person
+  names an old one; Insight adds "NOW:" notes; weak rows are never stated as "is now". 124A, 377, 497 have no row.
+- LexSentinel reader rules are `roots-8` (voice of "overruled", narrow "modified"): DECISIONS D53, D54.
+- Benchmark set `old` (O01-O11, questions that name old sections): `run_eval.py old`.

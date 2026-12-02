@@ -9,4 +9,4 @@ LexSentinel is stopped or broken.
     "C:/RAG System/.venv/Scripts/python.exe" -m lexsentinel report
 """
 __version__ = "0.1.0"
-EXTRACTOR_VERSION = "roots-7"          # bump when extract.py changes what it finds: every document is read again
+EXTRACTOR_VERSION = "roots-8"          # bump when extract.py changes what it finds: every document is read again

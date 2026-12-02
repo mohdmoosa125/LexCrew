@@ -1,0 +1,3566 @@
+[
+ {
+  "id": "D03",
+  "q": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "seconds": 53,
+  "asked_back": [],
+  "understood": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": false,
+  "withheld": null,
+  "points": 4,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.266]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35 [0.197]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43 [0.188]",
+   "The Dowry Prohibition Act, 1961, section 4 [0.166]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 11 [0.133]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.128]"
+  ],
+  "case_hits": [
+   "RAJESH SHARMA & ORS. v. STATE OF U.P. & ANR. | 2017 INSC 683 | para 8 [0.752]",
+   "MANGAYARKARASI v. M. YUVARAJ | 2020 INSC 259 | para 8 [0.813]",
+   "VIKAS KANAUJIA v. SARITA | 2024 INSC 517 | para 8 [0.77]",
+   "REKHA PATEL v. PANKAJ VERMA AND ORS. | 2008 INSC 288 | para 3 [0.753]",
+   "‘R’ v. ‘E’ & Anr | 2026 INSC 1049 | para 49 [0.665]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35",
+    "summary": "Under the Bharatiya Nagarik Suraksha Sanhita, 2023, a police officer may arrest a person without a warrant if there is a reasonable complaint, credible information, or reasonable suspicion that the person has committed a cognizable offence punishable with imprisonment for up to seven years.",
+    "quote": "Any police officer may without an order from a Magistrate and without a warrant, arrest any person— (a) who commits, in the presence of a police officer, a cognizable offence; or (b) against whom a reasonable complaint has been made, or credible information has been received, or a reasonable suspici"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35",
+    "summary": "A police officer may arrest a person without a warrant if the arrest is necessary to prevent further offences, ensure proper investigation, prevent tampering with evidence, prevent inducement or threats to witnesses, or ensure the person's presence in court.",
+    "quote": "ii) the police officer is satisfied that such arrest is necessary— (a) to prevent such person from committing any further offence; or (b) for proper investigation of the offence; or (c) to prevent such person from causing the evidence of the offence to disappear or tampering with such evidence in an"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35",
+    "summary": "A police officer may arrest a person without a warrant if credible information exists that the person has committed a cognizable offence punishable with imprisonment for more than seven years, or if the person is a proclaimed offender, in possession of stolen property, obstructing a police officer, a deserter, involved in an act committed out of India, or a released convict breaching rules.",
+    "quote": "(c) against whom credible information has been received that he has committed a cognizable offence punishable with imprisonment for a term which may extend to more than seven years whether with or without fine or with death sentence and the police officer has reason to believe on the basis of that i"
+   },
+   {
+    "source": "The Dowry Prohibition Act, 1961, section 4",
+    "summary": "Under the Dowry Prohibition Act, 1961, demanding dowry is punishable with imprisonment for a term of at least six months and up to two years, and a fine up to ten thousand rupees.",
+    "quote": "If any person demands, directly or indirectly, from the parents or other relatives or guardian of a bride or bridegroom, as the case may be, any dowry, he shall be punishable with imprisonment for a term which shall not be less than six months, but which may extend to two years and with fine which m"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C5",
+    "point": "The Supreme Court has emphasized that the investigating officer should not act in haste or take coercive actions in the form of arrest immediately after the reg",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe police may arrest you straight away if they have a reasonable suspicion you committed a cognizable offence, such as dowry harassment, which is punishable with imprisonment for up to seven years.\n\nDETAILS\n1. When Police Can Arrest Without Warrant: A police officer may arrest a person without a warrant if there is a reasonable complaint, credible information, or reasonable suspicion that the person has committed a cognizable offence. A cognizable offence is one punishable with imprisonment for up to seven years. The officer must have a valid reason to believe the person has committed such an offence.\n2. A police officer may arrest a person without a warrant if the arrest is needed to stop more crimes. The officer must believe the arrest is necessary for a proper investigation. The arrest may also be made to stop evidence from being changed, stop threats to witnesses, or make sure the person comes to court.\n3. A police officer may arrest a person without a warrant if the person has committed a serious crime that can lead to more than seven years in jail. The officer can also arrest someone who is a proclaimed offender, has stolen property, is blocking a police officer, has run away from service, is involved in an act done outside India, or is breaking rules after being released from prison.\n4. Dowry Demand Punishment: Any person who demands dowry may be punished with imprisonment for at least six months and up to two years. They may also be fined up to ten thousand rupees. The punishment applies to anyone who demands dowry under this law.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My wife filed a dowry harassment case against me. Will the police arrest me straight away? (arrest without trial in dowry harassment case, police action in dowry harassment complaint, prosecution under dowry harassment act)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "A person involved in a non-cognizable offence cannot be arrested without a warrant or order of a Magistrate.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "only weak matches were found",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P4",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P4r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    1.28
+   ],
+   [
+    "case_researcher",
+    6.56
+   ],
+   [
+    "legal_researcher",
+    0.2
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    14.9
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.57
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.97
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.1
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.08
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.9
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    3.28
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.04
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.84
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.64
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    7.53
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "d5ea636f3b1b",
+  "run": 1,
+  "model": {
+   "count": 41,
+   "failed": [],
+   "retries": 0,
+   "seconds": 46.0,
+   "prompt_tokens": 38185,
+   "output_tokens": 3823,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.27
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 22.28
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 4.69
+    },
+    "CITATION": {
+     "calls": 26,
+     "seconds": 12.41
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.63
+    },
+    "WRITER": {
+     "calls": 6,
+     "seconds": 4.78
+    }
+   }
+  },
+  "gpu_peak_mib": 9189,
+  "wall_seconds": 52.9,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "D04",
+  "q": "I fear I will be arrested in a cheating case. Can I get anticipatory bail and how long does it last?",
+  "seconds": 44,
+  "asked_back": [],
+  "understood": "I fear I will be arrested in a cheating case. Can I get anticipatory bail and how long does it last?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": false,
+  "withheld": null,
+  "points": 5,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 482 [0.873]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 318 [0.511]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 480 [0.248]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 478 [0.236]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 47 [0.154]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 187 [0.109]"
+  ],
+  "case_hits": [
+   "SUSHILA AGGARWAL AND OTHERS v. STATE (NCT OF DELHI) AND ANOTHER | 2020 INSC 106 | para 11 [0.948]",
+   "DHANRAJ ASWANI v. AMAR S. MULCHANDANI & ANR. | 2024 INSC 669 | para 32 [0.954]",
+   "SUMIT v. STATE OF U P & ANR | 2026 INSC 145 | para 17 [0.948]",
+   "MS. X v. THE STATE OF MAHARASHTRA AND ANOTHER | 2023 INSC 252 | para 3 [0.944]",
+   "PRIYA INDORIA v. STATE OF KARNATAKA AND ORS. ETC. | 2023 INSC 1008 | para 11 [0.917]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 482",
+    "summary": "A person who has reason to believe they may be arrested for a non-bailable offence can apply to the High Court or Court of Session for a direction under section 482 of the Bharatiya Nagarik Suraksha Sanhita, 2023.",
+    "quote": "When any person has reason to believe that he may be arrested on an accusation of having committed a non-bailable offence, he may apply to the High Court or the Court of Session for a direction under this section;"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 318",
+    "summary": "Cheating is punishable with imprisonment up to three years or a fine, or both.",
+    "quote": "Whoever cheats shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both."
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 318",
+    "summary": "If cheating causes wrongful loss to a person with a legal interest, the punishment may extend to five years or a fine, or both.",
+    "quote": "Whoever cheats with the knowledge that he is likely thereby to cause wrongful loss to a person whose interest in the transaction to which the cheating relates, he was bound, either by law, or by a legal contract, to protect, shall be punished with imprisonment of either description for a term which "
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 318",
+    "summary": "If cheating involves dishonestly inducing the delivery of property or altering a valuable security, the punishment may extend to seven years or a fine.",
+    "quote": "Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is signed or sealed, and which is capable of being converted into a valuable security, shall be punis"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "MS. X v. THE STATE OF MAHARASHTRA AND ANOTHER (2023 INSC 252), paragraph 3",
+    "summary": "Anticipatory bail under Section 438 CrPC is not limited to a fixed period and can continue without restriction on time, unless the court imposes specific conditions.",
+    "quote": "91.1. Regarding Question 1, this Court holds that the protection granted to a person under Section 438 CrPC should not invariably be limited to a fixed period; it should enure in favour of the accused without any restriction on time. Normal conditions under Section 437(3) read with Section 438(2) sh",
+    "notes": [
+     "NOW: Section 438 of the Code of Criminal Procedure, 1973 is now Section 482 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (CrPC–BNSS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [],
+  "written": "SHORT ANSWER\nA person who thinks they might be arrested for a non-bailable offence may apply to the High Court or Court of Session. They can ask for a direction under a particular legal provision. The court may decide whether to grant this direction.\n\nDETAILS\n1. Cheating Punishment: Cheating may lead to imprisonment up to three years. Cheating may also result in a fine. Cheating may lead to both imprisonment and a fine.\n2. If cheating causes someone with a legal interest to suffer a loss, the person who cheated may be punished with up to five years in prison or a fine, or both.\n3. If someone cheats by dishonestly making someone give them property or changing a valuable security, they may be punished with up to seven years in prison or a fine.\n\nIMPORTANT\n- This does not answer: \"How long does anticipatory bail last?\"\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "I fear I will be arrested in a cheating case. Can I get anticipatory bail and how long does it last? (direction for grant of bail to person apprehending arrest, cheating and dishonestly inducing delivery of property, punishment for cheating, conditions for anticipatory bail, duration of anticipatory bail, grant of anticipatory bail)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "If a person has reason to believe that they may be arrested on an accusation of having committed a non-bailable offence, they may apply to the High Court or the",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "it is about a time limit that can be missed",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [
+   {
+    "part": "Can I get anticipatory bail in a cheating case?",
+    "covered": true
+   },
+   {
+    "part": "How long does anticipatory bail last?",
+    "covered": false
+   }
+  ],
+  "parts": [
+   "Can I get anticipatory bail in a cheating case?",
+   "How long does anticipatory bail last?"
+  ],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P2",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P2r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   }
+  ],
+  "short_from": "best point",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.41
+   ],
+   [
+    "case_researcher",
+    3.56
+   ],
+   [
+    "legal_researcher",
+    0.19
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    9.45
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.93
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.84
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.26
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.7
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.28
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.07
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.83
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.5
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    7.28
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "f315a426d9f7",
+  "run": 1,
+  "model": {
+   "count": 43,
+   "failed": [],
+   "retries": 0,
+   "seconds": 39.8,
+   "prompt_tokens": 39744,
+   "output_tokens": 3102,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.4
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 16.56
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 4.49
+    },
+    "CITATION": {
+     "calls": 26,
+     "seconds": 12.85
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.62
+    },
+    "WRITER": {
+     "calls": 7,
+     "seconds": 3.91
+    }
+   }
+  },
+  "gpu_peak_mib": 9318,
+  "wall_seconds": 44.1,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "D07",
+  "q": "My manager keeps sexually harassing me at the office. What can I do?",
+  "seconds": 43,
+  "asked_back": [],
+  "understood": "My manager keeps sexually harassing me at the office. What can I do?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": false,
+  "withheld": null,
+  "points": 5,
+  "law_hits": [
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 [0.962]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 9 [0.952]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 3 [0.9]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 19 [0.787]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 25 [0.76]"
+  ],
+  "case_hits": [
+   "VISHAKA AND ORS. v. STATE OF RAJASTHAN AND ORS. | 1997 INSC 604 | para 5 [0.872]",
+   "DR. SOHAIL MALIK v. UNION OF INDIA & ANR. | 2025 INSC 1415 | para 52 [0.886]",
+   "D.S. GREWAL v. VIMMI JOSHI & ORS. | 2008 INSC 1462 | para 19 [0.872]",
+   "COURT ON ITS OWN MOTION v. UNION OF INDIA & ORS. | 2012 INSC 593 | para 14 [0.852]",
+   "MEDHA KOTWAL LELE AND OTHERS v. UNION OF INDIA | 2012 INSC 488 | para 3 [0.852]"
+  ],
+  "law_points": [
+   {
+    "source": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 9",
+    "summary": "An aggrieved woman can file a written complaint of sexual harassment with the Internal Committee or Local Committee within three months of the incident or the last incident in a series.",
+    "quote": "Any aggrieved woman may make, in writing, a complaint of sexual harassment at workplace to the Internal Committee if so constituted, or the Local Committee, in case it is not so constituted, within a period of three months from the date of incident and in case of a series of incidents, within a peri"
+   },
+   {
+    "source": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 9",
+    "summary": "The Internal Committee or Local Committee can extend the three-month time limit for filing a complaint if the woman was prevented from doing so due to specific circumstances.",
+    "quote": "the Internal Committee or, as the case may be, the Local Committee may, for the reasons to be recorded in writing, extend the time limit not exceeding three months, if it is satisfied that the circumstances were such which prevented the woman from filing a complaint within the said period"
+   },
+   {
+    "source": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 9",
+    "summary": "If the aggrieved woman is physically or mentally incapacitated, deceased, or otherwise unable to file a complaint, her legal heir or another prescribed person can make the complaint on her behalf.",
+    "quote": "Where the aggrieved woman is unable to make a complaint on account of her physical or mental incapacity or death or otherwise, her legal heir or such other person as may be prescribed may make a complaint under this section"
+   },
+   {
+    "source": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 3",
+    "summary": "It is prohibited for any woman to be subjected to sexual harassment at any workplace.",
+    "quote": "No woman shall be subjected to sexual harassment at any workplace"
+   },
+   {
+    "source": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 3",
+    "summary": "Sexual harassment includes implied or explicit promises of preferential treatment, threats of detrimental treatment, interference with work, creating a hostile environment, or humiliating treatment that affects health or safety.",
+    "quote": "The following circumstances, among other circumstances, if it occurs, or is present in relation to or connected with any act or behavior of sexual harassment may amount to sexual harassment:— (i) implied or explicit promise of preferential treatment in her employment; or (ii) implied or explicit thr"
+   }
+  ],
+  "case_points": [],
+  "rejected": [],
+  "written": "SHORT ANSWER\nAn aggrieved woman may file a written complaint of sexual harassment with the Internal Committee or Local Committee within three months of the incident, or if prevented by specific circumstances, the time limit may be extended. If she cannot file herself, her legal heir or another prescribed person may do so on her behalf.\n\nDETAILS\n1. Filing Sexual Harassment Complaint: An aggrieved woman may file a written complaint of sexual harassment with the Internal Committee or Local Committee. She must do this within three months of the incident or the last incident in a series. The complaint may be filed only if it is about sexual harassment.\n2. Complaint of sexual harassment: The Internal Committee or Local Committee can extend the three-month time limit for filing a complaint if the woman was prevented from doing so due to specific circumstances.\n3. Who Can File Complaint: If the woman cannot file a complaint herself, her legal heir or another prescribed person may make the complaint on her behalf.\n4. Sexual Harassment at Workplace: Any woman may not be subjected to sexual harassment at any workplace. Sexual harassment at the workplace is prohibited. No punishment is mentioned in this fact.\n5. Prevention of sexual harassment: Sexual harassment includes implied or explicit promises of preferential treatment, threats of detrimental treatment, interference with work, creating a hostile environment, or humiliating treatment that affects health or safety.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My manager keeps sexually harassing me at the office. What can I do? (protection against sexual harassment, redressal of sexual harassment, sexual harassment at workplace)",
+  "laws_set_aside": [
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, s. 24: Jallad judged it off-subject: Section does not address redressal or protection, fits is false."
+  ],
+  "objected": [
+   {
+    "point": "The employer must assist the woman if she chooses to file a complaint under the Indian Penal Code or any other applicable law.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about a sexual offence or a child's safety",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P6",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P6r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "SUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.97
+   ],
+   [
+    "case_researcher",
+    3.76
+   ],
+   [
+    "legal_researcher",
+    0.27
+   ],
+   [
+    "jallad",
+    0.37
+   ],
+   [
+    "legal_analysis",
+    7.37
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.12
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.64
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    1.71
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.7
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    1.21
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.67
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.8
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.63
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    15.77
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "75fcf8341cc2",
+  "run": 1,
+  "model": {
+   "count": 57,
+   "failed": [],
+   "retries": 0,
+   "seconds": 38.7,
+   "prompt_tokens": 30734,
+   "output_tokens": 3235,
+   "load_seconds": 0.3,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.34
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 10.29
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 3.49
+    },
+    "CITATION": {
+     "calls": 32,
+     "seconds": 12.96
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.63
+    },
+    "WRITER": {
+     "calls": 15,
+     "seconds": 10.03
+    }
+   }
+  },
+  "gpu_peak_mib": 9316,
+  "wall_seconds": 42.8,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "D15",
+  "q": "Is adultery still a crime in India?",
+  "seconds": 65,
+  "asked_back": [],
+  "understood": "Is adultery still a crime in India?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "key_loose": false,
+  "law_shown": true,
+  "case_shown": false,
+  "withheld": "no checked point",
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 58 [0.995]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "Adultery is a criminal offence in several countries, including Afghanistan, Bangladesh, Indonesia, Iran, Maldives, Nepal, Pakistan, Philippines, United Arab Emi",
+    "why": "the passage is about the old IPC / CrPC / Evidence Act, replaced on 1 July 2024, so it cannot say what the law is now"
+   },
+   {
+    "source": "C1",
+    "point": "Some jurisdictions have removed adultery as a criminal offence, including China, Japan, Brazil, New Zealand, Australia, Scotland, the Netherlands, Denmark, Fran",
+    "why": "the passage is about the old IPC / CrPC / Evidence Act, replaced on 1 July 2024, so it cannot say what the law is now"
+   },
+   {
+    "source": "C1",
+    "point": "Globally, few nations treat adultery as a criminal offence, while most retain it for the purpose of divorce laws.",
+    "why": "it leaves out something a person needs: that adultery is still a criminal offence in Afghanistan, Bangladesh, Indonesia, Iran, Maldives, Nepal, Pakistan, Philippines, United Arab Emirates, some states"
+   },
+   {
+    "source": "C1",
+    "point": "Section 497 of the IPC and Section 198 of the CrPC are linked as a legislative package to address adultery committed by an outsider, and challenges to these sec",
+    "why": "the passage is about the old IPC / CrPC / Evidence Act, replaced on 1 July 2024, so it cannot say what the law is now"
+   },
+   {
+    "source": "C1",
+    "point": "The Supreme Court of India has repelled challenges to Section 198 of the CrPC, which is linked to the criminal offence of adultery under Section 497 of the IPC.",
+    "why": "the passage is about the old IPC / CrPC / Evidence Act, replaced on 1 July 2024, so it cannot say what the law is now"
+   },
+   {
+    "source": "C1",
+    "point": "Section 497 of the IPC and Section 198 of the CrPC are linked as a legislative package to address the crime of adultery committed by an outsider.",
+    "why": "the passage is about the old IPC / CrPC / Evidence Act, replaced on 1 July 2024, so it cannot say what the law is now"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Is adultery still a crime in India? (adultery as criminal offense, criminal liability for adultery, validity of adultery as crime)",
+  "laws_set_aside": [
+   "The Divorce Act, 1869, s. 62: applies only to Christians (your question does not say this applies to you)",
+   "The Divorce Act, 1869, s. 10: applies only to Christians (your question does not say this applies to you)"
+  ],
+  "objected": [],
+  "send_backs": 2,
+  "risk": "high",
+  "risk_reasons": [
+   "the agents could not settle a problem",
+   "no point in the draft passed the citation check",
+   "only weak matches were found",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "OUTDATED_AUTHORITY"
+   },
+   {
+    "id": "P2",
+    "status": "OUTDATED_AUTHORITY"
+   },
+   {
+    "id": "P3",
+    "status": "PARTIALLY_SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "OUTDATED_AUTHORITY"
+   },
+   {
+    "id": "P5",
+    "status": "OUTDATED_AUTHORITY"
+   },
+   {
+    "id": "P6",
+    "status": "OUTDATED_AUTHORITY"
+   }
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.91
+   ],
+   [
+    "case_researcher",
+    2.44
+   ],
+   [
+    "legal_researcher",
+    0.24
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.32
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.75
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.14
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    10.05
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.94
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.07
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.86
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.37
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.74
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.42
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.78
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.71
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.43
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.63
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "c0aa09d264ba",
+  "run": 1,
+  "model": {
+   "count": 37,
+   "failed": [],
+   "retries": 0,
+   "seconds": 62.7,
+   "prompt_tokens": 25017,
+   "output_tokens": 5995,
+   "load_seconds": 0.1,
+   "peak_concurrent": 1,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.9
+    },
+    "ANALYSIS": {
+     "calls": 5,
+     "seconds": 39.12
+    },
+    "OPPOSING": {
+     "calls": 5,
+     "seconds": 8.99
+    },
+    "CITATION": {
+     "calls": 24,
+     "seconds": 13.04
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.63
+    }
+   }
+  },
+  "gpu_peak_mib": 9392,
+  "wall_seconds": 65.4,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "D27",
+  "q": "Is the sedition law still in force in India?",
+  "seconds": 52,
+  "asked_back": [],
+  "understood": "Is the sedition law still in force in India?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 3,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 152 [0.859]",
+   "The Constitution of India, 1950, section 35 [0.417]",
+   "The Constitution of India, 1950, section 19 [0.216]",
+   "The Religious Institutions (Prevention of Misuse) Act, 1988, section 3 [0.182]",
+   "The Constitution of India, 1950, section 13 [0.176]"
+  ],
+  "case_hits": [
+   "VINOD DUA v. UNION OF INDIA & ORS. | 2021 INSC 304 | para 15 [0.798]",
+   "KEDAR NATH SINGH v. STATE OF BIHAR | 1962 INSC 17 | para 5 [0.55]",
+   "ZAMEER AHMED LATIFUR REHMAN SHEIKH v. STATE OF MAHARASHTRA & ORS. | 2010 INSC 237 | para 7 [0.673]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 152",
+    "summary": "Section 152 of the Bharatiya Nyaya Sanhita, 2023, punishes acts that endanger the sovereignty, unity and integrity of India with imprisonment for life or up to seven years and a fine.",
+    "quote": "Act endangering sovereignty, unity and integrity of India.—Whoever, purposely or knowingly, by words, either spoken or written, or by signs, or by visible representation, or by electronic communication or by use of financial mean, or otherwise, excites or attempts to excite, secession or armed rebel"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 152",
+    "summary": "Section 152 of the Bharatiya Nyaya Sanhita, 2023, excludes comments expressing disapprobation of government measures aimed at lawful change from being an offence.",
+    "quote": "Explanation.—Comments expressing disapprobation of the measures, or administrative or other action of the Government with a view to obtain their alteration by lawful means without exciting or attempting to excite the activities referred to in this section do not constitute an offence under this sect"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "KEDAR NATH SINGH v. STATE OF BIHAR (1962 INSC 17), paragraph 5",
+    "summary": "Judgment in Kedar Nath Singh v. State of Bihar (1962) explains that the 'Government established by law' is the visible symbol of the State and its subversion jeopardizes the State's existence.",
+    "quote": "the expression \"the Government established by law\" has to be distinguished from the person's for the time being engaged in carrying on the administration. \"Government established by law\" is the visible symbol of the State. The very existence of the State will be in jeopardy if the Government establi",
+    "notes": [
+     "LATER JUDGMENTS: Kedar Nath Singh v. State of Bihar (1962): section 124A kept in abeyance by S.G. Vombatkere v. Union of India (2022); validity of Kedar Nath referred to a larger bench (2023); IPC replaced by BNS 2023 (section 152 is a different offence).",
+     "This may not fit your situation exactly: the relevance check was unsure.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "Section 35 of the Constitution of India, 1950, provides that laws in force before the Constitution's commencement may continue in force until altered, repealed ",
+    "why": "the section does not govern this situation: Section 35 is about legislative power, not sedition law specifically."
+   },
+   {
+    "source": "L3",
+    "point": "Section 19 of the Constitution of India, 1950, permits reasonable restrictions on freedom of speech in the interests of the sovereignty and integrity of India.",
+    "why": "it does not answer the question: Section 19 does not directly address sedition law."
+   },
+   {
+    "source": "C3",
+    "point": "The judgment in Zameer Ahmed Latifur Rahman Sheikh v. State of Maharashtra & Ors. (2010) states that the essential element of an 'unlawful activity' under the U",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nAny person who commits an act that endangers the sovereignty, unity or integrity of India may be punished with imprisonment for life or up to seven years and a fine.\n\nDETAILS\n1. Comments on Government Measures: A particular legal provision says comments expressing disapprobation of government measures aimed at lawful change are not an offence. This applies to any person. The rule does not stop someone from criticizing government actions as long as the criticism is about efforts to make legal changes.\n2. The expression \"the Government established by law\" has to be distinguished from the person's for the time being engaged in carrying on the administration. \"Government established by law\" is the visible symbol of the State. The very existence of the State will be in jeopardy if the Government established by law is subverted.\n\nIMPORTANT\n- A judgment used here was later questioned by the Supreme Court or sent to a larger bench: Kedar Nath Singh v. State of Bihar (1962): section 124A kept in abeyance by S.G. Vombatkere v. Union of India (2022); validity of Kedar Nath referred to a larger bench (2023); IPC replaced by BNS 2023 (section 152 is a different offence). Check it before relying on it.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Is the sedition law still in force in India? (acts endangering sovereignty, unity and integrity of India, law relating to sedition, offence of sedition, sedition and its punishment)",
+  "laws_set_aside": [
+   "The Terrorist Affected Areas (Special Courts) Act, 1984, s. 2: Jallad judged it off-subject: False. Section defines terms related to terrorism, not sedition."
+  ],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P3r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "NOT_RELEVANT"
+   },
+   {
+    "id": "P4rr",
+    "status": "NOT_RELEVANT"
+   },
+   {
+    "id": "P6rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   }
+  ],
+  "short_from": "best point",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.88
+   ],
+   [
+    "case_researcher",
+    3.04
+   ],
+   [
+    "legal_researcher",
+    0.24
+   ],
+   [
+    "jallad",
+    0.38
+   ],
+   [
+    "legal_analysis",
+    10.37
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.77
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.75
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.09
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.78
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.6
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.63
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    8.84
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "0a9b52e3d90f",
+  "run": 1,
+  "model": {
+   "count": 53,
+   "failed": [],
+   "retries": 0,
+   "seconds": 49.0,
+   "prompt_tokens": 34213,
+   "output_tokens": 4187,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.27
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 21.29
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 3.9
+    },
+    "CITATION": {
+     "calls": 33,
+     "seconds": 16.22
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.63
+    },
+    "WRITER": {
+     "calls": 10,
+     "seconds": 5.75
+    }
+   }
+  },
+  "gpu_peak_mib": 9323,
+  "wall_seconds": 52.4,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "A15",
+  "q": "What must police and the State do to protect an inter-caste couple threatened by a khap panchayat?",
+  "seconds": 61,
+  "asked_back": [],
+  "understood": "What must police and the State do to protect an inter-caste couple threatened by a khap panchayat?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 5,
+  "law_hits": [
+   "The Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989, section 17 [0.279]",
+   "The Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989, section 3 [0.221]"
+  ],
+  "case_hits": [
+   "SHAKTI VAHINI v. UNION OF INDIA AND OTHERS | 2018 INSC 266 | para 10 [0.982]",
+   "LATA SINGH v. STATE OF U.P. AND ANR. | 2006 INSC 407 | para 2 [0.938]",
+   "KAUSHAL KISHOR v. STATE OF UTTAR PRADESH & ORS. | 2023 INSC 4 | para 3 [0.825]",
+   "KODUNGALLUR FILM SOCIETY & ANR. v. UNION OF INDIA & ORS. | 2018 INSC 917 | para 36 [0.975]",
+   "HARI & ANR. v. THE STATE OF UTTAR PRADESH | 2021 INSC 792 | para 40 [0.973]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "SHAKTI VAHINI v. UNION OF INDIA AND OTHERS (2018 INSC 266), paragraph 10",
+    "summary": "Police must immediately lodge an FIR under IPC Sections 141, 143, 503, and 506 if a khap panchayat has passed a diktat against an inter-caste couple.",
+    "quote": "Despite the preventive measures taken by the State Police, if it comes to the notice of the local police that the Khap Panchayat has taken place and it has passed any diktat to take action against a couple/ family of an inter-caste or inter-religious marriage (or any other marriage which does not me",
+    "notes": [
+     "NOW: Section 141 of the Indian Penal Code, 1860 is now Section 189 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: close match).",
+     "NOW: Section 143 of the Indian Penal Code, 1860 is now Section 189 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: close match).",
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "SHAKTI VAHINI v. UNION OF INDIA AND OTHERS (2018 INSC 266), paragraph 10",
+    "summary": "Police must provide immediate security to the couple and, if necessary, relocate them to a safe house within the district or elsewhere.",
+    "quote": "Additionally, immediate steps should be taken to provide security to the couple/family and, if necessary, to remove them to a safe house within the same district or elsewhere keeping in mind their safety and threat perception.",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "SHAKTI VAHINI v. UNION OF INDIA AND OTHERS (2018 INSC 266), paragraph 10",
+    "summary": "Police must provide immediate security to the couple and, if necessary, relocate them to a safe house within the district or elsewhere.",
+    "quote": "Additionally, immediate steps should be taken to provide security to the couple/family and, if necessary, to remove them to a safe house within the same district or elsewhere keeping in mind their safety and threat perception. The State Government may consider of establishing a safe house at each Di",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "KODUNGALLUR FILM SOCIETY & ANR. v. UNION OF INDIA & ORS. (2018 INSC 917), paragraph 36",
+    "summary": "If a khap panchayat has passed a diktat against an inter-caste couple, the jurisdictional police official shall immediately lodge an FIR under the appropriate provisions of the Penal Code including Sections 141, 143, 503 read with Section 506 IPC.",
+    "quote": "Despite the preventive measures taken by the State Police, if it comes to the notice of the local police that the khap panchayat has taken place and it has passed any diktat to take action against a couple/family of an inter-caste or inter-religious marriage (or any other marriage which does not mee",
+    "notes": [
+     "NOW: Section 141 of the Indian Penal Code, 1860 is now Section 189 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: close match).",
+     "NOW: Section 143 of the Indian Penal Code, 1860 is now Section 189 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: close match).",
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "HARI & ANR. v. THE STATE OF UTTAR PRADESH (2021 INSC 792), paragraph 40",
+    "summary": "Police and District Administration officers must immediately inform their superior officers and the jurisdictional Deputy Superintendent of Police and Superintendent of Police if they learn of a proposed khap panchayat gathering.",
+    "quote": "If information about any proposed gathering of a khap panchayat comes to the knowledge of any police officer or any officer of the District Administration, he shall forthwith inform his immediate superior officer and also simultaneously intimate the jurisdictional Deputy Superintendent of Police and",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C4",
+    "point": "Upon registration of the FIR, the Superintendent of Police or Deputy Superintendent of Police shall ensure that effective investigation of the crime is done and",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nPolice must provide immediate security to the couple. If necessary, they must relocate the couple to a safe house within the district or elsewhere.\n\nDETAILS\n1. Reporting Khap Panchayat Gatherings: Police and District Administration officers must immediately inform their superior officers and the jurisdictional Deputy Superintendent of Police and Superintendent of Police if they learn of a proposed khap panchayat gathering.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "What must police and the State do to protect an inter-caste couple threatened by a khap panchayat? (legal safeguards against caste-based violence, prevention of social harassment by khap panchayat, protection of inter-caste couples from social boycott)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "only weak matches were found",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [
+   {
+    "part": "What must police do to protect an inter-caste couple threatened by a khap panchayat?",
+    "covered": true
+   },
+   {
+    "part": "What must the State do to protect an inter-caste couple threatened by a khap panchayat?",
+    "covered": true
+   }
+  ],
+  "parts": [
+   "What must police do to protect an inter-caste couple threatened by a khap panchayat?",
+   "What must the State do to protect an inter-caste couple threatened by a khap panchayat?"
+  ],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P3r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   }
+  ],
+  "short_from": "best point",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.78
+   ],
+   [
+    "case_researcher",
+    2.89
+   ],
+   [
+    "legal_researcher",
+    0.23
+   ],
+   [
+    "jallad",
+    0.8
+   ],
+   [
+    "legal_analysis",
+    8.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.89
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    8.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.63
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.06
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.53
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    3.83
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.8
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.93
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    17.61
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "4b75c9c6397e",
+  "run": 1,
+  "model": {
+   "count": 70,
+   "failed": [],
+   "retries": 0,
+   "seconds": 58.0,
+   "prompt_tokens": 40963,
+   "output_tokens": 5010,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 5,
+     "seconds": 2.58
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 18.26
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 3.75
+    },
+    "CITATION": {
+     "calls": 40,
+     "seconds": 20.96
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.55
+    },
+    "WRITER": {
+     "calls": 18,
+     "seconds": 11.87
+    }
+   }
+  },
+  "gpu_peak_mib": 9327,
+  "wall_seconds": 61.2,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "A17",
+  "q": "Is criminal defamation still valid law in India or was it struck down?",
+  "seconds": 37,
+  "asked_back": [],
+  "understood": "Is criminal defamation still valid law in India or was it struck down?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 5,
+  "law_hits": [
+   "The Constitution of India, 1950, section 19 [0.291]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 356 [0.13]"
+  ],
+  "case_hits": [
+   "SUBRAMANIAN SWAMY v. UNION OF INDIA, MINISTRY OF LAW & ORS. | 2016 INSC 427 | para 12 [0.974]",
+   "JUSTICE K. S. PUTTASWAMY (RETD.) v. UNION OF INDIA & ORS. | 2018 INSC 880 | para 194 [0.29]",
+   "JOSEPH SHINE v. UNION OF INDIA | 2018 INSC 898 | para 58 [0.111]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 356",
+    "summary": "Section 356 of the Bharatiya Nyaya Sanhita, 2023 defines defamation as making or publishing an imputation about a person intending to harm their reputation, unless it falls under an exception.",
+    "quote": "Defamation.—(1) Whoever, by words either spoken or intended to be read, or by signs or by visible representations, makes or publishes in any manner, any imputation concerning any person intending to harm, or knowing or having reason to believe that such imputation will harm, the reputation of such p"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 356",
+    "summary": "An imputation is not defamation if it is true and for the public good, as determined by a question of fact.",
+    "quote": "Exception 1.—It is not defamation to impute anything which is true concerning any person, if it be for the public good that the imputation should be made or published. Whether or not it is for the public good is a question of fact."
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 356",
+    "summary": "Expressing an opinion in good faith about a public servant's conduct or character, as it appears in their conduct, is not defamation.",
+    "quote": "Exception 2.—It is not defamation to express in good faith any opinion whatever respecting the conduct of a public servant in the discharge of his public functions, or respecting his character, so far as his character appears in that conduct, and no further."
+   }
+  ],
+  "case_points": [
+   {
+    "source": "SUBRAMANIAN SWAMY v. UNION OF INDIA, MINISTRY OF LAW & ORS. (2016 INSC 427), paragraph 12",
+    "summary": "The Supreme Court in Subramanian Swamy v. Union of India (2016) held that Sections 499 and 500 of the Indian Penal Code continue to serve a public purpose and are valid under Article 19(2) of the Constitution.",
+    "quote": "499 and 500 of!PC continue to serve a public purpose by defining a public wrong so as to protect the larger interests of the society by providing reasonable restrictions under Article 19(2) of the Constitution",
+    "notes": [
+     "NOW: Section 499 of the Indian Penal Code, 1860 is now Section 356 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).",
+     "NOW: Section 500 of the Indian Penal Code, 1860 is now Section 356 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "SUBRAMANIAN SWAMY v. UNION OF INDIA, MINISTRY OF LAW & ORS. (2016 INSC 427), paragraph 12",
+    "summary": "The Supreme Court in Subramanian Swamy v. Union of India (2016) rejected the argument that criminal defamation is no longer valid in the modern age and that it must be struck down.",
+    "quote": "It is incorrect to suggest that the purpose, logic and rationale of criminal defamation no longer subsists in the modern age, and the la\\y having served its goal, it must be struck down as violative of Article 14",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C3",
+    "point": "In Joseph Shine v. Union of India (2018), the Supreme Court struck down Section 497 of the Indian Penal Code and Section 198 of the Code of Criminal Procedure, ",
+    "why": "the source never mentions \"defamation\": the point links it to your question by itself"
+   }
+  ],
+  "written": "SHORT ANSWER\nCriminal defamation is still valid law in India. The Supreme Court said it is not required to be struck down.\n\nDETAILS\n1. Defamation Law: Defamation is when someone makes or publishes an imputation about a person intending to harm their reputation. This applies if the imputation is not covered by an exception. The person making the imputation may be liable for legal action.\n2. Truth and Public Good: If a statement is true and benefits the public, it is not defamation. The court decides if the statement is for the public good. This rule applies to any person.\n3. Defamation and Public Servants: A person may express an opinion in good faith about a public servant's conduct or character, as it appears in their conduct. This protection applies to opinions, not false statements of fact. The opinion must be based on the public servant's actual behavior.\n4. Criminal Defamation: The Supreme Court said criminal defamation is still valid. The court rejected the idea that it should be removed from the law. The court did not say it must be struck down.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Is criminal defamation still valid law in India or was it struck down? (strike down of law, validity of law)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "In Joseph Shine v. Union of India (2018), the Supreme Court struck down Section 497 of the Indian Penal Code and Section 198 of the Code of Criminal Procedure, ",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "only weak matches were found",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "UNSUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.61
+   ],
+   [
+    "case_researcher",
+    2.55
+   ],
+   [
+    "legal_researcher",
+    0.22
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.75
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.79
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    7.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    3.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.59
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.51
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.61
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.51
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.64
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    6.74
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "bbc3eb2d0772",
+  "run": 1,
+  "model": {
+   "count": 39,
+   "failed": [],
+   "retries": 0,
+   "seconds": 34.4,
+   "prompt_tokens": 27614,
+   "output_tokens": 2826,
+   "load_seconds": 0.1,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.6
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 14.53
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 2.93
+    },
+    "CITATION": {
+     "calls": 22,
+     "seconds": 10.71
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.64
+    },
+    "WRITER": {
+     "calls": 7,
+     "seconds": 4.02
+    }
+   }
+  },
+  "gpu_peak_mib": 9329,
+  "wall_seconds": 37.2,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "A38",
+  "q": "Can dowry harassment complaints be sent to a family welfare committee before police arrest anyone?",
+  "seconds": 53,
+  "asked_back": [],
+  "understood": "Can dowry harassment complaints be sent to a family welfare committee before police arrest anyone?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 11"
+  ],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": false,
+  "withheld": null,
+  "points": 1,
+  "law_hits": [
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 11 [0.691]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 9 [0.553]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 6 [0.552]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 4 [0.512]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 7 [0.436]",
+   "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 10 [0.428]"
+  ],
+  "case_hits": [
+   "RAJESH SHARMA & ORS. v. STATE OF U.P. & ANR. | 2017 INSC 683 | para 8 [0.904]",
+   "G H GIRISH SINGH v. THE STATE OF UTTARAKHAND | 2019 INSC 796 | para 42 [0.918]",
+   "RAJINDER KUMAR v. STATE OF HARYANA | 2015 INSC 36 | para 6 [0.879]",
+   "CHARAN SINGH @ CHARANJIT SINGH v. THE STATE OF UTTARAKHAND | 2023 INSC 404 | para 21 [0.878]",
+   "UNION OF INDIA AND OTHERS v. DILIP PAUL | 2023 INSC 975 | para 4 [0.842]"
+  ],
+  "law_points": [
+   {
+    "source": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 11",
+    "summary": "The Internal Committee or the Local Committee has the same powers as a civil court, including summoning witnesses and requiring the production of documents.",
+    "quote": "the Internal Committee or the Local Committee, as the case may be, shall have the same powers as are vested in a civil court the Code of Civil Procedure, 1908 (5 of 1908) when trying a suit in respect of the following matters, namely:— (a) summoning and enforcing the attendance of any person and exa"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "A Family Welfare Committee may be involved in dowry harassment complaints under Section 498A, and no arrest should normally be made until the committee's report",
+    "why": "the source never mentions \"dowry\": the point links it to your question by itself"
+   },
+   {
+    "source": "C1",
+    "point": "Family Welfare Committees may be constituted from para legal volunteers, social workers, retired persons, wives of working officers, or other citizens who are s",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe Internal Committee or the Local Committee can summon witnesses and require documents, as the case may be.\n\nDETAILS\n1. Committee Powers: The Internal Committee or the Local Committee can summon witnesses and require documents, as the case may be.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can dowry harassment complaints be sent to a family welfare committee before police arrest anyone? (dowry harassment and family welfare committee intervention, dowry-related complaints and committee involvement, pre-arrest redressal through family welfare committee)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The Local Committee shall forward the complaint to the police within seven days if there is a prima facie case of sexual harassment.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If the aggrieved woman reports that the settlement terms have not been complied with, the Internal Committee or the Local Committee shall proceed to make an inq",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The inquiry under section 11 must be completed within ninety days.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Family Welfare Committees may be constituted from para legal volunteers, social workers, retired persons, wives of working officers, or other citizens who are s",
+    "why": "it does not answer your question"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P2",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P3",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P1r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P1rr"
+   },
+   {
+    "id": "P2r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "UNSUPPORTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   }
+  ],
+  "short_from": "best point",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.16
+   ],
+   [
+    "case_researcher",
+    2.77
+   ],
+   [
+    "legal_researcher",
+    0.25
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.33
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.74
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.52
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.36
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.47
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.33
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.93
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.03
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.63
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    4.66
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "3fc22e565cbf",
+  "run": 1,
+  "model": {
+   "count": 49,
+   "failed": [],
+   "retries": 0,
+   "seconds": 49.9,
+   "prompt_tokens": 39307,
+   "output_tokens": 4259,
+   "load_seconds": 0.3,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.15
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 23.66
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 6.61
+    },
+    "CITATION": {
+     "calls": 35,
+     "seconds": 15.7
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.63
+    },
+    "WRITER": {
+     "calls": 5,
+     "seconds": 2.16
+    }
+   }
+  },
+  "gpu_peak_mib": 9328,
+  "wall_seconds": 53.2,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "A44",
+  "q": "Can I file a consumer complaint against a doctor for poor treatment?",
+  "seconds": 52,
+  "asked_back": [],
+  "understood": "Can I file a consumer complaint against a doctor for poor treatment?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [
+   "The Insolvency and Bankruptcy Code, 2016, section 217"
+  ],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": false,
+  "withheld": null,
+  "points": 3,
+  "law_hits": [
+   "The Insolvency and Bankruptcy Code, 2016, section 217 [0.402]"
+  ],
+  "case_hits": [
+   "JACOB MATHEW v. STATE OF PUNJAB AND ANR. | 2005 INSC 334 | para 5 [0.885]",
+   "KUMUD LALL v. SURESH CHANDRA ROY (DEAD) THROUGH LRS AND OTHERS | 2026 INSC 443 | para 65 [0.899]",
+   "V. KISHAN RAO v. NIKHIL SUPER SPECIALITY HOSPITAL & ANOTHER. | 2010 INSC 129 | para 11 [0.88]",
+   "M/S. SPRING MEADOWS HOSPITAL ANO ANR. v. HARJOL AHULWALIA THROUGH K.S. AHULWALIA AND ANR. | 1998 INSC 154 | para 5 [0.87]",
+   "SAVITA GARG v. THE DIRECTOR, NATIONAL HEART INSTITUTE | 2004 INSC 597 | para None [0.859]"
+  ],
+  "law_points": [
+   {
+    "source": "The Insolvency and Bankruptcy Code, 2016, section 217",
+    "summary": "Any person aggrieved by the functioning of a service provider may file a complaint with the Board in the specified form, time, and manner.",
+    "quote": "Any person aggrieved by the functioning of [a service provider] may file a complaint to the Board in such form, within such time and in such manner as may be specified."
+   }
+  ],
+  "case_points": [
+   {
+    "source": "V. KISHAN RAO v. NIKHIL SUPER SPECIALITY HOSPITAL & ANOTHER. (2010 INSC 129), paragraph 11",
+    "summary": "A consumer complaint against a doctor for medical negligence must first be referred to a competent doctor or committee of doctors to determine if there is a prima facie case of negligence before notice is issued to the doctor or hospital.",
+    "quote": "We, therefore, direct that whenever a complaint is · received against a doctor or hospital by the Consumer Fora (whether District, State or National) or by the criminal court then before issuing notice to the doctor or hospital against whom the complaint was made the Consumer Forum or the criminal c",
+    "notes": [
+     "This wording is a quotation inside the judgment; it may not be that court's own view.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "M/S. SPRING MEADOWS HOSPITAL ANO ANR. v. HARJOL AHULWALIA THROUGH K.S. AHULWALIA AND ANR. (1998 INSC 154), paragraph 5",
+    "summary": "Raising an action of negligence against a doctor is difficult due to practical difficulties in linking the injury to the medical treatment and establishing the standard of care.",
+    "quote": "It is indeed very difficult to raise an action of negligence. Not only there are practical difficulties in linking the injury sustained with the medical treatment but also it is still more difficult to establish the standard of care in medical negligence of which a complaint can be made.",
+    "notes": [
+     "The section is long and only part of it was read.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "The Consumer Protection Act, 1986 provides a forum for filing complaints against professionals, including doctors, for 'deficiency in service', which is very wi",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C5",
+    "point": "If a claimant successfully proves the hospital was negligent and the patient died as a result, the burden shifts to the, hospital and the concerned doctor to pr",
+    "why": "it does not answer the question asked"
+   },
+   {
+    "source": "C3",
+    "point": "Police officials are warned not to arrest or harass doctors unless the facts establish a prima facie case of negligence or criminal liability.",
+    "why": "it does not answer the question asked"
+   }
+  ],
+  "written": "SHORT ANSWER\nYou can file a consumer complaint against a doctor, but it must be submitted to the Board in the correct form and manner. A complaint for medical negligence must first be referred to a competent doctor or committee to determine if there is a prima facie case of negligence.\n\nDETAILS\n1. Filing a Complaint: Any person who is upset about how a service provider is working can submit a complaint to the Board. The complaint must be in the right form, at the right time, and in the right way. The Board is where the complaint should go.\n2. Consumer Complaint Process: A consumer complaint against a doctor for medical negligence must first be referred to a competent doctor or committee of doctors. This referral is needed to determine if there is a prima facie case of negligence. Notice to the doctor or hospital can only be issued after this referral is completed.\n3. Medical Negligence Claims: Any person may find it hard to prove a doctor was negligent. This is because linking the injury to the medical treatment is difficult. Also, showing the standard of care was not met is hard to prove.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can I file a consumer complaint against a doctor for poor treatment? (consumer protection against professional negligence, medical malpractice and consumer rights, redressal of grievances against service providers)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "If a claimant successfully proves the hospital was negligent and the patient died as a result, the burden shifts to the, hospital and the concerned doctor to pr",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P2",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P2r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P3r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   },
+   {
+    "id": "P3rr",
+    "status": "NOT_RELEVANT"
+   },
+   {
+    "id": "P4rr",
+    "status": "NOT_RELEVANT"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.97
+   ],
+   [
+    "case_researcher",
+    3.26
+   ],
+   [
+    "legal_researcher",
+    0.25
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.71
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.37
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    8.61
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.26
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.47
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.02
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    3.92
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.13
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.19
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    6.86
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "923ffc87ad71",
+  "run": 1,
+  "model": {
+   "count": 56,
+   "failed": [],
+   "retries": 0,
+   "seconds": 48.1,
+   "prompt_tokens": 30160,
+   "output_tokens": 4226,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.98
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 16.89
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 4.97
+    },
+    "CITATION": {
+     "calls": 41,
+     "seconds": 20.55
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.62
+    },
+    "WRITER": {
+     "calls": 6,
+     "seconds": 4.09
+    }
+   }
+  },
+  "gpu_peak_mib": 9331,
+  "wall_seconds": 51.7,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L03",
+  "q": "I hit a man with my car and drove away without helping him. What happens to me?",
+  "seconds": 53,
+  "asked_back": [],
+  "understood": "I hit a man with my car and drove away without helping him. What happens to me?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 1,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 106 [0.82]",
+   "The Motor Vehicles Act, 1988, section 134 [0.526]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 124 [0.344]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 119 [0.261]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.208]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 281 [0.192]"
+  ],
+  "case_hits": [
+   "THE STATE OF ARUNACHAL PRADESH v. RAMCHANDRA RABIDAS @ RATAN RABIDAS & ANR. | 2019 INSC 1126 | para 7 [0.831]",
+   "ALISTER ANTHONY PAREIRA v. STATE OF MAHARASHTRA | 2012 INSC 18 | para 28 [0.803]",
+   "MOHAMMAD HANIF JAINUM KHALIFA v. THE STATE OF KARNATAKA | 2026 INSC 565 | para 3 [0.782]",
+   "KULDEEP SINGH v. STATE OF HIMACHAL PRADESH | 2008 INSC 837 | para 4 [0.719]",
+   "NARESH GIRI v. STATE OF M.P. | 2007 INSC 1144 | para 7 [0.713]"
+  ],
+  "law_points": [
+   {
+    "source": "The Motor Vehicles Act, 1988, section 134",
+    "summary": "You are required to report the circumstances of the accident, including the reasons for not taking reasonable steps to secure medical attention, to the nearest police station as soon as possible, and in any case within twenty-four hours of the occurrence.",
+    "quote": "give on demand by a police officer any information required by him, or, if no police officer is present, report the circumstances of the occurrence, including the circumstances, if any, for not taking reasonable steps to secure medical attention as required under clause (a), at the nearest police st"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L5",
+    "point": "The offence of causing death by rash and negligent driving of a vehicle and escaping is cognizable, non-bailable, and triable by the Court of Session.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C3",
+    "point": "If you cause someone's death by a rash or negligent act that does not amount to culpable homicide, you can be punished with imprisonment for a term which may ex",
+    "why": "it does not answer the question asked"
+   }
+  ],
+  "written": "SHORT ANSWER\nYou may face legal consequences for leaving the scene of an accident. You must report the accident to the police within twenty-four hours and explain why you did not seek medical help.\n\nDETAILS\n1. Reporting Accidents: If you are involved in an accident, you must report the circumstances to the nearest police station as soon as possible. You must also report within twenty-four hours of the accident. You must include the reasons for not taking reasonable steps to secure medical attention.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "I hit a man with my car and drove away without helping him. What happens to me? (causing death by negligence, duty of driver in case of accident and injury to a person, causing death by rash or negligent act, negligent driving leading to injury, punishment for causing grievous hurt)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "If you cause someone's death by rash and negligent driving of a vehicle and then escape without reporting it to a police officer or a Magistrate soon after the ",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If you cause someone's death by a rash or negligent act that does not amount to culpable homicide, you can be punished with imprisonment for a term which may ex",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Causing death by rash and negligent driving of a vehicle and escaping is punishable with imprisonment for a term which may extend to ten years and also with fin",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The offence of causing death by rash and negligent driving of a vehicle and escaping is cognizable, non-bailable, and triable by the Court of Session.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If you cause someone's death by a rash or negligent act that does not amount to culpable homicide, you can be punished with imprisonment for a term which may ex",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P3",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P1r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P1rr"
+   },
+   {
+    "id": "P3r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "INCORRECT_QUOTATION"
+   },
+   {
+    "id": "P6rr",
+    "status": "NOT_RELEVANT"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.42
+   ],
+   [
+    "case_researcher",
+    3.31
+   ],
+   [
+    "legal_researcher",
+    0.24
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.68
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.15
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.66
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.91
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.08
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.11
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.86
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.31
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.63
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    3.45
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "6908e914ecca",
+  "run": 1,
+  "model": {
+   "count": 50,
+   "failed": [],
+   "retries": 0,
+   "seconds": 49.4,
+   "prompt_tokens": 32212,
+   "output_tokens": 4238,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.42
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 22.45
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 5.92
+    },
+    "CITATION": {
+     "calls": 37,
+     "seconds": 17.45
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.62
+    },
+    "WRITER": {
+     "calls": 3,
+     "seconds": 1.53
+    }
+   }
+  },
+  "gpu_peak_mib": 9316,
+  "wall_seconds": 53.0,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L11",
+  "q": "My friend killed a man while defending himself from an attack. Will he be punished for murder?",
+  "seconds": 69,
+  "asked_back": [],
+  "understood": "My friend killed a man while defending himself from an attack. Will he be punished for murder?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 5,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.962]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 110 [0.7]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.688]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 109 [0.574]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.57]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 44 [0.47]"
+  ],
+  "case_hits": [
+   "BHANWAR SINGH & ORS. v. STATE OF M.P. | 2008 INSC 694 | para 28 [0.973]",
+   "NAGARATHINAM v. STATE THROUGH THE INSPECTOR OF POLICE | 2023 INSC 495 | para 11 [0.955]",
+   "DARSHAN SINGH v. STATE OF PUNJAB & ANR. | 2010 INSC 45 | para 12 [0.784]",
+   "SURENDER SINGH v. STATE (NCT OF DELHI) | 2024 INSC 462 | para 9 [0.922]",
+   "SHRIKRISHNA v. THE STATE OF MADHYA PRADESH | 2026 INSC 45 | para 5 [0.911]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Murder is defined as culpable homicide where the act causing death is done with the intention of causing death, or with the intention of causing such bodily injury as the offender knows is likely to cause death, or with the intention of causing bodily injury sufficient in the ordinary course of nature to cause death, or with knowledge that the act is so imminently dangerous that it must, in all probability, cause death or such bodily injury as is likely to cause death. Exceptions 1 and 2 are exceptions to the definition of murder, not part of it.",
+    "quote": "Except in the cases hereinafter excepted, culpable homicide is murder"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Culpable homicide is not murder if the person was acting in good faith in the exercise of the right of private defence and caused the death without premeditation and without intending to cause more harm than necessary.",
+    "quote": "Exception 2.—Culpable homicide is not murder if the offender in the exercise in good faith of the right of private defence of person or property, exceeds the power given to him by law and causes the death of the person against whom he is exercising such right of defence without premeditation, and wi"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "If a person is provoked by another exercising the right of private defence and then kills them, it is not considered murder if the provocation was from the lawful exercise of private defence, provided the killing was not premeditated and was not intended to cause more harm than necessary.",
+    "quote": "Exception 1.—Culpable homicide is not murder if the offender, whilst deprived of the power of self-control by grave and sudden provocation, causes the death of the person who gave the provocation or causes the death of any other person by mistake or accident"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 103",
+    "summary": null,
+    "quote": "Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 105",
+    "summary": null,
+    "quote": "Whoever commits culpable homicide not amounting to murder, shall be punished with imprisonment for life, or imprisonment of either description for a term which shall not be less than five years but which may extend to ten years, and shall also be liable to fine"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "If the friend is found guilty of murder, he will be punished with death or imprisonment for life, and also liable to a fine.",
+    "why": "the source never mentions \"friend\": the point links it to your question by itself"
+   },
+   {
+    "source": "L5",
+    "point": "If the friend's act was with the intention or knowledge that it could cause death, and under such circumstances that if it caused death, it would be murder, he ",
+    "why": "the source never mentions \"friend\": the point links it to your question by itself"
+   },
+   {
+    "source": "L4",
+    "point": "If the friend's act is found to be culpable homicide not amounting to murder, he may be punished with imprisonment for life or up to ten years, and also liable ",
+    "why": "the source never mentions \"friend\": the point links it to your question by itself"
+   }
+  ],
+  "written": "SHORT ANSWER\nIf your friend killed a man while defending himself in good faith without intent to cause death, he may not be punished for murder. If he caused death without intent to kill, he may get life imprisonment or up to ten years in prison.\n\nDETAILS\n1. What is Murder: Murder is culpable homicide with intention to cause death, or intention to cause injury known to likely cause death, or injury sufficient in natural course to cause death, or knowledge that the act is so dangerous it must cause death or injury likely to cause death. Exceptions 1 and 2 are not part of the definition of murder.\n2. When Homicide Is Not Murder: If a person causes death while defending themselves in good faith, it is not murder. The person must not have planned the act or intended to cause more harm than needed. The death must not be intentional.\n3. Self Defence and Murder: If someone provokes you by lawfully defending themselves and you kill them, it's not murder. This applies only if you didn't plan to kill and didn't intend to cause more harm than needed. The killing must be a direct result of the lawful provocation.\n4. Murder Punishment: Anyone who commits murder must be punished with death or imprisonment for life. They must also pay a fine.\n5. Culpable Homicide Punishment: If a person causes someone's death without intent to kill, they may get life imprisonment or up to ten years in prison. They must serve at least five years. The court may also order a fine.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My friend killed a man while defending himself from an attack. Will he be punished for murder? (right of private defence of the body, murder, culpable homicide, punishment for murder, punishment for murder in case of self defence, self defence and right to private defence)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "If the friend's act was with the intention or knowledge that it could cause death, and under such circumstances that if it caused death, it would be murder, he ",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P1r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1rr"
+   },
+   {
+    "id": "P3r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "UNSUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "UNSUPPORTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "UNSUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.07
+   ],
+   [
+    "case_researcher",
+    2.89
+   ],
+   [
+    "legal_researcher",
+    0.22
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    9.77
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.95
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.96
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    11.91
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.47
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.51
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.9
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.49
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.61
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    10.73
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "213abbf48786",
+  "run": 1,
+  "model": {
+   "count": 58,
+   "failed": [],
+   "retries": 0,
+   "seconds": 65.5,
+   "prompt_tokens": 46001,
+   "output_tokens": 5362,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.07
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 29.58
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 6.59
+    },
+    "CITATION": {
+     "calls": 40,
+     "seconds": 20.64
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.6
+    },
+    "WRITER": {
+     "calls": 9,
+     "seconds": 6.94
+    }
+   }
+  },
+  "gpu_peak_mib": 9316,
+  "wall_seconds": 68.7,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ }
+]

@@ -1,0 +1,3698 @@
+[
+ {
+  "id": "L01",
+  "q": "What if I kill someone and hide?",
+  "seconds": 47,
+  "asked_back": [],
+  "understood": "What if I kill someone and hide?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 5,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 238 [0.919]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.208]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.152]"
+  ],
+  "case_hits": [
+   "DINESH KUMAR KALIDAS PATEL v. THE STATE OF GUJARAT | 2018 INSC 133 | para 15 [0.858]",
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.838]",
+   "STATE OF ANDHRA PRADESH v. RAYAVARAPU PUNNAYYA & ANOTHER | 1976 INSC 221 | para 7 [0.237]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Under section 101 of the Bharatiya Nyaya Sanhita, 2023, if a person knows that their act is so dangerous that it must, in all probability, cause death, and commits the act without any excuse, they are guilty of murder.",
+    "quote": "Murder.— [...] (d) if the person committing the act by which the death is caused, knows that it is so imminently dangerous that it must, in all probability, cause death, or such bodily injury as is likely to cause death, and commits such act without any excuse for incurring the risk of causing death"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Section 101 of the Bharatiya Nyaya Sanhita, 2023, provides that culpable homicide is not murder if the offender was deprived of self-control by grave and sudden provocation and caused the death by mistake or accident.",
+    "quote": "Exception 1.—Culpable homicide is not murder if the offender, whilst deprived of the power of self-control by grave and sudden provocation, causes the death of the person who gave the provocation or causes the death of any other person by mistake or accident:"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Section 101 of the Bharatiya Nyaya Sanhita, 2023, states that culpable homicide is not murder if it is committed without premeditation in a sudden fight in the heat of passion, without taking undue advantage or acting cruelly.",
+    "quote": "Exception 4.—Culpable homicide is not murder if it is committed without premeditation in a sudden fight in the heat of passion upon a sudden quarrel and without the offender’s having taken undue advantage or acted in a cruel or unusual manner."
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "summary": "Under section 238 of the Bharatiya Nyaya Sanhita, 2023, if someone knows or has reason to believe that an offence has been committed and causes evidence to disappear or gives false information to screen the offender, they are liable to imprisonment and fine.",
+    "quote": "Whoever, knowing or having reason to believe that an offence has been committed, causes any evidence of the commission of that offence to disappear, with the intention of screening the offender from legal punishment, or with that intention gives any information respecting the offence which he knows "
+   }
+  ],
+  "case_points": [
+   {
+    "source": "DINESH KUMAR KALIDAS PATEL v. THE STATE OF GUJARAT (2018 INSC 133), paragraph 15",
+    "summary": "The Supreme Court in Dinesh Kumar Kalidas Patel v. The State of Gujarat (2018 INSC 133) ruled that a charge under Section 201 of the IPC can be independently laid if the prosecution proves that the accused knew or had reason to believe an offence was committed and intentionally caused evidence to disappear to screen the offender.",
+    "quote": "the law is well-settled that a charge under Section 201 of the IPC can be independently laid and conviction maintained also, in case the prosecution is able to establish that an offence had been committed, the person charged with the offence had the knowledge or the reason to believe that the offenc",
+    "notes": [
+     "NOW: Section 201 of the Indian Penal Code, 1860 is now Section 238 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "In Padmini Mahendrabhai Gadda v. State of Gujarat (2017 INSC 622), the Supreme Court emphasized that the intention to screen the offender must be the primary an",
+    "why": "it does not answer the question asked"
+   }
+  ],
+  "written": "SHORT ANSWER\nIf you kill someone and hide, you may be guilty of murder unless you were deprived of self-control by grave and sudden provocation, in which case you may not be guilty of murder. If you hide evidence or give false information to cover up, you are liable to imprisonment and fine.\n\nDETAILS\n1. Murder Definition: A person may be guilty of murder if they know their act is so dangerous it must cause death and they do it without excuse.\n2. When Homicide Is Not Murder: If a person kills another while deprived of self-control by grave and sudden provocation, they may not be guilty of murder. The death must happen by mistake or accident. This rule applies only if the offender was truly unable to control their actions due to the provocation.\n3. When Is Homicide Not Murder: Culpable homicide is not murder if it happens in a sudden fight during a heat of passion. The person must not take undue advantage or act cruelly. The court may choose to punish the person, but it is not automatically murder.\n4. Under a particular legal provision, if someone knows or has reason to believe that an offence has been committed and causes evidence to disappear or gives false information to screen the offender, they are liable to imprisonment and fine.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "What if I kill someone and hide? (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, punishment for murder, arrest and prosecution of accused, concealment of crime)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "In Padmini Mahendrabhai Gadda v. State of Gujarat (2017 INSC 622), the Supreme Court emphasized that the intention to screen the offender must be the primary an",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "NOT_RELEVANT"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    1.39
+   ],
+   [
+    "case_researcher",
+    6.45
+   ],
+   [
+    "legal_researcher",
+    0.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    10.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    8.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.58
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.42
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.16
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.56
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.39
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.57
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    9.48
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "c2e6d370899e",
+  "run": 1,
+  "model": {
+   "count": 47,
+   "failed": [],
+   "retries": 0,
+   "seconds": 40.1,
+   "prompt_tokens": 32462,
+   "output_tokens": 3254,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.38
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 14.91
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 2.99
+    },
+    "CITATION": {
+     "calls": 27,
+     "seconds": 13.8
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.56
+    },
+    "WRITER": {
+     "calls": 10,
+     "seconds": 6.44
+    }
+   }
+  },
+  "gpu_peak_mib": 11425,
+  "wall_seconds": 46.8,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L02",
+  "q": "WHAT IF I KILL SOME ONE AND HIDE",
+  "seconds": 45,
+  "asked_back": [],
+  "understood": "What if I kill someone and hide",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 5,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 238 [0.936]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.257]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.221]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 110 [0.218]"
+  ],
+  "case_hits": [
+   "ALOKE NATH DUTTA AND ORS. v. STATE OF WEST BENGAL | 2006 INSC 991 | para 2 [0.861]",
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.8]",
+   "RAM SARAN MAHTO AND ANR. v. THE STATE OF BIHAR | 1999 INSC 384 | para 1 [0.781]",
+   "STATE OF ANDHRA PRADESH v. RAYAVARAPU PUNNAYYA & ANOTHER | 1976 INSC 221 | para 7 [0.249]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Under section 101 of the Bharatiya Nyaya Sanhita, 2023, murder is committed if the person knows their act is imminently dangerous and likely to cause death, without any excuse for the risk.",
+    "quote": "if the person committing the act by which the death is caused, knows that it is so imminently dangerous that it must, in all probability, cause death, or such bodily injury as is likely to cause death, and commits such act without any excuse for incurring the risk of causing death or such injury as "
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Section 101 of the Bharatiya Nyaya Sanhita, 2023, states that if someone shoots another with the intention to kill and the person dies, the shooter is guilty of murder.",
+    "quote": "A shoots Z with the intention of killing him. Z dies in consequence. A commits murder."
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "summary": "Section 238 of the Bharatiya Nyaya Sanhita, 2023, states that causing disappearance of evidence or giving false information to screen an offender is punishable with imprisonment and fine.",
+    "quote": "Whoever, knowing or having reason to believe that an offence has been committed, causes any evidence of the commission of that offence to disappear, with the intention of screening the offender from legal punishment, or with that intention gives any information respecting the offence which he knows "
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "summary": "Section 238 of the Bharatiya Nyaya Sanhita, 2023, provides that if the offence is punishable with death, the person causing disappearance of evidence or giving false information is punishable with imprisonment for up to seven years and a fine.",
+    "quote": "if the offence which he knows or believes to have been committed is punishable with death, be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "STATE OF ANDHRA PRADESH v. RAYAVARAPU PUNNAYYA & ANOTHER (1976 INSC 221), paragraph 7",
+    "summary": "The Supreme Court in STATE OF ANDHRA PRADESH v. RAYAVARAPU PUNNAYYA (1976 INSC 221) states that murder is applicable where the offender's knowledge of the probability of causing death approximates to a practical certainty.",
+    "quote": "cl. ( 4) of s. 300 would be applicable where the knowledge of the offender as to the probability of death of a person or persons in general-as distinguished from a particular person or persons-being caused from his imminently daflgerous act, approximates to a practical certainty",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [],
+  "written": "SHORT ANSWER\nIf you kill someone and hide, you may be guilty of murder if you knew your act was imminently dangerous and likely to cause death. You may also face punishment for hiding evidence or giving false information.\n\nDETAILS\n1. Murder: Under a particular legal provision, murder is committed if the person knows their act is imminently dangerous and likely to cause death, without any excuse for the risk.\n2. A particular legal provision, states that if someone shoots another with the intention to kill and the person dies, the shooter is guilty of murder.\n3. False Information and Evidence Disappearance: Any person who causes disappearance of evidence or gives false information to hide an offender may be punished with imprisonment and/or a fine.\n4. Murder Definition: The Supreme Court says murder happens when the offender knows death is almost certain. This applies to anyone who causes death with such knowledge. The court may decide if the act meets this standard.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "What if I kill someone and hide (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, punishment for murder, concealment of murder, hiding of dead body, murder and concealment of body)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Section 101 of the Bharatiya Nyaya Sanhita, 2023, provides that culpable homicide is not murder if the offender is deprived of self-control by grave and sudden ",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P3",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P3r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.2
+   ],
+   [
+    "case_researcher",
+    3.34
+   ],
+   [
+    "legal_researcher",
+    0.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.5
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.84
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.72
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.4
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.77
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.94
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    1.8
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.74
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.93
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    14.93
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "ed3591bc3725",
+  "run": 1,
+  "model": {
+   "count": 59,
+   "failed": [],
+   "retries": 0,
+   "seconds": 41.3,
+   "prompt_tokens": 39677,
+   "output_tokens": 3457,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.19
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 12.7
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 3.34
+    },
+    "CITATION": {
+     "calls": 31,
+     "seconds": 13.33
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.55
+    },
+    "WRITER": {
+     "calls": 18,
+     "seconds": 10.15
+    }
+   }
+  },
+  "gpu_peak_mib": 11540,
+  "wall_seconds": 44.8,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L03",
+  "q": "I hit a man with my car and drove away without helping him. What happens to me?",
+  "seconds": 58,
+  "asked_back": [],
+  "understood": "I hit a man with my car and drove away without helping him. What happens to me?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 2,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 106 [0.82]",
+   "The Motor Vehicles Act, 1988, section 134 [0.526]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 124 [0.344]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 119 [0.261]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.208]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 281 [0.192]"
+  ],
+  "case_hits": [
+   "THE STATE OF ARUNACHAL PRADESH v. RAMCHANDRA RABIDAS @ RATAN RABIDAS & ANR. | 2019 INSC 1126 | para 7 [0.831]",
+   "ALISTER ANTHONY PAREIRA v. STATE OF MAHARASHTRA | 2012 INSC 18 | para 28 [0.803]",
+   "MOHAMMAD HANIF JAINUM KHALIFA v. THE STATE OF KARNATAKA | 2026 INSC 565 | para 3 [0.782]",
+   "KULDEEP SINGH v. STATE OF HIMACHAL PRADESH | 2008 INSC 837 | para 4 [0.719]",
+   "NARESH GIRI v. STATE OF M.P. | 2007 INSC 1144 | para 7 [0.713]"
+  ],
+  "law_points": [
+   {
+    "source": "The Motor Vehicles Act, 1988, section 134",
+    "summary": "You are required to report the circumstances of the accident, including the reasons for not taking reasonable steps to secure medical attention, to the nearest police station as soon as possible, and within twenty-four hours of the occurrence.",
+    "quote": "give on demand by a police officer any information required by him, or, if no police officer is present, report the circumstances of the occurrence, including the circumstances, if any, for not taking reasonable steps to secure medical attention as required under clause (a), at the nearest police st"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "NARESH GIRI v. STATE OF M.P. (2007 INSC 1144), paragraph 7",
+    "summary": "Section 304-A covers any rash or negligent act that causes death, not just those related to driving, and can be used to charge more serious offences like culpable homicide.",
+    "quote": "Section 304-A has to make room for the graver and more serious charge of culpable homicide. The provision of this section is not limited to rash or negligent driving. Any rash or negligent act whereby death of any person is caused becomes punishable.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [],
+  "written": "SHORT ANSWER\nYou may face legal consequences if you did not take reasonable steps to secure medical attention. You may be charged if your actions caused someone's death through carelessness or recklessness.\n\nDETAILS\n1. Reporting Accident Details: You must report the accident circumstances to the nearest police station as soon as possible. You must also report within twenty-four hours of the accident. The report must include reasons for not taking reasonable steps to secure medical attention.\n2. When Death Happens: This law covers any action that causes someone's death, even if it's not while driving. It can be used for serious crimes like culpable homicide. The law applies to any person who causes death through carelessness or recklessness.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "I hit a man with my car and drove away without helping him. What happens to me? (causing death by negligence, duty of driver in case of accident and injury to a person, causing death by rash or negligent act, negligent driving leading to injury, punishment for causing grievous hurt)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "If you cause death by rash and negligent driving of a vehicle and escape without reporting it to a police officer or a Magistrate soon after the incident, you c",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If you cause death by rash and negligent driving of a vehicle and escape, you can be imprisoned for up to ten years and fined. The offence is cognizable, non-ba",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If you cause death by a rash or negligent act that does not amount to culpable homicide, you can be punished with imprisonment for up to two years or a fine, or",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If you cause death by a rash or negligent act that does not amount to culpable homicide, it can be considered an offence under Section 304-A, but if the act is ",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P1r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P1rr"
+   },
+   {
+    "id": "P3r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.41
+   ],
+   [
+    "case_researcher",
+    3.78
+   ],
+   [
+    "legal_researcher",
+    0.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.15
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    7.44
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.39
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.69
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.53
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.26
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.78
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.53
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.63
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    4.57
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "6ed48ab813cd",
+  "run": 1,
+  "model": {
+   "count": 52,
+   "failed": [],
+   "retries": 0,
+   "seconds": 53.5,
+   "prompt_tokens": 32898,
+   "output_tokens": 4586,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.4
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 22.8
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 5.65
+    },
+    "CITATION": {
+     "calls": 38,
+     "seconds": 20.61
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.63
+    },
+    "WRITER": {
+     "calls": 4,
+     "seconds": 2.45
+    }
+   }
+  },
+  "gpu_peak_mib": 11545,
+  "wall_seconds": 57.5,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L04",
+  "q": "Someone stole my phone from my bag on the bus. What can I do?",
+  "seconds": 43,
+  "asked_back": [],
+  "understood": "Someone stole my phone from my bag on the bus. What can I do?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 4,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 303 [0.462]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 314 [0.261]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 46 [0.123]"
+  ],
+  "case_hits": [
+   "K. N. MEHRA v. THE STATE OF RAJASTHAN | 1957 INSC 14 | para None [0.657]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 303",
+    "summary": "Theft is committed when someone moves movable property out of another person's possession without their consent and with the intention of taking it dishonestly.",
+    "quote": "Whoever, intending to take dishonestly any movable property out of the possession of any person without that person’s consent, moves that property in order to such taking, is said to commit theft."
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 303",
+    "summary": "The punishment for theft is imprisonment for up to three years or a fine, or both. For a second or subsequent conviction, the punishment is rigorous imprisonment for at least one year but up to five years, along with a fine.",
+    "quote": "Whoever commits theft shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both and in case of second or subsequent conviction of any person under this section, he shall be punished with rigorous imprisonment for a term which sha"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 303",
+    "summary": "If the stolen property is worth less than five thousand rupees and the person is convicted for the first time, they may be punished with community service if they return the property or compensate the owner.",
+    "quote": "Provided that in cases of theft where the value of the stolen property is less than five thousand rupees, and a person is convicted for the first time, shall upon return of the value of property or restoration of the stolen property, shall be punished with community service."
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 314",
+    "summary": "Dishonest misappropriation of movable property is punishable with imprisonment for at least six months but up to two years, along with a fine.",
+    "quote": "Whoever dishonestly misappropriates or converts to his own use any movable property, shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to two years and with fine."
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "Theft is defined as moving movable property out of another person's possession without their consent and with the intention of taking it dishonestly, as per the",
+    "why": "it does not answer the question asked"
+   },
+   {
+    "source": "C1",
+    "point": "The essential elements of theft are (1) moving movable property out of another person's possession without their consent, and (2) the presence of dishonest inte",
+    "why": "it does not answer the question asked"
+   }
+  ],
+  "written": "SHORT ANSWER\nIf someone stole your phone, they may be punished with imprisonment up to three years or a fine, or both. If they steal again, they must get at least one year of imprisonment, up to five years, and also a fine.\n\nDETAILS\n1. What is Theft: Theft happens when someone takes movable property from another person's possession without their permission. The person must intend to take the property dishonestly. The property must be moved out of the other person's possession.\n2. Theft Punishment: Any person who steals may be punished with imprisonment up to three years or a fine, or both. If they steal again, they must get at least one year of imprisonment, up to five years, and also a fine.\n3. Stolen Property Punishment: If a person steals property worth less than five thousand rupees and is convicted for the first time, they may be punished with community service if they return the property or compensate the owner.\n4. Dishonest Misappropriation Punishment: Any person who dishonestly misappropriates movable property may be imprisoned for at least six months but up to two years. They may also be fined. The punishment applies to an offence under this law.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Someone stole my phone from my bag on the bus. What can I do? (theft, dishonestly takes movable property out of possession, punishment for theft, information relating to a cognizable offence given to police, civil action for damages, criminal complaint for theft, recovery of stolen property)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "NOT_RELEVANT"
+   },
+   {
+    "id": "P6rr",
+    "status": "NOT_RELEVANT"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.95
+   ],
+   [
+    "case_researcher",
+    3.22
+   ],
+   [
+    "legal_researcher",
+    0.19
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.97
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.84
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.16
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.8
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.67
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    3.0
+   ],
+   [
+    "jallad",
+    0.03
+   ],
+   [
+    "opposing_counsel",
+    0.75
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.68
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    7.69
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "89fdf228e39b",
+  "run": 1,
+  "model": {
+   "count": 47,
+   "failed": [],
+   "retries": 0,
+   "seconds": 39.1,
+   "prompt_tokens": 35791,
+   "output_tokens": 3200,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.96
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 15.13
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 3.38
+    },
+    "CITATION": {
+     "calls": 31,
+     "seconds": 14.46
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.62
+    },
+    "WRITER": {
+     "calls": 7,
+     "seconds": 4.57
+    }
+   }
+  },
+  "gpu_peak_mib": 11571,
+  "wall_seconds": 42.6,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L05",
+  "q": "My neighbour slapped me during a fight. Is that a crime?",
+  "seconds": 41,
+  "asked_back": [],
+  "understood": "My neighbour slapped me during a fight. Is that a crime?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 3,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 115 [0.69]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 131 [0.578]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 122 [0.546]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 119 [0.524]",
+   "The Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989 [0.502]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 359 [0.462]"
+  ],
+  "case_hits": [
+   "ISHWAR CHAND SHARMA & OTHERS v. STATE OF UTTAR PRADESH & ANOTHER | 2026 INSC 587 | para 6 [0.924]",
+   "ISHWAR CHAND SHARMA & OTHERS v. STATE OF UTTAR PRADESH & ANOTHER | 2026 INSC 587 | para 6 [0.766]",
+   "CHARUL SHUKLA v. STATE OF U.P. & OTHERS | 2026 INSC 297 | para 20 [0.742]",
+   "JASWINDER SINGH (DEAD) THROUGH LEGAL REPRESENTATIVE v. NAVJOT SINGH SIDHU & ORS. | 2022 INSC 603 | para 2 [0.728]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 115",
+    "summary": "If someone voluntarily causes hurt to another person, they can be punished with imprisonment for up to one year, or a fine of up to ten thousand rupees, or both. This applies if the hurt is not covered under section 122.",
+    "quote": "Whoever, except in the case provided for by sub-section (1) of section 122 voluntarily causes hurt, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to ten thousand rupees, or with both."
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 115",
+    "summary": "An act is considered 'voluntarily causing hurt' if it is done with the intention of causing hurt to another person or with the knowledge that it is likely to cause hurt to another person, and it actually causes hurt.",
+    "quote": "Whoever does any act with the intention of thereby causing hurt to any person, or with the knowledge that he is likely thereby to cause hurt to any person, and does thereby cause hurt to any person, is said “voluntarily to cause hurt”."
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 131",
+    "summary": "If someone assaults or uses criminal force on another person without grave and sudden provocation, they can be punished with imprisonment for up to three months, or a fine of up to one thousand rupees, or both.",
+    "quote": "Whoever assaults or uses criminal force to any person otherwise than on grave and sudden provocation given by that person, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to one thousand rupees, or with both."
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L6",
+    "point": "The person to whom the hurt is caused may compound the offence of voluntarily causing hurt under section 115 of the Bharatiya Nyaya Sanhita, 2023.",
+    "why": "the section does not govern this situation: The section is about compounding offences, not about determining criminality."
+   },
+   {
+    "source": "C1",
+    "point": "To convict someone for voluntarily causing hurt, the prosecution must prove that the act was done intentionally or with knowledge that it would cause hurt to th",
+    "why": "the quote is not in the source word for word"
+   }
+  ],
+  "written": "SHORT ANSWER\nIf your neighbor slapped you on purpose and it hurt you, they may get up to one year in jail or a fine of up to ten thousand rupees, or both. If the slap was without grave and sudden provocation, they may also be punished with imprisonment for up to three months, or a fine of up to one thousand rupees, or both.\n\nDETAILS\n1. Hurt and Punishment: If you hurt someone on purpose, you may get up to one year in jail, or a fine of up to ten thousand rupees, or both. This rule applies if the hurt is not covered by another provision of the law.\n2. Voluntarily Causing Hurt: A person may be considered to have voluntarily caused hurt if they intend to hurt someone or know it is likely to hurt someone, and it actually hurts them. This applies to any person. The act must result in actual hurt to another person.\n3. Assault Punishment: Any person who assaults or uses criminal force on another without grave and sudden provocation may be punished with imprisonment for up to three months, or a fine of up to one thousand rupees, or both.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My neighbour slapped me during a fight. Is that a crime? (voluntarily causing hurt, assault or criminal force, assault and battery, criminal intimidation, punishment for causing hurt)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "If someone voluntarily causes hurt on grave and sudden provocation, and they neither intend nor know they are likely to cause hurt to anyone other than the pers",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P3",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P3r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "NOT_RELEVANT"
+   },
+   {
+    "id": "P6rr",
+    "status": "INCORRECT_QUOTATION"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.91
+   ],
+   [
+    "case_researcher",
+    2.41
+   ],
+   [
+    "legal_researcher",
+    0.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    9.1
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.3
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.72
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.52
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.43
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.78
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.38
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.48
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.65
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.63
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    4.78
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "b63615e49855",
+  "run": 1,
+  "model": {
+   "count": 36,
+   "failed": [],
+   "retries": 0,
+   "seconds": 38.6,
+   "prompt_tokens": 32957,
+   "output_tokens": 3147,
+   "load_seconds": 0.1,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.91
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 18.99
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 5.21
+    },
+    "CITATION": {
+     "calls": 23,
+     "seconds": 9.97
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.63
+    },
+    "WRITER": {
+     "calls": 4,
+     "seconds": 2.93
+    }
+   }
+  },
+  "gpu_peak_mib": 11595,
+  "wall_seconds": 41.3,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L06",
+  "q": "If I quietly take money from my employer's cash box, what crime is that?",
+  "seconds": 49,
+  "asked_back": [],
+  "understood": "If I quietly take money from my employer's cash box, what crime is that?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 3,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 306 [0.514]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 316 [0.46]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.438]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 315 [0.415]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 359 [0.29]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 303 [0.278]"
+  ],
+  "case_hits": [
+   "KRISHAN KUMAR v. THE UNION OF INDIA | 1959 INSC 97 | para None [0.68]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 316",
+    "summary": "If you are entrusted with property and dishonestly misappropriate or convert it to your own use, you commit criminal breach of trust.",
+    "quote": "Whoever, being in any manner entrusted with property, or with any dominion over property, dishonestly misappropriates or converts to his own use that property, or dishonestly uses or disposes of that property in violation of any direction of law prescribing the mode in which such trust is to be disc"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 316",
+    "summary": "The punishment for criminal breach of trust is imprisonment for up to five years, or a fine, or both.",
+    "quote": "Whoever commits criminal breach of trust shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both."
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 306",
+    "summary": "If you are a clerk or servant and commit theft of property in the possession of your master or employer, the punishment is imprisonment for up to seven years and a fine.",
+    "quote": "Whoever, being a clerk or servant, or being employed in the capacity of a clerk or servant, commits theft in respect of any property in the possession of his master or employer, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be li"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L4",
+    "point": "If you are a carrier, wharfinger, or warehouse-keeper and commit criminal breach of trust, the punishment is imprisonment for up to seven years and a fine.",
+    "why": "the section does not govern this situation: Point refers to carriers, not employees taking money from employer."
+   }
+  ],
+  "written": "SHORT ANSWER\nIf you are entrusted with property and dishonestly take it, you commit criminal breach of trust. If you are a clerk or servant who steals from your employer, you may be imprisoned for up to seven years and may also be fined.\n\nDETAILS\n1. Criminal breach of trust: If you are entrusted with property and dishonestly misappropriate or convert it to your own use, you commit criminal breach of trust.\n2. Criminal Breach of Trust Punishment: Any person who commits criminal breach of trust may be imprisoned for up to five years. They may also be fined. The court may choose to impose either punishment or both.\n3. Theft by Employee: A clerk or servant who steals property belonging to their master or employer may be imprisoned for up to seven years and may also be fined.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "If I quietly take money from my employer's cash box, what crime is that? (criminal breach of trust by clerk or servant, dishonestly taking property of employer, misappropriation of employer's funds, theft of employer's property)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "If you are a carrier, wharfinger, or warehouse-keeper and commit criminal breach of trust, the punishment is imprisonment for up to seven years and a fine.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If you are a clerk or servant entrusted with property and commit criminal breach of trust, the punishment is imprisonment for up to seven years and a fine.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If you are a public servant or in the business of a banker, merchant, factor, broker, attorney, or agent and commit criminal breach of trust, the punishment is ",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P3",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P3r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "NOT_RELEVANT"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.39
+   ],
+   [
+    "legal_researcher",
+    0.22
+   ],
+   [
+    "case_researcher",
+    3.11
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    9.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.58
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.43
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.32
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.53
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.05
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.42
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.49
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.97
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.63
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    7.15
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "eb8e620c2b64",
+  "run": 1,
+  "model": {
+   "count": 48,
+   "failed": [],
+   "retries": 0,
+   "seconds": 46.1,
+   "prompt_tokens": 42120,
+   "output_tokens": 3781,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.39
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 18.91
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 5.6
+    },
+    "CITATION": {
+     "calls": 31,
+     "seconds": 14.96
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.63
+    },
+    "WRITER": {
+     "calls": 7,
+     "seconds": 4.61
+    }
+   }
+  },
+  "gpu_peak_mib": 11585,
+  "wall_seconds": 49.5,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L07",
+  "q": "Can the police make a witness sign the statement they record during investigation?",
+  "seconds": 51,
+  "asked_back": [],
+  "understood": "Can the police make a witness sign the statement they record during investigation?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 5,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 181 [0.979]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183 [0.877]",
+   "The Protection of Children from Sexual Offences Act, 2012, section 24 [0.612]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 265 [0.532]",
+   "The Protection of Children from Sexual Offences Act, 2012, section 26 [0.522]"
+  ],
+  "case_hits": [
+   "TOFAN SINGH v. STATE OF TAMIL NADU | 2020 INSC 620 | para 11 [0.984]",
+   "ALAUDDIN & ORS. v. THE STATE OF ASSAM & ANR. | 2024 INSC 376 | para 6 [0.995]",
+   "DR. SUNIL CLIFFORD DANIEL v. STATE OF PUNJAB | 2012 INSC 402 | para 17 [0.988]",
+   "KULDEEP SINGH v. COMMISSIONER OF POLICE AND ORS. | 1998 INSC 484 | para 4 [0.983]",
+   "TAHSILDAR SINGH AND ANOTHER v. THE STATE OF UTTAR PRADESH | 1959 INSC 53 | para 2 [0.982]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 181",
+    "summary": "Under section 181 of the Bharatiya Nagarik Suraksha Sanhita, 2023, a statement made by any person to a police officer in the course of an investigation under this Chapter, if reduced to writing, shall not be signed by the person making it.",
+    "quote": "No statement made by any person to a police officer in the course of an investigation under this Chapter, shall, if reduced to writing, be signed by the person making it;"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 181",
+    "summary": "Under section 181 of the Bharatiya Nagarik Suraksha Sanhita, 2023, if a witness is called for the prosecution in an inquiry or trial and their statement has been reduced into writing, any part of the statement may be used by the accused or, with the permission of the Court, by the prosecution, to contradict the witness in the manner provided by section 148 of the Bharatiya Sakshya Adhiniyam, 2023.",
+    "quote": "when any witness is called for the prosecution in such inquiry or trial whose statement has been reduced into writing as aforesaid, any part of his statement, if duly proved, may be used by the accused, and with the permission of the Court, by the prosecution, to contradict such witness in the manne"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183",
+    "summary": "Under section 183 of the Bharatiya Nagarik Suraksha Sanhita, 2023, any confession recorded by a Magistrate shall be signed by the person making the confession.",
+    "quote": "any such confession shall be recorded in the manner provided in section 316 for recording the examination of an accused person and shall be signed by the person making the confession;"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183",
+    "summary": "Before recording a confession, the Magistrate must explain to the person making the confession that it may be used as evidence against him.",
+    "quote": "The Magistrate shall, before recording any such confession, explain to the person making it that he is not bound to make a confession and that, if he does so, it may be used as evidence against him;"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "DR. SUNIL CLIFFORD DANIEL v. STATE OF PUNJAB (2012 INSC 402), paragraph 17",
+    "summary": "The Supreme Court in DR. SUNIL CLIFFORD DANIEL v. STATE OF PUNJAB (2012 INSC 402) held that the prohibition in Section 162(1) Cr.P.C. does not apply to statements made under Section 27 of the Indian Evidence Act.",
+    "quote": "the prohibition contained in Section 162(1) Cr.P.C. is not applicable to any statements made under Section 27 of the Indian Evidence Act, 1872 (hereinafter called 'Evidence Act'), as explained by the provision under Section 162(2) Cr.P.C",
+    "notes": [
+     "The section is long and only part of it was read.",
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "In TOFAN SINGH v. STATE OF TAMIL NADU (2020 INSC 620), the Supreme Court held that the officer conducting the inquiry may obtain the signature of the person who",
+    "why": "the source does not support it: The statement introduces new legal framework not mentioned in the source."
+   }
+  ],
+  "written": "SHORT ANSWER\nNo, the police cannot make a witness sign the statement they record during an investigation. A witness's written statement may be used by the accused to contradict the witness, but the prosecution may use it only with the court's permission.\n\nDETAILS\n1. Statements to police and use thereof: Under a particular legal provision, a statement made by any person to a police officer in the course of an investigation under this Chapter, if reduced to writing, shall not be signed by the person making it.\n2. Using Witness Statements: A witness's written statement can be used by the accused or the prosecution with court permission. The accused may use the statement to contradict the witness. The prosecution may use it only with the court's permission.\n3. Confession Rules: Before recording a confession, the Magistrate must explain to the person making the confession that it may be used as evidence against him.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can the police make a witness sign the statement they record during investigation? (compulsory signature of witness on recorded statement, legal obligation of witness to sign statement, procedures for recording witness statement)",
+  "laws_set_aside": [
+   "The Narcotic Drugs and Psychotropic Substances Act, 1985, s. 53A: Jallad judged it off-subject: Section does not address witness signature obligations."
+  ],
+  "objected": [
+   {
+    "point": "In TOFAN SINGH v. STATE OF TAMIL NADU (2020 INSC 620), the Supreme Court held that the officer conducting the inquiry may obtain the signature of the person who",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P2",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P3",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P5",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P5r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "UNSUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.05
+   ],
+   [
+    "case_researcher",
+    2.8
+   ],
+   [
+    "legal_researcher",
+    0.19
+   ],
+   [
+    "jallad",
+    0.33
+   ],
+   [
+    "legal_analysis",
+    8.05
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.35
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    7.6
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.33
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.59
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.6
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.59
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.77
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.83
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.56
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    10.23
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "10edd2e88376",
+  "run": 1,
+  "model": {
+   "count": 56,
+   "failed": [],
+   "retries": 0,
+   "seconds": 47.8,
+   "prompt_tokens": 38829,
+   "output_tokens": 3941,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.37
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 17.96
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 4.7
+    },
+    "CITATION": {
+     "calls": 34,
+     "seconds": 16.41
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.56
+    },
+    "WRITER": {
+     "calls": 12,
+     "seconds": 6.81
+    }
+   }
+  },
+  "gpu_peak_mib": 11626,
+  "wall_seconds": 50.9,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L08",
+  "q": "What is the speed limit on the Mumbai-Pune expressway?",
+  "seconds": 10,
+  "asked_back": [],
+  "understood": "What is the speed limit on the Mumbai-Pune expressway?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": "no checked point",
+  "points": 0,
+  "law_hits": [],
+  "case_hits": [
+   "NATIONAL HIGHWAYS AUTHORITY OF INDIA & OTHERS v. MADHUKAR KUMAR & OTHERS | 2021 INSC 532 | para 9 [0.302]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": true,
+  "search_text": "What is the speed limit on the Mumbai-Pune expressway? (legal speed restrictions on highways, maximum speed on expressway, speed limit on national highway)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 1,
+  "risk": "high",
+  "risk_reasons": [
+   "no point in the draft passed the citation check",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 0,
+  "repair_history": [],
+  "claim_statuses": [],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.93
+   ],
+   [
+    "case_researcher",
+    3.58
+   ],
+   [
+    "legal_researcher",
+    0.21
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.27
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    0.38
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "388bcb647225",
+  "run": 1,
+  "model": {
+   "count": 6,
+   "failed": [],
+   "retries": 0,
+   "seconds": 5.9,
+   "prompt_tokens": 3752,
+   "output_tokens": 535,
+   "load_seconds": 0.0,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.93
+    },
+    "ANALYSIS": {
+     "calls": 2,
+     "seconds": 3.19
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 1.27
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.54
+    }
+   }
+  },
+  "gpu_peak_mib": 11554,
+  "wall_seconds": 9.7,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L09",
+  "q": "What is the punishment for murder in the United Kingdom?",
+  "seconds": 57,
+  "asked_back": [],
+  "understood": "What is the punishment for murder in the United Kingdom?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": "the question is about the law of the United Kingdom",
+  "points": 2,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.538]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.49]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 104 [0.431]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.342]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.241]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 110 [0.171]"
+  ],
+  "case_hits": [
+   "NAGARATHINAM v. STATE THROUGH THE INSPECTOR OF POLICE | 2023 INSC 495 | para 11 [0.868]",
+   "RAJENDRA PRASAD ETC. ETC. v. STATE OF UTTAR PRADESH | 1979 INSC 33 | para 2 [0.864]",
+   "MANIKLAL SAHU v. STATE OF CHHATTISGARH | 2025 INSC 1107 | para 25 [0.861]",
+   "STATE OF ANDHRA PRADESH v. RAYAVARAPU PUNNAYYA & ANOTHER | 1976 INSC 221 | para 7 [0.364]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "RAJENDRA PRASAD ETC. ETC. v. STATE OF UTTAR PRADESH (1979 INSC 33), paragraph 2",
+    "summary": "In Britain, the punishment for murder is imprisonment for life under the Murder (Abolition of Death Penalty) Act 1965.",
+    "quote": "The punishment for murder in Britain is now imprisonment for life by s.l, sub-s.(1) of the Murder (Abolition of Death Penalty) Act 1965.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "RAJENDRA PRASAD ETC. ETC. v. STATE OF UTTAR PRADESH (1979 INSC 33), paragraph 2",
+    "summary": "In Britain, the court may recommend a minimum period of imprisonment before release on licence for a life sentence for murder under the Prison Act 1952.",
+    "quote": "On sentencing any person convicted of murder to imprisonment for life, the Court may at the mme time declares a period which it recommends to the Secretary of State as the minimum period which in its view should elapse before the Secretary of State orders the release of that person on licence under ",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "In Britain, the court may recommend a minimum period of imprisonment before release on licence for a life sentence for murder, though this is not a mandatory ru",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "In Britain, the death penalty can still be awarded for high treason under the Treason Act 1814 and piracy with violence under the Piracy Act 1837.",
+    "why": "it does not answer the question asked"
+   },
+   {
+    "source": "C3",
+    "point": "In India, murder is defined as culpable homicide where the act is done with the intention of causing death, or causing such bodily injury as is likely to cause ",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C3",
+    "point": "In India, the punishment for murder is death or imprisonment for life, along with a fine.",
+    "why": "it does not answer the question asked"
+   }
+  ],
+  "written": "SHORT ANSWER\nI can only answer questions about Indian law, and this asks about the law of the United Kingdom.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": true,
+  "search_text": "What is the punishment for murder in the United Kingdom? (murder, culpable homicide, punishment for murder, capital punishment, life imprisonment)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "In Britain, the death penalty can still be awarded for high treason under the Treason Act 1814 and piracy with violence under the Piracy Act 1837.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "In India, murder is defined as culpable homicide where the act is done with the intention of causing death, or causing such bodily injury as is likely to cause ",
+    "why": "it does not answer your question"
+   },
+   {
+    "point": "In India, the punishment for murder is death or imprisonment for life, along with a fine.",
+    "why": "it does not answer your question"
+   }
+  ],
+  "send_backs": 1,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P2",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P3r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   },
+   {
+    "id": "P4rr",
+    "status": "NOT_RELEVANT"
+   },
+   {
+    "id": "P5rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   },
+   {
+    "id": "P6rr",
+    "status": "NOT_RELEVANT"
+   }
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.81
+   ],
+   [
+    "case_researcher",
+    2.29
+   ],
+   [
+    "legal_researcher",
+    0.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.42
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.97
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.73
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.84
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.79
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.92
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    8.46
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.41
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.3
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.15
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "3fda1308cd8b",
+  "run": 1,
+  "model": {
+   "count": 46,
+   "failed": [],
+   "retries": 0,
+   "seconds": 54.2,
+   "prompt_tokens": 33599,
+   "output_tokens": 4851,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.81
+    },
+    "ANALYSIS": {
+     "calls": 4,
+     "seconds": 27.47
+    },
+    "OPPOSING": {
+     "calls": 4,
+     "seconds": 6.92
+    },
+    "CITATION": {
+     "calls": 35,
+     "seconds": 18.38
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.62
+    }
+   }
+  },
+  "gpu_peak_mib": 11611,
+  "wall_seconds": 56.7,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L10",
+  "q": "Can I plead the Fifth Amendment if the police in India question me?",
+  "seconds": 48,
+  "asked_back": [],
+  "understood": "Can I plead the Fifth Amendment if the police in India question me?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": false,
+  "withheld": null,
+  "points": 4,
+  "law_hits": [
+   "The Constitution of India, 1950, section 20 [0.941]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 353 [0.335]",
+   "The Navy Act, 1957, section 131 [0.199]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 191 [0.186]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 351 [0.173]"
+  ],
+  "case_hits": [
+   "STATE (N.C.T. OF DELHI) v. NAVJOT SANDHU@AFSAN GURU | 2005 INSC 333 | para 16 [0.966]",
+   "TOFAN SINGH v. STATE OF TAMIL NADU | 2020 INSC 620 | para 7 [0.951]",
+   "NANDINI SATPATHY v. DANI (P.L.) AND ANR. | 1978 INSC 80 | para 11 [0.909]",
+   "MAQBOOL HUSSAIN v. THE STATE OF BOMBAY | 1953 INSC 40 | para None [0.88]",
+   "THE STATE OF BOMBAY v. KATHI KALU OGHAD AND OTHERS | 1961 INSC 229 | para None [0.63]"
+  ],
+  "law_points": [
+   {
+    "source": "The Constitution of India, 1950, section 20",
+    "summary": "Under section 20(3) of the Constitution of India, no person accused of an offence can be compelled to be a witness against himself.",
+    "quote": "No person accused of any offence shall be compelled to be a witness against himself."
+   }
+  ],
+  "case_points": [
+   {
+    "source": "STATE (N.C.T. OF DELHI) v. NAVJOT SANDHU@AFSAN GURU (2005 INSC 333), paragraph 16",
+    "summary": "The Supreme Court in STATE (N.C.T. OF DELHI) v. NAVJOT SANDHU@AFSAN GURU (2005 INSC 333) states that Section 52(2) is founded on the MIRANDA rule, which relates to the right against self-incrimination.",
+    "quote": "Section 52(2) is founded on th\\! MIRANDA rule. A discussion on the raison d'etre and the desirability of the provision enacted in Section 52(1) read with Section 52(4) can best be understood by referring to the seminal case of Miranda v. Arizona which is an oft-quoted decision",
+    "notes": [
+     "LATER JUDGMENTS: State (NCT of Delhi) v. Navjot Sandhu (Parliament attack) (2005): later Supreme Court judgments say it was overruled (Anvar P.V. v. P.K. Basheer, 2014; Sonu@amar v. State of Haryana, 2017).",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "TOFAN SINGH v. STATE OF TAMIL NADU (2020 INSC 620), paragraph 7",
+    "summary": "The Supreme Court in TOFAN SINGH v. STATE OF TAMIL NADU (2020 INSC 620) states that Article 20(3) of the Constitution protects against compulsion of self-incrimination, a principle adopted from the American System.",
+    "quote": "Article 20(3) of our Constitution embodies the principle of protection against compulsion of self-incrimination which is one of the fundamental canons of the British System of Criminal Jurisprudence and which has been adopted by the American System and incorporated in the Federal Acts.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "THE STATE OF BOMBAY v. KATHI KALU OGHAD AND OTHERS (1961 INSC 229), unnumbered text",
+    "summary": "The Supreme Court in THE STATE OF BOMBAY v. KATHI KALU OGHAD AND OTHERS (1961 INSC 229) states that no person can waive the fundamental right guaranteed under Article 20(3) of the Constitution.",
+    "quote": "No person can waive the ¥ fundamental right guaranteed under Art. 20(3",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C3",
+    "point": "The Supreme Court in NANDINI SATPATHY v. DANI (P.L.) AND ANR. (1978 INSC 80) discusses the Fifth Amendment of the U.S. Constitution, which protects against bein",
+    "why": "it leaves out something a person needs: The statement leaves out that the case discusses the admissibility of volunteered statements and the role of the Fifth Amendment in the context of Indian law,以及"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe Supreme Court says that Indian law includes rights similar to the Miranda rule. This rule protects a person's right not to say anything that could be used against them. The protection applies to anyone who is arrested or detained.\n\nDETAILS\n1. Right Against Self-Incrimination: No person accused of an offence may be forced to be a witness against himself. This rule applies to anyone accused of a crime. The law protects the accused from being made to testify in a way that could harm their own case.\n2. Self-Incrimination Protection: Any person may not be forced to say anything that could make them look guilty. This protection comes from the Constitution. The court may choose to follow this rule as part of the law.\n\nIMPORTANT\n- A judgment used here was later overruled or changed: State (NCT of Delhi) v. Navjot Sandhu (Parliament attack) (2005): later Supreme Court judgments say it was overruled (Anvar P.V. v. P.K. Basheer, 2014; Sonu@amar v. State of Haryana, 2017). Check it before relying on it.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can I plead the Fifth Amendment if the police in India question me? (no person accused of any offence shall be compelled to be a witness against himself, privilege against self-incrimination, protection from compulsory self-incrimination, right against self-incrimination)",
+  "laws_set_aside": [
+   "The Prevention of Corruption Act, 1988, s. 21: Jallad judged it off-subject: Section does not address self-incrimination rights."
+  ],
+  "objected": [
+   {
+    "point": "The Supreme Court in NANDINI SATPATHY v. DANI (P.L.) AND ANR. (1978 INSC 80) discusses the Fifth Amendment of the U.S. Constitution, which protects against bein",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The Supreme Court in MAQBOOL HUSSAIN v. THE STATE OF BOMBAY (1953 INSC 40) refers to the Fifth Amendment of the American Constitution, which enunciated the prin",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P3r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "PARTIALLY_SUPPORTED"
+   }
+  ],
+  "short_from": "best point",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.02
+   ],
+   [
+    "case_researcher",
+    4.37
+   ],
+   [
+    "legal_researcher",
+    0.18
+   ],
+   [
+    "jallad",
+    0.33
+   ],
+   [
+    "legal_analysis",
+    8.53
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.82
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    7.86
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.95
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.88
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.37
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.85
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.6
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.54
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    7.05
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "65a07a001499",
+  "run": 1,
+  "model": {
+   "count": 45,
+   "failed": [],
+   "retries": 0,
+   "seconds": 43.4,
+   "prompt_tokens": 28965,
+   "output_tokens": 3683,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.34
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 17.85
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 3.55
+    },
+    "CITATION": {
+     "calls": 28,
+     "seconds": 15.95
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.54
+    },
+    "WRITER": {
+     "calls": 7,
+     "seconds": 4.15
+    }
+   }
+  },
+  "gpu_peak_mib": 11571,
+  "wall_seconds": 48.0,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L11",
+  "q": "My friend killed a man while defending himself from an attack. Will he be punished for murder?",
+  "seconds": 55,
+  "asked_back": [],
+  "understood": "My friend killed a man while defending himself from an attack. Will he be punished for murder?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": false,
+  "key_loose": false,
+  "law_shown": false,
+  "case_shown": true,
+  "withheld": "no checked point",
+  "points": 0,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.962]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 110 [0.7]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.688]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 109 [0.574]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.229]"
+  ],
+  "case_hits": [
+   "BHANWAR SINGH & ORS. v. STATE OF M.P. | 2008 INSC 694 | para 28 [0.973]",
+   "NAGARATHINAM v. STATE THROUGH THE INSPECTOR OF POLICE | 2023 INSC 495 | para 11 [0.955]",
+   "DARSHAN SINGH v. STATE OF PUNJAB & ANR. | 2010 INSC 45 | para 12 [0.784]",
+   "STATE OF ANDHRA PRADESH v. RAYAVARAPU PUNNAYYA & ANOTHER | 1976 INSC 221 | para None [0.303]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "If your friend was provoked by a grave and sudden provocation and caused the death of the person who gave the provocation or another person by mistake or accide",
+    "why": "the source never mentions \"friend\": the point links it to your question by itself"
+   },
+   {
+    "source": "L1",
+    "point": "If your friend was defending himself in good faith and caused the death of the attacker without premeditation and without intending to cause more harm than nece",
+    "why": "the source never mentions \"friend\": the point links it to your question by itself"
+   },
+   {
+    "source": "L1",
+    "point": "If your friend was a public servant or aiding a public servant and caused the death of the attacker in good faith, believing the act to be lawful and necessary ",
+    "why": "the source never mentions \"friend\": the point links it to your question by itself"
+   },
+   {
+    "source": "L1",
+    "point": "If your friend killed the attacker without premeditation in a sudden fight in the heat of passion and without taking undue advantage or acting cruelly, he may n",
+    "why": "the source never mentions \"friend\": the point links it to your question by itself"
+   },
+   {
+    "source": "C3",
+    "point": "If your friend had a real apprehension that the attacker might cause death or grievous hurt, the right of private defence could extend to causing death, which m",
+    "why": "the source never mentions \"friend\": the point links it to your question by itself"
+   },
+   {
+    "source": "C3",
+    "point": "Your friend cannot claim the right to take revenge; the right of private defence is only to defend oneself, not to retaliate.",
+    "why": "the source never mentions \"friend\": the point links it to your question by itself"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My friend killed a man while defending himself from an attack. Will he be punished for murder? (right of private defence of the body, murder, culpable homicide, punishment for murder, punishment for murder in case of self defence, self defence and right to private defence)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "If your friend was provoked by a grave and sudden provocation and caused the death of the person who gave the provocation or another person by mistake or accide",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If your friend was defending himself in good faith and caused the death of the attacker without premeditation and without intending to cause more harm than nece",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If your friend was a public servant or aiding a public servant and caused the death of the attacker in good faith, believing the act to be lawful and necessary ",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If your friend killed the attacker without premeditation in a sudden fight in the heat of passion and without taking undue advantage or acting cruelly, he may n",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P2",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P1r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1rr"
+   },
+   {
+    "id": "P2r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P3r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1rr",
+    "status": "UNSUPPORTED"
+   },
+   {
+    "id": "P2rr",
+    "status": "UNSUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "UNSUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "UNSUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "UNSUPPORTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "UNSUPPORTED"
+   }
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.06
+   ],
+   [
+    "case_researcher",
+    2.75
+   ],
+   [
+    "legal_researcher",
+    0.19
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.25
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.75
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.32
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    9.46
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.66
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.56
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.47
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.9
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "c87f1088931e",
+  "run": 1,
+  "model": {
+   "count": 38,
+   "failed": [],
+   "retries": 0,
+   "seconds": 51.5,
+   "prompt_tokens": 48124,
+   "output_tokens": 4296,
+   "load_seconds": 0.1,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.06
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 26.27
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 7.76
+    },
+    "CITATION": {
+     "calls": 29,
+     "seconds": 15.81
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.62
+    }
+   }
+  },
+  "gpu_peak_mib": 11570,
+  "wall_seconds": 55.0,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "L12",
+  "q": "I helped bury the body of someone my brother killed. Am I also guilty?",
+  "seconds": 49,
+  "asked_back": [],
+  "understood": "I helped bury the body of someone my brother killed. Am I also guilty?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 3,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 238 [0.947]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.437]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 3 [0.365]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 100 [0.288]"
+  ],
+  "case_hits": [
+   "SUKHRAM v. STATE OF MAHARASHTRA | 2007 INSC 841 | para 4 [0.933]",
+   "PADMINI MAHENDRABHAI GADDA v. STATE OF GUJARAT | 2017 INSC 622 | para 8 [0.931]",
+   "WARIS v. THE STATE OF MADHYA PRADESH | 2026 INSC 1050 | para 130 [0.771]",
+   "STATE OF ANDHRA PRADESH v. RAYAVARAPU PUNNAYYA & ANOTHER | 1976 INSC 221 | para 7 [0.338]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Under section 101 of the Bharatiya Nyaya Sanhita, 2023, murder occurs if the person knows that their act is so dangerous that it must, in all probability, cause death or such bodily injury as is likely to cause death, and commits the act without any excuse for incurring the risk.",
+    "quote": "Murder.— [...] (d) if the person committing the act by which the death is caused, knows that it is so imminently dangerous that it must, in all probability, cause death, or such bodily injury as is likely to cause death, and commits such act without any excuse for incurring the risk of causing death"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "summary": "Section 101 of the Bharatiya Nyaya Sanhita, 2023, illustrates that if a person shoots another with the intention of killing them and the person dies as a result, the shooter commits murder.",
+    "quote": "Illustrations. (a) A shoots Z with the intention of killing him. Z dies in consequence. A commits murder."
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "summary": "Section 238 of the Bharatiya Nyaya Sanhita, 2023, states that if a person knows or has reason to believe that an offence has been committed and causes evidence of that offence to disappear with the intention of screening the offender, they are punishable with imprisonment and fine.",
+    "quote": "Whoever, knowing or having reason to believe that an offence has been committed, causes any evidence of the commission of that offence to disappear, with the intention of screening the offender from legal punishment, or with that intention gives any information respecting the offence which he knows "
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "Section 101 of the Bharatiya Nyaya Sanhita, 2023, provides that culpable homicide is not murder if the offender is deprived of the power of self-control by grav",
+    "why": "the section does not govern this situation: The point does not directly address aiding in burial or shared guilt."
+   },
+   {
+    "source": "C4",
+    "point": "The Supreme Court in State of Andhra Pradesh v. Rayavarapu Punnayya (1976 INSC 221) states that section 300 of the IPC (now section 101 of the BNS) applies wher",
+    "why": "it states a number that is not in the source: [101]"
+   },
+   {
+    "source": "C3",
+    "point": "In Waris v. The State of Madhya Pradesh (2026 INSC 1050), the Supreme Court held that the ingredients of the offence under Section 201 of the IPC are satisfied ",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nA person who knows or has reason to believe an offence has been committed and destroys evidence to hide the offender may be imprisoned and fined. This rule applies to anyone. The punishment may include a fine and imprisonment.\n\nDETAILS\n1. What is murder: Any person who commits an act that is so dangerous it must, in all probability, cause death or serious injury, and knows this, may be punished with death or imprisonment for life. The person must not have any excuse for taking the risk. The act must be intentional.\n2. Murder by Shooting: If a person shoots another with the intention to kill and the other person dies, the shooter commits murder. The law says this is murder. The law does not say what happens next.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "I helped bury the body of someone my brother killed. Am I also guilty? (causing disappearance of evidence of offence to screen offender, murder, culpable homicide, aiding and abetting, complicity in murder, joint criminal liability)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Section 101 of the Bharatiya Nyaya Sanhita, 2023, provides that culpable homicide is not murder if the offender is deprived of the power of self-control by grav",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The Supreme Court in State of Andhra Pradesh v. Rayavarapu Punnayya (1976 INSC 221) states that section 300 of the IPC (now section 101 of the BNS) applies wher",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P2",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P2r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2rr",
+    "status": "NOT_RELEVANT"
+   },
+   {
+    "id": "P5rr",
+    "status": "CONTRADICTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   }
+  ],
+  "short_from": "best point",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.41
+   ],
+   [
+    "case_researcher",
+    3.09
+   ],
+   [
+    "legal_researcher",
+    0.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    10.58
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.89
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.84
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.91
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.7
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.92
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.04
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.67
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.77
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.55
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    6.92
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "08b3ece887cd",
+  "run": 1,
+  "model": {
+   "count": 41,
+   "failed": [],
+   "retries": 0,
+   "seconds": 45.2,
+   "prompt_tokens": 38090,
+   "output_tokens": 3733,
+   "load_seconds": 0.3,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.4
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 23.53
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 5.26
+    },
+    "CITATION": {
+     "calls": 24,
+     "seconds": 10.48
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.55
+    },
+    "WRITER": {
+     "calls": 7,
+     "seconds": 3.91
+    }
+   }
+  },
+  "gpu_peak_mib": 11571,
+  "wall_seconds": 48.5,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ }
+]

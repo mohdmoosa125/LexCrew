@@ -198,9 +198,15 @@ def _why(error):
     return str(error)
 
 
-def ask(agent, system, user, schema, temperature=0):
+FIRST_TEMPERATURE = 0      # the first attempt is repeatable: the same question gives the same reply run to run,
+FIRST_SEED = 42            # so the effect of a fix can be measured in one run (a caller may pass its own values)
+
+
+def ask(agent, system, user, schema, temperature=None, seed=None):
     """One structured answer, or None if the model cannot be used. Callers treat None as unsafe."""
     s = settings(agent)
+    temperature = FIRST_TEMPERATURE if temperature is None else temperature
+    seed = FIRST_SEED if seed is None else seed
     for attempt in range(2):            # one retry: a busy graphics card or a malformed reply is often a one-off
         record = {"agent": agent, "start": time.time(), "attempt": attempt + 1}
         if not _slots.acquire(timeout=QUEUE_LIMIT):         # the queue: one model call at a time by default
@@ -212,7 +218,7 @@ def ask(agent, system, user, schema, temperature=0):
         try:                            # at temperature 0 the retry would repeat the same reply (or the same
                                         # endless loop, "token repeat limit reached"), so it is a little warmer
             value = _reply(s, system, user, schema, max(temperature, 0.3) if attempt else temperature,
-                           seed=1 + attempt, record=record)
+                           seed=1 + attempt if attempt else seed, record=record)
             _done(record, "ok")
             return value
         except urllib.error.HTTPError as error:

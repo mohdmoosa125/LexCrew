@@ -205,3 +205,34 @@ not migrated). A patched copy of the code runs its unit tests with no library at
 **D51. The scheduled task is installed only by the owner.** It runs `tick`, which starts what is due and nothing else.
 
 **D52. Baselines are recorded by a named actor** and re-recorded by a person after an approved ingestion.
+
+## 2026-12-02: precise precedent alerts (reader rules `roots-8`)
+
+**D53. A strong treatment word goes to one judgment, chosen by voice; when unsure, to none.** (`extract._careful`;
+the words: overruled, partly overruled, not good law / per incuriam / not a binding precedent, reversed, modified.)
+Purpose: the chatbot may show these alerts to people as cautions, so a wrong alert costs more than a missed one.
+- Passive and list forms ("X was / has since been / stands overruled", "X, which was overruled", "[2019] 5 SCR 579 –
+  overruled", "(2019) 9 SCC 209 overruled Para 6", "X is per incuriam", "X does not lay down the correct law") go to
+  the citation or case name **closest before** the word, and only when nothing but joining words lies between
+  ("(supra)", "'s case", "which has since been", page headers and margin letters). A long gap, another name, or
+  "whereby / wherein ... was overruled" gives nothing.
+- Active forms ("this Court overruled X", "Y overruled the view taken in X", "Y, which overruled X", "overruling X",
+  "Y has overruled X") go to the case **right after** the word, never to Y. "Overruled the objection" gives nothing.
+- "Not good law" phrases always look backwards. "Cannot be treated / accepted as (constituting) a binding precedent",
+  "is not a binding precedent" are now "not good law".
+- Dropped: a counsel's submission, contention or argument, "whether X is good law", "assuming that X stands
+  overruled", what a High Court "proceeded" on; a name that sits inside another phrase ("the law laid down in
+  Sibbia's case are per incuriam", "the scope of Sibbia were per incuriam"); "a Constitution Bench in Y, overruled;
+  X"; "reversed by this Court" (that is a lower court's decision); "the concept / doctrine of per incuriam".
+- A case named without a citation counts only through the same rules, only when one of its words can pick out a case
+  (not "Union of India", "Co. Ltd.", "Para 3"), and only when the same document cites one judgment under that name.
+- A treatment printed next to a High Court report ("2018 SCC OnLine Mad 2332") is never evidence against a Supreme
+  Court judgment, even if the resolver tied the two (immune.py).
+
+**D54. "Modified" is a change, shown as an alert.** Counted only in narrow forms: the law-report list form
+("<citation> – Modification in", "<citation> modified"), "directions issued in X ... are modified",
+"modifications in the directions issued in X", "this Court has modified the directions issued in X", "X stands
+modified". Never "the order / judgment / sentence of the High Court is modified" or "this Court modified the
+sentence". In `immune.py` it raises an alert on the same levels as the negative words (`ALERTING`), and the alert
+says `changed_only` when "modified" is the only evidence, so the chatbot can say "modified" rather than
+"overruled". It does not mean "no longer good law"; a person still decides the standing.

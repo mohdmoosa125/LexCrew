@@ -31,6 +31,19 @@ import step3_judgment_search as step3                                       # no
 sys.path.insert(0, str(HERE))
 import leading                                                              # noqa: E402
 
+try:                                                     # judgments a person or the library marked "never rely on"
+    import judgment_standing                                                # noqa: E402
+except Exception:                                        # pragma: no cover - search works without it
+    judgment_standing = None
+
+
+def never_rely_on(overruled):
+    """overruled.json plus the judgments that judgment_standing hides (a person's decision is re-read each minute)."""
+    try:
+        return set(overruled) | (judgment_standing.hidden() if judgment_standing else set())
+    except Exception:
+        return set(overruled)
+
 INDEX = HERE.parent / "library" / "judgments"
 DB = INDEX / "judgments.db"
 VECTORS = INDEX / "vectors.f16"
@@ -47,17 +60,69 @@ def _stems(text):
 
 
 def load_curated():
-    """case_id -> {"sub_area", "holding", "status"} for the leading cases on the checked list (none if absent)."""
+    """case_id -> {"sub_area", "holding", "status", "stems", "rank", "names"} for the leading cases on the checked
+    list (none if absent). A judgment may be listed more than once under other area names, in the words a person
+    would use (2026-12-02): "names" keeps every (stems, rank, area name); the first line gives the holding and note.
+    Before, a second line for the same judgment was silently ignored."""
     curated, rank = {}, {}
     if CURATED.exists():
         for line in CURATED.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
             r = json.loads(line)
-            if r.get("in_db") and r.get("case_id") and r["case_id"] not in curated:
-                rank[r["sub_area"]] = rank.get(r["sub_area"], -1) + 1        # 0 = the list's main case for the area
-                curated[r["case_id"]] = {"sub_area": r["sub_area"], "holding": r.get("holding_one_line", ""),
-                                         "status": r.get("status_note", ""), "stems": _stems(r["sub_area"]),
-                                         "rank": rank[r["sub_area"]]}
+            if not (r.get("in_db") and r.get("case_id")):
+                continue
+            rank[r["sub_area"]] = rank.get(r["sub_area"], -1) + 1            # 0 = the list's main case for the area
+            name = (_stems(r["sub_area"]), rank[r["sub_area"]], r["sub_area"])
+            if r["case_id"] in curated:
+                curated[r["case_id"]]["names"].append(name)
+                continue
+            curated[r["case_id"]] = {"sub_area": r["sub_area"], "holding": r.get("holding_one_line", ""),
+                                     "status": r.get("status_note", ""), "stems": name[0], "rank": name[1],
+                                     "names": [name]}
     return curated
+
+
+def distinct_first(items, k, per_case=None, key=lambda r: r["case_id"]):
+    """The first k items with at most per_case passages from one judgment. per_case None (the default): one per
+    judgment when a leading case from the checked list is among the items, so that more distinct judgments come
+    through (2026-12-02: two passages of one judgment took 2 of the 5 places); otherwise two."""
+    if per_case is None:
+        per_case = 1 if any(r.get("leading_for") for r in items) else 2
+    kept, seen = [], {}
+    for r in items:
+        name = key(r)
+        if seen.get(name, 0) >= per_case:
+            continue
+        seen[name] = seen.get(name, 0) + 1
+        kept.append(r)
+        if len(kept) == k:
+            break
+    return kept
+
+
+def keep_curated(items, k, per_case, wanted, key=lambda r: r["case_id"]):
+    """distinct_first, then the checked list's leading case(s) for the area asked about (wanted: case ids in the
+    order curated_for gave them) keep a place: one that was offered but ranked below the first k takes the place of
+    the lowest-ranked judgment that is not itself one of them. 2026-12-02 step 2: the general-purpose reranker scores
+    the scanned law-report text of old leading cases low (D.K. Basu 0.72, Lily Thomas 0.03, V.P. Shantha 0.16 against
+    0.98 for recent restatements), so the +0.15 of legal_score was not enough and the area's leading case was lost
+    even when every word of its area name was in the question (eval_rag/results_ab/casetrace_diagnosis.md)."""
+    best = distinct_first(items, k, per_case, key)
+    wanted = [w for w in wanted if w]
+    for case_id in wanted:
+        if any(r.get("case_id") == case_id for r in best):
+            continue
+        offered = next((r for r in items if r.get("case_id") == case_id), None)
+        if offered is None:
+            continue
+        if len(best) < k:
+            best.append(offered)
+            continue
+        free = [i for i, r in enumerate(best) if r.get("case_id") not in wanted]
+        if free:
+            best[free[-1]] = offered
+    return sorted(best, key=lambda r: -r.get("legal_score", r.get("score", 0)))
 
 
 def ready():
@@ -86,23 +151,31 @@ class BigJudgmentSearch:
         self.overruled = set(json.loads(found.read_text(encoding="utf-8"))) if found.exists() else set()
         self.curated = {k: v for k, v in load_curated().items() if k in self.span}
 
-    def curated_for(self, query, most=2):
+    def curated_for(self, query, most=3):
         """Leading cases on the checked list whose area words appear in the question (all of them, or all but one
-        for a long area name); more words matched first, then the list's main case for that area."""
+        for a long area name); more words matched first, then the list's main case for that area.
+        most was 2 until 2026-12-02 step 2: statute words can add a longer area name that also matches ("murder vs
+        culpable homicide" for a death-penalty question), which pushed the asked area's case to 3rd and out."""
         asked = _stems(query)
         hits = []
         for case_id, c in self.curated.items():
-            need = c["stems"]
-            matched = len(need & asked)
-            if need and matched >= (len(need) if len(need) <= 2 else len(need) - 1):
-                hits.append((-matched, c["rank"], case_id))
+            best = None
+            for need, rank, _ in c.get("names") or [(c["stems"], c["rank"], c["sub_area"])]:
+                matched = len(need & asked)
+                if need and matched >= (len(need) if len(need) <= 2 else len(need) - 1):
+                    fit = (-matched, rank)
+                    best = fit if best is None else min(best, fit)          # the area name that fits best
+            if best is not None:
+                hits.append((*best, case_id))
         return [case_id for _, _, case_id in sorted(hits)[:most]]
 
     def _best_in_case(self, case_id, vector, howmany=2):
         """The pieces of ONE judgment that are closest in meaning to the question (court's own words only)."""
         lo, hi = self.span[case_id]
         scores = np.asarray(self.vectors[lo:hi + 1], dtype=np.float32) @ vector
-        order = [int(lo + i) for i in np.argsort(scores)[::-1][:howmany * 4]]
+        # 2026-12-02 step 2: was the nearest howmany*4 (8) pieces only; when all 8 were headnote, counsel's
+        # arguments or citation lists, the judgment got no passage at all (Gaurav Nagpal: 13 court pieces of 42)
+        order = [int(lo + i) for i in np.argsort(scores)[::-1][:max(howmany * 4, 200)]]
         found = []
         for i, court_text, data in self.db.execute(
                 f"SELECT id, court_text, data FROM chunks WHERE id IN ({','.join('?' * len(order))})", order):
@@ -134,9 +207,11 @@ class BigJudgmentSearch:
             found = [i for i in found if i < len(self.level) and self.level[i] == only]
         return found[:CANDIDATES]
 
-    def search(self, query, k=5, per_case=2, include_annexures=False, court=None):
-        """court: None for all, "sc" for the Supreme Court only, "hc" for High Courts only."""
+    def search(self, query, k=5, per_case=None, include_annexures=False, court=None):
+        """court: None for all, "sc" for the Supreme Court only, "hc" for High Courts only.
+        per_case: passages allowed from one judgment; None = 1 when a checked leading case is found, else 2."""
         only = {"sc": 1, "hc": 2}.get(court)
+        self.last_curated = []
         query = self.last_query = step3.in_english(query)
         vector = np.asarray(self.embed_query(query), dtype="float32")
         fused = {}
@@ -144,12 +219,13 @@ class BigJudgmentSearch:
             for rank, index in enumerate(ranking):
                 fused[index] = fused.get(index, 0) + 1 / (60 + rank)
         ids = sorted(fused, key=fused.get, reverse=True)
+        never = never_rely_on(self.overruled)
         chunks = {}
         for i, court_text, data in self.db.execute(
                 f"SELECT id, court_text, data FROM chunks WHERE id IN ({','.join('?' * len(ids))})", ids):
             if include_annexures or court_text:
                 chunk = json.loads(data)
-                if chunk["case_id"] in self.overruled:                               # later overruled
+                if chunk["case_id"] in never:                                        # later overruled
                     continue
                 if include_annexures or not leading.citation_heavy(chunk["text"]):     # a bare list of citations
                     chunks[i] = chunk
@@ -162,15 +238,16 @@ class BigJudgmentSearch:
                                         already=present)
         self.last_leading = []
         for case_id, citing in cited:
-            if case_id not in self.span:
+            if case_id not in self.span or case_id in never:
                 continue
             for i, chunk in self._best_in_case(case_id, vector):
                 chunks[i] = {**chunk, "cited_by": citing}
                 candidates.append(i)
             self.last_leading.append((case_id, citing))
-        # the checked list's leading case for the area asked about: offered too, the reranker still decides
-        for case_id in self.curated_for(query):
-            if case_id in self.overruled or any(chunks[i]["case_id"] == case_id for i in candidates):
+        # the checked list's leading case for the area asked about: offered too, and it keeps a place (keep_curated)
+        self.last_curated = [c for c in self.curated_for(query) if c not in never]
+        for case_id in self.last_curated:
+            if any(chunks[i]["case_id"] == case_id for i in candidates):
                 continue
             for i, chunk in self._best_in_case(case_id, vector):
                 chunks[i] = chunk
@@ -180,18 +257,10 @@ class BigJudgmentSearch:
             if c:
                 chunks[i] = {**chunks[i], "leading_for": c["sub_area"]}
         scores = self.rerank(query, [f"{step3.heading_of(chunks[i])}\n{chunks[i]['text']}" for i in candidates])
-        results, seen = [], {}
         ranked = sorted(((legal_score(float(s), chunks[i]), float(s), i) for s, i in zip(scores, candidates)), reverse=True)
-        for legal, score, i in ranked:
-            chunk = chunks[i]
-            if seen.get(chunk["case_id"], 0) >= per_case:
-                continue
-            seen[chunk["case_id"]] = seen.get(chunk["case_id"], 0) + 1
-            results.append({**chunk, "score": score, "legal_score": legal,
-                            "looks_like_argument": step3.looks_like_argument(chunk)})
-            if len(results) == k:
-                break
-        return results
+        best = keep_curated([{**chunks[i], "score": score, "legal_score": legal} for legal, score, i in ranked],
+                            k, per_case, self.last_curated)
+        return [{**r, "looks_like_argument": step3.looks_like_argument(r)} for r in best]
 
 
 def legal_score(score, chunk):
@@ -221,10 +290,11 @@ class AllJudgments:
         self.big = BigJudgmentSearch(embed_query, rerank)
         self.small = step3.JudgmentSearch(embed_query, rerank)
 
-    def search(self, query, k=5, per_case=2, include_annexures=False):
+    def search(self, query, k=5, per_case=None, include_annexures=False):
         english = step3.in_english(query)            # translate once, not twice
         found = self.big.search(english, k, per_case, include_annexures)
-        found += [{**r, "court": "Supreme Court of India"} for r in self.small.search(english, k, per_case, include_annexures)]
+        found += [{**r, "court": "Supreme Court of India"}
+                  for r in self.small.search(english, k, 2 if per_case is None else per_case, include_annexures)]
         self.last_query = english
         results, seen = [], set()
         for r in sorted(found, key=lambda r: -r.get("legal_score", r["score"])):
@@ -233,14 +303,8 @@ class AllJudgments:
                 continue
             seen.add(key)
             results.append(r)
-        per = {}
-        kept = []
-        for r in results:
-            name = r.get("citation") or r["case_id"]
-            if per.get(name, 0) < per_case:
-                per[name] = per.get(name, 0) + 1
-                kept.append(r)
-        return kept[:k]
+        return keep_curated(results, k, per_case, getattr(self.big, "last_curated", []),
+                            key=lambda r: r.get("citation") or r["case_id"])
 
 
 def main():

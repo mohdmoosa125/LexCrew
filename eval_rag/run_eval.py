@@ -41,7 +41,7 @@ import jallad                                                           # noqa: 
 import analysis                                                         # noqa: E402
 import llm                                                              # noqa: E402
 import tracing                                                          # noqa: E402
-from questions import AREAS, DEV, HOLDOUT, LAY                          # noqa: E402
+from questions import AREAS, DEV, HOLDOUT, LAY, NEW, OLDSEC                   # noqa: E402
 
 REPLY = "It happened in Delhi last month."
 
@@ -244,8 +244,9 @@ def main():
         at = args.index("--repeat")
         repeat, args = int(args[at + 1]), args[:at] + args[at + 2:]
     which = args[0] if args else "dev"
-    items = {"dev": DEV, "holdout": HOLDOUT, "areas": AREAS, "lay": LAY, "all": DEV + HOLDOUT,
-             "every": DEV + HOLDOUT + AREAS + LAY}[which]       # "every" + ids: pick questions from any set
+    items = {"dev": DEV, "holdout": HOLDOUT, "areas": AREAS, "lay": LAY, "all": DEV + HOLDOUT, "old": OLDSEC,
+             "new": NEW,
+             "every": DEV + HOLDOUT + AREAS + LAY + OLDSEC + NEW}[which]  # "every" + ids: pick questions from any set
     only = set(args[1:])
     if only:
         items = [i for i in items if i["id"] in only]

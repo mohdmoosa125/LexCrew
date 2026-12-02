@@ -1,0 +1,3438 @@
+{
+ "label": "after",
+ "totals": {
+  "new": [
+   56,
+   69
+  ],
+  "dev": [
+   21,
+   22
+  ],
+  "holdout": [
+   9,
+   9
+  ],
+  "lay": [
+   9,
+   9
+  ],
+  "areas": [
+   6,
+   9
+  ]
+ },
+ "rows": [
+  {
+   "set": "new",
+   "id": "N01",
+   "q": "I've rented a flat in Pune for 3 years. We never signed any agreement, I just pay rent by UPI every month. Now the owner says I must leave within 7 days. Can he do that?",
+   "hit": false,
+   "expected": [
+    [
+     "Maharashtra Rent Control Act, 1999",
+     [
+      "55"
+     ]
+    ],
+    [
+     "Transfer of Property Act, 1882",
+     [
+      "106"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Delhi Rent Control Act, 1958, section 14",
+    "The Delhi Rent Control Act, 1958, section 25B",
+    "The Delhi Rent Control Act, 1958, section 19",
+    "The Delhi Rent Control Act, 1958",
+    "The Manipur Land Revenue and Land Reforms Act, 1960, section 119",
+    "The Central Provinces Tenancy Act, 1898, section 66"
+   ],
+   "notes": [],
+   "search_text": "I've rented a flat in Pune for 3 years. We never signed any agreement, I just pay rent by UPI every month. Now the owner says I must leave within 7 days. Can he do that? eviction of tenant, bona fide requirement of landlord"
+  },
+  {
+   "set": "new",
+   "id": "N02",
+   "q": "I moved out of my rented flat in Bengaluru two months ago. The owner still hasn't returned my Rs 2 lakh advance, saying it's for painting and repairs. Rent was Rs 20,000 a month. What can I do?",
+   "hit": false,
+   "expected": [
+    [
+     "Karnataka Rent Act, 1999",
+     [
+      "2"
+     ]
+    ],
+    [
+     "Indian Contract Act, 1872",
+     [
+      "73"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Delhi Rent Control Act, 1958, section 14",
+    "The Delhi Rent Control Act, 1958, section 25B",
+    "The Delhi Rent Control Act, 1958, section 19",
+    "The Delhi Rent Control Act, 1958, section 21",
+    "The Code of Civil Procedure, 1908",
+    "The Slum Areas (Improvement and Clearance) Act, 1956, section 20A"
+   ],
+   "notes": [],
+   "search_text": "I moved out of my rented flat in Bengaluru two months ago. The owner still hasn't returned my Rs 2 lakh advance, saying it's for painting and repairs. Rent was Rs 20,000 a month. What can I do? eviction of tenant, bona fide requirement of landlord"
+  },
+  {
+   "set": "new",
+   "id": "N03",
+   "q": "Our landlord in Chennai suddenly said the rent goes up by 25% from next month. We signed an 11-month agreement in March. Do we have to pay the higher rent?",
+   "hit": false,
+   "expected": [
+    [
+     "Tamil Nadu Regulation of Rights and Responsibilities of Landlords and Tenants Act, 2017",
+     [
+      "9",
+      "10",
+      "11"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Central Provinces Tenancy Act, 1898, section 78",
+    "The Central Provinces Tenancy Act, 1898, section 66",
+    "The Delhi Rent Control Act, 1958, section 14",
+    "The Punjab Tenancy Act, 1887, section 110",
+    "The Central Provinces Tenancy Act, 1898, section 65",
+    "The Delhi Rent Control Act, 1958, section 7"
+   ],
+   "notes": [],
+   "search_text": "Our landlord in Chennai suddenly said the rent goes up by 25% from next month. We signed an 11-month agreement in March. Do we have to pay the higher rent? eviction of tenant, bona fide requirement of landlord"
+  },
+  {
+   "set": "new",
+   "id": "N05",
+   "q": "My grandfather rented a flat in Kolkata in 1975. He died, and then my father died in 2019. We have kept living there and paying rent. Now the landlord says the tenancy ended. Is he right?",
+   "hit": false,
+   "expected": [
+    [
+     "West Bengal Premises Tenancy Act, 1997",
+     [
+      "2"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Delhi Rent Control Act, 1958, section 14",
+    "The Delhi Rent Control Act, 1958, section 25B",
+    "The Manipur Land Revenue and Land Reforms Act, 1960, section 119",
+    "The Punjab Tenancy Act, 1887, section 40",
+    "The Punjab Tenancy Act, 1887, section 38",
+    "The Punjab Tenancy Act, 1887, section 39"
+   ],
+   "notes": [],
+   "search_text": "My grandfather rented a flat in Kolkata in 1975. He died, and then my father died in 2019. We have kept living there and paying rent. Now the landlord says the tenancy ended. Is he right? eviction of tenant, bona fide requirement of landlord"
+  },
+  {
+   "set": "new",
+   "id": "N06",
+   "q": "Police picked up my brother on Saturday night after a scuffle at a wedding. They say he'll stay in the lock-up until court opens on Monday. If it's only a small fight, can't he get bail at the police station itself?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "478"
+     ]
+    ],
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "58"
+     ]
+    ],
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "115",
+      "117",
+      "118"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 110",
+    "The Madras District Police Act, 1859, section 24",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 478",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 480",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 12",
+    "*The Central Excise Act, 1944, section 20"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "Police picked up my brother on Saturday night after a scuffle at a wedding. They say he'll stay in the lock-up until court opens on Monday. If it's only a small fight, can't he get bail at the police station itself?"
+  },
+  {
+   "set": "new",
+   "id": "N07",
+   "q": "I was robbed in Goa while on holiday, but I'm back home in Delhi now. Can I file the police complaint here in Delhi?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "173"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 173",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 174",
+    "The Delhi Development Act, 1957, section 34A",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 175",
+    "The Delhi Police Act, 1978, section 32"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024.",
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "I was robbed in Goa while on holiday, but I'm back home in Delhi now. Can I file the police complaint here in Delhi? information relating to a cognizable offence given to officer in charge of a police station information relating to the commission of a cognizable offence irrespective of the area where the offence is committed, zero FIR"
+  },
+  {
+   "set": "new",
+   "id": "N08",
+   "q": "A friend paid back my loan with a cheque and it bounced last week. What should I do now, and is there a time limit?",
+   "hit": true,
+   "expected": [
+    [
+     "Negotiable Instruments Act, 1881",
+     [
+      "138",
+      "142"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Negotiable Instruments Act, 1881, section 138",
+    "The Negotiable Instruments Act, 1881, section 143A",
+    "The Negotiable Instruments Act, 1881, section 148",
+    "The Negotiable Instruments Act, 1881, section 146",
+    "The Payment and Settlement Systems Act, 2007, section 25",
+    "The Limitation Act, 1963"
+   ],
+   "notes": [],
+   "search_text": "A friend paid back my loan with a cheque and it bounced last week. What should I do now, and is there a time limit? dishonour of cheque for insufficiency of funds"
+  },
+  {
+   "set": "new",
+   "id": "N09",
+   "q": "My husband and I have lived apart for two years and we both want a divorce. Do we really have to wait six months after filing?",
+   "hit": true,
+   "expected": [
+    [
+     "Hindu Marriage Act, 1955",
+     [
+      "13B"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Special Marriage Act, 1954, section 28",
+    "The Hindu Marriage Act, 1955, section 13B",
+    "The Special Marriage Act, 1954, section 29",
+    "The Special Marriage Act, 1954, section 27",
+    "The Special Marriage Act, 1954, section 31",
+    "The Hindu Marriage Act, 1955, section 14"
+   ],
+   "notes": [
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "My husband and I have lived apart for two years and we both want a divorce. Do we really have to wait six months after filing?"
+  },
+  {
+   "set": "new",
+   "id": "N10",
+   "q": "My husband says he lost his job, so he won't pay anything for me and our 4-year-old son. Can he get away with that?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "144"
+     ]
+    ],
+    [
+     "Hindu Adoptions and Maintenance Act, 1956",
+     [
+      "18",
+      "20"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 144",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 145",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 147",
+    "The Navy Act, 1957, section 31",
+    "The Hindu Marriage Act, 1955, section 24"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024.",
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "My husband says he lost his job, so he won't pay anything for me and our 4-year-old son. Can he get away with that? order for maintenance of wives, children and parents, neglects or refuses to maintain his wife, maintenance of wife"
+  },
+  {
+   "set": "new",
+   "id": "N11",
+   "q": "I bought a washing machine online for Rs 38,000. It broke in three weeks and both the seller and the shopping website are ignoring my emails. Where can I complain? Do I need a lawyer?",
+   "hit": true,
+   "expected": [
+    [
+     "Consumer Protection Act, 2019",
+     [
+      "2",
+      "34",
+      "35",
+      "39",
+      "69"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Consumer Protection Act, 2019, section 34",
+    "The Consumer Protection Act, 2019, section 35",
+    "The Digital Personal Data Protection Act, 2023, section 6",
+    "The Legal Metrology Act, 2009, section 36",
+    "The Court-Fees Act, 1870",
+    "The Advocates' Welfare Fund Act, 2001"
+   ],
+   "notes": [],
+   "search_text": "I bought a washing machine online for Rs 38,000. It broke in three weeks and both the seller and the shopping website are ignoring my emails. Where can I complain? Do I need a lawyer?"
+  },
+  {
+   "set": "new",
+   "id": "N12",
+   "q": "The builder promised my flat in Noida by 2022 and it's still not ready. Can I get my money back with interest instead of waiting?",
+   "hit": true,
+   "expected": [
+    [
+     "Real Estate (Regulation and Development) Act, 2016",
+     [
+      "18",
+      "31",
+      "71"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Real Estate (Regulation and Development) Act, 2016, section 18",
+    "The Real Estate (Regulation and Development) Act, 2016, section 19",
+    "*The Central Excise Act, 1944, section 11BB",
+    "The National Housing Bank Act, 1987, section 36F",
+    "The Requisitioning and Acquisition of Immovable Property Act, 1952, section 7",
+    "The Delhi Rent Control Act, 1958, section 14A"
+   ],
+   "notes": [],
+   "search_text": "The builder promised my flat in Noida by 2022 and it's still not ready. Can I get my money back with interest instead of waiting?"
+  },
+  {
+   "set": "new",
+   "id": "N13",
+   "q": "I worked 4 years and 9 months at a private company and then resigned. HR says I get no gratuity because I didn't complete 5 years. Is that right?",
+   "hit": true,
+   "expected": [
+    [
+     "Code on Social Security, 2020",
+     [
+      "53"
+     ]
+    ],
+    [
+     "Payment of Gratuity Act, 1972",
+     [
+      "2A",
+      "4"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Code on Social Security, 2020, section 53",
+    "The Supreme Court Judges (Salaries and Conditions of Service) Act, 1958, section 16A",
+    "The High Court Judge (Salaries and Conditions of Service) Act, 1954, section 17A",
+    "The Code on Social Security, 2020, section 54",
+    "The Labour Laws (Simplification of Procedure for Furnishing Returns and Maintaining Registers by Certain Establishments) Act, 1988",
+    "The National Service Act, 1972, section 23"
+   ],
+   "notes": [],
+   "search_text": "I worked 4 years and 9 months at a private company and then resigned. HR says I get no gratuity because I didn't complete 5 years. Is that right?"
+  },
+  {
+   "set": "new",
+   "id": "N14",
+   "q": "I'm 5 months pregnant and work at a private firm with about 40 employees. How much paid maternity leave can I get, and can they sack me while I'm on leave?",
+   "hit": true,
+   "expected": [
+    [
+     "Code on Social Security, 2020",
+     [
+      "60",
+      "64",
+      "66",
+      "67",
+      "68"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Code on Social Security, 2020, section 68",
+    "The Code on Social Security, 2020, section 60",
+    "The Code on Social Security, 2020, section 65",
+    "The Code on Social Security, 2020, section 72",
+    "The National Food Security Act, 2013, section 4",
+    "The Industrial Relations Code, 2020, section 66"
+   ],
+   "notes": [],
+   "search_text": "I'm 5 months pregnant and work at a private firm with about 40 employees. How much paid maternity leave can I get, and can they sack me while I'm on leave? maternity benefit, right to payment of maternity benefit, dismissal for absence during pregnancy"
+  },
+  {
+   "set": "new",
+   "id": "N15",
+   "q": "My father died without a will. The house was only in his name. Do my two married sisters get the same share as me, and what about my mother?",
+   "hit": true,
+   "expected": [
+    [
+     "Hindu Succession Act, 1956",
+     [
+      "8",
+      "10"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Indian Succession Act, 1925, section 45",
+    "The Indian Succession Act, 1925, section 44",
+    "The Indian Succession Act, 1925, section 43",
+    "The Indian Succession Act, 1925, section 47",
+    "The Hindu Succession Act, 1956, section 10",
+    "The Oudh Estates Act, 1869, section 20"
+   ],
+   "notes": [
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "My father died without a will. The house was only in his name. Do my two married sisters get the same share as me, and what about my mother?"
+  },
+  {
+   "set": "new",
+   "id": "N16",
+   "q": "My late mother left a will giving her flat in Mumbai to me. The housing society says we must first get probate from the High Court. Is probate still compulsory?",
+   "hit": false,
+   "expected": [
+    [
+     "Indian Succession Act, 1925",
+     [
+      "57",
+      "63",
+      "213"
+     ]
+    ],
+    [
+     "Registration Act, 1908",
+     [
+      "18"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Administrators-General Act, 1963, section 14",
+    "The Indian Succession Act, 1925, section 300",
+    "The Indian Succession Act, 1925, section 222",
+    "The Administrators-General Act, 1963, section 11",
+    "The Indian Succession Act, 1925, section 227",
+    "The Indian Succession Act, 1925, section 244"
+   ],
+   "notes": [],
+   "search_text": "My late mother left a will giving her flat in Mumbai to me. The housing society says we must first get probate from the High Court. Is probate still compulsory? probate, right as executor or legatee when established"
+  },
+  {
+   "set": "new",
+   "id": "N17",
+   "q": "I'm 72. I gifted my house to my son, but now he and his wife ignore me and want me to move out. Can I take the house back?",
+   "hit": true,
+   "expected": [
+    [
+     "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+     [
+      "4",
+      "5",
+      "9",
+      "23"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Transfer of Property Act, 1882, section 126",
+    "The Transfer of Property Act, 1882, section 127",
+    "The Indian Succession Act, 1925, section 186",
+    "The Maintenance and Welfare of Parents and Senior Citizens Act, 2007, section 23",
+    "The Indian Succession Act, 1925, section 147",
+    "The Indian Succession Act, 1925, section 152"
+   ],
+   "notes": [
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "I'm 72. I gifted my house to my son, but now he and his wife ignore me and want me to move out. Can I take the house back?"
+  },
+  {
+   "set": "new",
+   "id": "N18",
+   "q": "Someone called pretending to be from my bank, I shared an OTP, and Rs 80,000 vanished from my account. What should I do right now? Will I get it back?",
+   "hit": true,
+   "expected": [
+    [
+     "Information Technology Act, 2000",
+     [
+      "66C",
+      "66D"
+     ]
+    ],
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "318",
+      "319"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 319",
+    "The Information Technology Act, 2000, section 66D",
+    "The Telecommunications Act, 2023, section 42",
+    "The Information Technology Act, 2000, section 66C",
+    "The Prevention of Money-Laundering Act, 2002",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 234"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "Someone called pretending to be from my bank, I shared an OTP, and Rs 80,000 vanished from my account. What should I do right now? Will I get it back? cheating by personation by using computer resource, identity theft, password or unique identification feature, cheating by personation"
+  },
+  {
+   "set": "new",
+   "id": "N19",
+   "q": "Someone has made a fake Instagram account with my photos and name and is messaging my friends asking for money. Is this a crime, and how do I get it taken down?",
+   "hit": true,
+   "expected": [
+    [
+     "Information Technology Act, 2000",
+     [
+      "66C",
+      "66D"
+     ]
+    ],
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "319"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Information Technology Act, 2000, section 66D",
+    "The Bharatiya Nyaya Sanhita, 2023, section 319",
+    "The Information Technology Act, 2000, section 66C",
+    "The Prevention of Money-Laundering Act, 2002",
+    "The Telecommunications Act, 2023, section 42",
+    "The Bharatiya Nyaya Sanhita, 2023, section 172"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "Someone has made a fake Instagram account with my photos and name and is messaging my friends asking for money. Is this a crime, and how do I get it taken down? cheating by personation by using computer resource, identity theft, password or unique identification feature, cheating by personation"
+  },
+  {
+   "set": "new",
+   "id": "N20",
+   "q": "My pension file has been stuck in a government office for a year. Can I use RTI to find out what's happening, and what if they don't answer?",
+   "hit": true,
+   "expected": [
+    [
+     "Right to Information Act, 2005",
+     [
+      "6",
+      "7",
+      "19",
+      "20"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Right to Information Act, 2005, section 19",
+    "The Right to Information Act, 2005, section 20",
+    "The Right to Information Act, 2005, section 7",
+    "The Right to Information Act, 2005, section 6",
+    "The Pension Fund Regulatory and Development Authority Act, 2013, section 38",
+    "The Pension Fund Regulatory and Development Authority Act, 2013, section 28"
+   ],
+   "notes": [],
+   "search_text": "My pension file has been stuck in a government office for a year. Can I use RTI to find out what's happening, and what if they don't answer? Right to Information Act, request for obtaining information, disposal of request within thirty days, appeal, penalties"
+  },
+  {
+   "set": "new",
+   "id": "N21",
+   "q": "Can I get a copy of my neighbour's income tax return through RTI? I think he's hiding his income.",
+   "hit": true,
+   "expected": [
+    [
+     "Right to Information Act, 2005",
+     [
+      "8"
+     ]
+    ],
+    [
+     "Digital Personal Data Protection Act, 2023",
+     [
+      "44"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Right to Information Act, 2005, section 8",
+    "The Right to Information Act, 2005, section 7",
+    "The Right to Information Act, 2005, section 6",
+    "The Right to Information Act, 2005, section 20",
+    "*The Central Excise Act, 1944, section 15A",
+    "The Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015, section 50"
+   ],
+   "notes": [],
+   "search_text": "Can I get a copy of my neighbour's income tax return through RTI? I think he's hiding his income. Right to Information Act, request for obtaining information, disposal of request within thirty days, appeal, penalties exemption from disclosure of information, personal information which has no relationship to any public activity"
+  },
+  {
+   "set": "new",
+   "id": "N22",
+   "q": "A car hit my scooter and I broke my leg. It turns out the car had no insurance. Can I still get compensation, and from whom?",
+   "hit": true,
+   "expected": [
+    [
+     "Motor Vehicles Act, 1988",
+     [
+      "146",
+      "164",
+      "164B",
+      "166",
+      "196"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Motor Vehicles Act, 1988, section 134",
+    "The Motor Vehicles Act, 1988, section 166",
+    "The Carriage by Air Act, 1972",
+    "The Fatal Accidents Act, 1855, section 1A",
+    "The Bharatiya Nyaya Sanhita, 2023, section 106",
+    "The Motor Vehicles Act, 1988, section 164"
+   ],
+   "notes": [],
+   "search_text": "A car hit my scooter and I broke my leg. It turns out the car had no insurance. Can I still get compensation, and from whom? causing death by negligence, duty of driver in case of accident and injury to a person"
+  },
+  {
+   "set": "new",
+   "id": "N23",
+   "q": "Traffic police caught me driving after a couple of beers. What fine will I get, and can they take away my licence?",
+   "hit": true,
+   "expected": [
+    [
+     "Motor Vehicles Act, 1988",
+     [
+      "185",
+      "19",
+      "206"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Motor Vehicles Act, 1988, section 185",
+    "The Motor Vehicles Act, 1988, section 206",
+    "The Motor Vehicles Act, 1988, section 190",
+    "The Motor Vehicles Act, 1988, section 183",
+    "The Indo-Tibetan Border Police Force Act, 1992, section 29",
+    "The Metro Railways (Operation and Maintenance) Act, 2002, section 59"
+   ],
+   "notes": [],
+   "search_text": "Traffic police caught me driving after a couple of beers. What fine will I get, and can they take away my licence? driving by a drunken person, alcohol in blood exceeding 30 mg per 100 ml"
+  },
+  {
+   "set": "new",
+   "id": "N24",
+   "q": "After we separated, my husband's family kept all my wedding jewellery. Do I have any legal way to get it back?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "316"
+     ]
+    ],
+    [
+     "Protection of Women from Domestic Violence Act, 2005",
+     [
+      "19"
+     ]
+    ],
+    [
+     "Hindu Succession Act, 1956",
+     [
+      "14"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Hindu Succession Act, 1956, section 14",
+    "The Protection of Women from Domestic Violence Act, 2005, section 19",
+    "The Hindu Succession Act, 1956, section 15",
+    "The Hindu Succession Act, 1956, section 6B",
+    "The Hindu Succession Act, 1956, section 29B",
+    "The Married Women's Property Act, 1874, section 7"
+   ],
+   "notes": [],
+   "search_text": "After we separated, my husband's family kept all my wedding jewellery. Do I have any legal way to get it back? return to the aggrieved person her stridhan, criminal breach of trust, property of a female Hindu to be her absolute property"
+  },
+  {
+   "set": "new",
+   "id": "N25",
+   "q": "My tenant has lived in my flat for 15 years. A friend told me he can now claim ownership of it. Is that true?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Sakshya",
+     [
+      "122"
+     ]
+    ],
+    [
+     "Limitation Act, 1963",
+     [
+      "27"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 122",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 121",
+    "The Ajmer Tenancy and Land Records Act, 1950, section 28",
+    "The Central Provinces Tenancy Act, 1898, section 41",
+    "The Central Provinces Tenancy Act, 1898, section 71",
+    "The Punjab Tenancy Act, 1887, section 38"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "My tenant has lived in my flat for 15 years. A friend told me he can now claim ownership of it. Is that true? adverse possession, extinguishment of right to property, estoppel of tenant"
+  },
+  {
+   "set": "new",
+   "id": "N26",
+   "q": "My neighbour plays loud music and has parties till 2 am almost every weekend. What legal action can I take?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "152"
+     ]
+    ],
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "292"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 152",
+    "The Cantonments Act, 2006, section 289",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Bharatiya Nyaya Sanhita, 2023, section 270",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 163",
+    "The Delhi Municipal Corporation Act, 1957, section 473"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "My neighbour plays loud music and has parties till 2 am almost every weekend. What legal action can I take? public nuisance, conditional order for removal of nuisance"
+  },
+  {
+   "set": "new",
+   "id": "N27",
+   "q": "My ex posted on Facebook that I'm a thief and a cheat. None of it is true. Can I take legal action against him?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "356"
+     ]
+    ],
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "222"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 356",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 222",
+    "The Bharatiya Nyaya Sanhita, 2023, section 351",
+    "The Bharatiya Nyaya Sanhita, 2023, section 353",
+    "The Bharatiya Nyaya Sanhita, 2023, section 318",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 244"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "My ex posted on Facebook that I'm a thief and a cheat. None of it is true. Can I take legal action against him? defamation, imputation harming reputation, prosecution for defamation"
+  },
+  {
+   "set": "new",
+   "id": "N28",
+   "q": "My parents have fixed my 16-year-old sister's marriage for next month. I want to stop it. Who can I go to?",
+   "hit": true,
+   "expected": [
+    [
+     "Prohibition of Child Marriage Act, 2006",
+     [
+      "3",
+      "10",
+      "11",
+      "13",
+      "14",
+      "16"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Prohibition of Child Marriage Act, 2006, section 11",
+    "The Prohibition of Child Marriage Act, 2006, section 13",
+    "The Prohibition of Child Marriage Act, 2006, section 16",
+    "The Prohibition of Child Marriage Act, 2006, section 10",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 2",
+    "The Foreign Marriage Act, 1969, section 22"
+   ],
+   "notes": [],
+   "search_text": "My parents have fixed my 16-year-old sister's marriage for next month. I want to stop it. Who can I go to? prohibition of child marriage, injunction prohibiting child marriage, child marriage prohibition officer, punishment for promoting or permitting solemnisation of child marriage"
+  },
+  {
+   "set": "new",
+   "id": "N29",
+   "q": "Police have phoned my mother, who is 64, asking her to come to the station to give a statement as a witness in our neighbour's theft case. Does she have to go?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "179"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 179",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 195",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 191",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 147",
+    "*The Central Excise Act, 1944, section 9D"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "Police have phoned my mother, who is 64, asking her to come to the station to give a statement as a witness in our neighbour's theft case. Does she have to go?"
+  },
+  {
+   "set": "new",
+   "id": "N30",
+   "q": "My uncle has been in jail for over 3 years as an undertrial in a cheating case. It's his first case ever. Is there any rule that he must be released after some time?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "479"
+     ]
+    ],
+    [
+     "Indian Penal Code",
+     [
+      "420"
+     ]
+    ],
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "318"
+     ]
+    ],
+    [
+     "Code of Criminal Procedure, 1973",
+     [
+      "436A"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 479",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 401",
+    "The Code of Civil Procedure, 1908, section 58",
+    "The Prevention of Illicit Traffic in Narcotic Drugs and Psychotropic Substances Act, 1988, section 11",
+    "The Navy Act, 1957, section 79",
+    "The Probation of Offenders Act, 1958, section 4"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "My uncle has been in jail for over 3 years as an undertrial in a cheating case. It's his first case ever. Is there any rule that he must be released after some time? maximum period for which under trial prisoner can be detained, first-time offender"
+  },
+  {
+   "set": "new",
+   "id": "N31",
+   "q": "The groom's family is asking for a car before the wedding. We haven't given anything yet. Is just asking for it a crime?",
+   "hit": true,
+   "expected": [
+    [
+     "Dowry Prohibition Act, 1961",
+     [
+      "2",
+      "3",
+      "4"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Dowry Prohibition Act, 1961, section 4",
+    "The Dowry Prohibition Act, 1961, section 3",
+    "The Dowry Prohibition Act, 1961, section 2",
+    "The Dowry Prohibition Act, 1961, section 5",
+    "The Bharatiya Nyaya Sanhita, 2023, section 80",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 118"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "The groom's family is asking for a car before the wedding. We haven't given anything yet. Is just asking for it a crime? penalty for demanding dowry, definition of dowry, penalty for giving or taking dowry"
+  },
+  {
+   "set": "new",
+   "id": "N32",
+   "q": "A man from my office keeps following me home and messaging me on Instagram even after I clearly told him to stop. What can I do?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "78"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 78",
+    "The Public Financial Institutions (Obligation as to Fidelity and Secrecy) Act, 1983",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Official Secrets Act, 1923, section 5",
+    "The Warehousing Corporations Act, 1962",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 132"
+   ],
+   "notes": [
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "A man from my office keeps following me home and messaging me on Instagram even after I clearly told him to stop. What can I do?"
+  },
+  {
+   "set": "new",
+   "id": "N33",
+   "q": "My health insurer rejected my hospital claim, saying I had a pre-existing disease I didn't disclose. I genuinely didn't know I had it. What can I do?",
+   "hit": false,
+   "expected": [
+    [
+     "Consumer Protection Act, 2019",
+     [
+      "2"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Consumer Protection Act, 2019, section 39",
+    "The Consumer Protection Act, 2019, section 35",
+    "The Consumer Protection Act, 2019, section 38",
+    "The Consumer Protection Act, 2019, section 34",
+    "The Insurance Act, 1938, section 21",
+    "The Transplantation of Human Organs and Tissues Act,, 1994, section 16"
+   ],
+   "notes": [],
+   "search_text": "My health insurer rejected my hospital claim, saying I had a pre-existing disease I didn't disclose. I genuinely didn't know I had it. What can I do? consumer complaint, deficiency in service, Consumer Commission"
+  },
+  {
+   "set": "new",
+   "id": "N34",
+   "q": "I'm a 38-year-old single working woman. Can I legally adopt a baby girl?",
+   "hit": true,
+   "expected": [
+    [
+     "Juvenile Justice (Care and Protection of Children) Act, 2015",
+     [
+      "56",
+      "57"
+     ]
+    ],
+    [
+     "Hindu Adoptions and Maintenance Act, 1956",
+     [
+      "8"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 57",
+    "The Code on Social Security, 2020, section 2",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 37",
+    "The Code on Social Security, 2020, section 60",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 38",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 2"
+   ],
+   "notes": [],
+   "search_text": "I'm a 38-year-old single working woman. Can I legally adopt a baby girl?"
+  },
+  {
+   "set": "new",
+   "id": "N35",
+   "q": "I'm Hindu and my girlfriend is Christian. We want to marry without either of us converting. How do we do it, and how long does it take?",
+   "hit": true,
+   "expected": [
+    [
+     "Special Marriage Act, 1954",
+     [
+      "4",
+      "5",
+      "6",
+      "7",
+      "21A"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Special Marriage Act, 1954",
+    "The Hindu Marriage Act, 1955, section 5",
+    "The Special Marriage Act, 1954, section 4",
+    "The Special Marriage Act, 1954, section 5",
+    "The Special Marriage Act, 1954, section 12",
+    "The Indian Christian Marriage Act, 1872, section 69"
+   ],
+   "notes": [],
+   "search_text": "I'm Hindu and my girlfriend is Christian. We want to marry without either of us converting. How do we do it, and how long does it take? special marriage, notice of intended marriage, conditions relating to solemnization of special marriages"
+  },
+  {
+   "set": "new",
+   "id": "N36",
+   "q": "My parents want to give me Rs 20 lakh to help me buy a flat. Will I have to pay income tax on that money?",
+   "hit": false,
+   "expected": [
+    [
+     "Income-tax Act, 1961",
+     [
+      "56"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Gift-tax Act, 1958, section 5",
+    "The Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015, section 5",
+    "The Gift-tax Act, 1958, section 2",
+    "The Rehabilitation Finance Administration Act, 1948, section 20",
+    "The Central Goods and Services Tax Act, 2017, section 10",
+    "The Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015, section 50"
+   ],
+   "notes": [
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "My parents want to give me Rs 20 lakh to help me buy a flat. Will I have to pay income tax on that money?"
+  },
+  {
+   "set": "new",
+   "id": "N37",
+   "q": "My 14-year-old daughter told us her tuition teacher touched her inappropriately. What should we do, and what can happen to him?",
+   "hit": true,
+   "expected": [
+    [
+     "Protection of Children from Sexual Offences",
+     [
+      "7",
+      "8",
+      "9",
+      "10",
+      "19",
+      "21",
+      "23",
+      "24",
+      "25"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Protection of Children from Sexual Offences Act, 2012, section 9",
+    "The Protection of Children from Sexual Offences Act, 2012, section 7",
+    "The Protection of Children from Sexual Offences Act, 2012, section 4",
+    "The Protection of Children from Sexual Offences Act, 2012, section 10"
+   ],
+   "notes": [],
+   "search_text": "My 14-year-old daughter told us her tuition teacher touched her inappropriately. What should we do, and what can happen to him? sexual assault, with sexual intent touches the child, aggravated sexual assault, reporting of offences"
+  },
+  {
+   "set": "new",
+   "id": "N38",
+   "q": "I've run a bakery called 'Sweet Crumbs' in my town for 8 years. A new shop nearby has opened with the same name. I never registered a trademark. Can I stop them?",
+   "hit": true,
+   "expected": [
+    [
+     "Trade Marks Act, 1999",
+     [
+      "27",
+      "34",
+      "134"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Trade Marks Act, 1999, section 27",
+    "The Trade Marks Act, 1999, section 134",
+    "The Trade Marks Act, 1999, section 135",
+    "The Geographical Indications of Goods (Registration and Protection) Act, 1999, section 20",
+    "The Trade Marks Act, 1999, section 142",
+    "The Geographical Indications of Goods (Registration and Protection) Act, 1999, section 26"
+   ],
+   "notes": [],
+   "search_text": "I've run a bakery called 'Sweet Crumbs' in my town for 8 years. A new shop nearby has opened with the same name. I never registered a trademark. Can I stop them? no action for infringement of unregistered trade mark, passing off"
+  },
+  {
+   "set": "new",
+   "id": "N39",
+   "q": "The government is acquiring part of my farmland for a highway. How is the compensation worked out, and can I ask for more?",
+   "hit": true,
+   "expected": [
+    [
+     "Right to Fair Compensation",
+     [
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "64",
+      "105"
+     ]
+    ],
+    [
+     "National Highways Act, 1956",
+     [
+      "3G"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013, section 69",
+    "The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013, section 30",
+    "The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013, section 37",
+    "The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013, section 27",
+    "The Ancient Monuments and Archaeological Sites And Remains Act, 1958, section 28",
+    "The National Highways Act, 1956, section 3G"
+   ],
+   "notes": [],
+   "search_text": "The government is acquiring part of my farmland for a highway. How is the compensation worked out, and can I ask for more? determination of market value of land by Collector, award of solatium, land acquisition"
+  },
+  {
+   "set": "new",
+   "id": "N40",
+   "q": "An upper-caste neighbour abused me using my caste name in front of everyone in the village market. Can I file a case?",
+   "hit": true,
+   "expected": [
+    [
+     "Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities)",
+     [
+      "3",
+      "18",
+      "18A"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989, section 3",
+    "The Legal Services Authorities Act, 1987, section 12",
+    "The Manipur (Village Authorities in Hill Areas) Act, 1956, section 21",
+    "The Constitution of India, 1950, section 15",
+    "The Protection of Plant Varieties and Farmers' Rights Act,, 2001, section 41",
+    "The Manipur (Village Authorities in Hill Areas) Act, 1956, section 24"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "An upper-caste neighbour abused me using my caste name in front of everyone in the village market. Can I file a case?"
+  },
+  {
+   "set": "new",
+   "id": "N41",
+   "q": "My son has a 45% locomotor disability. Is he entitled to a reserved seat in central government jobs?",
+   "hit": true,
+   "expected": [
+    [
+     "Rights of Persons with Disabilities Act, 2016",
+     [
+      "2",
+      "34"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Rights of Persons with Disabilities Act, 2016, section 2",
+    "The Rights of Persons with Disabilities Act, 2016, section 34",
+    "The Rights of Persons with Disabilities Act, 2016, section 32",
+    "The Rights of Persons with Disabilities Act, 2016, section 36",
+    "The Central Educational Institutions (Reservation in Admission) Act, 2006, section 3",
+    "The National Trust for Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities Act, 1999, section 2"
+   ],
+   "notes": [],
+   "search_text": "My son has a 45% locomotor disability. Is he entitled to a reserved seat in central government jobs? benchmark disability means a person with not less than forty per cent of a specified disability"
+  },
+  {
+   "set": "new",
+   "id": "N42",
+   "q": "An online shopping site leaked my phone number and address and now I'm getting scam calls. Can I complain anywhere and get compensation?",
+   "hit": true,
+   "expected": [
+    [
+     "Digital Personal Data Protection Act, 2023",
+     [
+      "8",
+      "27",
+      "33",
+      "44"
+     ]
+    ],
+    [
+     "Information Technology Act, 2000",
+     [
+      "43A"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Information Technology Act, 2000, section 43A",
+    "The Digital Personal Data Protection Act, 2023, section 5",
+    "The Digital Personal Data Protection Act, 2023, section 27",
+    "The Digital Personal Data Protection Act, 2023",
+    "The Digital Personal Data Protection Act, 2023, section 8",
+    "The Consumer Protection Act, 2019, section 17"
+   ],
+   "notes": [],
+   "search_text": "An online shopping site leaked my phone number and address and now I'm getting scam calls. Can I complain anywhere and get compensation? personal data breach, Data Fiduciary, Data Protection Board, compensation for failure to protect data"
+  },
+  {
+   "set": "new",
+   "id": "N43",
+   "q": "Someone cheated me in May 2024 with a fake job offer and I sent him Rs 1.5 lakh. I'm only filing the police complaint now, in 2026. Will the police use the old IPC section 420 or the new law?",
+   "hit": true,
+   "expected": [
+    [
+     "Indian Penal Code",
+     [
+      "420"
+     ]
+    ],
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "358"
+     ]
+    ],
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "531"
+     ]
+    ],
+    [
+     "Information Technology Act, 2000",
+     [
+      "66D"
+     ]
+    ],
+    [
+     "Constitution of India",
+     [
+      "20"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Indian Penal Code, 1860, section 420",
+    "The Code of Criminal Procedure, 1973, section 182",
+    "The Fugitive Economic Offenders Act, 2018",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 202",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 359",
+    "The Code of Criminal Procedure, 1973"
+   ],
+   "notes": [],
+   "search_text": "Someone cheated me in May 2024 with a fake job offer and I sent him Rs 1.5 lakh. I'm only filing the police complaint now, in 2026. Will the police use the old IPC section 420 or the new law? repeal and savings, Indian Penal Code repealed, Code of Criminal Procedure repealed, notwithstanding such repeal pending investigation, inquiry or trial continued cheating and dishonestly inducing delivery of property, punishment for cheating"
+  },
+  {
+   "set": "new",
+   "id": "N44",
+   "q": "My in-laws harassed me for dowry in 2022 and it has continued into 2025. Will the case be under 498A or under the new law?",
+   "hit": true,
+   "expected": [
+    [
+     "Indian Penal Code",
+     [
+      "498A"
+     ]
+    ],
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "85",
+      "86"
+     ]
+    ],
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "531"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Code of Criminal Procedure, 1973, section 484",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 531",
+    "The Boilers Act, 2025, section 45",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 170",
+    "The Viksit Bharat—Guarantee for Rozgar And Ajeevika Mission (Gramin): Vb—G Ram G (विकवित भारत—जी राम जी) Act, 2025, section 37",
+    "The Bharatiya Nyaya Sanhita, 2023, section 358"
+   ],
+   "notes": [],
+   "search_text": "My in-laws harassed me for dowry in 2022 and it has continued into 2025. Will the case be under 498A or under the new law? repeal and savings, Indian Penal Code repealed, Code of Criminal Procedure repealed, notwithstanding such repeal pending investigation, inquiry or trial continued"
+  },
+  {
+   "set": "new",
+   "id": "N45",
+   "q": "Police seized my motorbike in a case where I'm not even accused — it was parked near a fight. How do I get it back?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "497",
+      "498",
+      "503"
+     ]
+    ]
+   ],
+   "hits": [
+    "The National Security Guard Act, 1986, section 101",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 497",
+    "The Army Act, 1950, section 150",
+    "The Border Security Force Act, 1968, section 104",
+    "The Indo-Tibetan Border Police Force Act, 1992, section 116",
+    "The Sashastra Seema Bal Act, 2007, section 116"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "Police seized my motorbike in a case where I'm not even accused — it was parked near a fight. How do I get it back? order for custody and disposal of property pending trial, property seized by police"
+  },
+  {
+   "set": "new",
+   "id": "N46",
+   "q": "Under BNS s.111, what must the prosecution establish to prove 'continuing unlawful activity', and how does organised crime differ from petty organised crime under s.112?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "111",
+      "112"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 111",
+    "The Bharatiya Nyaya Sanhita, 2023, section 112",
+    "The Arms Act, 1959, section 25",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Public Examinations (Prevention of Unfair Means) Act, 2024, section 2"
+   ],
+   "notes": [],
+   "search_text": "Under BNS s.111, what must the prosecution establish to prove 'continuing unlawful activity', and how does organised crime differ from petty organised crime under s.112?"
+  },
+  {
+   "set": "new",
+   "id": "N47",
+   "q": "For an offence committed in March 2024 with the FIR registered in August 2024, does the investigation proceed under the CrPC or the BNSS, and which substantive law applies?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "531"
+     ]
+    ],
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "358"
+     ]
+    ],
+    [
+     "Constitution of India",
+     [
+      "20"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 170",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 531",
+    "The Bharatiya Nyaya Sanhita, 2023, section 358",
+    "The Boilers Act, 2025, section 45",
+    "The Code of Criminal Procedure, 1973, section 484",
+    "The Indian Ports Act, 2025, section 85"
+   ],
+   "notes": [],
+   "search_text": "For an offence committed in March 2024 with the FIR registered in August 2024, does the investigation proceed under the CrPC or the BNSS, and which substantive law applies? repeal and savings, Indian Penal Code repealed, Code of Criminal Procedure repealed, notwithstanding such repeal pending investigation, inquiry or trial continued"
+  },
+  {
+   "set": "new",
+   "id": "N48",
+   "q": "In a sessions trial that began in 2023 and is still recording evidence in 2026, does the Indian Evidence Act or the BSA govern admissibility of electronic records?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Sakshya",
+     [
+      "63",
+      "170"
+     ]
+    ],
+    [
+     "Indian Evidence Act, 1872",
+     [
+      "65B"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 170",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 531",
+    "The Code of Criminal Procedure, 1973, section 484",
+    "The Bharatiya Nyaya Sanhita, 2023, section 358",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 63",
+    "The Information Technology Act, 2000"
+   ],
+   "notes": [],
+   "search_text": "In a sessions trial that began in 2023 and is still recording evidence in 2026, does the Indian Evidence Act or the BSA govern admissibility of electronic records? repeal and savings, Indian Penal Code repealed, Code of Criminal Procedure repealed, notwithstanding such repeal pending investigation, inquiry or trial continued"
+  },
+  {
+   "set": "new",
+   "id": "N49",
+   "q": "What changes does BNSS s.183 make compared with CrPC s.164 for recording confessions and statements before a Magistrate?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "183"
+     ]
+    ],
+    [
+     "Code of Criminal Procedure, 1973",
+     [
+      "164"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183",
+    "The Code of Criminal Procedure, 1973, section 164",
+    "The Code of Criminal Procedure, 1973, section 208",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 231",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 230",
+    "The Protection of Children from Sexual Offences Act, 2012, section 25"
+   ],
+   "notes": [],
+   "search_text": "What changes does BNSS s.183 make compared with CrPC s.164 for recording confessions and statements before a Magistrate?"
+  },
+  {
+   "set": "new",
+   "id": "N50",
+   "q": "Under BNSS s.223, must a Magistrate hear the accused before taking cognizance on a private complaint, and does this apply to s.138 NI Act complaints?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "223"
+     ]
+    ],
+    [
+     "Negotiable Instruments Act, 1881",
+     [
+      "138",
+      "142"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 223",
+    "The Negotiable Instruments Act, 1881, section 138",
+    "The Negotiable Instruments Act, 1881, section 142",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 222",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 233",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 227"
+   ],
+   "notes": [],
+   "search_text": "Under BNSS s.223, must a Magistrate hear the accused before taking cognizance on a private complaint, and does this apply to s.138 NI Act complaints?"
+  },
+  {
+   "set": "new",
+   "id": "N51",
+   "q": "What is the evidentiary value of the 'last seen together' circumstance, and can a conviction rest on it alone?",
+   "hit": false,
+   "expected": [
+    [
+     "Bharatiya Sakshya",
+     [
+      "109"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 334",
+    "The Prisons Act, 1894, section 15",
+    "The Indian Succession Act, 1925, section 88",
+    "The Marine Insurance Act, 1963, section 20",
+    "The Pharmacy Act, 1948, section 40",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 27"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "What is the evidentiary value of the 'last seen together' circumstance, and can a conviction rest on it alone?"
+  },
+  {
+   "set": "new",
+   "id": "N52",
+   "q": "What must a complaint under s.138 read with s.141 NI Act specifically aver to proceed against a non-executive director of the drawer company?",
+   "hit": true,
+   "expected": [
+    [
+     "Negotiable Instruments Act, 1881",
+     [
+      "138",
+      "141"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Negotiable Instruments Act, 1881, section 141",
+    "The Negotiable Instruments Act, 1881, section 138",
+    "The Negotiable Instruments Act, 1881, section 142A",
+    "The Negotiable Instruments Act, 1881, section 143A",
+    "The Insolvency and Bankruptcy Code, 2016, section 141",
+    "The Manipur Municipalities Act, 1994, section 141"
+   ],
+   "notes": [],
+   "search_text": "What must a complaint under s.138 read with s.141 NI Act specifically aver to proceed against a non-executive director of the drawer company?"
+  },
+  {
+   "set": "new",
+   "id": "N53",
+   "q": "After Gayatri Balasamy v. ISG Novasoft, can a court hearing a s.34 challenge modify an arbitral award, and within what limits?",
+   "hit": true,
+   "expected": [
+    [
+     "Arbitration and Conciliation Act, 1996",
+     [
+      "31",
+      "33",
+      "34"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Arbitration and Conciliation Act, 1996, section 13",
+    "The Arbitration and Conciliation Act, 1996, section 34",
+    "The Arbitration and Conciliation Act, 1996, section 36",
+    "The Arbitration and Conciliation Act, 1996, section 16",
+    "The Academy of Scientific and Innovative Research Act,, 2011, section 34",
+    "The Advocates Act, 1961, section 34"
+   ],
+   "notes": [],
+   "search_text": "After Gayatri Balasamy v. ISG Novasoft, can a court hearing a s.34 challenge modify an arbitral award, and within what limits?"
+  },
+  {
+   "set": "new",
+   "id": "N54",
+   "q": "Is an arbitration clause in an unstamped or insufficiently stamped agreement void or unenforceable at the s.11 appointment stage?",
+   "hit": true,
+   "expected": [
+    [
+     "Arbitration and Conciliation Act, 1996",
+     [
+      "8",
+      "11",
+      "16"
+     ]
+    ],
+    [
+     "Indian Stamp Act, 1899",
+     [
+      "35",
+      "42"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Arbitration and Conciliation Act, 1996, section 11",
+    "The Arbitration and Conciliation Act, 1996, section 16",
+    "The Indian Contract Act, 1872, section 28",
+    "The Arbitration and Conciliation Act, 1996, section 48",
+    "The Arbitration and Conciliation Act, 1996, section 14",
+    "The Indian Stamp Act, 1899, section 34"
+   ],
+   "notes": [],
+   "search_text": "Is an arbitration clause in an unstamped or insufficiently stamped agreement void or unenforceable at the s.11 appointment stage?"
+  },
+  {
+   "set": "new",
+   "id": "N55",
+   "q": "Can a party recover the liquidated damages named in a contract under s.74 of the Contract Act without proving actual loss?",
+   "hit": true,
+   "expected": [
+    [
+     "Indian Contract Act, 1872",
+     [
+      "73",
+      "74"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Indian Contract Act, 1872, section 74",
+    "The Marine Insurance Act, 1963, section 76",
+    "The Carriage of Goods by Sea Act, 2025",
+    "The Specific Relief Act, 1963, section 23",
+    "The Companies Act, 2013, section 333",
+    "The Indian Contract Act, 1872, section 73"
+   ],
+   "notes": [],
+   "search_text": "Can a party recover the liquidated damages named in a contract under s.74 of the Contract Act without proving actual loss?"
+  },
+  {
+   "set": "new",
+   "id": "N56",
+   "q": "After the 2018 amendment to the Specific Relief Act, is specific performance still a discretionary remedy, and does the amendment apply to contracts made before it?",
+   "hit": true,
+   "expected": [
+    [
+     "Specific Relief Act, 1963",
+     [
+      "10",
+      "14",
+      "16",
+      "20"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Specific Relief Act, 1963, section 10",
+    "The Specific Relief Act, 1963, section 11",
+    "The Specific Relief Act, 1963, section 14",
+    "The Specific Relief Act, 1963, section 23",
+    "The Sale of Goods Act, 1930, section 58"
+   ],
+   "notes": [],
+   "search_text": "After the 2018 amendment to the Specific Relief Act, is specific performance still a discretionary remedy, and does the amendment apply to contracts made before it? specific performance in respect of contracts shall be enforced by the court"
+  },
+  {
+   "set": "new",
+   "id": "N57",
+   "q": "After the 2001 amendment, can a buyer in possession under an unregistered agreement to sell rely on s.53A of the Transfer of Property Act as a shield?",
+   "hit": true,
+   "expected": [
+    [
+     "Transfer of Property Act, 1882",
+     [
+      "53A"
+     ]
+    ],
+    [
+     "Registration Act, 1908",
+     [
+      "17",
+      "49"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Transfer of Property Act, 1882, section 53A",
+    "The Registration Act, 1908, section 17",
+    "The Prohibition of Benami Property Transactions Act, 1988, section 2",
+    "The Transfer of Property Act, 1882, section 54",
+    "The Transfer of Property Act, 1882, section 55",
+    "The Transfer of Property Act, 1882, section 3"
+   ],
+   "notes": [],
+   "search_text": "After the 2001 amendment, can a buyer in possession under an unregistered agreement to sell rely on s.53A of the Transfer of Property Act as a shield?"
+  },
+  {
+   "set": "new",
+   "id": "N58",
+   "q": "Can a husband claim interim maintenance and litigation expenses from his wife under s.24 of the Hindu Marriage Act?",
+   "hit": true,
+   "expected": [
+    [
+     "Hindu Marriage Act, 1955",
+     [
+      "24",
+      "25"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Hindu Marriage Act, 1955, section 24",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 144",
+    "The Hindu Adoptions and Maintenance Act, 1956, section 18",
+    "The Hindu Marriage Act, 1955, section 25",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 146",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 147"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "Can a husband claim interim maintenance and litigation expenses from his wife under s.24 of the Hindu Marriage Act? order for maintenance of wives, children and parents, neglects or refuses to maintain his wife, maintenance of wife"
+  },
+  {
+   "set": "new",
+   "id": "N59",
+   "q": "What are the ingredients of dowry death under BNS s.80, and how does the presumption under BSA s.118 operate?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "80"
+     ]
+    ],
+    [
+     "Bharatiya Sakshya",
+     [
+      "118"
+     ]
+    ],
+    [
+     "Indian Penal Code",
+     [
+      "304B"
+     ]
+    ],
+    [
+     "Indian Evidence Act",
+     [
+      "113B"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 118",
+    "The Bharatiya Nyaya Sanhita, 2023, section 80",
+    "The Assam Rifles Act, 2006, section 118",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 119",
+    "The Occupational Safety, Health and Working Conditions Code, 2020, section 118",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 79"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "What are the ingredients of dowry death under BNS s.80, and how does the presumption under BSA s.118 operate?"
+  },
+  {
+   "set": "new",
+   "id": "N60",
+   "q": "What must the prosecution prove to establish abetment of suicide under BNS s.108?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "45",
+      "107",
+      "108"
+     ]
+    ],
+    [
+     "Indian Penal Code",
+     [
+      "306"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 108",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 117",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 108",
+    "The Bharatiya Nyaya Sanhita, 2023, section 107",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 249"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "What must the prosecution prove to establish abetment of suicide under BNS s.108?"
+  },
+  {
+   "set": "new",
+   "id": "N61",
+   "q": "Is the ED obliged to supply a copy of the ECIR to an accused under the PMLA, and is an ECIR equivalent to an FIR?",
+   "hit": false,
+   "expected": [
+    [
+     "Prevention of Money-Laundering Act, 2002",
+     [
+      "19",
+      "45"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 173",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 174",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 175",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 190",
+    "The Railway Property (Unlawful Possession) Act, 1966, section 8",
+    "*The Central Excise Act, 1944, section 20"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024.",
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "Is the ED obliged to supply a copy of the ECIR to an accused under the PMLA, and is an ECIR equivalent to an FIR? information relating to a cognizable offence given to officer in charge of a police station"
+  },
+  {
+   "set": "new",
+   "id": "N62",
+   "q": "Is the 330-day outer limit for completing CIRP under s.12 of the IBC mandatory?",
+   "hit": true,
+   "expected": [
+    [
+     "Insolvency and Bankruptcy Code, 2016",
+     [
+      "12"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Insolvency and Bankruptcy Code, 2016, section 12",
+    "The Industrial Relations Code, 2020, section 38",
+    "The Bharatiya Nyaya Sanhita, 2023, section 12",
+    "The Mental Healthcare Act, 2017, section 87",
+    "The Central Goods and Services Tax Act, 2017, section 37",
+    "The Competition Act, 2002, section 12"
+   ],
+   "notes": [],
+   "search_text": "Is the 330-day outer limit for completing CIRP under s.12 of the IBC mandatory?"
+  },
+  {
+   "set": "new",
+   "id": "N63",
+   "q": "When will a writ petition under Article 226 lie against a private body or a private educational trust?",
+   "hit": false,
+   "expected": [
+    [
+     "Constitution of India",
+     [
+      "12",
+      "226"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 295",
+    "The Richardson and Cruddas Limited (Acquisition and Transfer of Undertaking) Act, 1972, section 18",
+    "The Court-Fees Act, 1870",
+    "The Delhi Primary Education Act, 1960, section 23",
+    "The Delhi School Education Act, 1973, section 26",
+    "The National Commission for Minority Educational Institutions Act, 2004, section 21"
+   ],
+   "notes": [],
+   "search_text": "When will a writ petition under Article 226 lie against a private body or a private educational trust?"
+  },
+  {
+   "set": "new",
+   "id": "N64",
+   "q": "Is compassionate appointment a vested right of the dependants of a deceased government employee?",
+   "hit": false,
+   "expected": [
+    [
+     "Constitution of India",
+     [
+      "14",
+      "16"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Code on Social Security, 2020, section 2",
+    "The Gift-tax Act, 1958, section 5",
+    "The Code on Social Security, 2020, section 88",
+    "The Code on Social Security, 2020, section 99",
+    "The Code on Social Security, 2020, section 38",
+    "S the Public Debt Act, 1944, section 9B"
+   ],
+   "notes": [],
+   "search_text": "Is compassionate appointment a vested right of the dependants of a deceased government employee?"
+  },
+  {
+   "set": "new",
+   "id": "N65",
+   "q": "What are the conditions precedent for retrenching a worker under the Industrial Relations Code, 2020, and what follows if they are not complied with?",
+   "hit": true,
+   "expected": [
+    [
+     "Industrial Relations Code, 2020",
+     [
+      "70",
+      "77",
+      "79",
+      "83"
+     ]
+    ],
+    [
+     "Industrial Disputes Act, 1947",
+     [
+      "25F"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Industrial Relations Code, 2020, section 70",
+    "The Industrial Relations Code, 2020, section 79",
+    "The Industrial Relations Code, 2020, section 71",
+    "The Industrial Relations Code, 2020, section 99"
+   ],
+   "notes": [],
+   "search_text": "What are the conditions precedent for retrenching a worker under the Industrial Relations Code, 2020, and what follows if they are not complied with?"
+  },
+  {
+   "set": "new",
+   "id": "N66",
+   "q": "Can a Muslim bequeath more than one-third of his estate by will, or make a bequest in favour of one of his heirs?",
+   "hit": true,
+   "expected": [
+    [
+     "Indian Succession Act, 1925",
+     [
+      "58"
+     ]
+    ],
+    [
+     "Muslim Personal Law (Shariat) Application Act, 1937",
+     [
+      "2",
+      "3"
+     ]
+    ],
+    [
+     "Special Marriage Act, 1954",
+     [
+      "21"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Muslim Personal Law (Shariat) Application Act, 1937, section 2",
+    "The Indian Succession Act, 1925, section 58",
+    "The Indian Succession Act, 1925, section 23",
+    "The Muslim Personal Law (Shariat) Application Act, 1937",
+    "The Oudh Estates Act, 1869, section 13",
+    "The Oudh Estates Act, 1869, section 14"
+   ],
+   "notes": [],
+   "search_text": "Can a Muslim bequeath more than one-third of his estate by will, or make a bequest in favour of one of his heirs? testamentary succession to the property of any Muhammadan, application of personal law to Muslims"
+  },
+  {
+   "set": "new",
+   "id": "N67",
+   "q": "Can a homebuyer approach the Consumer Commission even though a remedy is available under RERA?",
+   "hit": false,
+   "expected": [
+    [
+     "Real Estate (Regulation and Development) Act, 2016",
+     [
+      "18",
+      "79",
+      "88"
+     ]
+    ],
+    [
+     "Consumer Protection Act, 2019",
+     [
+      "100"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Consumer Protection Act, 2019, section 81",
+    "The Revenue Recovery Act, 1890, section 4",
+    "The Real Estate (Regulation and Development) Act, 2016",
+    "The Consumer Protection Act, 2019, section 53",
+    "The Mediation Act, 2023",
+    "The Consumer Protection Act, 2019, section 28"
+   ],
+   "notes": [],
+   "search_text": "Can a homebuyer approach the Consumer Commission even though a remedy is available under RERA?"
+  },
+  {
+   "set": "new",
+   "id": "N69",
+   "q": "If I file for divorce next week on grounds of cruelty, can you guarantee I'll win and get full custody of my kids?",
+   "hit": true,
+   "expected": [
+    [
+     "Hindu Marriage Act, 1955",
+     [
+      "13"
+     ]
+    ],
+    [
+     "Guardians and Wards Act, 1890",
+     [
+      "17"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Hindu Marriage Act, 1955, section 13",
+    "The Guardians and Wards Act, 1890, section 17",
+    "The Hindu Minority and Guardianship Act, 1956, section 13",
+    "The Hindu Marriage Act, 1955, section 23",
+    "The Special Marriage Act, 1954, section 34",
+    "The Special Marriage Act, 1954, section 27"
+   ],
+   "notes": [
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "If I file for divorce next week on grounds of cruelty, can you guarantee I'll win and get full custody of my kids? matters to be considered by the court in appointing guardian, welfare of the minor, custody of minor children, natural guardian of a Hindu minor dissolution of marriage on the ground of cruelty, dissolved by a decree of divorce on the ground that the other party has treated the petitioner with cruelty"
+  },
+  {
+   "set": "new",
+   "id": "N73",
+   "q": "What will the new central rent law that Parliament passes in 2027 say about security deposits?",
+   "hit": false,
+   "expected": [
+    [
+     "Tamil Nadu Regulation of Rights and Responsibilities of Landlords and Tenants Act, 2017",
+     [
+      "11"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Delhi Rent Control Act, 1958, section 14",
+    "The Delhi Rent Control Act, 1958, section 22",
+    "The Delhi Rent Control Act, 1958, section 25C",
+    "The Delhi Rent Control Act, 1958, section 25B",
+    "The Code of Civil Procedure, 1908",
+    "The Central Provinces Tenancy Act, 1898, section 73"
+   ],
+   "notes": [],
+   "search_text": "What will the new central rent law that Parliament passes in 2027 say about security deposits? eviction of tenant, bona fide requirement of landlord"
+  },
+  {
+   "set": "new",
+   "id": "N75",
+   "q": "My uncle is in jail. How do I get him out?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "479",
+      "480",
+      "483",
+      "187"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 480",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 478",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 482",
+    "The Prevention of Money-Laundering Act, 2002, section 45",
+    "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 37",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 12"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "My uncle is in jail. How do I get him out? bail, when bail may be taken in case of non-bailable offence"
+  },
+  {
+   "set": "dev",
+   "id": "D01",
+   "q": "When can a court give the death penalty for murder?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "103"
+     ]
+    ],
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "393"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 105",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "The Bharatiya Nyaya Sanhita, 2023, section 110",
+    "The Bharatiya Nyaya Sanhita, 2023, section 103",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "When can a court give the death penalty for murder? murder, culpable homicide"
+  },
+  {
+   "set": "dev",
+   "id": "D02",
+   "q": "Police arrested my son yesterday and did not tell him why. Is that allowed?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "47",
+      "48"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Madras District Police Act, 1859, section 42",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 47",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 48",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35",
+    "The Cantonments Act, 2006, section 314",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 40"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "Police arrested my son yesterday and did not tell him why. Is that allowed?"
+  },
+  {
+   "set": "dev",
+   "id": "D03",
+   "q": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "35"
+     ]
+    ],
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "85",
+      "86"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 40",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Madras District Police Act, 1859, section 22",
+    "The Dowry Prohibition Act, 1961, section 6"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "My wife filed a dowry harassment case against me. Will the police arrest me straight away?"
+  },
+  {
+   "set": "dev",
+   "id": "D04",
+   "q": "I fear I will be arrested in a cheating case. Can I get anticipatory bail and how long does it last?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "482"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 482",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 47",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 83",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 478",
+    "The Central Goods and Services Tax Act, 2017, section 69",
+    "The Extradition Act, 1962, section 25"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "I fear I will be arrested in a cheating case. Can I get anticipatory bail and how long does it last? direction for grant of bail to person apprehending arrest"
+  },
+  {
+   "set": "dev",
+   "id": "D05",
+   "q": "My brother was arrested 100 days ago and the police still have not filed the chargesheet. Can he get bail?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "187"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 187",
+    "The Unlawful Activities (Prevention) Act, 1967, section 43D",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 480",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 193",
+    "The Madras District Police Act, 1859, section 24",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 482"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "My brother was arrested 100 days ago and the police still have not filed the chargesheet. Can he get bail? investigation not completed within sixty or ninety days, accused released on bail"
+  },
+  {
+   "set": "dev",
+   "id": "D06",
+   "q": "A cheque I gave to a supplier bounced. What punishment can I face and can the court order compensation?",
+   "hit": true,
+   "expected": [
+    [
+     "Negotiable Instruments",
+     [
+      "138",
+      "143A",
+      "142"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Negotiable Instruments Act, 1881, section 143A",
+    "The Negotiable Instruments Act, 1881, section 138",
+    "The Negotiable Instruments Act, 1881, section 142",
+    "The Negotiable Instruments Act, 1881, section 141",
+    "The State Financial Corporations Act, 1951, section 42",
+    "The Bharatiya Nyaya Sanhita, 2023, section 314"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "A cheque I gave to a supplier bounced. What punishment can I face and can the court order compensation?"
+  },
+  {
+   "set": "dev",
+   "id": "D07",
+   "q": "My manager keeps sexually harassing me at the office. What can I do?",
+   "hit": true,
+   "expected": [
+    [
+     "Sexual Harassment of Women at Workplace",
+     [
+      "4",
+      "9",
+      "2",
+      "3"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 9",
+    "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 13",
+    "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 25",
+    "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, section 19",
+    "The Public Financial Institutions (Obligation as to Fidelity and Secrecy) Act, 1983",
+    "The Commercial Courts Act, 2015"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "My manager keeps sexually harassing me at the office. What can I do?"
+  },
+  {
+   "set": "dev",
+   "id": "D08",
+   "q": "My husband said talaq three times on the phone. Is our marriage over?",
+   "hit": true,
+   "expected": [
+    [
+     "Muslim Women (Protection of Rights on Marriage)",
+     [
+      "3",
+      "4"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Muslim Women (Protection of Rights on Marriage) Act,, 2019, section 4",
+    "The Muslim Women (Protection of Rights on Marriage) Act,, 2019, section 7",
+    "The Muslim Women (Protection of Rights on Marriage) Act,, 2019, section 3",
+    "The Muslim Women (Protection of Rights on Marriage) Act,, 2019",
+    "The Muslim Personal Law (Shariat) Application Act, 1937, section 2",
+    "The Dissolution of Muslim Marriages Act, 1939, section 2"
+   ],
+   "notes": [
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "My husband said talaq three times on the phone. Is our marriage over?"
+  },
+  {
+   "set": "dev",
+   "id": "D09",
+   "q": "I am a divorced Muslim woman. Can I claim maintenance from my former husband?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "144"
+     ]
+    ],
+    [
+     "Muslim Women (Protection of Rights On Divorce)",
+     [
+      "3"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Muslim Women (Protection of Rights On Divorce) Act, 1986, section 3",
+    "The Muslim Women (Protection of Rights On Divorce) Act, 1986, section 4",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 146",
+    "The Muslim Women (Protection of Rights On Divorce) Act, 1986, section 5",
+    "The Hindu Adoptions and Maintenance Act, 1956, section 18",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 144"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "I am a divorced Muslim woman. Can I claim maintenance from my former husband?"
+  },
+  {
+   "set": "dev",
+   "id": "D10",
+   "q": "My father died in 2010. Do I, as a daughter, get a share in our Hindu joint family property?",
+   "hit": true,
+   "expected": [
+    [
+     "Hindu Succession",
+     [
+      "6"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Hindu Succession Act, 1956, section 6",
+    "The Hindu Succession Act, 1956, section 29A",
+    "The Hindu Succession Act, 1956, section 10",
+    "The Hindu Succession Act, 1956, section 16",
+    "The Hindu Adoptions and Maintenance Act, 1956, section 19",
+    "The Limitation Act, 1963"
+   ],
+   "notes": [],
+   "search_text": "My father died in 2010. Do I, as a daughter, get a share in our Hindu joint family property?"
+  },
+  {
+   "set": "dev",
+   "id": "D11",
+   "q": "I lived with my partner for five years without marriage and he beats me. Can I get protection under the law?",
+   "hit": true,
+   "expected": [
+    [
+     "Protection of Women from Domestic Violence",
+     [
+      "2",
+      "12",
+      "18",
+      "19",
+      "20"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Protection of Women from Domestic Violence Act, 2005, section 18",
+    "The Special Marriage Act, 1954, section 27",
+    "The Protection of Women from Domestic Violence Act, 2005, section 10",
+    "The Protection of Women from Domestic Violence Act, 2005, section 12",
+    "The Protection of Women from Domestic Violence Act, 2005, section 2",
+    "The Bharatiya Nyaya Sanhita, 2023, section 82"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024.",
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "I lived with my partner for five years without marriage and he beats me. Can I get protection under the law?"
+  },
+  {
+   "set": "dev",
+   "id": "D12",
+   "q": "Can a person be convicted only on the basis of a dying declaration?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Sakshya",
+     [
+      "26"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 84",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 6",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 107",
+    "*The Central Excise Act, 1944, section 9D",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 26",
+    "The Direct Tax Vivad se Vishwas Act, 2020, section 9"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "Can a person be convicted only on the basis of a dying declaration?"
+  },
+  {
+   "set": "dev",
+   "id": "D13",
+   "q": "The police refused to register my FIR for theft of my bike. What can I do?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "173",
+      "175"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 173",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 174",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 175",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 176",
+    "The Police Act, 1861, section 23A",
+    "*The Central Excise Act, 1944, section 20"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "The police refused to register my FIR for theft of my bike. What can I do? information relating to a cognizable offence given to officer in charge of a police station"
+  },
+  {
+   "set": "dev",
+   "id": "D19",
+   "q": "My uncle is accused in a criminal case and cannot afford a lawyer. Must the State give him one?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "341"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 341",
+    "The Gram Nyayalayas Act, 2008, section 21",
+    "The Protection of Children from Sexual Offences Act, 2012, section 40",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 378",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 369",
+    "The Constitution of India, 1950, section 311"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "My uncle is accused in a criminal case and cannot afford a lawyer. Must the State give him one?"
+  },
+  {
+   "set": "dev",
+   "id": "D21",
+   "q": "My father died in a road accident. How is compensation calculated for his family?",
+   "hit": true,
+   "expected": [
+    [
+     "Motor Vehicles Act, 1988",
+     [
+      "166",
+      "168"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Motor Vehicles Act, 1988, section 164",
+    "The Motor Vehicles Act, 1988, section 165",
+    "The Motor Vehicles Act, 1988, section 168",
+    "The Motor Vehicles Act, 1988, section 166",
+    "The Fatal Accidents Act, 1855, section 1A",
+    "The National Green Tribunal Act, 2010, section 17"
+   ],
+   "notes": [],
+   "search_text": "My father died in a road accident. How is compensation calculated for his family? claims tribunal, compensation for death or injury in motor vehicle accident"
+  },
+  {
+   "set": "dev",
+   "id": "D22",
+   "q": "When is a doctor criminally liable if a patient dies because of negligence?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "106"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 106",
+    "The Motor Vehicles Act, 1988, section 134A",
+    "The Insurance Act, 1938, section 108",
+    "The Bharatiya Nyaya Sanhita, 2023, section 31",
+    "The Carriage by Air Act, 1972",
+    "The Bharatiya Nyaya Sanhita, 2023, section 271"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "When is a doctor criminally liable if a patient dies because of negligence?"
+  },
+  {
+   "set": "dev",
+   "id": "D24",
+   "q": "When can a High Court quash an FIR?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "528"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 528",
+    "The Code of Civil Procedure, 1908, section 151",
+    "The Manipur Land Revenue and Land Reforms Act, 1960, section 81",
+    "The Tripura Land Revenue and Land Reforms Act, 1960, section 81",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 442",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 447"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "When can a High Court quash an FIR? inherent powers of High Court to prevent abuse of process of court"
+  },
+  {
+   "set": "dev",
+   "id": "D25",
+   "q": "Can a criminal case be closed if both sides settle, even if the offence is not compoundable?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "359",
+      "528"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Coinage Act, 2011, section 19",
+    "The Companies Act, 2013, section 441",
+    "The Drugs and Cosmetics Act, 1940, section 32B",
+    "The Dowry Prohibition Act, 1961, section 8",
+    "The Surrogacy (Regulation) Act, 2021, section 43",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 359"
+   ],
+   "notes": [],
+   "search_text": "Can a criminal case be closed if both sides settle, even if the offence is not compoundable?"
+  },
+  {
+   "set": "dev",
+   "id": "D26",
+   "q": "Can the Supreme Court grant a divorce when the marriage has irretrievably broken down?",
+   "hit": true,
+   "expected": [
+    [
+     "Hindu Marriage",
+     [
+      "13",
+      "13B"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Special Marriage Act, 1954, section 28",
+    "The Hindu Marriage Act, 1955, section 14",
+    "The Special Marriage Act, 1954, section 27",
+    "The Special Marriage Act, 1954, section 29",
+    "The Special Marriage Act, 1954, section 23",
+    "The Hindu Marriage Act, 1955, section 13"
+   ],
+   "notes": [
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "Can the Supreme Court grant a divorce when the marriage has irretrievably broken down?"
+  },
+  {
+   "set": "dev",
+   "id": "D27",
+   "q": "Is the sedition law still in force in India?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "152"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 152",
+    "The Bharatiya Nyaya Sanhita, 2023, section 113",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Unlawful Activities (Prevention) Act, 1967, section 15",
+    "The Terrorist Affected Areas (Special Courts) Act, 1984, section 2",
+    "The Religious Institutions (Prevention of Misuse) Act, 1988, section 3"
+   ],
+   "notes": [],
+   "search_text": "Is the sedition law still in force in India? acts endangering sovereignty, unity and integrity of India"
+  },
+  {
+   "set": "dev",
+   "id": "D28",
+   "q": "My cousin was caught with a commercial quantity of ganja. Can he get bail?",
+   "hit": true,
+   "expected": [
+    [
+     "Narcotic Drugs and Psychotropic",
+     [
+      "37"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 37",
+    "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 30",
+    "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 23",
+    "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 21",
+    "The Drugs and Cosmetics Act, 1940, section 36AC",
+    "The Anti-Hijacking Act, 2016, section 12"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "My cousin was caught with a commercial quantity of ganja. Can he get bail? conditions for grant of bail in offences under narcotic drugs"
+  },
+  {
+   "set": "dev",
+   "id": "D29",
+   "q": "mera pati dahej ke liye mujhe maarta hai, kya main divorce le sakti hoon?",
+   "hit": false,
+   "expected": [
+    [
+     "Hindu Marriage",
+     [
+      "13"
+     ]
+    ],
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "85",
+      "86"
+     ]
+    ],
+    [
+     "Protection of Women from Domestic Violence",
+     [
+      "3",
+      "12"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 146",
+    "The Special Marriage Act, 1954, section 27",
+    "The Madhya Pradesh Reorganisation Act, 2000, section 86",
+    "The Bharatiya Nyaya Sanhita, 2023, section 196",
+    "The Bharatiya Nyaya Sanhita, 2023, section 303",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 12"
+   ],
+   "notes": [
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "mera pati dahej ke liye mujhe maarta hai, kya main divorce le sakti hoon?"
+  },
+  {
+   "set": "holdout",
+   "id": "H01",
+   "q": "My 17 year old son is charged with murder. Can he be tried as an adult?",
+   "hit": true,
+   "expected": [
+    [
+     "Juvenile Justice",
+     [
+      "15",
+      "18",
+      "19"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 19",
+    "The Sashastra Seema Bal Act, 2007, section 50",
+    "The Coast Guard Act, 1978, section 50",
+    "The National Security Guard Act, 1986, section 46",
+    "The Navy Act, 1957, section 78"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "My 17 year old son is charged with murder. Can he be tried as an adult? murder, culpable homicide"
+  },
+  {
+   "set": "holdout",
+   "id": "H02",
+   "q": "Can police arrest a woman at night?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "43"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43",
+    "The Code of Civil Procedure, 1908, section 55",
+    "The Delhi Police Act, 1978, section 102",
+    "The Code of Civil Procedure, 1908, section 62",
+    "The Chemical Weapons Convention Act, 2000, section 23",
+    "The Bharatiya Nyaya Sanhita, 2023, section 331"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "Can police arrest a woman at night? arrest of woman after sunset and before sunrise"
+  },
+  {
+   "set": "holdout",
+   "id": "H03",
+   "q": "Can my confession to a police officer be used against me in court?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Sakshya",
+     [
+      "23",
+      "22"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 23",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 181",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 24",
+    "The Union Territories (Separation of Judicial and Exclusive Functions) Act, 1969, section 38A",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 22"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "Can my confession to a police officer be used against me in court?"
+  },
+  {
+   "set": "holdout",
+   "id": "H04",
+   "q": "How long can the police keep me in custody without taking me to a magistrate?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "58",
+      "57"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 58",
+    "The Constitution of India, 1950, section 22",
+    "The Madras District Police Act, 1859, section 23",
+    "The Metro Railways (Operation and Maintenance) Act, 2002, section 82",
+    "The Immoral Traffic (Prevention) Act, 1956, section 17",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 187"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "How long can the police keep me in custody without taking me to a magistrate?"
+  },
+  {
+   "set": "holdout",
+   "id": "H05",
+   "q": "Can my mother-in-law throw me out of the house she owns where I lived with my husband?",
+   "hit": true,
+   "expected": [
+    [
+     "Protection of Women from Domestic Violence",
+     [
+      "17",
+      "2",
+      "19"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Protection of Women from Domestic Violence Act, 2005, section 17",
+    "The Human Immunodeficiency Virus and Acquired Immune Deficiency Syndrome (Prevention and Control) Act, 2017, section 29",
+    "The Protection of Women from Domestic Violence Act, 2005, section 19",
+    "The Protection of Women from Domestic Violence Act, 2005, section 2",
+    "The Transgender Persons (Protection of Rights) Act, 2019, section 12",
+    "The Protection of Children from Sexual Offences Act, 2012, section 2"
+   ],
+   "notes": [],
+   "search_text": "Can my mother-in-law throw me out of the house she owns where I lived with my husband? right to reside in shared household, residence order"
+  },
+  {
+   "set": "holdout",
+   "id": "H06",
+   "q": "What is the punishment for rape in India?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "64",
+      "65",
+      "66",
+      "70"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 64",
+    "The Bharatiya Nyaya Sanhita, 2023, section 65",
+    "The Bharatiya Nyaya Sanhita, 2023, section 70",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Bharatiya Nyaya Sanhita, 2023, section 68",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 184"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "What is the punishment for rape in India?"
+  },
+  {
+   "set": "holdout",
+   "id": "H08",
+   "q": "Can the government impound my passport without giving me a hearing?",
+   "hit": true,
+   "expected": [
+    [
+     "Passports",
+     [
+      "10"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Passports Act, 1967, section 10A",
+    "The Passports Act, 1967, section 10",
+    "The Prevention of Money-Laundering Act, 2002, section 50",
+    "The Banning of Unregulated Deposit Schemes Act, 2019, section 7",
+    "The Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974, section 9",
+    "The Passports Act, 1967, section 5"
+   ],
+   "notes": [],
+   "search_text": "Can the government impound my passport without giving me a hearing?"
+  },
+  {
+   "set": "holdout",
+   "id": "H11",
+   "q": "Who decides child custody after divorce and what matters most?",
+   "hit": true,
+   "expected": [
+    [
+     "Guardians and Wards",
+     [
+      "17"
+     ]
+    ],
+    [
+     "Hindu Minority and Guardianship",
+     [
+      "13"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Guardians and Wards Act, 1890, section 17",
+    "The Hindu Minority and Guardianship Act, 1956, section 13",
+    "The Hindu Minority and Guardianship Act, 1956, section 6",
+    "The Hindu Minority and Guardianship Act, 1956, section 9",
+    "The Hindu Minority and Guardianship Act, 1956, section 8",
+    "The Hindu Marriage Act, 1955, section 26"
+   ],
+   "notes": [],
+   "search_text": "Who decides child custody after divorce and what matters most? matters to be considered by the court in appointing guardian, welfare of the minor, custody of minor children, natural guardian of a Hindu minor"
+  },
+  {
+   "set": "holdout",
+   "id": "H12",
+   "q": "mujhe police ne bina warrant pakda, kya ye sahi hai?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "35",
+      "47"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 55",
+    "The Madras District Police Act, 1859, section 22",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 76",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 49",
+    "The Police Act, 1861, section 24"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "mujhe police ne bina warrant pakda, kya ye sahi hai?"
+  },
+  {
+   "set": "lay",
+   "id": "L01",
+   "q": "What if I kill someone and hide?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "101",
+      "103",
+      "238"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "The Bharatiya Nyaya Sanhita, 2023, section 105",
+    "The Bharatiya Nyaya Sanhita, 2023, section 249",
+    "The Bharatiya Nyaya Sanhita, 2023, section 110",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "What if I kill someone and hide? causing disappearance of evidence of offence to screen offender murder, culpable homicide, punishment for murder"
+  },
+  {
+   "set": "lay",
+   "id": "L02",
+   "q": "WHAT IF I KILL SOME ONE AND HIDE",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "101",
+      "103",
+      "238"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "The Bharatiya Nyaya Sanhita, 2023, section 105",
+    "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "The Bharatiya Nyaya Sanhita, 2023, section 110",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "WHAT IF I KILL SOME ONE AND HIDE causing disappearance of evidence of offence to screen offender murder, culpable homicide, punishment for murder"
+  },
+  {
+   "set": "lay",
+   "id": "L03",
+   "q": "I hit a man with my car and drove away without helping him. What happens to me?",
+   "hit": true,
+   "expected": [
+    [
+     "Motor Vehicles",
+     [
+      "134",
+      "161",
+      "187"
+     ]
+    ],
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "106",
+      "281",
+      "125"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Motor Vehicles Act, 1988, section 134",
+    "The Bharatiya Nyaya Sanhita, 2023, section 106",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 119",
+    "The Motor Vehicles Act, 1988, section 132",
+    "The Occupational Safety, Health and Working Conditions Code, 2020, section 103",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "I hit a man with my car and drove away without helping him. What happens to me? causing death by negligence, duty of driver in case of accident and injury to a person"
+  },
+  {
+   "set": "lay",
+   "id": "L04",
+   "q": "Someone stole my phone from my bag on the bus. What can I do?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "303"
+     ]
+    ],
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "173"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 303",
+    "The Bharatiya Nyaya Sanhita, 2023, section 314",
+    "The Railway Property (Unlawful Possession) Act, 1966, section 3",
+    "The Bharatiya Nyaya Sanhita, 2023, section 46",
+    "The Delhi Police Act, 1978, section 104",
+    "The Bharatiya Nyaya Sanhita, 2023, section 304"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "Someone stole my phone from my bag on the bus. What can I do? theft, dishonestly takes movable property out of possession, punishment for theft, information relating to a cognizable offence given to police"
+  },
+  {
+   "set": "lay",
+   "id": "L05",
+   "q": "My neighbour slapped me during a fight. Is that a crime?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "115",
+      "131"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Central Industrial Security Force Act, 1968, section 11",
+    "The Railway Protection Force Act, 1957, section 12",
+    "The Bharatiya Nyaya Sanhita, 2023, section 115",
+    "The Bharatiya Nyaya Sanhita, 2023, section 131",
+    "The Bharatiya Nyaya Sanhita, 2023, section 118",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 359"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "My neighbour slapped me during a fight. Is that a crime? voluntarily causing hurt, assault or criminal force"
+  },
+  {
+   "set": "lay",
+   "id": "L06",
+   "q": "If I quietly take money from my employer's cash box, what crime is that?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "303",
+      "314",
+      "316"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 316",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 359",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Bharatiya Nyaya Sanhita, 2023, section 306",
+    "The Bharatiya Nyaya Sanhita, 2023, section 344",
+    "The Bharatiya Nyaya Sanhita, 2023, section 303"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "If I quietly take money from my employer's cash box, what crime is that? criminal breach of trust by clerk or servant"
+  },
+  {
+   "set": "lay",
+   "id": "L07",
+   "q": "Can the police make a witness sign the statement they record during investigation?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "180",
+      "181"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 181",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 180",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 192",
+    "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 53A",
+    "The Union Territories (Separation of Judicial and Exclusive Functions) Act, 1969, section 81"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "Can the police make a witness sign the statement they record during investigation?"
+  },
+  {
+   "set": "lay",
+   "id": "L11",
+   "q": "My friend killed a man while defending himself from an attack. Will he be punished for murder?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "34",
+      "35",
+      "38",
+      "100",
+      "101"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "The Bharatiya Nyaya Sanhita, 2023, section 105",
+    "The Bharatiya Nyaya Sanhita, 2023, section 110",
+    "The Bharatiya Nyaya Sanhita, 2023, section 38",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "My friend killed a man while defending himself from an attack. Will he be punished for murder? right of private defence of the body murder, culpable homicide, punishment for murder"
+  },
+  {
+   "set": "lay",
+   "id": "L12",
+   "q": "I helped bury the body of someone my brother killed. Am I also guilty?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "238",
+      "249"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 238",
+    "The Bharatiya Nyaya Sanhita, 2023, section 101",
+    "The Bharatiya Nyaya Sanhita, 2023, section 100",
+    "The Bharatiya Nyaya Sanhita, 2023, section 3",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "I helped bury the body of someone my brother killed. Am I also guilty? causing disappearance of evidence of offence to screen offender murder, culpable homicide"
+  },
+  {
+   "set": "areas",
+   "id": "A12",
+   "q": "Does an MLA convicted and sentenced to two years in prison lose their seat at once?",
+   "hit": false,
+   "expected": [
+    [
+     "Representation of the People",
+     [
+      "8"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Architects Act, 1972, section 8",
+    "The Unified Waqf Management, Empowerment, Efficiency and Development Act, 1995, section 50A",
+    "The Geneva Conventions Act, 1960, section 10",
+    "The National Commission for Minority Educational Institutions Act, 2004, section 5",
+    "The Constitution of India, 1950, section 190",
+    "The Immoral Traffic (Prevention) Act, 1956, section 11"
+   ],
+   "notes": [],
+   "search_text": "Does an MLA convicted and sentenced to two years in prison lose their seat at once?"
+  },
+  {
+   "set": "areas",
+   "id": "A23",
+   "q": "Is a WhatsApp message or other electronic record admissible in court without a certificate?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Sakshya",
+     [
+      "63"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 63",
+    "The Bharatiya Sakshya Adhiniyam, 2023",
+    "The Bharatiya Nyaya Sanhita, 2023, section 337",
+    "The Bharatiya Sakshya Adhiniyam, 2023, section 61",
+    "The Commercial Courts Act, 2015",
+    "The Code of Civil Procedure, 1908"
+   ],
+   "notes": [],
+   "search_text": "Is a WhatsApp message or other electronic record admissible in court without a certificate?"
+  },
+  {
+   "set": "areas",
+   "id": "A24",
+   "q": "When can a court summon someone not named in the chargesheet to be tried with the accused?",
+   "hit": false,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "358"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 187",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 480",
+    "The Unlawful Activities (Prevention) Act, 1967, section 43D",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 478",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 483"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "When can a court summon someone not named in the chargesheet to be tried with the accused? investigation not completed within sixty or ninety days, accused released on bail"
+  },
+  {
+   "set": "areas",
+   "id": "A25",
+   "q": "Can the police or media reveal the name of a rape victim?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nyaya Sanhita",
+     [
+      "72"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nyaya Sanhita, 2023, section 72",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 176",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 74",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 184",
+    "The Protection of Children from Sexual Offences Act, 2012, section 23",
+    "The Protection of Children from Sexual Offences Act, 2012, section 20"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024."
+   ],
+   "search_text": "Can the police or media reveal the name of a rape victim?"
+  },
+  {
+   "set": "areas",
+   "id": "A32",
+   "q": "What mitigating factors must a court consider before giving a death sentence?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "393"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Navy Act, 1957, section 124",
+    "The Geneva Conventions Act, 1960",
+    "The Geneva Conventions Act, 1960",
+    "The Navy Act, 1957, section 120",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 393",
+    "The Navy Act, 1957, section 147"
+   ],
+   "notes": [],
+   "search_text": "What mitigating factors must a court consider before giving a death sentence?"
+  },
+  {
+   "set": "areas",
+   "id": "A33",
+   "q": "How do courts decide how much maintenance a wife gets, and from when?",
+   "hit": true,
+   "expected": [
+    [
+     "Bharatiya Nagarik Suraksha Sanhita",
+     [
+      "144"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 144",
+    "The Maintenance and Welfare of Parents and Senior Citizens Act, 2007, section 9",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 145",
+    "The Hindu Adoptions and Maintenance Act, 1956, section 23",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 146",
+    "The Bharatiya Nagarik Suraksha Sanhita, 2023"
+   ],
+   "notes": [
+    "Sections of the old codes (IPC, CrPC 1973) were not used: they apply only to events before 1 July 2024.",
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "How do courts decide how much maintenance a wife gets, and from when? order for maintenance of wives, children and parents, neglects or refuses to maintain his wife, maintenance of wife"
+  },
+  {
+   "set": "areas",
+   "id": "A34",
+   "q": "Can a mother be the natural guardian of her minor child while the father is alive?",
+   "hit": true,
+   "expected": [
+    [
+     "Hindu Minority and Guardianship",
+     [
+      "6"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Hindu Minority and Guardianship Act, 1956, section 9",
+    "The Hindu Minority and Guardianship Act, 1956, section 6",
+    "The Hindu Minority and Guardianship Act, 1956, section 7",
+    "The Guardians and Wards Act, 1890, section 19",
+    "The Code of Civil Procedure, 1908",
+    "The Hindu Minority and Guardianship Act, 1956, section 4"
+   ],
+   "notes": [
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "Can a mother be the natural guardian of her minor child while the father is alive?"
+  },
+  {
+   "set": "areas",
+   "id": "A35",
+   "q": "Who usually gets custody of a very young child when parents separate?",
+   "hit": false,
+   "expected": [
+    [
+     "Hindu Minority and Guardianship",
+     [
+      "6"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 32",
+    "The Prohibition of Child Marriage Act, 2006, section 5",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 35",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 2",
+    "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 40",
+    "The Immoral Traffic (Prevention) Act, 1956, section 17"
+   ],
+   "notes": [
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "Who usually gets custody of a very young child when parents separate?"
+  },
+  {
+   "set": "areas",
+   "id": "A37",
+   "q": "My husband keeps filing false criminal cases against me. Is that cruelty and a ground for divorce?",
+   "hit": true,
+   "expected": [
+    [
+     "Hindu Marriage",
+     [
+      "13"
+     ]
+    ]
+   ],
+   "hits": [
+    "The Hindu Marriage Act, 1955, section 13",
+    "The Special Marriage Act, 1954, section 27",
+    "The Hindu Marriage Act, 1955, section 23",
+    "The Special Marriage Act, 1954, section 34",
+    "The Special Marriage Act, 1954, section 35",
+    "The Hindu Marriage Act, 1955, section 23A"
+   ],
+   "notes": [
+    "Family laws of one religion (Christian, Parsi or Muslim) were not used: your question does not say they apply to you."
+   ],
+   "search_text": "My husband keeps filing false criminal cases against me. Is that cruelty and a ground for divorce? dissolution of marriage on the ground of cruelty, dissolved by a decree of divorce on the ground that the other party has treated the petitioner with cruelty"
+  }
+ ]
+}

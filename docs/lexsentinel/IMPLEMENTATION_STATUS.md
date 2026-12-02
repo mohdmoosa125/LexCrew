@@ -405,3 +405,60 @@ Left on the system by this milestone: 11 branches `lexsentinel/auto/*` and their
 
 Also changed at the owner's request (not LexSentinel): `ACCESS_LOGIN=off` in `.env` and a switch in `access.py`
 open the lawyer's desk without a password.
+
+
+## Precise precedent alerts, and "modified" (2026-12-02, reader rules `roots-8`)
+
+Why: the chatbot is to show these alerts to people as cautions. Decisions D53 (who a treatment word is about) and
+D54 ("modified"). Files: `lexsentinel/extract.py` (`_careful`, `_subject`, `_object`, new "modified" and "not a
+binding precedent" forms), `lexsentinel/immune.py` (`ALERTING`, `changed_only`, High Court reports never count),
+`lexsentinel/__init__.py` (`roots-8`), new `lexsentinel/tests/test_treatment_voice.py` (35 tests, both directions).
+
+Tested: `pytest lexsentinel/tests` **191 pass** (35 real-library skipped there); real-library set with
+`LEXSENTINEL_REAL=1 LEXSENTINEL_READONLY=1` **35 pass**; `immune check-known` **46 of 46** still alerted. The real
+library was re-read and resolved with `run` / `run --force` (40,052 documents, about 12 minutes each). Only
+`lexsentinel_*` tables were written; no decision or status was changed; nothing verified or approved.
+
+Library judgments with an alert (overruled, partly overruled, not good law, reversed, modified):
+
+| Level | Before (`roots-7`) | After (`roots-8`) |
+|---|---|---|
+| strong | 166 | 93 |
+| single judgment | 418 | 191 |
+| headnote only | 97 | 57 |
+| total | 681 | 341 |
+| questioned (doubted / referred) | 113 | 125 (some moved down from a negative level) |
+
+Judgments the library does not hold: strong 16, single judgment 191, headnote only 119, questioned 64.
+Evidence rows on held judgments: overruled 406, not good law 116, partly overruled 32, reversed 17, modified 4;
+229 of them come through a case named without a citation ("by name").
+
+Hand checks (one random evidence sentence read for each alerted judgment; "correct" = the sentence says that
+judgment was overruled / modified / not good law, in the Court's or the reporter's words):
+- 1st sample of 30 (first `roots-8` pass): 27 correct. Fixed after: a firm's "Co. Ltd." read as a name, counsel's
+  "pointed out", a High Court's view ("proceeded that X was no longer good law"), "Para3" read as a name.
+- 2nd sample of 30: 24 correct. Fixed after: "A Constitution Bench in Y, overruled; X", "submissions", a case-law list
+  heading read as the object of "held per incuriam", "Mohd." read as a sentence end, a High Court report tied to a
+  Supreme Court judgment.
+- 3rd sample of 30 (seed 23, after the 4th pass): **26 of 30 correct (87%)**. Wrong: sc:2012_13_555_610_EN (N.R.
+  Parmar: "assuming that ... stands overruled"), sc:S_1994_5_1_96_EN (Ismail Faruqui: "assuming without admitting"),
+  sc:S_1996_10_266_272_EN (PSI Data Systems: "reversed by this Court" meant the Tribunal's decision),
+  sc:1979_3_584_598_EN (Paramjit Singh: a numbered list of a party's points). The first three were fixed and the
+  library re-read: Ismail Faruqui and PSI Data are no longer alerted; N.R. Parmar is still alerted, now on a true
+  sentence ("the decision in N.R. Parmar is overruled", K. Meghachandra Singh 2022). Paramjit Singh remains.
+- 20 of the judgments that lost their alert were read: 19 were wrong alerts; 1 true one was lost ("Hemalatha's case
+  has been wrongly decided and must be overruled") and is caught again after a fix.
+
+The named cases: false alerts gone for Kesavananda Bharati, Indore Development Authority v. Manoharlal, Supreme Court
+Bar Association, New India Assurance v. Asha Rani, Standard Chartered Bank, Kedar Nath Singh, Gurbaksh Singh Sibbia,
+Jacob Mathew, V. Kishan Rao. R.C. Cooper keeps one alert (single judgment): a 2014 case-law list prints
+"1970 (3) SCR 530 stand overruled"; the words are there, a person should check it. **Rajesh Sharma (2017) is now
+alerted** ("modified", single judgment, from Social Action Forum 2018: headnote and para 42; `changed_only`).
+
+Not fixed:
+- Martin F. D'Souza (2009) is still not alerted. V. Kishan Rao says its para 106 direction "cannot be treated as a
+  binding precedent" and the rule now finds those words ("name:SOUZA"), but Kishan Rao never cites D'Souza with
+  names next to a readable citation (the names end one piece, "2009 (3) SCC 1" begins the next; the headnote prints
+  "2009 (3) sec 1"), so the name cannot be tied to a judgment. A. Srimannarayana (2013) names it only as "(supra)".
+- A party's points set out as a numbered list without "submitted" / "contended" can still read as the Court's words.
+- The words show what a judgment says; whether it binds is for the person reviewing (`immune review`).

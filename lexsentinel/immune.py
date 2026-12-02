@@ -1,7 +1,8 @@
 """The Immune System: how the library's own judgments treat earlier judgments, and what that affects.
 
 Evidence comes from the treatment words found next to a citation in the same sentence (extract.treatments):
-overruled, partly overruled, not good law / per incuriam, reversed, doubted, referred to a larger bench,
+overruled, partly overruled, not good law / per incuriam / not a binding precedent, reversed, modified (its
+directions changed: an alert, but marked "changed_only" when it is the only evidence), doubted, referred to a larger bench,
 distinguished, affirmed, followed / relied on. A treatment printed in an S.C.R. headnote (the reporter's summary)
 is kept apart from one in the court's own words.
 
@@ -26,6 +27,10 @@ from . import store
 from .collection import NotAllowed, _person
 
 NEGATIVE = ("overruled", "partly_overruled", "not_good_law", "reversed")
+# roots-8 (D53): a later judgment changed the earlier one's directions. Not "no longer good law", but a reader must be
+# told, so it raises an alert on the same levels; the alert's "changed_only" says when it is the only evidence.
+CHANGED = ("modified",)
+ALERTING = NEGATIVE + CHANGED
 QUESTIONED = ("doubted", "referred_to_larger_bench")
 STATUSES = ("overruled", "partly_overruled", "reversed", "not_overruled", "doubted")
 
@@ -38,13 +43,16 @@ def _said(db):
     when both hold: the parallel-citation index gives exactly one judgment for it, and the same citing judgment also
     cites that library judgment directly. The place then says so; the citation's own status is not changed."""
     out = defaultdict(lambda: defaultdict(dict))
-    rows = db.execute("SELECT f.authority_id, t.treatment, t.doc_id, t.count, t.location, a.library_doc, f.detail "
+    rows = db.execute("SELECT f.authority_id, t.treatment, t.doc_id, t.count, t.location, a.library_doc, f.detail, t.form_key "
                       "FROM lexsentinel_treatments t JOIN lexsentinel_forms f USING(form_key) "
                       "LEFT JOIN lexsentinel_authorities a ON a.authority_id = f.authority_id "
                       "WHERE f.authority_id IS NOT NULL")
     index = None
-    for authority, treatment, doc, count, where, own, detail in rows:
-        if own is None and treatment in NEGATIVE + QUESTIONED:
+    for authority, treatment, doc, count, where, own, detail, form in rows:
+        if form.startswith("case|scconline|") and form.split("|")[3:4] != ["SC"]:
+            continue                                         # a High Court report ("2018 SCC OnLine Mad 2332") is
+            #                                                  never evidence against a Supreme Court judgment (D53)
+        if own is None and treatment in ALERTING + QUESTIONED:
             if index is None:
                 index = dict(db.execute("SELECT c.cite_key, a.library_doc FROM lexsentinel_cite_index c "
                                         "JOIN lexsentinel_authorities a USING(authority_id) WHERE a.library_doc IS NOT NULL"))
@@ -67,8 +75,8 @@ def _said(db):
 
 def _level(by_treatment):
     """How strong the evidence is that an authority is no longer good law."""
-    court = {d for t in NEGATIVE for d, (_, w) in by_treatment.get(t, {}).items() if "headnote" not in (w or "")}
-    headnote = {d for t in NEGATIVE for d, (_, w) in by_treatment.get(t, {}).items() if "headnote" in (w or "")}
+    court = {d for t in ALERTING for d, (_, w) in by_treatment.get(t, {}).items() if "headnote" not in (w or "")}
+    headnote = {d for t in ALERTING for d, (_, w) in by_treatment.get(t, {}).items() if "headnote" in (w or "")}
     if len(court) >= 2 or (court and headnote):
         return "strong", court | headnote
     if court:
@@ -98,6 +106,7 @@ def alerts(db, top=30, lookup=None):
                     "title": title or (lookup.title(held) if lookup and held else authority),
                     "level": level, "said_by": len(docs), "first_said": first if first != 9999 else None,
                     "treatments": {t: len(d) for t, d in by_treatment.items()}, "cited_by": citing or 0,
+                    "changed_only": bool(set(by_treatment) & set(CHANGED)) and not set(by_treatment) & set(NEGATIVE),
                     "decision": decided.get(authority)})
     rank = {"strong": 0, "single judgment": 1, "headnote only": 2, "questioned": 3}
     out.sort(key=lambda a: (a["decision"] is not None, rank[a["level"]], -a["said_by"], -a["cited_by"]))

@@ -1,0 +1,3765 @@
+[
+ {
+  "id": "H01",
+  "q": "My 17 year old son is charged with murder. Can he be tried as an adult?",
+  "seconds": 57,
+  "asked_back": [],
+  "understood": "My 17 year old son is charged with murder. Can he be tried as an adult?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 5,
+  "law_hits": [
+   "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 19 [0.625]",
+   "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 18 [0.6]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 101 [0.477]"
+  ],
+  "case_hits": [
+   "DR. SUBRAMANIAN SWAMY & ORS. v. RAJU THR. MEMBER JUVENILE JUSTICE BOARD & ANR. | 2014 INSC 221 | para 10 [0.983]",
+   "THIRUMOORTHY v. STATE REPRESENTED BY THE INSPECTOR OF POLICE | 2024 INSC 247 | para 15 [0.924]",
+   "JUVENILE DELINQUENT v. STATE OF U.P. AND ORS | 2026 INSC 387 | para 16 [0.883]",
+   "JUVENILE DELINQUENT v. STATE OF U.P. AND ORS | 2026 INSC 387 | para 15 [0.882]",
+   "RAVI S/O ASHOK GHUMARE v. THE STATE OF MAHARASHTRA | 2019 INSC 1114 | para 7 [0.867]"
+  ],
+  "law_points": [
+   {
+    "source": "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 19",
+    "summary": "The Children’s Court may decide that a child can be tried as an adult if the preliminary assessment under section 15 shows a need for such trial, considering the child's special needs and fair trial principles.",
+    "quote": "After the receipt of preliminary assessment from the Board under section 15, the Children’s Court may decide that— (i) there is a need for trial of the child as an adult as per the provisions of the Code of Criminal Procedure, 1973 (2 of 1974) and pass appropriate orders after trial subject to the p"
+   },
+   {
+    "source": "The Juvenile Justice (Care and Protection of Children) Act, 2015, section 18",
+    "summary": "If the Juvenile Justice Board (JJB) determines after a preliminary assessment that a child should be tried as an adult, it may transfer the case to the Children’s Court for trial.",
+    "quote": "Where the Board after preliminary assessment under section 15 pass an order that there is a need for trial of the said child as an adult, then the Board may order transfer of the trial of the case to the Children’s Court having jurisdiction to try such offences."
+   }
+  ],
+  "case_points": [
+   {
+    "source": "THIRUMOORTHY v. STATE REPRESENTED BY THE INSPECTOR OF POLICE (2024 INSC 247), paragraph 15",
+    "summary": "The Juvenile Justice Board must conduct a preliminary assessment under Section 15 before a child can be tried as an adult, and only after passing an order under Section 18(3) can the case be transferred to the Children’s Court for trial.",
+    "quote": "the Board has to pass an order under Section 18(3) to the effect that there is a need to try the child as an adult and only thereafter, the Board can transfer the case to the Children’s Court for trial.",
+    "notes": []
+   },
+   {
+    "source": "JUVENILE DELINQUENT v. STATE OF U.P. AND ORS (2026 INSC 387), paragraph 16",
+    "summary": "The determination of whether a child above 16 but below 18 years is to be tried as an adult is a two-tiered process: first, the Juvenile Justice Board (JJB) conducts a preliminary assessment to evaluate the child's capacity, and second, the Children’s Court independently evaluates the case under Section 19 of the Juvenile Justice Act.",
+    "quote": "the determination of whether such child is to be tried as an adult is two-tiered. First, the JJB is mandated under Section 15(1) to conduct a preliminary assessment, which is not a trial but a capacity centered inquiry, focusing on the child’s mental and physical ability to commit the offence, the e",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "JUVENILE DELINQUENT v. STATE OF U.P. AND ORS (2026 INSC 387), paragraph 15",
+    "summary": "Section 15 of the Juvenile Justice Act requires a preliminary assessment by the Board to determine if a child above 16 years is to be tried as an adult, focusing on the child's mental and physical capacity and understanding of the consequences of the offence.",
+    "quote": "Law relating to trial of a juvenile as an adult is governed by Section 15, 18 and 19 of the JJ Act. Relevant portions of the said provisions are reproduced for ready reference as thus– “15. Preliminary assessment into heinous offences by Board.—(1) In case of a heinous offence alleged to have been c",
+    "notes": [
+     "This wording is a quotation inside the judgment; it may not be that court's own view.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "Section 101 of the Bharatiya Nyaya Sanhita provides an exception to the definition of murder, which includes a scenario where a person above 18 years of age con",
+    "why": "the source never mentions \"adult\": the point links it to your question by itself"
+   }
+  ],
+  "written": "SHORT ANSWER\nA child aged 16 to 18 may be tried as an adult if the Juvenile Justice Board approves after assessing their capacity. The Children’s Court then handles the case as an adult trial.\n\nDETAILS\n1. Child Tried as Adult: The Children’s Court may decide a child can be tried as an adult. This decision is based on a preliminary assessment under this law. The assessment considers the child's special needs and fair trial principles.\n2. Juvenile Tried as Adult: The Juvenile Justice Board can send a child's case to the Children’s Court if it decides the child should be tried as an adult. This transfer is allowed if the JJB thinks the child should face adult trial. The Children’s Court then handles the case as if it were an adult criminal trial.\n3. Juvenile Trial Process: The Juvenile Justice Board must assess a child before trying them as an adult. The Board can only transfer the case to the Children’s Court after making an order. The child may be tried as an adult only if the Board approves.\n4. A child aged 16 to 18 may be tried as an adult. First, the Juvenile Justice Board checks the child's capacity. Then, the Children’s Court decides under a particular legal provision.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My 17 year old son is charged with murder. Can he be tried as an adult? (murder, culpable homicide, age of majority and criminal liability, transfer of juvenile to adult trial, trial of juvenile in adult court)",
+  "laws_set_aside": [
+   "The Sashastra Seema Bal Act, 2007, s. 50: Jallad judged it off-subject: False. Section does not address criminal liability or adult trial of juveniles."
+  ],
+  "objected": [
+   {
+    "point": "Section 101 of the Bharatiya Nyaya Sanhita provides an exception to the definition of murder, which includes a scenario where a person above 18 years of age con",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P3r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "UNSUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    1.2
+   ],
+   [
+    "case_researcher",
+    5.38
+   ],
+   [
+    "legal_researcher",
+    0.19
+   ],
+   [
+    "jallad",
+    0.37
+   ],
+   [
+    "legal_analysis",
+    15.32
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.47
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.48
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.91
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.35
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.66
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.03
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.2
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.74
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.6
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    5.91
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "e839b8dc2ad5",
+  "run": 1,
+  "model": {
+   "count": 44,
+   "failed": [],
+   "retries": 0,
+   "seconds": 51.2,
+   "prompt_tokens": 37765,
+   "output_tokens": 4195,
+   "load_seconds": 0.1,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 1.56
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 25.26
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 5.02
+    },
+    "CITATION": {
+     "calls": 29,
+     "seconds": 15.38
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.6
+    },
+    "WRITER": {
+     "calls": 5,
+     "seconds": 3.36
+    }
+   }
+  },
+  "gpu_peak_mib": 9430,
+  "wall_seconds": 56.9,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "H02",
+  "q": "Can police arrest a woman at night?",
+  "seconds": 39,
+  "asked_back": [],
+  "understood": "Can police arrest a woman at night?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 5,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43 [0.997]",
+   "The Code of Civil Procedure, 1908, section 55 [0.939]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 49 [0.89]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35 [0.879]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 55 [0.784]"
+  ],
+  "case_hits": [
+   "THE STATE OF PUNJAB v. BALDEV SINGH | 1999 INSC 282 | para 10 [0.901]",
+   "STATE OF HARYANA & ORS. v. DINESH KUMAR | 2008 INSC 22 | para 12 [0.991]",
+   "ROY V.D. v. STATE OF KERALA | 2000 INSC 518 | para 3 [0.985]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 8 [0.931]",
+   "ARNESH KUMAR v. STATE OF BIHAR & ANR. | 2014 INSC 463 | para 8 [0.821]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43",
+    "summary": "A woman cannot be arrested after sunset and before sunrise unless exceptional circumstances exist, and if so, a woman police officer must get prior permission from a first-class Magistrate.",
+    "quote": "Save in exceptional circumstances, no woman shall be arrested after sunset and before sunrise, and where such exceptional circumstances exist, the woman police officer shall, by making a written report, obtain the prior permission of the Magistrate of the first class within whose local jurisdiction "
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 43",
+    "summary": "A woman's submission to custody on an oral intimation of arrest is presumed unless the circumstances indicate otherwise, and the police officer shall not touch her unless the circumstances require it or the officer is female.",
+    "quote": "Provided that where a woman is to be arrested, unless the circumstances indicate to the contrary, her submission to custody on an oral intimation of arrest shall be presumed and, unless the circumstances otherwise require or unless the police officer is a female, the police officer shall not touch t"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35",
+    "summary": "If the police officer determines that an arrest is not required, they must issue a notice directing the person to appear before them or at a specified place.",
+    "quote": "The police officer shall, in all cases where the arrest of a person is not required under sub-section (1) issue a notice directing the person against whom a reasonable complaint has been made, or credible information has been received, or a reasonable suspicion exists that he has committed a cogniza"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35",
+    "summary": "A person to whom a notice is issued must comply with the terms of the notice.",
+    "quote": "Where such a notice is issued to any person, it shall be the duty of that person to comply with the terms of the notice."
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35",
+    "summary": "If a person complies with the notice and continues to do so, they shall not be arrested for the offence mentioned in the notice unless the police officer has a recorded reason to believe they should be arrested.",
+    "quote": "Where such person complies and continues to comply with the notice, he shall not be arrested in respect of the offence referred to in the notice unless, for reasons to be recorded, the police officer is of the opinion that he ought to be arrested."
+   }
+  ],
+  "case_points": [],
+  "rejected": [],
+  "written": "SHORT ANSWER\nA woman cannot be arrested after sunset and before sunrise unless a woman police officer gets prior permission from a first-class Magistrate. A police officer must have a recorded reason to arrest someone.\n\nDETAILS\n1. Arresting Women at Night: A woman cannot be arrested after sunset and before sunrise. If exceptional circumstances exist, a woman police officer may arrest her but must get prior permission from a first-class Magistrate.\n2. Custody and Police Touch: A woman may be taken into custody based on an oral warning of arrest, unless there is reason to think otherwise. The police officer may not touch her unless it is necessary or the officer is female.\n3. Arrest Notice Rule: If a police officer decides an arrest is not needed, they must give a notice telling the person to appear before them or at a set place.\n4. When police may arrest without warrant: A person to whom a notice is issued must comply with the terms of the notice.\n5. Arrest After Notice: A person who follows the notice and keeps doing so may not be arrested for the mentioned offence. They can only be arrested if the police officer has a recorded reason to believe it is necessary. The police officer must have a recorded reason to arrest them.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can police arrest a woman at night? (arrest of woman after sunset and before sunrise, arrest during night hours, arrest of woman at night, arrest without warrant)",
+  "laws_set_aside": [
+   "The Madras District Police Act, 1859, s. 22: applies only in or about: Andhra Pradesh, Karnataka, Kerala, Tamil Nadu (you have not said you are there)"
+  ],
+  "objected": [
+   {
+    "point": "Under L4, an arrest cannot be made without prior permission of an officer not below the rank of Deputy Superintendent of Police if the person is infirm or above",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 1,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P3",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P3r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    0.9
+   ],
+   [
+    "case_researcher",
+    3.04
+   ],
+   [
+    "legal_researcher",
+    0.14
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.2
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.35
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.02
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.22
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.83
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.13
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    1.72
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.78
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.91
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.53
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    10.14
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "80f8eeeeff40",
+  "run": 1,
+  "model": {
+   "count": 46,
+   "failed": [],
+   "retries": 0,
+   "seconds": 35.7,
+   "prompt_tokens": 35900,
+   "output_tokens": 2891,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 0.89
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 12.14
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 3.96
+    },
+    "CITATION": {
+     "calls": 26,
+     "seconds": 11.8
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.53
+    },
+    "WRITER": {
+     "calls": 11,
+     "seconds": 6.36
+    }
+   }
+  },
+  "gpu_peak_mib": 9423,
+  "wall_seconds": 38.9,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "H03",
+  "q": "Can my confession to a police officer be used against me in court?",
+  "seconds": 44,
+  "asked_back": [],
+  "understood": "Can my confession to a police officer be used against me in court",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 181",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183"
+  ],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 5,
+  "law_hits": [
+   "The Bharatiya Sakshya Adhiniyam, 2023, section 23 [0.996]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 181 [0.951]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183 [0.929]",
+   "The Bharatiya Sakshya Adhiniyam, 2023, section 24 [0.5]",
+   "The Bharatiya Sakshya Adhiniyam, 2023, section 22 [0.368]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 120 [0.352]"
+  ],
+  "case_hits": [
+   "STATE (N.C.T. OF DELHI) v. NAVJOT SANDHU@AFSAN GURU | 2005 INSC 333 | para 8 [0.997]",
+   "SMT. SELVI & ORS. v. STATE OF KARNATAKA | 2007 INSC 520 | para 13 [0.986]",
+   "AGHNOO NAGESIA v. STATE OF BIHAR | 1965 INSC 126 | para None [0.975]",
+   "STATE (CBI) v. MOHD. SALIM ZARGAR @ FAYAZ & ORS. | 2025 INSC 376 | para 16 [0.999]",
+   "AYYUB ETC. v. STATE OF U.P. | 2002 INSC 108 | para 7 [0.998]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Sakshya Adhiniyam, 2023, section 23",
+    "summary": "Under section 23 of the Bharatiya Sakshya Adhiniyam, 2023, a confession made to a police officer cannot be used against a person accused of any offence.",
+    "quote": "No confession made to a police officer shall be proved as against a person accused of any offence."
+   },
+   {
+    "source": "The Bharatiya Sakshya Adhiniyam, 2023, section 23",
+    "summary": "Under section 23 of the Bharatiya Sakshya Adhiniyam, 2023, a confession made by a person in police custody cannot be used against him unless it is made in the immediate presence of a Mag,istrate.",
+    "quote": "No confession made by any person while he is in the custody of a police officer, unless it is made in the immediate presence of a Magistrate shall be proved against him:"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 181",
+    "summary": "Under section 181 of the Bharatiya Nagarik Suraksha Sanhita, 2023, statements made by a person to a police officer during an investigation cannot be used for any purpose unless specified.",
+    "quote": "No statement made by any person to a police officer in the course of an investigation under this Chapter, shall, if reduced to writing, be signed by the person making it; nor shall any such statement or any record thereof, whether in a police diary or otherwise, or any part of such statement or reco"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 183",
+    "summary": "Under section 183 of the Bharatiya Nagarik Suraksha Sanhita, 2023, a Magistrate may record a confession or statement made to him during an investigation.",
+    "quote": "Any Magistrate of the District in which the information about commission of any offence has been registered, may, whether or not he has jurisdiction in the case, record any confession or statement made to him in the course of an investigation under this Chapter or under any other law for the time be"
+   },
+   {
+    "source": "The Bharatiya Sakshya Adhiniyam, 2023, section 22",
+    "summary": "Under section 22 of the Bharatiya Sakshya Adhiniyam, 2023, a confession made under inducement, threat, coercion, or promise is irrelevant in a criminal proceeding if it appears to the Court that the confession was caused by such factors.",
+    "quote": "A confession made by an accused person is irrelevant in a criminal proceeding, if the making of the confession appears to the Court to have been caused by any inducement, threat, coercion or promise having reference to the charge against the accused person, proceeding from a person in authority and "
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L6",
+    "point": "Under section 120 of the Bharatiya Nyaya Sanhita, 2023, causing hurt to extort a confession is punishable with imprisonment up to seven years and a fine, provid",
+    "why": "it does not answer the question: Section 120 addresses torture to extort confessions, not the admissibility of confessions."
+   }
+  ],
+  "written": "SHORT ANSWER\nYour confession to a police officer may not be used against you unless it is made in the immediate presence of a Magistrate. A confession made because of inducement, threat, coercion, or promise may not be used in a criminal case.\n\nDETAILS\n1. Confession to police officer: Under a particular legal provision, a confession made to a police officer cannot be used against a person accused of any offence.\n2. Confession in Custody: A confession made by a person in police custody cannot be used against him unless it is made in the immediate presence of a Magistrate.\n3. Police Statements Rule: Any person making a statement to a police officer during an investigation may not use that statement for any purpose. The statement may only be used if it is specifically allowed. This rule applies to all statements made during an investigation.\n4. Recording of confessions and statements: Under a particular legal provision, a Magistrate may record a confession or statement made to him during an investigation.\n5. Inadmissible Confessions: A confession made because of inducement, threat, coercion, or promise may not be used in a criminal case. The Court decides if the confession was caused by these factors. If so, the confession is not allowed as evidence.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can my confession to a police officer be used against me in court (admissibility of confession made to police officer, confession to police officer and its use in court, evidence of confession made to police officer)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Under section 120 of the Bharatiya Nyaya Sanhita, 2023, causing hurt to extort a confession is punishable with imprisonment up to seven years and a fine, provid",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P6",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P6r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "NOT_RELEVANT"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.09
+   ],
+   [
+    "case_researcher",
+    3.3
+   ],
+   [
+    "legal_researcher",
+    0.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    10.38
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.46
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.34
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    3.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.65
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.8
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.43
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.6
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    0.9
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.57
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    11.6
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "963664ade8d5",
+  "run": 1,
+  "model": {
+   "count": 48,
+   "failed": [],
+   "retries": 0,
+   "seconds": 40.8,
+   "prompt_tokens": 33855,
+   "output_tokens": 3302,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.09
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 15.82
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 3.71
+    },
+    "CITATION": {
+     "calls": 27,
+     "seconds": 12.88
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.57
+    },
+    "WRITER": {
+     "calls": 12,
+     "seconds": 6.72
+    }
+   }
+  },
+  "gpu_peak_mib": 9504,
+  "wall_seconds": 44.3,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "H04",
+  "q": "How long can the police keep me in custody without taking me to a magistrate?",
+  "seconds": 45,
+  "asked_back": [],
+  "understood": "How long can the police keep me in custody without taking me to a magistrate?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [
+   "The Constitution of India, 1950, section 22"
+  ],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 4,
+  "law_hits": [
+   "The Constitution of India, 1950, section 22 [0.971]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 58 [0.969]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 187 [0.893]",
+   "The Immoral Traffic (Prevention) Act, 1956, section 17 [0.859]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 190 [0.716]"
+  ],
+  "case_hits": [
+   "M. RAVINDRAN v. THE INTELLIGENCE OFFICER, DIRECTORATE OF REVENUE INTELLIGENCE | 2020 INSC 608 | para 6 [0.959]",
+   "SATENDER KUMAR ANTIL v. CENTRAL BUREAU OF INVESTIGATION & ANR. | 2022 INSC 690 | para 32 [0.873]",
+   "CHAGANTI SATYANARAYAN & ORS. v. STATE OF ANDHRA PRADESH | 1986 INSC 116 | para 2 [0.995]",
+   "SATYAJIT BALLULBHAI DESAI & ORS. v. STATE OF GUJARAT | 2012 INSC 291 | para 11 [0.992]",
+   "ENFORCEMENT DIRECTORATE, GOVERNMENT OF INDIA v. KAPIL WADHAWAN & ANR. ETC | 2023 INSC 723 | para 3 [0.982]"
+  ],
+  "law_points": [
+   {
+    "source": "The Constitution of India, 1950, section 22",
+    "summary": "A person arrested and detained in custody must be produced before the nearest magistrate within 24 hours of arrest, excluding travel time, and cannot be detained beyond this period without a magistrate's authority.",
+    "quote": "Every person who is arrested and detained in custody shall be produced before the nearest magistrate within a period of twenty-four hours of such arrest excluding the time necessary for the journey from the place of arrest to the court of the magistrate and no such person shall be detained in custod"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 58",
+    "summary": "A police officer cannot detain a person arrested without a warrant for more than 24 hours, excluding the time needed to travel to the Magistrate's Court, unless a special order from a Magistrate under section 187 is obtained.",
+    "quote": "No police officer shall detain in custody a person arrested without warrant for a longer period than under all the circumstances of the case is reasonable, and such period shall not, in the absence of a special order of a Magistrate under section 187, exceed twenty-four hours exclusive of the time n"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 187",
+    "summary": "A Magistrate can authorize detention beyond 15 days, but the total period cannot exceed 90 days for serious offences or 60 days for other offences. If the investigation is not completed within these periods, the accused must be released on bail if they can provide it.",
+    "quote": "The Magistrate may authorise the detention of the accused person, beyond the period of fifteen days, if he is satisfied that adequate grounds exist for doing so, but no Magistrate shall authorise the detention of the accused person in custody under this sub-section for a total period exceeding— (i) "
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 187",
+    "summary": "A Magistrate cannot authorize detention of the accused in police custody unless the accused is produced before him in person for the first time and subsequently every time, and may extend detention in judicial custody through audio-video means.",
+    "quote": "No Magistrate shall authorise detention of the accused in custody of the police under this section unless the accused is produced before him in person for the first time and subsequently every time till the accused remains in the custody of the police, but the Magistrate may extend further detention"
+   }
+  ],
+  "case_points": [],
+  "rejected": [],
+  "written": "SHORT ANSWER\nThe police must show the person to a magistrate within 24 hours of arrest, excluding travel time. They cannot keep the person in custody beyond this time without a magistrate's permission.\n\nDETAILS\n1. Detaining a Person: A person arrested and detained in custody must be shown to the nearest magistrate within 24 hours of arrest, not counting travel time. If not, they cannot be kept in custody beyond this time. The police must get a magistrate's permission to detain someone longer.\n2. Detaining Without Warrant: A police officer may detain a person arrested without a warrant for up to 24 hours, excluding travel time to the Magistrate's Court. The officer must get a special order from a Magistrate to detain the person longer. The officer may not detain the person beyond 24 hours without such an order.\n3. Detention Limits: A Magistrate can keep someone in custody beyond 15 days. The total time cannot be more than 90 days for serious crimes or 60 days for other crimes. If the investigation isn't done in this time, the accused must be released on bail if they can give it.\n4. Magistrate and Detention: A Magistrate cannot allow detention in police custody unless the accused is shown to them in person for the first time and every time after that. The Magistrate may allow detention in judicial custody through audio-video means.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "How long can the police keep me in custody without taking me to a magistrate? (duration of detention by police before magistrate, limitation on police custody without judicial sanction, period of police custody without magistrate appearance)",
+  "laws_set_aside": [
+   "The Madras District Police Act, 1859, s. 23: applies only in or about: Andhra Pradesh, Karnataka, Kerala, Tamil Nadu (you have not said you are there)"
+  ],
+  "objected": [
+   {
+    "point": "The rules in clauses (1) and (2) of Article 22 do not apply to enemy aliens or persons arrested under preventive detention laws.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Even after the period specified in sub-section (3) of section 187, the accused can be detained in custody as long as they do not furnish bail.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "it is about a time limit that can be missed",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P5",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P5r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "SUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.03
+   ],
+   [
+    "case_researcher",
+    3.41
+   ],
+   [
+    "legal_researcher",
+    0.16
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    10.67
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.4
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.08
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.12
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.78
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.97
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.06
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.84
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.56
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    7.29
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "e9b002a0104f",
+  "run": 1,
+  "model": {
+   "count": 42,
+   "failed": [],
+   "retries": 0,
+   "seconds": 40.9,
+   "prompt_tokens": 46664,
+   "output_tokens": 3155,
+   "load_seconds": 0.2,
+   "peak_concurrent": 1,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.04
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 17.71
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 4.58
+    },
+    "CITATION": {
+     "calls": 27,
+     "seconds": 12.61
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.56
+    },
+    "WRITER": {
+     "calls": 6,
+     "seconds": 4.42
+    }
+   }
+  },
+  "gpu_peak_mib": 9484,
+  "wall_seconds": 44.6,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "H05",
+  "q": "Can my mother-in-law throw me out of the house she owns where I lived with my husband?",
+  "seconds": 84,
+  "asked_back": [],
+  "understood": "Can my mother-in-law throw me out of the house she owns where I lived with my husband?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 5,
+  "law_hits": [
+   "The Protection of Women from Domestic Violence Act, 2005, section 17 [0.598]",
+   "The Protection of Women from Domestic Violence Act, 2005, section 19 [0.379]",
+   "The Human Immunodeficiency Virus and Acquired Immune Deficiency Syndrome (Prevention and Control) Act, 2017, section 29 [0.349]"
+  ],
+  "case_hits": [
+   "SATISH CHANDER AHUJA v. SNEHA AHUJA | 2020 INSC 599 | para None [0.871]",
+   "PRABHA TYAGI v. KAMLESH DEVI | 2022 INSC 563 | para 30 [0.945]",
+   "CHARUL SHUKLA v. STATE OF U.P. & OTHERS | 2026 INSC 297 | para 18 [0.853]",
+   "S.R. BATRA AND ANR. v. SMT. TAR UNA BATRA | 2006 INSC 1026 | para 3 [0.702]",
+   "PANKAJ MAHAJAN v. DIMPLE @ KAJAL | 2011 INSC 735 | para 21 [0.695]"
+  ],
+  "law_points": [
+   {
+    "source": "The Protection of Women from Domestic Violence Act, 2005, section 17",
+    "summary": "Every woman in a domestic relationship has the right to reside in the shared household, whether or not she has any right, title or beneficial interest in the same.",
+    "quote": "every woman in a domestic relationship shall have the right to reside in the shared household, whether or not she has any right, title or beneficial interest in the same."
+   },
+   {
+    "source": "The Protection of Women from Domestic Violence Act, 2005, section 17",
+    "summary": "The aggrieved person, who is a woman in a domestic relationship, shall not be evicted or excluded from the shared household or any part of it by the respondent save in accordance with the procedure established by law.",
+    "quote": "The aggrieved person shall not be evicted or excluded from the shared household or any part of it by the respondent save in accordance with the procedure established by law."
+   }
+  ],
+  "case_points": [
+   {
+    "source": "SATISH CHANDER AHUJA v. SNEHA AHUJA (2020 INSC 599), unnumbered text",
+    "summary": "A daughter-in-law who is in a matrimonial relationship with her husband has the right to reside in the shared household as long as that relationship subsists, regardless of ownership.",
+    "quote": "In case the mother in law is the owner, the obligation to allow the daughter in law to live in the shared household, as long as the matrimonial relationship between her and the husband subsists, continues.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "SATISH CHANDER AHUJA v. SNEHA AHUJA (2020 INSC 599), unnumbered text",
+    "summary": "A daughter-in-law who is in a matrimonial relationship with her husband has the right to reside in the shared household as long as that relationship subsists, regardless of ownership.",
+    "quote": "In case the mother in law is the owner, the obligation to allow the daughter in law to live in the shared household, as long as the matrimonial relationship between her and the husband subsists, continues.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "PRABHA TYAGI v. KAMLESH DEVI (2022 INSC 563), paragraph 30",
+    "summary": "A woman in a domestic relationship who has not been subjected to domestic violence has the right to reside in a shared household, regardless of her title, interest, or beneficial interest in the same.",
+    "quote": "a woman in a domestic relationship who is not aggrieved, in the sense that who has not been subjected to an act of domestic violence by the respondent, has a right to reside in a shared household.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C2",
+    "point": "A woman in a domestic relationship who has not been subjected to domestic violence has the right to reside in a shared household, regardless of her title, inter",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nYour mother-in-law may not throw you out of the house if you are in a domestic relationship with her son. You may stay in the shared household as long as your marriage continues.\n\nDETAILS\n1. Right to Stay in Home: Any woman in a domestic relationship may stay in the shared household. This right exists whether or not she has any right, title, or beneficial interest in the home.\n2. Protection from Eviction: A woman in a domestic relationship may not be evicted or excluded from the shared household by her partner. If eviction is needed, it must follow the legal process. The law protects her from being forced out without proper reasons.\n3. Daughter-in-law's Right to Reside: A daughter-in-law who is married to the son of her husband has the right to live in the shared household as long as her marriage continues. This right applies even if she does not own the property. The right ends when the marriage ends.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can my mother-in-law throw me out of the house she owns where I lived with my husband? (right to reside in shared household, residence order, eviction of occupant for personal use of property, right of owner to dispossess occupant, termination of occupancy without notice)",
+  "laws_set_aside": [
+   "The Delhi Rent Control Act, 1958, s. 14D: applies only in or about: Delhi (you have not said you are there)",
+   "The Protection of Women from Domestic Violence Act, 2005, s. 2: Jallad judged it off-subject: False. Act does not address eviction of occupant by owner."
+  ],
+  "objected": [
+   {
+    "point": "A woman in a domestic relationship who has not been subjected to domestic violence has the right to reside in a shared household, regardless of her title, inter",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 1,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P2",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P2r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P3r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.48
+   ],
+   [
+    "case_researcher",
+    8.19
+   ],
+   [
+    "legal_researcher",
+    0.57
+   ],
+   [
+    "jallad",
+    0.52
+   ],
+   [
+    "legal_analysis",
+    6.08
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.2
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.65
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.42
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.38
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    7.59
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.33
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.13
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    20.43
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    1.06
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    12.98
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "89cf0b8e4d05",
+  "run": 1,
+  "model": {
+   "count": 58,
+   "failed": [],
+   "retries": 0,
+   "seconds": 75.2,
+   "prompt_tokens": 33405,
+   "output_tokens": 4815,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 2.0
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 19.83
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 6.7
+    },
+    "CITATION": {
+     "calls": 42,
+     "seconds": 39.38
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 1.06
+    },
+    "WRITER": {
+     "calls": 6,
+     "seconds": 6.23
+    }
+   }
+  },
+  "gpu_peak_mib": 11555,
+  "wall_seconds": 84.0,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "H06",
+  "q": "What is the punishment for rape in India?",
+  "seconds": 60,
+  "asked_back": [],
+  "understood": "What is the punishment for rape in India?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 6,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 64 [0.972]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 65 [0.904]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 70 [0.792]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.62]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 68 [0.207]"
+  ],
+  "case_hits": [
+   "PRASHANT v. STATE OF NCT OF DELHI | 2024 INSC 879 | para 13 [0.891]",
+   "STATE OF MADHYA PRADESH v. BABULAL | 2007 INSC 1215 | para None [0.884]",
+   "RAJU @ UMAKANT v. THE STATE OF MADHYA PRADESH | 2025 INSC 615 | para 19 [0.882]",
+   "PARAMJIT SINGH BEDI v. STATE OF PUNJAB | 2026 INSC 1054 | para 13 [0.848]",
+   "BALESH KUMAR KURAITI v. STATE OF CHHATTISGARH | 2026 INSC 850 | para 20 [0.804]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 64",
+    "summary": "The general punishment for rape is rigorous imprisonment for a term not less than ten years, which may extend to life imprisonment, and a fine.",
+    "quote": "Whoever, except in the cases provided for in sub-section (2), commits rape, shall be punished with rigorous imprisonment of either description for a term which shall not be less than ten years, but which may extend to imprisonment for life, and shall also be liable to fine."
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 64",
+    "summary": "If rape is committed repeatedly on the same woman, the punishment is rigorous imprisonment for a term not less than ten years, which may extend to life imprisonment (meaning the remainder of the person's natural life), and a fine.",
+    "quote": "commits rape repeatedly on the same woman, shall be punished with rigorous imprisonment for a term which shall not be less than ten years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and shall also be liable to fine"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 65",
+    "summary": "Rape on a woman under sixteen years of age is punishable with rigorous imprisonment for a term not less than twenty years, which may extend to life imprisonment (meaning the remainder of the person's natural life), and a fine.",
+    "quote": "Whoever, commits rape on a woman under sixteen years of age shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and shall also "
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 65",
+    "summary": "Rape on a woman under twelve years of age is punishable with rigorous imprisonment for a term not less than twenty years, which may extend to life imprisonment (meaning the remainder of the person's natural life), and a fine or death.",
+    "quote": "Whoever, commits rape on a woman under twelve years of age shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and with fine or"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 70",
+    "summary": "Gang rape is punishable with rigorous imprisonment for a term not less than twenty years, which may extend to life imprisonment (meaning the remainder of the person's natural life), and a fine.",
+    "quote": "Where a woman is raped by one or more persons constituting a group or acting in furtherance of a common intention, each of those persons shall be deemed to have committed the offence of rape and shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but wh"
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 70",
+    "summary": "Gang rape on a woman under eighteen years of age is punishable with imprisonment for life (meaning the remainder of the person's natural life), and a fine or death.",
+    "quote": "Where a woman under eighteen years of age is raped by one or more persons constituting a group or acting in furtherance of a common intention, each of those persons shall be deemed to have committed the offence of rape and shall be punished with imprisonment for life, which shall mean imprisonment f"
+   }
+  ],
+  "case_points": [],
+  "rejected": [],
+  "written": "SHORT ANSWER\nA person convicted of rape in India may get rigorous imprisonment for at least ten years, which may extend to life imprisonment, and a fine. If the victim is under sixteen, the term may be at least twenty years, up to life imprisonment, with a fine.\n\nDETAILS\n1. Rape Punishment: Any person who commits rape shall be punished with rigorous imprisonment for a term not less than ten years, which may extend to life imprisonment, and a fine.\n2. If a man rapes a woman more than once, he must go to prison for at least ten years. The prison term may extend to life imprisonment, meaning the person may spend the rest of their life in jail. The court may also order a fine.\n3. Rape of Minor: Rape of a woman under sixteen years of age is punishable with imprisonment for at least twenty years, up to life imprisonment. The court may also order a fine. This rule applies to any person.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "What is the punishment for rape in India? (offence of rape and its consequences, penalty for committing rape)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about a sexual offence or a child's safety",
+   "it is about violence or a threat",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 0,
+  "repair_history": [],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    7.15
+   ],
+   [
+    "case_researcher",
+    3.16
+   ],
+   [
+    "legal_researcher",
+    0.51
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    12.77
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.97
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    10.98
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    1.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    21.31
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "01c913cba8f5",
+  "run": 1,
+  "model": {
+   "count": 32,
+   "failed": [],
+   "retries": 0,
+   "seconds": 56.3,
+   "prompt_tokens": 17517,
+   "output_tokens": 2097,
+   "load_seconds": 0.1,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 7.15
+    },
+    "ANALYSIS": {
+     "calls": 1,
+     "seconds": 12.77
+    },
+    "OPPOSING": {
+     "calls": 1,
+     "seconds": 2.97
+    },
+    "CITATION": {
+     "calls": 20,
+     "seconds": 18.63
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 1.17
+    },
+    "WRITER": {
+     "calls": 7,
+     "seconds": 13.62
+    }
+   }
+  },
+  "gpu_peak_mib": 11557,
+  "wall_seconds": 60.0,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "H07",
+  "q": "Can the government demolish a slum and evict people without giving any notice?",
+  "seconds": 91,
+  "asked_back": [],
+  "understood": "Can the government demolish a slum and evict people without giving any notice?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 1,
+  "law_hits": [
+   "The Slum Areas (Improvement and Clearance) Act, 1956, section 28 [0.784]",
+   "The Slum Areas (Improvement and Clearance) Act, 1956, section 19 [0.746]",
+   "The Slum Areas (Improvement and Clearance) Act, 1956, section 21 [0.634]",
+   "The Slum Areas (Improvement and Clearance) Act, 1956, section 7 [0.295]"
+  ],
+  "case_hits": [
+   "OLGA TELLIS & ORS. v. BOMBAY MUNICIPAL CORPORATION & ORS. ETC. | 1985 INSC 151 | para None [0.913]",
+   "K. CHANDRU ETC.ETC. v. STAIE OF TAMIL NADU & ORS. | 1985 INSC 152 | para None [0.92]",
+   "IN RE: MANOJ TIBREWAL AKASH v. ABC | 2024 INSC 863 | para 26 [0.888]",
+   "M/S TRIG GUARDS FORCE LTD. v. MAHARASHTRA INDUS. DEV. CORPN. & ORS. | 2007 INSC 1238 | para None [0.833]",
+   "BHARAT PETROLEUM CORPORATION LTD. v. CHEMBUR SERVICE STATION | 2011 INSC 174 | para None [0.826]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "OLGA TELLIS & ORS. v. BOMBAY MUNICIPAL CORPORATION & ORS. ETC. (1985 INSC 151), unnumbered text",
+    "summary": "The decision to dispense with notice cannot be based on the assumption that the proposed action is impregnable; notice is a minimum requirement.",
+    "quote": "The decision to dispense with notice cannot be founded upon a presumed impregnability of the proposed action.",
+    "notes": [
+     "This may not fit your situation exactly: the relevance check was unsure.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [],
+  "written": "SHORT ANSWER\nNo, the government may not demolish a slum and evict people without giving notice. Notice is a basic requirement that must be followed.\n\nDETAILS\n1. Notice Requirement: Any person must give notice before taking certain actions. The decision to skip notice cannot be based on thinking the action is certain to succeed. Notice is a basic requirement that must be followed.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can the government demolish a slum and evict people without giving any notice? (eviction without due process, forced displacement without notice, illegal eviction of slum dwellers)",
+  "laws_set_aside": [
+   "The Slum Areas (Improvement and Clearance) Act, 1956, s. 27: Jallad judged it off-subject: Section does not address government demolition or eviction powers.",
+   "The Public Premises (Eviction of Unauthorised Occupants) Act, 1971, s. 4: Jallad judged it off-subject: The section requires notice before eviction, so fits is false."
+  ],
+  "objected": [
+   {
+    "point": "The competent authority must give a reasonable opportunity to the occupants of the building to show cause why they should not be evicted.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "To evict a tenant, the competent authority must first be applied to for permission, and the application must be in writing with prescribed particulars.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The competent authority must give the parties an opportunity to be heard and make a summary inquiry before deciding whether to grant or refuse permission for ev",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The competent authority must consider whether alternative accommodation is available, whether the eviction is in the interest of slum improvement, and any other",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Before ordering the demolition of a building, the competent authority must serve a notice on the owner and other interested parties to show cause why demolition",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about a time limit that can be missed",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P2",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P3",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P1r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P1rr"
+   },
+   {
+    "id": "P2r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P3r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    2.82
+   ],
+   [
+    "case_researcher",
+    3.74
+   ],
+   [
+    "legal_researcher",
+    0.6
+   ],
+   [
+    "jallad",
+    1.39
+   ],
+   [
+    "legal_analysis",
+    11.45
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    3.07
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    17.04
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.94
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.34
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    9.1
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.76
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.06
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    7.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.57
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    14.27
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "4398c09bf88f",
+  "run": 1,
+  "model": {
+   "count": 50,
+   "failed": [],
+   "retries": 0,
+   "seconds": 86.9,
+   "prompt_tokens": 33496,
+   "output_tokens": 4048,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 5,
+     "seconds": 4.19
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 27.1
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 7.46
+    },
+    "CITATION": {
+     "calls": 36,
+     "seconds": 45.24
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.56
+    },
+    "WRITER": {
+     "calls": 2,
+     "seconds": 2.29
+    }
+   }
+  },
+  "gpu_peak_mib": 11606,
+  "wall_seconds": 91.4,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "H08",
+  "q": "Can the government impound my passport without giving me a hearing?",
+  "seconds": 105,
+  "asked_back": [],
+  "understood": "Can the government impound my passport without giving me a hearing?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "key_loose": false,
+  "law_shown": true,
+  "case_shown": false,
+  "withheld": null,
+  "points": 6,
+  "law_hits": [
+   "The Passports Act, 1967, section 10 [0.92]",
+   "The Passports Act, 1967, section 10A [0.893]",
+   "The Unlawful Activities (Prevention) Act, 1967, section 51 [0.546]",
+   "The Passports Act, 1967, section 19 [0.338]"
+  ],
+  "case_hits": [
+   "MANEKA GANDHI v. UNION OF INDIA | 1978 INSC 16 | para None [0.994]",
+   "SURESH NANDA v. C.B.I | 2008 INSC 98 | para 4 [0.989]",
+   "DELHI TRANSPORT CORPORATION v. D.T.C. MAZDOOR CONGRESS | 1990 INSC 265 | para 1 [0.98]",
+   "JUSTICE P. D. DINAKARAN v. HON'BLE JUDGES INQUIRY COMMITTEE & ORS. | 2011 INSC 452 | para 24 [0.925]",
+   "MADHYAMAM BROADCASTING LIMITED v. UNION OF INDIA & ORS. | 2023 INSC 324 | para 18 [0.899]"
+  ],
+  "law_points": [
+   {
+    "source": "The Passports Act, 1967, section 10",
+    "summary": "The passport authority can impound a passport if it is satisfied the holder is in wrongful possession of it.",
+    "quote": "The passport authority may impound or cause to be impounded or revoke a passport or travel document,— (a) if the passport authority is satisfied that the holder of the passport or travel document is in wrongful possession thereof"
+   },
+   {
+    "source": "The Passports Act, 1967, section 10",
+    "summary": "The passport authority can impound a passport if it deems it necessary in the interests of the sovereignty and integrity of India, the security of India, friendly relations of India with any foreign country, or in the interests of the general public.",
+    "quote": "the passport authority shall also impound or cause to be impounded or revoke such other passport.] (c) if the passport authority deems it necessary so to do in the interests of the sovereignty and integrity of India, the security of India, friendly relations of India with any foreign country, or in "
+   },
+   {
+    "source": "The Passports Act, 1967, section 10",
+    "summary": "The passport authority can impound a passport if proceedings are pending in a criminal court in India regarding an offence alleged to have been committed by the holder.",
+    "quote": "if proceedings in respect of an offence alleged to have been committed by the holder of the passport or travel document are pending before a criminal court in India;"
+   },
+   {
+    "source": "The Passports Act, 1967, section 10",
+    "summary": "The passport authority can impound a passport if a warrant or summons for the holder's appearance or arrest has been issued by a court, or an order prohibiting departure from India has been made.",
+    "quote": "if it is brought to the notice of the passport authority that a warrant or summons for the appearance, or a warrant for the arrest, of the holder of the passport or travel document has been issued by a court under any law for the time being in force or if an order prohibiting the departure from Indi"
+   },
+   {
+    "source": "The Passports Act, 1967, section 10A",
+    "summary": "If the Central Government or a designated officer suspends a passport under section 10A, the holder must be given an opportunity to be heard within eight weeks of the order being passed.",
+    "quote": "every holder of the passport or travel document, in respect of whom an order under clause (a) or clause (b) of this sub-section had been passed, shall be given an opportunity of being heard within a period of not later than eight weeks reckoned from the date of passing of such order and thereupon th"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "SURESH NANDA v. C.B.I (2008 INSC 98), paragraph 4",
+    "summary": "The passport authority must give the holder an opportunity to be heard before impounding their passport.",
+    "quote": "the passport authority must give an opportunity of hearing to the person concerned before impounding his passport.",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [],
+  "written": "SHORT ANSWER\nThe passport authority must give the holder an opportunity to be heard before impounding their passport.\n\nDETAILS\n1. The passport authority can impound a passport if it is satisfied the holder is in wrongful possession of it.\n2. Passport Impoundment: The passport authority may impound a passport if it deems it necessary in the interests of the sovereignty and integrity of India, the security of India, friendly relations of India with any foreign country, or in the interests of the general public.\n3. The passport authority may impound a passport if criminal court proceedings are pending in India. The impoundment applies to the passport holder. The passport may be held until the criminal case is resolved.\n4. The passport authority can impound a passport if a warrant or summons for the holder's appearance or arrest has been issued by a court, or an order prohibiting departure from India has been made.\n5. Passport Suspension Notice: If the Central Government or a designated officer suspends a passport under this law, the holder must be given an opportunity to be heard within eight weeks of the order being passed.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can the government impound my passport without giving me a hearing? (government authority to impound passport, impounding of passport without hearing, right to hearing before passport impoundment)",
+  "laws_set_aside": [
+   "The Passports Act, 1967, s. 5: Jallad judged it off-subject: The section does not address passport impoundment or right to hearing.",
+   "The Immigration and Foreigners Act, 2025, s. 2: Jallad judged it off-subject: False. Section defines terms, not passport impoundment procedures."
+  ],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about a time limit that can be missed",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 1,
+  "repair_history": [
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   }
+  ],
+  "short_from": "best point",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    1.93
+   ],
+   [
+    "case_researcher",
+    4.29
+   ],
+   [
+    "legal_researcher",
+    0.74
+   ],
+   [
+    "jallad",
+    9.99
+   ],
+   [
+    "legal_analysis",
+    8.98
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.74
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    11.86
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.36
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.52
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.88
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    1.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    54.01
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "7ea9b85a10ed",
+  "run": 1,
+  "model": {
+   "count": 60,
+   "failed": [],
+   "retries": 0,
+   "seconds": 100.2,
+   "prompt_tokens": 35475,
+   "output_tokens": 3730,
+   "load_seconds": 0.3,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 6,
+     "seconds": 11.9
+    },
+    "ANALYSIS": {
+     "calls": 2,
+     "seconds": 13.33
+    },
+    "OPPOSING": {
+     "calls": 2,
+     "seconds": 4.26
+    },
+    "CITATION": {
+     "calls": 29,
+     "seconds": 37.79
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 1.01
+    },
+    "WRITER": {
+     "calls": 20,
+     "seconds": 31.87
+    }
+   }
+  },
+  "gpu_peak_mib": 11580,
+  "wall_seconds": 105.3,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "H09",
+  "q": "A death row prisoner's mercy petition was pending for 12 years. Can the death sentence be changed?",
+  "seconds": 119,
+  "asked_back": [],
+  "understood": "A death row prisoner's mercy petition was pending for 12 years. Can the death sentence be changed?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 4,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 472 [0.902]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 474 [0.513]",
+   "The Geneva Conventions Act, 1960 [0.424]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 475 [0.341]"
+  ],
+  "case_hits": [
+   "SHATRUGHAN CHAUHAN & ANR. v. UNION OF INDIA & ORS. | 2014 INSC 46 | para 103 [0.971]",
+   "B. A. UMESH v. UNION OF INDIA & ORS. | 2022 INSC 1173 | para 2 [0.987]",
+   "BALWANT SINGH v. UNION OF INDIA & ORS. | 2023 INSC 482 | para 8 [0.984]",
+   "JAGDISH v. STATE OF MADHYA PRADESH | 2019 INSC 246 | para 6 [0.982]",
+   "STATE OF RAJASTHAN v. JAMIL KHAN | 2013 INSC 657 | para 4 [0.979]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 474",
+    "summary": "The appropriate government has the power to commute a death sentence to life imprisonment without the consent of the person sentenced.",
+    "quote": "The appropriate Government may, without the consent of the person sentenced, commute— (a) a sentence of death, for imprisonment for life"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 475",
+    "summary": null,
+    "quote": "Notwithstanding anything contained in section 473, where a sentence of imprisonment for life is imposed on conviction of a person for an offence for which death is one of the punishments provided by law, or where a sentence of death imposed on a person has been commuted under section 474 into one of"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "SHATRUGHAN CHAUHAN & ANR. v. UNION OF INDIA & ORS. (2014 INSC 46), paragraph 103",
+    "summary": "Undue and unexplained delay in disposal of mercy petitions can be a circumstance for commutation of death sentence into life imprisonment.",
+    "quote": "In view of the above details as well as the explanation offered in the counter affidavit filed by Respondent No. 1, we hold that the delay in disposal of mercy petitions is undue and unexplained and in the light of our conclusion in the earlier part G of our order, the unexplained and undue delay is",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "JAGDISH v. STATE OF MADHYA PRADESH (2019 INSC 246), paragraph 6",
+    "summary": "Inordinate and unexplained delay in deciding the mercy petition can be treated as another form of punishment, which may lead to the commutation of the death sentence to life imprisonment.",
+    "quote": "Inordinate and unexplained delay in deciding the mercy petition and the consequent delay in execution of death sentence for years on end is another form of punishment which was awarded by the Court.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The order of the President or Governor on a mercy petition is final and cannot be appealed in any court, and this applies to all cases where a mercy petition is",
+    "why": "it contradicts the source: The statement says the order applies to all cases, but the source limits it to death sentence cases."
+   },
+   {
+    "source": "L4",
+    "point": "The appropriate government has the power to commute a death sentence to life imprisonment without the consent of the person sentenced, but the person must serve",
+    "why": "it contradicts the source: The source says the person must serve 14 years, but the statement implies the government can commute without consent, which is not in the source."
+   },
+   {
+    "source": "C2",
+    "point": "The Supreme Court has extended the benefit of commutation in cases where there was a delay of 12 years or more in the disposal of mercy petitions, as well as in",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nIf a court delays too long in deciding a mercy petition, it may treat this delay as a form of punishment. This delay may result in the death sentence being changed to life imprisonment. The rule applies to cases where the delay is both inordinate and unexplained.\n\nDETAILS\n1. Death Sentence Commutation: The appropriate government can change a death sentence to life imprisonment. This power does not need the consent of the person sentenced. The government may choose to reduce the sentence in this way.\n2. Life Imprisonment Release: A person who has been sentenced to life imprisonment for an offence that allows death as a punishment may not be released from prison until they have served at least fourteen years. This rule applies to anyone who has received a life sentence after a death penalty was an option. This rule also applies if the death sentence was changed to life imprisonment under this law.\n3. Death Sentence Review: If a death sentence is not reviewed in time, the court may change it to life imprisonment. This can happen if there is a long delay without a good reason. The rule applies to any person who has been given a death sentence.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "A death row prisoner's mercy petition was pending for 12 years. Can the death sentence be changed? (commutation of death sentence, delay in mercy petition, review of death sentence)",
+  "laws_set_aside": [
+   "The Government of National Capital Territory of Delhi Act,, 1991, s. 45I: applies only in or about: Delhi (you have not said you are there)",
+   "The Coast Guard Act, 1978, s. 120: Jallad judged it off-subject: False. The Coast Guard Act does not address death sentences or mercy petitions."
+  ],
+  "objected": [
+   {
+    "point": "The order of the President or Governor on a mercy petition is final and cannot be appealed in any court, and this applies to all cases where a mercy petition is",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "it is about a time limit that can be missed",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P1r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P1rr"
+   },
+   {
+    "id": "P3r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P1rr",
+    "status": "CONTRADICTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "CONTRADICTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   }
+  ],
+  "short_from": "best point",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    8.61
+   ],
+   [
+    "case_researcher",
+    3.99
+   ],
+   [
+    "legal_researcher",
+    0.64
+   ],
+   [
+    "jallad",
+    0.5
+   ],
+   [
+    "legal_analysis",
+    6.91
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.67
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    10.85
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.42
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.07
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.43
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.42
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.86
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    20.26
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    1.33
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    41.26
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "ee806896a0ef",
+  "run": 1,
+  "model": {
+   "count": 54,
+   "failed": [],
+   "retries": 0,
+   "seconds": 114.5,
+   "prompt_tokens": 33248,
+   "output_tokens": 4082,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 9.1
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 18.73
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 6.6
+    },
+    "CITATION": {
+     "calls": 33,
+     "seconds": 56.82
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 1.32
+    },
+    "WRITER": {
+     "calls": 11,
+     "seconds": 21.96
+    }
+   }
+  },
+  "gpu_peak_mib": 11570,
+  "wall_seconds": 119.2,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "H10",
+  "q": "Is a law that makes the death penalty compulsory for an offence valid?",
+  "seconds": 106,
+  "asked_back": [],
+  "understood": "Is a law that makes the death penalty compulsory for an offence valid?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": false,
+  "withheld": null,
+  "points": 3,
+  "law_hits": [
+   "The Extradition Act, 1962, section 34C [0.261]",
+   "The Geneva Conventions Act, 1960 [0.172]",
+   "The Narcotic Drugs and Psychotropic Substances Act, 1985, section 31A [0.146]",
+   "The Constitution of India, 1950, section 72 [0.118]",
+   "The Geneva Conventions Act, 1960 [0.107]"
+  ],
+  "case_hits": [
+   "BACHAN SINGH ETC. ETC. v. STATE OF PUNJAB ETC. ETC. | 1980 INSC 120 | para None [0.88]",
+   "STATE OF PUNJAB v. DALBIR SINGH | 2012 INSC 66 | para 8 [0.974]",
+   "MITHU, ETC., ETC. v. STATE OF PUNJAB ETC. ETC. | 1983 INSC 34 | para 2 [0.82]",
+   "MD. JAMILUDIN NASIR v. STATE OF WEST BENGAL | 2015 INSC 316 | para 11 [0.967]",
+   "JUMMAN KHAN v. STATE OF U.P. | 1990 INSC 372 | para 4 [0.965]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "MD. JAMILUDIN NASIR v. STATE OF WEST BENGAL (2015 INSC 316), paragraph 11",
+    "summary": "A law that imposes a mandatory death penalty deprives the judiciary of its constitutional duty to exercise discretion in sentencing.",
+    "quote": "Section 27(3) of the said Act while purporting to impose mandatory death penalty seeks to nullify those salutary provisions in the Code. This is contrary to the law laid down in Bachan Singh",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "MD. JAMILUDIN NASIR v. STATE OF WEST BENGAL (2015 INSC 316), paragraph 11",
+    "summary": "Imposing a mandatory death penalty runs contrary to statutory safeguards that give the judiciary discretion in sentencing.",
+    "quote": "By imposing mandatory death penalty, Section 27(3) of the Act runs contrary to those statutory safeguards which give judiciary the discretion in the matter imposing death penalty.",
+    "notes": [
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "JUMMAN KHAN v. STATE OF U.P. (1990 INSC 372), paragraph 4",
+    "summary": "The Constitution Bench of the Supreme Court has reaffirmed the constitutional validity of the death sentence.",
+    "quote": "The Constitution Bench of this Court in Smt. Triveniben v. State of Gujarat, [ 1989] 1 SCC 678 has reaffirmed the constitutional validity of death sentence.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C3",
+    "point": "A law that makes the death penalty mandatory for certain murders is questioned on the grounds of discrimination and whether it aligns with the statute's purpose",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C2",
+    "point": "The Constitution does not authorize or prohibit the imposition of a mandatory death penalty for particular offences.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C1",
+    "point": "Judges must consider the moral, social, and economic consequences of a decision regarding the death penalty.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nA law that makes the death penalty compulsory is invalid as it takes away the judge's discretion. The judiciary may not impose a mandatory death penalty.\n\nDETAILS\n1. Death Penalty and Judicial Discretion: A law that imposes a mandatory death penalty takes away the judge's ability to decide the sentence. The judge may not choose a lighter punishment. This rule applies to any person facing such a penalty.\n2. Imposing a mandatory death penalty is against the law. The judiciary has discretion in sentencing. Statutory safeguards ensure this discretion.\n3. The Constitution Bench of the Supreme Court has reaffirmed the constitutional validity of the death sentence.\n\nIMPORTANT\n- I may not have matched your situation exactly, so check this carefully.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Is a law that makes the death penalty compulsory for an offence valid? (compulsory death penalty, constitutionality of compulsory death penalty, validity of mandatory death penalty)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "The Constitution does not authorize or prohibit the imposition of a mandatory death penalty for particular offences.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Judges must consider the moral, social, and economic consequences of a decision regarding the death penalty.",
+    "why": "it does not answer your question"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "only weak matches were found",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P2",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P1r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1rr"
+   },
+   {
+    "id": "P2r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P3r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P2rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P1rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   },
+   {
+    "id": "P3rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   },
+   {
+    "id": "P4rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.87
+   ],
+   [
+    "case_researcher",
+    3.42
+   ],
+   [
+    "legal_researcher",
+    0.6
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.91
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    10.73
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.99
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    13.87
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    9.69
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.09
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.83
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    17.71
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.53
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    25.95
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "affd0bd42b6f",
+  "run": 1,
+  "model": {
+   "count": 57,
+   "failed": [],
+   "retries": 0,
+   "seconds": 101.3,
+   "prompt_tokens": 35168,
+   "output_tokens": 3689,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.87
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 16.99
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 17.87
+    },
+    "CITATION": {
+     "calls": 39,
+     "seconds": 52.12
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.53
+    },
+    "WRITER": {
+     "calls": 9,
+     "seconds": 11.94
+    }
+   }
+  },
+  "gpu_peak_mib": 11550,
+  "wall_seconds": 105.7,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "H11",
+  "q": "Who decides child custody after divorce and what matters most?",
+  "seconds": 118,
+  "asked_back": [],
+  "understood": "Who decides child custody after divorce and what matters most?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Prohibition of Child Marriage Act, 2006, section 5"
+  ],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 4,
+  "law_hits": [
+   "The Prohibition of Child Marriage Act, 2006, section 5 [0.693]",
+   "The Guardians and Wards Act, 1890, section 17 [0.423]",
+   "The Special Marriage Act, 1954, section 38 [0.373]"
+  ],
+  "case_hits": [
+   "KIRAN RAJU PENUMACHA v. TEJUSWINI CHOWDHURY | 2025 INSC 358 | para 15 [0.973]",
+   "TEJASWINI GAUD AND ORS. v. SHEKHAR JAGDISH PRASAD TEWARI AND OTHERS | 2019 INSC 630 | para 26 [0.97]",
+   "ROSY JACOB v. JACOB A. CHAKRAMAKKAL | 1973 INSC 74 | para None [0.97]",
+   "LEKHA v. P. ANIL KUMAR | 2006 INSC 872 | para None [0.967]",
+   "NITHYA ANAND RAGHAVAN v. STATE OF NCT OF DELHI & ANR. | 2017 INSC 1295 | para 15 [0.947]"
+  ],
+  "law_points": [
+   {
+    "source": "The Prohibition of Child Marriage Act, 2006, section 5",
+    "summary": "The welfare and best interests of the child are the paramount consideration when the district court makes an order for custody.",
+    "quote": "While making an order for the custody of a child under this section, the welfare and best interests of the child shall be the paramount consideration to be given by the district court."
+   },
+   {
+    "source": "The Guardians and Wards Act, 1890, section 17",
+    "summary": "The court considers the welfare of the minor when appointing a guardian.",
+    "quote": "In appointing or declaring the guardian of a minor, the Court shall, subject to the provisions of this section, be guided by what, consistently with the law to which the minor is subject, appears in the circumstances to be for the welfare of the minor."
+   },
+   {
+    "source": "The Guardians and Wards Act, 1890, section 17",
+    "summary": "The court considers the age, sex, religion, character, capacity, and relations of the minor and proposed guardian, as well as the wishes of a deceased parent and any existing or previous relations of the proposed guardian with the minor or his property, when appointing a guardian.",
+    "quote": "In considering what will be for the welfare of the minor, the Court shall have regard to the age, sex and religion of the minor, the character and capacity of the proposed guardian and his nearness of kin to the minor, the wishes, if any, of a deceased parent, and any existing or previous relations "
+   }
+  ],
+  "case_points": [
+   {
+    "source": "KIRAN RAJU PENUMACHA v. TEJUSWINI CHOWDHURY (2025 INSC 358), paragraph 15",
+    "summary": "The court must consider a minor's preference if they are old enough to form an intelligent judgment.",
+    "quote": "If the minor is old enough to form an intelligent preference or judgment, the court must consider such preference as well, though the final decision should rest with the court as to what is conducive to the welfare of the minor.",
+    "notes": [
+     "The section is long and only part of it was read."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "The district court decides custody of children born of a child marriage under the Prohibition of Child Marriage Act, 2006.",
+    "why": "the source never mentions \"decides\": the point links it to your question by itself"
+   },
+   {
+    "source": "C1",
+    "point": "The court is expected to give due weight to a child’s ordinary comfort, contentment, health, education, intellectual development, and favourable surroundings wh",
+    "why": "it does not answer the question asked"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe district court decides child custody based on the child's welfare and best interests. The court considers the child's age, sex, religion, character, and relationships when deciding custody.\n\nDETAILS\n1. The welfare and best interests of the child are the paramount consideration when the district court makes an order for custody.\n2. The court considers the welfare of the minor when appointing a guardian.\n3. Guardian Appointment Considerations: The court may appoint a guardian after looking at the minor's age, sex, religion, character, capacity, and relations. The court also checks the wishes of a deceased parent and any past or current relations between the proposed guardian and the minor or their property. These factors help decide who is best to care for the minor.\n4. The court must consider a minor's preference if they are old enough to form an intelligent judgment.\n\nIMPORTANT\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Who decides child custody after divorce and what matters most? (guardian of the minor, welfare of the minor, custody, best interest of child, custody of minor child, deciding authority in child custody)",
+  "laws_set_aside": [
+   "The Divorce Act, 1869, s. 42: applies only to Christians (your question does not say this applies to you)",
+   "The Divorce Act, 1869, s. 43: applies only to Christians (your question does not say this applies to you)",
+   "The Divorce Act, 1869, s. 41: applies only to Christians (your question does not say this applies to you)"
+  ],
+  "objected": [
+   {
+    "point": "The district court decides custody of children born of a child marriage under the Prohibition of Child Marriage Act, 2006.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [
+   {
+    "part": "Who decides child custody after divorce?",
+    "covered": true
+   },
+   {
+    "part": "What matters most in child custody decisions?",
+    "covered": true
+   }
+  ],
+  "parts": [
+   "Who decides child custody after divorce?",
+   "What matters most in child custody decisions?"
+  ],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P2",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P1r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P1rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P2r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P1rr",
+    "status": "UNSUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "NOT_RELEVANT"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    2.5
+   ],
+   [
+    "case_researcher",
+    3.75
+   ],
+   [
+    "legal_researcher",
+    0.49
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.27
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.46
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    28.7
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.37
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.85
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    19.3
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    3.56
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.32
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.91
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.91
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    35.55
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "3cf2c1300093",
+  "run": 1,
+  "model": {
+   "count": 63,
+   "failed": [],
+   "retries": 0,
+   "seconds": 113.6,
+   "prompt_tokens": 31271,
+   "output_tokens": 3902,
+   "load_seconds": 0.3,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 2.5
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 16.2
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 5.63
+    },
+    "CITATION": {
+     "calls": 39,
+     "seconds": 73.11
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.91
+    },
+    "WRITER": {
+     "calls": 14,
+     "seconds": 15.3
+    }
+   }
+  },
+  "gpu_peak_mib": 11552,
+  "wall_seconds": 118.0,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "H12",
+  "q": "mujhe police ne bina warrant pakda, kya ye sahi hai?",
+  "seconds": 101,
+  "asked_back": [],
+  "understood": "Did the police arrest me without a warrant, is this correct?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Cantonments Act, 2006, section 314",
+   "The Motor Vehicles Act, 1988, section 202"
+  ],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 4,
+  "law_hits": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35 [0.969]",
+   "The Cantonments Act, 2006, section 314 [0.96]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 55 [0.947]",
+   "The Motor Vehicles Act, 1988, section 202 [0.926]",
+   "The Railway Property (Unlawful Possession) Act, 1966, section 6 [0.916]"
+  ],
+  "case_hits": [
+   "SOCIAL ACTION FORUM FOR MANAV ADHIKAR AND ANOTHER v. UNION OF INDIA MINISTRY OF LAW AND JUSTICE AND OTHERS | 2018 INSC 820 | para 10 [0.931]",
+   "TOFAN SINGH v. STATE OF TAMIL NADU | 2020 INSC 620 | para 14 [0.91]",
+   "ARNESH KUMAR v. STATE OF BIHAR & ANR. | 2014 INSC 463 | para 8 [0.898]",
+   "VIHAAN KUMAR v. STATE OF HARYANA & ANR. | 2025 INSC 162 | para 7 [0.973]",
+   "KASIREDDY UPENDER REDDY v. STATE OF ANDHRA PRADESH AND ORS. | 2025 INSC 768 | para 11 [0.986]"
+  ],
+  "law_points": [
+   {
+    "source": "The Cantonments Act, 2006, section 314",
+    "summary": "Under the Cantonments Act, 2006, a police officer in a cantonment may arrest a person without a warrant if they are committing a breach of the Act specified in Schedule IV.",
+    "quote": "Any member of the police force employed in a cantonment may, without a warrant, arrest any person committing in his view a breach of any of the provisions of this Act which are specified in Schedule IV"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 35",
+    "summary": "Under the Bharatiya Nagarik Suraksha Sanhita, 2023, a police officer may arrest a person without a warrant if they commit a cognizable offence in their presence.",
+    "quote": "Any police officer may without an order from a Magistrate and without a warrant, arrest any person— (a) who commits, in the presence of a police officer, a cognizable offence"
+   },
+   {
+    "source": "The Motor Vehicles Act, 1988, section 202",
+    "summary": "Under the Motor Vehicles Act, 1988, a police officer may arrest a person without a warrant if they commit an offence punishable under sections 184, 185, or 197 in their presence.",
+    "quote": "A police officer in uniform may arrest without warrant any person who in his presence commits an offence punishable under section 184 or section 185 or section 197"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "SOCIAL ACTION FORUM FOR MANAV ADHIKAR AND ANOTHER v. UNION OF INDIA MINISTRY OF LAW AND JUSTICE AND OTHERS (2018 INSC 820), paragraph 10",
+    "summary": "The Supreme Court in SOCIAL ACTION FORUM FOR MANAV ADHIKAR AND ANOTHER v. UNION OF INDIA MINISTRY OF LAW AND JUSTICE AND OTHERS (2018 INSC 820) confirmed that police may arrest without a warrant if a cognizable offence is committed in their presence, as per Section 41 of the CrPC.",
+    "quote": "Section 41 stipulates when police may arrest without warrant. The said provision reads as follows:- \"41. When police may arrest without warrant.—(1) Any police officer may without an order from a Magistrate and without a warrant, arrest any person— (a) who commits, in the presence of a police office",
+    "notes": [
+     "NOW: Section 41 of the Code of Criminal Procedure, 1973 is now Section 35 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (CrPC–BNSS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L5",
+    "point": "Under the Railway Property (Unlawful Possession) Act, 1966, a superior officer or member of the Force may arrest a person without a warrant if they have been co",
+    "why": "the section does not govern this situation: The section is about railway property, not police arrest procedures."
+   },
+   {
+    "source": "C4",
+    "point": "The Supreme Court in KASIREDDY UPENDER REDDY v. STATE OF ANDHRA PRADESH AND ORS. (2025 INSC 768) stated that Section 35 of the BNSS corresponds to Section 41 of",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nYes, the police may arrest you without a warrant if you commit a cognizable offence in their presence or if you breach the Act specified in Schedule IV.\n\nDETAILS\n1. Arrest Without Warrant: A police officer in a cantonment may arrest a person without a warrant if they are committing a breach of the Act specified in Schedule IV.\n2. When police may arrest without warrant: Any police officer may without an order from a Magistrate and without a warrant, arrest any person— (a) who commits, in the presence of a police officer, a cognizable offence.\n3. Power to arrest without warrant: A police officer in uniform may arrest without warrant any person who in his presence commits an offence punishable under this law.\n\nIMPORTANT\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Did the police arrest me without a warrant, is this correct? (arrest without warrant, lawful arrest without warrant, unlawful arrest without warrant)",
+  "laws_set_aside": [
+   "The Essential Services Maintenance (Assam) Act, 1980, s. 8: applies only in or about: Assam (you have not said you are there)"
+  ],
+  "objected": [
+   {
+    "point": "Under the Railway Property (Unlawful Possession) Act, 1966, a superior officer or member of the Force may arrest a person without a warrant if they have been co",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The Supreme Court in KASIREDDY UPENDER REDDY v. STATE OF ANDHRA PRADESH AND ORS. (2025 INSC 768) stated that Section 35 of the BNSS corresponds to Section 41 of",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "it is about a time limit that can be missed",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [
+   {
+    "part": "Did the police arrest me without a warrant",
+    "covered": true
+   },
+   {
+    "part": "Is this correct",
+    "covered": true
+   }
+  ],
+  "parts": [
+   "Did the police arrest me without a warrant",
+   "Is this correct"
+  ],
+  "evidence_dropped": 1,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "NOT_RELEVANT"
+   },
+   {
+    "id": "P6rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    6.55
+   ],
+   [
+    "case_researcher",
+    3.68
+   ],
+   [
+    "legal_researcher",
+    0.54
+   ],
+   [
+    "jallad",
+    6.14
+   ],
+   [
+    "legal_analysis",
+    9.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    3.26
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    12.14
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.13
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    9.08
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.66
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.07
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.83
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    1.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.02
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    28.43
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "9916756fce43",
+  "run": 1,
+  "model": {
+   "count": 51,
+   "failed": [],
+   "retries": 0,
+   "seconds": 96.4,
+   "prompt_tokens": 31471,
+   "output_tokens": 3708,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 6,
+     "seconds": 12.7
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 19.31
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 14.41
+    },
+    "CITATION": {
+     "calls": 28,
+     "seconds": 32.81
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 1.0
+    },
+    "WRITER": {
+     "calls": 10,
+     "seconds": 16.21
+    }
+   }
+  },
+  "gpu_peak_mib": 11558,
+  "wall_seconds": 100.7,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ }
+]

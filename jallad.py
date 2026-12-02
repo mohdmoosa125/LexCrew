@@ -127,7 +127,18 @@ def build():
                        understand=jallad_brain.understand, validate=jallad_brain.validate,
                        analyse=analysis.analyse, repair=analysis.repair_claims, check=analysis.check, write=analysis.write,
                        attack=opposing.attack, assess=compliance.assess, rewrite=answer_writer.rewrite,
-                       as_text=answer_writer.as_text, lookup=saved_answers.find)
+                       as_text=answer_writer.as_text, lookup=saved_answers.find, claude_write=claude_write())
+
+
+def claude_write():
+    """The optional Claude writer, only when LEXCREW_WRITER=claude is set (see mcp_server/README.md). Without an
+    ANTHROPIC_API_KEY it still falls back to the local agents, with a warning on each answer."""
+    import claude_writer
+    if not claude_writer.wanted():
+        return None
+    print(f"Claude writer ON ({claude_writer.model()})" + ("" if claude_writer.has_key() else
+          ": ANTHROPIC_API_KEY is not set, so the local agents will write every answer"), flush=True)
+    return claude_writer.write_with_claude
 
 
 def main():

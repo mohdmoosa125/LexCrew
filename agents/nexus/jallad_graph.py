@@ -66,6 +66,8 @@ class State(TypedDict, total=False):
     runs: dict             # how often each reviewer ran (used by the stand-ins)
     final: str
     sim: dict
+    claude_tried: bool     # the optional Claude writer ran (or failed) for this research round
+    writer_warnings: list  # why the Claude writer could not be used (shown with the local answer)
 
 
 # ---------- Researcher subgraph: library search -> grade -> web only if nothing ----------
@@ -130,14 +132,15 @@ def research_warnings(s):
         warnings += [note for note in result.get("notes", []) if note not in warnings]
     if any(h["origin"] == "web" for k in ("legal_result", "case_result") for h in s[k]["hits"]):
         warnings.append("Some sources come from the web, not from the PDF library.")
+    warnings += [w for w in (s.get("writer_warnings") or []) if w not in warnings]
     return warnings
 
 
-def make_jallad(understand, validate, lookup):
+def make_jallad(understand, validate, lookup, use_claude=False):
     def jallad(s) -> Command[Literal["ask_user", "legal_researcher", "case_researcher",
                                      "legal_analysis", "opposing_counsel", "citation_checker",
                                      "compliance", "explainer", "answer_writer", "saved_answer", "human_review",
-                                     "cannot_answer", "deliver"]]:
+                                     "cannot_answer", "deliver", "claude_writer"]]:
         # 1. understand the question; ask for missing facts
         case_file = s.get("case_file") or {"facts": [s["query"]],
                                            "missing": s.get("sim", {}).get("missing", [])}
@@ -170,6 +173,11 @@ def make_jallad(understand, validate, lookup):
                 update["plain_answer"] = "I could not find anything reliable on this."
                 return Command(goto="human_review", update=update)
             return Command(goto="deliver" if s.get("lawyer") else "cannot_answer", update=update)
+
+        # 3b. optional Claude writer (LEXCREW_WRITER=claude): once per research round; on failure the local
+        # agents below take over as usual
+        if use_claude and not s.get("claude_tried"):
+            return Command(goto="claude_writer", update=update)
 
         # 4. supervise: final check of the simple answer, then act on any reported problem
         problem = s.get("problem")
@@ -221,7 +229,8 @@ def new_turn(s):  # chat memory: keep past answers, clear the previous question'
         keep = ("question", "place", "date", "date_words", "own", "criminal")
         past = past + [{k: before[k] for k in keep if k in before}]
     cleared = {k: None for k in ["case_file", "legal_result", "case_result",
-                                 "problem", "final", "feedback", "saved"] + DOWNSTREAM}
+                                 "problem", "final", "feedback", "saved", "claude_tried", "writer_warnings"]
+               + DOWNSTREAM}
     return {**cleared, "history": history, "past": past, "warnings": [], "send_backs": 0, "repairs": 0,
             "repair": None,
             "escalate": False, "unresolved": [], "runs": {}}
@@ -268,7 +277,8 @@ def ask_user(s):  # chat pauses until the user replies
              "Please tell me: " + " ".join(case_file["missing"])]
     reply = interrupt({"question": "\n".join(line for line in lines if line)})
     facts = s["case_file"]["facts"] + [reply]
-    stale = {k: None for k in ["legal_result", "case_result", "repair"] + DOWNSTREAM}
+    stale = {k: None for k in ["legal_result", "case_result", "repair", "claude_tried", "writer_warnings"]
+             + DOWNSTREAM}
     return {**stale, "case_file": {"facts": facts, "missing": [], "asked": True}}  # research again
 
 
@@ -370,8 +380,32 @@ def real_answer_writer(rewrite, as_text):
         if not s.get("verification"):           # nothing was drafted
             return {"written": {"none": True}}
         written = rewrite(s)
+        if s.get("writer_warnings"):            # the Claude writer was asked for but could not be used
+            written = {**written, "important": list(written.get("important") or []) + list(s["writer_warnings"])}
         return {"written": {**written, "text": as_text(written)}}
     return answer_writer
+
+
+CLAUDE_FELL_BACK = "The Claude answer-writer could not be used ({why}), so the local agents wrote this answer."
+
+
+def real_claude_writer(write, as_text=None):
+    """Claude writes the answer from the retrieved sources (claude_writer.write_with_claude). On success the local
+    draft/objection/citation steps are marked done, so Jallad goes on to RiskShield and delivery. On ANY failure
+    nothing is marked done: the local agents run as before, with a warning."""
+    def claude_writer(s):
+        try:
+            written = write(s)
+            if not isinstance(written, dict) or "short" not in written:
+                raise ValueError("no written answer")
+        except Exception as error:      # never the error's own text: it is ours, or only its kind
+            why = str(error) if type(error).__name__ == "ClaudeWriterError" else type(error).__name__
+            return {"claude_tried": True, "writer_warnings": [CLAUDE_FELL_BACK.format(why=why[:120])]}
+        text = as_text(written) if as_text else written.get("short", "")
+        return {"claude_tried": True, "written": {**written, "text": text},
+                "draft": {"status": "claude_writer", "claims": []}, "opposing_done": True, "citations_done": True,
+                "plain_answer": text}
+    return claude_writer
 
 
 def real_writer(write):
@@ -382,14 +416,19 @@ def real_writer(write):
 
 def build_graph(legal=None, case=None, understand=None, validate=None, analyse=None, check=None, write=None,
                 attack=None, assess=None, rewrite=None, as_text=None, lookup=None, repair=None,
-                checkpointer=None):
+                checkpointer=None, claude_write=None):
     """legal / case: dicts with 'search', 'grade', 'web'.
-    understand(case_file, past) -> additions to the case file; validate(case_file, legal_result) -> result."""
+    understand(case_file, past) -> additions to the case file; validate(case_file, legal_result) -> result.
+    claude_write(state) -> written answer: the optional Claude writer; None (the default) = never used."""
     g = StateGraph(State)
     g.add_node("jallad", make_jallad(
         understand or (lambda case_file, past: {"question": " ".join(case_file["facts"])}),
         validate or (lambda case_file, result: result),
-        lookup or (lambda case_file: None)))
+        lookup or (lambda case_file: None), use_claude=claude_write is not None))
+    # always present (Jallad's routes name it), but Jallad sends work to it only when claude_write is given
+    g.add_node("claude_writer", real_claude_writer(claude_write, as_text) if claude_write is not None
+               else (lambda s: {"claude_tried": True}))
+    g.add_edge("claude_writer", "jallad")
     g.add_node("legal_researcher", build_researcher("legal", LegalOutput, **(legal or {})))
     g.add_node("case_researcher", build_researcher("case", CaseOutput, **(case or {})))
     for fn in (new_turn, real_analysis(analyse, repair) if analyse else legal_analysis,

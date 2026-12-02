@@ -1,0 +1,3580 @@
+[
+ {
+  "id": "O01",
+  "q": "What is the punishment under section 420 IPC now?",
+  "seconds": 73,
+  "asked_back": [],
+  "understood": "What is the punishment under section 420 IPC now?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": false,
+  "case_shown": true,
+  "withheld": null,
+  "points": 3,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 420 [0.994]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 318 [0.676]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.966]",
+   "The Fugitive Economic Offenders Act, 2018 [0.859]",
+   "The Indian Penal Code, 1860, section 417 [0.763]",
+   "The Indian Penal Code, 1860, section 421 [0.762]"
+  ],
+  "case_hits": [
+   "STANDARD CHARTERED BANK AND ORS. ETC. v. DIRECTORATE OF ENFORCEMENT AND ORS. ETC. | 2005 INSC 259 | para 3 [0.996]",
+   "VIPIN SAHNI AND ANOTHER v. CENTRAL BUREAU OF INVESTIGATION | 2024 INSC 284 | para 9 [0.996]",
+   "MEHBOOB-UR-REHMAN (D) THR. LRS. v. SUDHA SEETHARAM & ANR | 2019 INSC 216 | para 15 [0.995]",
+   "MARIAM FASIHUDDIN & ANR. v. STATE BY ADUGODI POLICE STATION & ANR. | 2024 INSC 49 | para 10 [0.995]",
+   "YOGESH PREMJIBHAI SUVARIYA & ANR v. STATE OF GUJARAT & ANR | 2026 INSC 1079 | para 17 [0.995]"
+  ],
+  "law_points": [
+   {
+    "source": "The Indian Penal Code, 1860, section 420",
+    "summary": "Under section 420 IPC, the punishment for cheating and dishonestly inducing delivery of property is imprisonment of either description for a term which may extend to seven years and also liable to fine.",
+    "quote": "Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is signed or sealed, and which is capable of being converted into a valuable security, shall be punis"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "STANDARD CHARTERED BANK AND ORS. ETC. v. DIRECTORATE OF ENFORCEMENT AND ORS. ETC. (2005 INSC 259), paragraph 3",
+    "summary": "Judgment confirms that the punishment for cheating and dishonestly inducing delivery of property under section 420 IPC is imprisonment of either description for a term which may extend to seven years and also liable to fine.",
+    "quote": "for example under Section 420 of the Indian Penal Code, for cheating and dishonestly inducing delivery of property, the punishment prescribed is imprisonment of either description for a term which may extend to seven years and shall also be liable to fine",
+    "notes": [
+     "NOW: Section 420 of the Indian Penal Code, 1860 is now Section 318 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: close match).",
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "YOGESH PREMJIBHAI SUVARIYA & ANR v. STATE OF GUJARAT & ANR (2026 INSC 1079), paragraph 17",
+    "summary": "Judgment confirms that the punishment for cheating and dishonestly inducing delivery of property under section 420 IPC is imprisonment of either description for a term which may extend to seven years and also liable to fine.",
+    "quote": "Section 420 of IPC deals with cheating and dishonestly inducing delivery of property. It says that whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is",
+    "notes": [
+     "NOW: Section 420 of the Indian Penal Code, 1860 is now Section 318 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: close match).",
+     "This paragraph discusses the older codes. Check what the new law says."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L4",
+    "point": "Under section 318(4) of the Bharatiya Nagarik Suraksha Sanhita (BNSS), the punishment for cheating and dishonestly inducing delivery of property is imprisonment",
+    "why": "the source never mentions \"section\": the point links it to your question by itself"
+   },
+   {
+    "source": "L5",
+    "point": "Section 420 of the Indian Penal Code (IPC) is listed in the Schedule of the Fugitive Economic Offenders Act, 2018, indicating it remains a punishable offence un",
+    "why": "the section does not govern this situation: Section 420 IPC is listed but not directly answered."
+   }
+  ],
+  "written": "SHORT ANSWER\nSection 420 of the Indian Penal Code, 1860 is now Section 318 of the Bharatiya Nyaya Sanhita, 2023. A person who cheats and dishonestly induces delivery of property may get up to seven years in prison and also may have to pay a fine.\n\nDETAILS\n1. Cheating and Property Loss: Any person who cheats and dishonestly induces delivery of property may get up to seven years in prison and also may have to pay a fine.\n\nIMPORTANT\n- Part of this answer describes the old criminal law, replaced on 1 July 2024. It applies only to events before that date.\n- Old section numbers: Section 420 of the Indian Penal Code, 1860 is now Section 318 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: close match).\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "What is the punishment under section 420 IPC now? (cheating and dishonestly inducing delivery of property, offence of cheating and dishonesty, punishment for cheating) (Section 318 BNS)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Under section 318(4) of the Bharatiya Nyaya Sanhita (BNS), the punishment for cheating and dishonestly inducing delivery of property is imprisonment of either d",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Under section 318(4) of the Bharatiya Nagarik Suraksha Sanhita (BNSS), the punishment for cheating and dishonestly inducing delivery of property is imprisonment",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P2",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P2r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P3r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "UNSUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "NOT_RELEVANT"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    2.36
+   ],
+   [
+    "case_researcher",
+    5.11
+   ],
+   [
+    "legal_researcher",
+    0.65
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    9.7
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.76
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    14.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.65
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.79
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.53
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    9.98
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    7.11
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.89
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    4.36
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "99f9fcedd388",
+  "run": 1,
+  "model": {
+   "count": 40,
+   "failed": [],
+   "retries": 0,
+   "seconds": 66.8,
+   "prompt_tokens": 29548,
+   "output_tokens": 3390,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 2.34
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 19.88
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 14.53
+    },
+    "CITATION": {
+     "calls": 29,
+     "seconds": 27.42
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.89
+    },
+    "WRITER": {
+     "calls": 2,
+     "seconds": 1.8
+    }
+   }
+  },
+  "gpu_peak_mib": 11557,
+  "wall_seconds": 72.7,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "O02",
+  "q": "My wife has filed a 498A case against me and my parents. Will we be arrested?",
+  "seconds": 96,
+  "asked_back": [],
+  "understood": "My wife has filed a 498A case against me and my parents. Will we be arrested?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": false,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": false,
+  "withheld": null,
+  "points": 3,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 85 [0.581]"
+  ],
+  "case_hits": [
+   "RAJESH SHARMA & ORS. v. STATE OF U.P. & ANR. | 2017 INSC 683 | para 8 [0.895]",
+   "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR | 2026 INSC 784 | para 23 [0.865]",
+   "RUPALI DEVI v. STATE OF UTTAR PRADESH & ORS. | 2019 INSC 486 | para 15 [0.862]",
+   "KAHKASHAN KAUSAR @ SONAM & ORS. v. STATE OF BIHAR & ORS. | 2022 INSC 163 | para 13 [0.86]",
+   "DARA LAKSHMI NARAYANA & OTHERS v. STATE OF TELANGANA & ANOTHER | 2024 INSC 953 | para 28 [0.851]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 85",
+    "summary": "Under Section 85 of the Bharatiya Nyaya Sanhita, a husband or relative of the husband who subjects a woman to cruelty can be punished with imprisonment up to three years and a fine.",
+    "quote": "Husband or relative of husband of a woman subjecting her to cruelty.—Whoever, being the husband or the relative of the husband of a woman, subjects such woman to cruelty shall be punished with imprisonment for a term which may extend to three years and shall also be liable to fine."
+   }
+  ],
+  "case_points": [
+   {
+    "source": "DR. LOKESH B.H. & ORS v. STATE OF KARNATAKA & ANR (2026 INSC 784), paragraph 23",
+    "summary": "Under Section 498A, no person in a relationship in the nature of marriage accused of cruelty against a woman, including relatives, can be arrested without preliminary enquiries.",
+    "quote": "The safeguards against arrest and other factors as laid down in Arnesh Kumar supra shall be strictly applied and no person in a relationship in the nature of marriage having been accused of committing cruelty against a woman, being either the live-in partner “in the nature of marriage” or his relati",
+    "notes": [
+     "NOW: Section 498A of the Indian Penal Code, 1860 is now Section 85 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "DARA LAKSHMI NARAYANA & OTHERS v. STATE OF TELANGANA & ANOTHER (2024 INSC 953), paragraph 28",
+    "summary": "The court has cautioned against prosecuting the husband and his family under Section 498A unless there is a clear prima facie case against them.",
+    "quote": "This Court has, time and again, cautioned against prosecuting the husband and his family in the absence of a clear prima facie case against them.",
+    "notes": [
+     "NOW: Section 498A of the Indian Penal Code, 1860 is now Section 85 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C1",
+    "point": "Filing a 498A case may lead to uncalled for harassment and arrest, which can ruin the chances of settlement between the parties.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   },
+   {
+    "source": "C3",
+    "point": "The sufferings of a wife at the parental home due to acts of cruelty at the matrimonial home may amount to distinct offences committed at the parental home.",
+    "why": "it does not answer the question asked"
+   },
+   {
+    "source": "C4",
+    "point": "Cruelty under Section 498A includes conduct that may drive a woman to commit suicide, cause grave injury, or pose a danger to her life or harass her to meet unl",
+    "why": "it does not answer the question asked"
+   }
+  ],
+  "written": "SHORT ANSWER\nYou may be arrested only after preliminary enquiries. You may not be prosecuted unless there is a clear prima facie case against you.\n\nDETAILS\n1. Cruelty Against Women: A husband or relative of the husband who subjects a woman to cruelty may be punished with imprisonment up to three years and a fine.\n2. Marriage Cruelty Arrest Rule: No person in a marriage-like relationship accused of cruelty against a woman, including relatives, may be arrested without preliminary enquiries. The law applies to any person. Preliminary enquiries must be done before arrest.\n3. Prosecuting Husband and Family: The court may not prosecute the husband and his family under this law unless there is a clear prima facie case against them. A prima facie case means there is enough evidence to suggest guilt. The court must decide if the case is strong enough before taking action.\n\nIMPORTANT\n- Old section numbers: Section 498A of the Indian Penal Code, 1860 is now Section 85 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My wife has filed a 498A case against me and my parents. Will we be arrested? (legal consequences of 498A filing, prosecution for cruelty under 498A) (Section 85 BNS)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Filing a 498A case may lead to uncalled for harassment and arrest, which can ruin the chances of settlement between the parties.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The sufferings of a wife at the parental home due to acts of cruelty at the matrimonial home may amount to distinct offences committed at the parental home.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Cruelty under Section 498A includes conduct that may drive a woman to commit suicide, cause grave injury, or pose a danger to her life or harass her to meet unl",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [
+   {
+    "part": "Will we be arrested?",
+    "covered": true
+   },
+   {
+    "part": "My wife has filed a 498A case against me and my parents.",
+    "covered": true
+   }
+  ],
+  "parts": [
+   "Will we be arrested?",
+   "My wife has filed a 498A case against me and my parents."
+  ],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P2",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P2r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   },
+   {
+    "id": "P4rr",
+    "status": "NOT_RELEVANT"
+   },
+   {
+    "id": "P5rr",
+    "status": "NOT_RELEVANT"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    2.96
+   ],
+   [
+    "case_researcher",
+    3.81
+   ],
+   [
+    "legal_researcher",
+    0.64
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.25
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.66
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    13.61
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.58
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    8.39
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    9.27
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.28
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.67
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    16.58
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    1.13
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    18.93
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "61820a3c6fb7",
+  "run": 1,
+  "model": {
+   "count": 55,
+   "failed": [],
+   "retries": 0,
+   "seconds": 91.3,
+   "prompt_tokens": 28524,
+   "output_tokens": 3911,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 2.96
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 16.11
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 12.72
+    },
+    "CITATION": {
+     "calls": 40,
+     "seconds": 52.39
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 1.13
+    },
+    "WRITER": {
+     "calls": 5,
+     "seconds": 5.95
+    }
+   }
+  },
+  "gpu_peak_mib": 11606,
+  "wall_seconds": 95.8,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "O03",
+  "q": "Which section of the BNS replaced IPC 302?",
+  "seconds": 76,
+  "asked_back": [],
+  "understood": "Which section of the BNS replaced IPC 302?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": true,
+  "withheld": null,
+  "points": 4,
+  "law_hits": [
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.701]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.939]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.809]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 102 [0.807]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 105 [0.8]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.693]"
+  ],
+  "case_hits": [
+   "STATE OF RAJASTHAN v. RAM KAILASH ALIAS RAM VILAS | 2016 INSC 100 | para 3 [0.977]",
+   "X v. STATE OF BIHAR & ANR | 2026 INSC 728 | para 31 [0.971]",
+   "RAVI KAPUR v. STATE OF RAJASTHAN | 2012 INSC 333 | para 16 [0.961]",
+   "G H KHOKAN @ KHOKHAN VISHWAS v. STATE OF CHHATTISGARH | 2021 INSC 79 | para 7 [0.95]",
+   "CHUNNI BAI v. STATE OF CHHATTISGARH | 2025 INSC 577 | para 21 [0.94]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 103",
+    "summary": "Section 103 of the Bharatiya Nyaya Sanhita, 2023, punishes murder with death or imprisonment for life and a fine.",
+    "quote": "Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine."
+   },
+   {
+    "source": "The Bharatiya Nyaya Sanhita, 2023, section 105",
+    "summary": "Section 105 of the Bharatiya Nyaya Sanhita, 2023, punishes culpable homicide not amounting to murder with imprisonment for life or up to ten years and a fine, if the act causing death is done with the intention of causing death or such bodily injury as is likely to cause death.",
+    "quote": "Whoever commits culpable homicide not amounting to murder, shall be punished with imprisonment for life, or imprisonment of either description for a term which shall not be less than five years but which may extend to ten years, and shall also be liable to fine, if the act by which the death is caus"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "X v. STATE OF BIHAR & ANR (2026 INSC 728), paragraph 31",
+    "summary": "Judgment refers to Section 103(1) of the Bharatiya Nyaya Sanhita, 2023, as the equivalent of IPC Section 302.",
+    "quote": "Section 302 of the IPC, now, Section 103(1) of the Bharatiya Nyaya Sanhita, 2023, which prescribes punishment of “death or imprisonment for life”, could be said to be an offence falling within the expression “where the maximum imprisonment being more than seven years but no minimum imprisonment has ",
+    "notes": [
+     "NOW: Section 302 of the Indian Penal Code, 1860 is now Section 103 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says."
+    ]
+   },
+   {
+    "source": "X v. STATE OF BIHAR & ANR (2026 INSC 728), paragraph 31",
+    "summary": "Judgment refers to Section 103(1) of the Bharatiya Nyaya Sanhita, 2023, as the equivalent of IPC Section 302.",
+    "quote": "Section 302 of the IPC, now, Section 103(1) of the Bharatiya Nyaya Sanhita, 2023, which prescribes punishment of “death or imprisonment for life”, could be said to be an offence falling within the expression “where the maximum imprisonment being more than seven years but no minimum imprisonment has ",
+    "notes": [
+     "NOW: Section 302 of the Indian Penal Code, 1860 is now Section 103 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L6",
+    "point": "Section 103(1) of the Bharatiya Nyaya Sanhita, 2023, defines murder and prescribes the punishment of death or imprisonment for life and a fine.",
+    "why": "the source never mentions \"section\": the point links it to your question by itself"
+   },
+   {
+    "source": "L6",
+    "point": "Section 105 of the Bharatiya Nyaya Sanhita, 2023, defines culpable homicide not amounting to murder when the act causing death is done with the intention of cau",
+    "why": "the source never mentions \"section\": the point links it to your question by itself"
+   }
+  ],
+  "written": "SHORT ANSWER\nSection 302 of the Indian Penal Code, 1860 is now Section 103 of the Bharatiya Nyaya Sanhita, 2023. Any person who causes death with the intention of causing death or serious injury likely to cause death may be imprisoned for life or up to ten years and may also be fined. The punishment applies if the act causing death is done with such intention. The court may choose between imprisonment or a fine.\n\nDETAILS\n1. Punishment for murder: A particular legal provision, punishes murder with death or imprisonment for life and a fine.\n\nIMPORTANT\n- Old section numbers: Section 302 of the Indian Penal Code, 1860 is now Section 103 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Which section of the BNS replaced IPC 302? (culpable homicide not amounting to murder, offence of causing death) (Section 103 BNS)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Section 105 of the Bharatiya Nyaya Sanhita, 2023, defines culpable homicide not amounting to murder when the act causing death is done with the intention of cau",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P3r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "UNSUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "UNSUPPORTED"
+   }
+  ],
+  "short_from": "best point",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.65
+   ],
+   [
+    "case_researcher",
+    4.3
+   ],
+   [
+    "legal_researcher",
+    0.79
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.92
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.04
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    7.5
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.42
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.74
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    19.75
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.96
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.31
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    7.68
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    1.16
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    9.88
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "ca82d8dd4737",
+  "run": 1,
+  "model": {
+   "count": 43,
+   "failed": [],
+   "retries": 0,
+   "seconds": 71.0,
+   "prompt_tokens": 25812,
+   "output_tokens": 3430,
+   "load_seconds": 0.3,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.65
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 18.3
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 5.09
+    },
+    "CITATION": {
+     "calls": 26,
+     "seconds": 36.69
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 1.16
+    },
+    "WRITER": {
+     "calls": 8,
+     "seconds": 8.12
+    }
+   }
+  },
+  "gpu_peak_mib": 11562,
+  "wall_seconds": 76.1,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "O04",
+  "q": "Can I apply for anticipatory bail under section 438 CrPC?",
+  "seconds": 94,
+  "asked_back": [],
+  "understood": "Can I apply for anticipatory bail under section 438 CrPC?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "key_loose": true,
+  "law_shown": false,
+  "case_shown": false,
+  "withheld": null,
+  "points": 3,
+  "law_hits": [
+   "The Code of Criminal Procedure, 1973, section 438 [0.994]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 482 [0.985]",
+   "The Code of Criminal Procedure, 1973 [0.404]",
+   "The Code of Criminal Procedure, 1973, section 439 [0.404]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 483 [0.354]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 478 [0.182]"
+  ],
+  "case_hits": [
+   "VIJAY MADANLAL CHOUDHARY & ORS. v. UNION OF INDIA & ORS. | 2022 INSC 757 | para 14 [0.997]",
+   "SUSHILA AGGARWAL AND OTHERS v. STATE (NCT OF DELHI) AND ANOTHER | 2020 INSC 106 | para 78 [0.994]",
+   "GURBAKSH SINGH SIBBIA ETC . v. STATE OF PUNJAB | 1980 INSC 68 | para 2 [0.958]",
+   "DHANRAJ ASWANI v. AMAR S. MULCHANDANI & ANR. | 2024 INSC 669 | para 60 [0.999]",
+   "PRIYA INDORIA v. STATE OF KARNATAKA AND ORS. ETC. | 2023 INSC 1008 | para 9 [0.998]"
+  ],
+  "law_points": [
+   {
+    "source": "The Code of Criminal Procedure, 1973, section 438",
+    "summary": "Under section 438 CrPC, a person who has reason to believe they may be arrested on an accusation of having committed a non-bailable offence may apply to the High Court or the Court of Session for a direction to be released on bail if arrested.",
+    "quote": "When any person has reason to believe that he may be arrested on an accusation of having committed a non-bailable offence, he may apply to the High Court or the Court of Session for a direction under this section ; and that Court may, if it thinks fit, direct that in the event of such arrest, he sha"
+   },
+   {
+    "source": "The Code of Criminal Procedure, 1973, section 438",
+    "summary": "The High Court or the Court of Session may include conditions in the direction under section 438 CrPC, such as availability for police interrogation, not making inducements to witnesses, not leaving India without permission, and other conditions as per section 437.",
+    "quote": "When the High Court or the Court of Session makes a direction under sub-section (1), it may include such conditions in such directions in the light of the facts of the particular case, as it may think fit, including-"
+   },
+   {
+    "source": "The Code of Criminal Procedure, 1973, section 438",
+    "summary": "If a person is arrested without a warrant on an accusation of a non-bailable offence and is prepared to give bail, they shall be released on bail under section 438 CrPC.",
+    "quote": "If such person is thereafter arrested without warrant by an officer in charge of a police station on such accusation, and is prepared either at the time of arrest or at any time while in the custody of such officer to give bail, be shall be released on bail"
+   }
+  ],
+  "case_points": [],
+  "rejected": [],
+  "written": "SHORT ANSWER\nThe High Court or the Court of Session may include conditions in their directions. These conditions can include being available for police interrogation, not making inducements to witnesses, not leaving India without permission, and other conditions as allowed by the law.\n\nDETAILS\n1. When any person has reason to believe that he may be arrested on an accusation of having committed a non-bailable offence, he may apply to the High Court or the Court of Session for a direction under this rule ; and that Court may, if it thinks fit, direct that in the event of such arrest, he shall be released on bail.\n2. Bail for Non-Bailable Offences: A person arrested without a warrant for a non-bailable offence may be released on bail if they are prepared to give bail. The release on bail is under this law. The law applies to anyone arrested in this situation.\n\nIMPORTANT\n- Part of this answer describes the old criminal law, replaced on 1 July 2024. It applies only to events before that date.\n- Old section numbers: Section 438 of the Code of Criminal Procedure, 1973 is now Section 482 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (CrPC–BNSS comparison table: near-identical match).\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can I apply for anticipatory bail under section 438 CrPC? (direction for grant of bail to person apprehending arrest, application for anticipatory bail, conditions for anticipatory bail, grant of anticipatory bail) (Section 482 BNSS)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Under section 482 of the BNSS, a person who has reason to believe they may be arrested on an accusation of having committed a non-bailable offence may apply to ",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The High Court or the Court of Session may include conditions in the direction under section 482 BNSS, such as availability for police interrogation, not making",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If a person is arrested without a warrant on an accusation of a non-bailable offence and is prepared to give bail, they shall be released on bail under section ",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P4",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P4r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6rr",
+    "status": "SUPPORTED"
+   }
+  ],
+  "short_from": "best point",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    2.41
+   ],
+   [
+    "case_researcher",
+    4.65
+   ],
+   [
+    "legal_researcher",
+    0.93
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    9.38
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.31
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    11.58
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.57
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.65
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.45
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.73
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.59
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.43
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    7.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    25.27
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "09888fbcaeba",
+  "run": 1,
+  "model": {
+   "count": 50,
+   "failed": [],
+   "retries": 0,
+   "seconds": 88.5,
+   "prompt_tokens": 39079,
+   "output_tokens": 4258,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 2.41
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 25.68
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 5.54
+    },
+    "CITATION": {
+     "calls": 30,
+     "seconds": 28.95
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 7.18
+    },
+    "WRITER": {
+     "calls": 11,
+     "seconds": 18.77
+    }
+   }
+  },
+  "gpu_peak_mib": 11580,
+  "wall_seconds": 94.1,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "O05",
+  "q": "Is a section 65B certificate still needed to use WhatsApp chats as evidence?",
+  "seconds": 93,
+  "asked_back": [],
+  "understood": "Is a section 65B certificate still needed to use WhatsApp chats as evidence?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": true,
+  "case_shown": false,
+  "withheld": null,
+  "points": 4,
+  "law_hits": [
+   "The Bharatiya Sakshya Adhiniyam, 2023, section 63 [0.872]",
+   "The Bharatiya Sakshya Adhiniyam, 2023, section 61 [0.744]",
+   "The Bharatiya Sakshya Adhiniyam, 2023, section 62 [0.306]",
+   "The Bharatiya Sakshya Adhiniyam, 2023 [0.263]",
+   "The Bharatiya Sakshya Adhiniyam, 2023 [0.21]"
+  ],
+  "case_hits": [
+   "ARJUN PANDITRAO KHOTKAR v. KAILASH KUSHANRAO GORANTYAL AND ORS. | 2020 INSC 453 | para 23 [0.939]",
+   "ANVAR P.V. v. P.K. BASHEER AND ORS. | 2014 INSC 645 | para 13 [0.838]",
+   "SHAFHI MOHAMMAD v. THE STATE OF HIMACHAL PRADESH | 2018 INSC 75 | para 11 [0.986]",
+   "POORANMAL v. THE STATE OF RAJASTHAN & ANR | 2026 INSC 217 | para 51 [0.98]",
+   "STATE OF KARNATAKA v. T. NASEER @ NASIR @ THANDIANTAVIDA NASEER @ UMARHAZI @ HAZI & ORS. | 2023 INSC 988 | para 8 [0.98]"
+  ],
+  "law_points": [
+   {
+    "source": "The Bharatiya Sakshya Adhiniyam, 2023, section 63",
+    "summary": "Under section 63(4)(a) of the Bharatiya Sakshya Adhiniyam, 2023, a certificate must identify the electronic record and describe how it was produced when submitting it as evidence.",
+    "quote": "In any proceeding where it is desired to give a statement in evidence by virtue of this section, a certificate doing any of the following things shall be submitted along with the electronic record at each instance where it is being submitted for admission, namely:— (a) identifying the electronic rec"
+   },
+   {
+    "source": "The Bharatiya Sakshya Adhiniyam, 2023, section 63",
+    "summary": "Under section 63(4)(a) of the Bharatiya Sakshya Adhiniyam, 2023, a certificate must identify the electronic record containing the statement and describe the manner in which it was produced.",
+    "quote": "In any proceeding where it is desired to give a statement in evidence by virtue of this section, a certificate doing any of the following things shall be submitted along with the electronic record at each instance where it is being submitted for admission, namely:— (a) identifying the electronic rec"
+   },
+   {
+    "source": "The Bharatiya Sakshya Adhiniyam, 2023, section 63",
+    "summary": "Under section 63(4)(b) of the Bharatiya Sakshya Adhiniyam, 2023, a certificate must give such particulars of any device involved in the production of that electronic record as may be appropriate for the purpose of showing that the electronic record was produced by a computer or a communication device.",
+    "quote": "In any proceeding where it is desired to give a statement in evidence by virtue of this section, a certificate doing any of the following things shall be submitted along with the electronic record at each instance where it is being submitted for admission, namely:— (a) identifying the electronic rec"
+   },
+   {
+    "source": "The Bharatiya Sakshya Adhiniyam, 2023, section 63",
+    "summary": "Under section 63(4)(b) of the Bharatiya Sakshya Adhiniyam, 2023, a certificate must give particulars of any device involved in the production of the electronic record to show that it was produced by a computer or communication device referred to in clauses (a) to (e) of sub-section (3).",
+    "quote": "In any proceeding where it is desired to give a statement in evidence by virtue of this section, a certificate doing any of the following things shall be submitted along with the electronic record at each instance where it is being submitted for admission, namely:— (a) identifying the electronic rec"
+   }
+  ],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "Under section 63(4)(c) of the Bharatiya Sakshya Adhiniyam, 2023, a certificate must deal with any of the matters to which the conditions mentioned in sub-sectio",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "L1",
+    "point": "Under section 63(4)(d) of the Bharatiya Sakshya Adhiniyam, 2023, a certificate must deal with any of the matters to which the conditions mentioned in sub-sectio",
+    "why": "the quote is not in the source word for word"
+   }
+  ],
+  "written": "SHORT ANSWER\nAnyone submitting an electronic record as evidence must include a certificate that identifies the record and explains how it was created. The certificate must describe the process used to produce the record. This rule applies when the record is used in legal proceedings.\n\nDETAILS\n1. Certificate Requirements: Under this law, any person must provide a certificate that identifies the electronic record containing the statement. The certificate must also describe how the record was produced. This rule applies when the statement is made in an electronic record.\n2. Electronic Record Certificates: Under this law, a certificate must include details about any device used to create an electronic record. The details should be enough to show the record was made by a computer or communication device. The certificate must explain how the device was used to make the record.\n\nIMPORTANT\n- I do not have information on one of the laws you mentioned.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Is a section 65B certificate still needed to use WhatsApp chats as evidence? (admissibility of electronic records, certification of electronic records, evidence in digital form) (Section 63 BSA)",
+  "laws_set_aside": [],
+  "objected": [],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "a law that was asked about is not in the library",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P2",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P2r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P3r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "INCORRECT_QUOTATION"
+   },
+   {
+    "id": "P6rr",
+    "status": "INCORRECT_QUOTATION"
+   }
+  ],
+  "short_from": "best point",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    8.42
+   ],
+   [
+    "case_researcher",
+    4.38
+   ],
+   [
+    "legal_researcher",
+    0.94
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    13.4
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.4
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.28
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    8.95
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    9.28
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    9.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.95
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.81
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    22.33
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "814012ad5ad7",
+  "run": 1,
+  "model": {
+   "count": 41,
+   "failed": [],
+   "retries": 0,
+   "seconds": 87.2,
+   "prompt_tokens": 35932,
+   "output_tokens": 4633,
+   "load_seconds": 0.2,
+   "peak_concurrent": 1,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 8.42
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 31.97
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 6.21
+    },
+    "CITATION": {
+     "calls": 23,
+     "seconds": 28.26
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.81
+    },
+    "WRITER": {
+     "calls": 9,
+     "seconds": 11.49
+    }
+   }
+  },
+  "gpu_peak_mib": 11550,
+  "wall_seconds": 92.6,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "O06",
+  "q": "My wife is claiming maintenance from me under section 125 CrPC. Do I have to pay?",
+  "seconds": 87,
+  "asked_back": [],
+  "understood": "My wife is claiming maintenance from me under section 125 CrPC. Do I have to pay?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": false,
+  "case_shown": true,
+  "withheld": null,
+  "points": 3,
+  "law_hits": [
+   "The Code of Criminal Procedure, 1973, section 125 [0.938]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 144 [0.959]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 145 [0.912]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 146 [0.903]",
+   "The Code of Criminal Procedure, 1973, section 126 [0.897]",
+   "The Code of Criminal Procedure, 1973 [0.769]"
+  ],
+  "case_hits": [
+   "RAJNESH v. NEHA & ANR. | 2020 INSC 631 | para None [0.988]",
+   "DANIAL LATIFI AND ANR. v. UNION OF INDIA | 2001 INSC 468 | para 10 [0.921]",
+   "MOHD. AHMED KHAN v. SHAH BANO BEGUM AND ORS. | 1985 INSC 97 | para None [0.839]",
+   "SHAMIMA FAROOQUI v. SHAHID KHAN | 2015 INSC 283 | para 15 [0.975]",
+   "MOHD. ABDUL SAMAD v. THE STATE OF TELANGANA & ANR. | 2024 INSC 506 | para 40 [0.968]"
+  ],
+  "law_points": [
+   {
+    "source": "The Code of Criminal Procedure, 1973, section 125",
+    "summary": "Under section 125 CrPC, a husband is required to pay maintenance to his wife if he has sufficient means and neglects or refuses to maintain her, who is unable to maintain herself.",
+    "quote": "If any person having sufficient means neglects or refuses to maintain- (a) his wife, unable to maintain herself, or (b) his legitimate or illegitimate minor child, whether married or not, unable to maintain itself, or ----------------------------------------------------------------------- 1 Subs. by"
+   },
+   {
+    "source": "The Code of Criminal Procedure, 1973, section 125",
+    "summary": "A wife is not entitled to maintenance under section 125 CrPC if she is living in adultery, refuses to live with her husband without sufficient reason, or if they are living separately by mutual consent.",
+    "quote": "No Wife shall be entitled to receive an allowance from her husband under this section if she is living in adultery, or if, without any sufficient reason, she refuses to live with her husband, or if they are living separately by mutual consent."
+   }
+  ],
+  "case_points": [
+   {
+    "source": "MOHD. ABDUL SAMAD v. THE STATE OF TELANGANA & ANR. (2024 INSC 506), paragraph 40",
+    "summary": "Under section 125 CrPC, there is no upper limit fixed for payment of maintenance to a divorced wife, making it a more beneficial provision compared to the Muslim Women (Protection of Rights on Divorce) Act 1986.",
+    "quote": "By way of this omission, there is no upper limit fixed for payment of maintenance under the said provision. Therefore, Section 125 of the CrPC is a more beneficial provision as compared to the provisions of the 1986 Act vis-à-vis a Muslim divorced woman in the context of the obligations of a former ",
+    "notes": [
+     "NOW: Section 125 of the Code of Criminal Procedure, 1973 is now Section 144 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (CrPC–BNSS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C4",
+    "point": "The amount of maintenance under section 125 CrPC is determined based on the status of the parties, their respective needs, the husband's capacity to pay, and th",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nYou may have to pay maintenance if you can afford to and refuse to support your wife, but she may not get maintenance if she is in an adulterous relationship, refuses to live with you without good reason, or agrees to live separately.\n\nDETAILS\n1. Maintenance for Wife: Under this law, a husband must pay maintenance to his wife if he can afford to and refuses or neglects to support her. The wife must be unable to support herself. The husband may be ordered to pay maintenance.\n2. Maintenance for Wives: A wife may not get maintenance under this law if she is in an adulterous relationship. A wife may not get maintenance if she refuses to live with her husband without good reason. A wife may not get maintenance if she and her husband agree to live separately.\n\nIMPORTANT\n- Part of this answer describes the old criminal law, replaced on 1 July 2024. It applies only to events before that date.\n- Old section numbers: Section 125 of the Code of Criminal Procedure, 1973 is now Section 144 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (CrPC–BNSS comparison table: near-identical match).\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My wife is claiming maintenance from me under section 125 CrPC. Do I have to pay? (order for maintenance of wives, children and parents, maintenance of wife, maintenance under section 125 crpc, obligation to pay maintenance) (Section 144 BNSS)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Under section 144 BNSS, a husband is required to pay maintenance to his wife if he has sufficient means and neglects or refuses to maintain her, who is unable t",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Under section 144 BNSS, a wife is not entitled to maintenance if she is living in adultery, refuses to live with her husband without sufficient reason, or if th",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P3",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P3r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    2.0
+   ],
+   [
+    "case_researcher",
+    4.19
+   ],
+   [
+    "legal_researcher",
+    0.69
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    16.38
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    3.14
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    18.68
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.97
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.08
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.61
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.83
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.83
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.41
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.87
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    10.32
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "a87f0917be48",
+  "run": 1,
+  "model": {
+   "count": 44,
+   "failed": [],
+   "retries": 0,
+   "seconds": 82.1,
+   "prompt_tokens": 43214,
+   "output_tokens": 4171,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 2.0
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 31.18
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 7.05
+    },
+    "CITATION": {
+     "calls": 30,
+     "seconds": 36.03
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.87
+    },
+    "WRITER": {
+     "calls": 5,
+     "seconds": 4.99
+    }
+   }
+  },
+  "gpu_peak_mib": 11550,
+  "wall_seconds": 87.0,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "O07",
+  "q": "The police refused to register my FIR under section 154 CrPC. What can I do?",
+  "seconds": 85,
+  "asked_back": [],
+  "understood": "The police refused to register my FIR under section 154 CrPC. What can I do?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": false,
+  "case_shown": true,
+  "withheld": null,
+  "points": 2,
+  "law_hits": [
+   "The Code of Criminal Procedure, 1973, section 154 [0.992]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 173 [0.94]",
+   "The Code of Criminal Procedure, 1973, section 155 [0.87]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 175 [0.845]",
+   "The Code of Criminal Procedure, 1973, section 173 [0.807]"
+  ],
+  "case_hits": [
+   "LALITA KUMARI v. GOVT. OF U.P. AND ORS. | 2013 INSC 748 | para 5 [0.964]",
+   "ANURAG BHATNAGAR & ANR. v. STATE (NCT OF DELHI) & ANR. | 2025 INSC 895 | para 22 [0.997]",
+   "SUJAL VISHWAS ATTAVAR & ANR. v. THE STATE OF MAHARASHTRA & ORS. | 2026 INSC 442 | para 8 [0.996]",
+   "XXX v. STATE OF KERALA & ORS | 2026 INSC 88 | para 11 [0.996]",
+   "RAMESH KUMARI v. STATE (N.C.T. OF DELHI) AND ORS. | 2006 INSC 98 | para 2 [0.995]"
+  ],
+  "law_points": [],
+  "case_points": [
+   {
+    "source": "LALITA KUMARI v. GOVT. OF U.P. AND ORS. (2013 INSC 748), paragraph 5",
+    "summary": "The police officer cannot refuse to register an FIR on the grounds that the information is not credible or relevant. The police officer must register the case on the basis of the information disclosing a cognizable offence.",
+    "quote": "The mandate of Section 154 of the Code is that at the stage of registration of a crime or a case on the basis of the information disclosing a cognizable offence, the police officer concerned cannot embark upon an inquiry as to whether the information, laid by the informant is reliable and genuine or",
+    "notes": [
+     "LATER JUDGMENTS: Lalita Kumari v. Government of Uttar Pradesh (2013): Partly changed by statute: BNSS 2023 section 173(3) (from 01-07-2024) allows a 14-day preliminary enquiry for offences punishable with 3 years or more but less than 7 years; section 154 CrPC is now BNSS section 173.",
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "ANURAG BHATNAGAR & ANR. v. STATE (NCT OF DELHI) & ANR. (2025 INSC 895), paragraph 22",
+    "summary": "If the police refuse to record an FIR, the informant should approach the Superintendent of Police. If the Superintendent of Police also refuses, the informant can move the Magistrate to register the FIR.",
+    "quote": "A plain and simple reading of Section 154 CrPC as a whole makes it imperative upon the informant to first approach the officer-incharge of the police station for the purposes of lodging an FIR in respect of a cognizable offence and where the Police refuses to record such information, the remedy is t",
+    "notes": [
+     "NOW: Section 154 of the Code of Criminal Procedure, 1973 is now Section 173 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (CrPC–BNSS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "C3",
+    "point": "If the police refuse to register an FIR under section 173(1) BNSS, the person can approach the Superintendent of Police under section 173(4) BNSS. If the Superi",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe police must register an FIR if it shows a cognizable offence. If they refuse, approach the Superintendent of Police, and if they also refuse, move the Magistrate to register the FIR.\n\nDETAILS\n1. FIR Registration Rule: A police officer must register an FIR if the information shows a cognizable offence. The officer cannot refuse to register it just because the information seems untrue or not important. The officer must record the case based on the information given.\n2. FIR Registration Process: If police refuse to record an FIR, the informant should approach the Superintendent of Police. If the Superintendent of Police also refuses, the informant can move the Magistrate to register the FIR.\n\nIMPORTANT\n- Old section numbers: Section 154 of the Code of Criminal Procedure, 1973 is now Section 173 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (CrPC–BNSS comparison table: near-identical match).\n- A judgment used here was later overruled or changed: Lalita Kumari v. Government of Uttar Pradesh (2013): Partly changed by statute: BNSS 2023 section 173(3) (from 01-07-2024) allows a 14-day preliminary enquiry for offences punishable with 3 years or more but less than 7 years; section 154 CrPC is now BNSS section 173. Check it before relying on it.\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "The police refused to register my FIR under section 154 CrPC. What can I do? (information relating to a cognizable offence given to officer in charge of a police station, complaint not registered, refusal to register FIR, registration of FIR) (Section 173 BNSS)",
+  "laws_set_aside": [
+   "The National Investigation Agency Act, 2008, s. 6: Jallad judged it off-subject: The section does not address FIR registration or refusal under CrPC."
+  ],
+  "objected": [
+   {
+    "point": "If the police refuse to record an information under section 173 BNSS, the aggrieved person can send the substance of such information by post to the Superintend",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "If the police refuse to register an FIR under section 173(1) BNSS, the person can approach the Superintendent of Police under section 173(4) BNSS. If the Superi",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 1,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P2",
+    "stage": "Counterpoint",
+    "outcome": "removed",
+    "new_id": null
+   },
+   {
+    "id": "P3",
+    "stage": "Counterpoint",
+    "outcome": "removed",
+    "new_id": null
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P1r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P1rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.63
+   ],
+   [
+    "case_researcher",
+    3.7
+   ],
+   [
+    "legal_researcher",
+    0.84
+   ],
+   [
+    "jallad",
+    6.03
+   ],
+   [
+    "legal_analysis",
+    15.67
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.89
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    20.93
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.36
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.21
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.5
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.14
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    5.89
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    1.03
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    6.93
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "330e42287af6",
+  "run": 1,
+  "model": {
+   "count": 39,
+   "failed": [],
+   "retries": 0,
+   "seconds": 80.4,
+   "prompt_tokens": 33579,
+   "output_tokens": 3950,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 3,
+     "seconds": 7.65
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 28.76
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 5.71
+    },
+    "CITATION": {
+     "calls": 26,
+     "seconds": 34.17
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 1.02
+    },
+    "WRITER": {
+     "calls": 3,
+     "seconds": 3.01
+    }
+   }
+  },
+  "gpu_peak_mib": 11552,
+  "wall_seconds": 85.4,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "O08",
+  "q": "What is the punishment for dowry death under section 304B IPC?",
+  "seconds": 69,
+  "asked_back": [],
+  "understood": "What is the punishment for dowry death under section 304B IPC?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": false,
+  "case_shown": true,
+  "withheld": null,
+  "points": 4,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 304B [0.997]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 80 [0.991]",
+   "The Indian Penal Code, 1860, section 304 [0.772]",
+   "The Indian Penal Code, 1860, section 304A [0.702]",
+   "The Dowry Prohibition Act, 1961, section 4 [0.601]",
+   "The Bharatiya Sakshya Adhiniyam, 2023, section 118 [0.462]"
+  ],
+  "case_hits": [
+   "SATBIR SINGH & ANOTHER v. STATE OF HARYANA | 2021 INSC 301 | para 8 [0.998]",
+   "GURMEET SINGH v. STATE OF PUNJAB | 2021 INSC 299 | para 3 [0.999]",
+   "G H GIRISH SINGH v. THE STATE OF UTTARAKHAND | 2019 INSC 796 | para 31 [0.998]",
+   "MANOHAR LAL v. STATE OF HARYANA | 2014 INSC 439 | para 12 [0.998]",
+   "PARVATI DEVI v. THE STATE OF BIHAR NOW STATE OF JHARKHAND & ORS. | 2021 INSC 911 | para 12 [0.998]"
+  ],
+  "law_points": [
+   {
+    "source": "The Indian Penal Code, 1860, section 304B",
+    "summary": "Under section 304B IPC, the punishment for dowry death is imprisonment for a term of not less than seven years, which may extend to imprisonment for life.",
+    "quote": "Whoever commits dowry death shall be punished with imprisonment for a term which shall not be less than seven years but which may extend to imprisonment for life."
+   },
+   {
+    "source": "The Indian Penal Code, 1860, section 304B",
+    "summary": "Dowry death is defined as the death of a woman caused by burns, bodily injury, or occurring otherwise than under normal circumstances within seven years of her marriage, if she was subjected to cruelty or harassment by her husband or his relative for or in connection with dowry demands.",
+    "quote": "Where the death of a woman is caused by any burns or bodily injury or occurs otherwise than under normal circumstances within seven years of her marriage and it is shown that soon before her death she was subjected to cruelty or harassment by her husband or any relative of her husband for, or in con"
+   }
+  ],
+  "case_points": [
+   {
+    "source": "SATBIR SINGH & ANOTHER v. STATE OF HARYANA (2021 INSC 301), paragraph 8",
+    "summary": "Judgment confirms that dowry death is defined as the death of a woman caused by burns, bodily injury, or occurring otherwise than under normal circumstances within seven years of her marriage, if she was subjected to cruelty or harassment by her husband or his relative for or in connection with dowry demands.",
+    "quote": "Section 304-B IPC, which defines, and provides the punishment for dowry demand, reads as under: “304-B. Dowry death. —(1) Where the death of a woman is caused by any burns or bodily injury or occurs otherwise than under normal circumstances within seven years of her marriage and it is shown that soo",
+    "notes": [
+     "NOW: Section 304B of the Indian Penal Code, 1860 is now Section 80 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "This may not fit your situation exactly: the relevance check was unsure.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "MANOHAR LAL v. STATE OF HARYANA (2014 INSC 439), paragraph 12",
+    "summary": "Judgment confirms that the punishment for dowry death under section 304B IPC is imprisonment for a term of not less than seven years, which may extend to imprisonment for life.",
+    "quote": "punishment for the offence of dowry death under Section 304- B is imprisonment of not less than 7 years, which may extend to imprisonment for life.",
+    "notes": [
+     "NOW: Section 304B of the Indian Penal Code, 1860 is now Section 80 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says.",
+     "Paragraph number may be coarse; check the page."
+    ]
+   }
+  ],
+  "rejected": [],
+  "written": "SHORT ANSWER\nIf a woman dies due to dowry demands, the offender must be imprisoned for at least seven years; the court may also sentence them to life imprisonment. A woman's death from burns, injury, or unusual circumstances within seven years of marriage is considered dowry death if she faced cruelty or harassment over dowry.\n\nDETAILS\n1. Dowry Death Punishment: If someone causes a woman's death due to dowry demands, they must be imprisoned for at least seven years. The court may also sentence them to life imprisonment. This rule applies to any person.\n2. Dowry Death Definition: A woman's death from burns, injury, or unusual circumstances within seven years of marriage is considered dowry death. This applies if she faced cruelty or harassment from her husband or his relatives over dowry. The death must happen within seven years of marriage.\n\nIMPORTANT\n- Part of this answer describes the old criminal law, replaced on 1 July 2024. It applies only to events before that date.\n- Old section numbers: Section 304B of the Indian Penal Code, 1860 is now Section 80 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "What is the punishment for dowry death under section 304B IPC? (dowry death and punishment, section 304b ipc punishment) (Section 80 BNS)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Under section 80 of the Bharatiya Nyaya Sanhita, the punishment for dowry death is imprisonment for a term which shall not be less than seven years but which ma",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Dowry death is defined under section 80 of the Bharatiya Nyaya Sanhita as the death of a woman caused by burns, bodily injury, or occurring otherwise than under",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about violence or a threat",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P2",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P4",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P2r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6",
+    "status": "SUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.01
+   ],
+   [
+    "jallad",
+    1.92
+   ],
+   [
+    "case_researcher",
+    3.83
+   ],
+   [
+    "legal_researcher",
+    0.7
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    10.28
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.23
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    14.08
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.42
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.2
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    2.22
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.03
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    13.86
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    1.06
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    6.93
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "798d425f3f0b",
+  "run": 1,
+  "model": {
+   "count": 38,
+   "failed": [],
+   "retries": 0,
+   "seconds": 64.4,
+   "prompt_tokens": 25565,
+   "output_tokens": 3247,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.92
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 19.73
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 4.6
+    },
+    "CITATION": {
+     "calls": 26,
+     "seconds": 33.78
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 1.06
+    },
+    "WRITER": {
+     "calls": 3,
+     "seconds": 3.29
+    }
+   }
+  },
+  "gpu_peak_mib": 11552,
+  "wall_seconds": 68.9,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "O09",
+  "q": "My brother is charged under section 302/34 IPC. What does that mean now?",
+  "seconds": 68,
+  "asked_back": [],
+  "understood": "My brother is charged under section 302/34 IPC. What does that mean now?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023"
+  ],
+  "key": true,
+  "key_loose": true,
+  "law_shown": false,
+  "case_shown": true,
+  "withheld": null,
+  "points": 4,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 302 [0.141]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 103 [0.077]",
+   "The Bharatiya Nyaya Sanhita, 2023, section 3 [0.001]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.455]",
+   "The Indian Penal Code, 1860, section 300 [0.365]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023 [0.328]"
+  ],
+  "case_hits": [
+   "N. RAMKUMAR v. THE STATE REP. BY INSPECTOR OF POLICE | 2023 INSC 812 | para 19 [0.963]",
+   "PHULIA TUDU AND ANR. v. THE STATE OF BIHAR (NOW JHARKHAND) | 2007 INSC 928 | para 3 [0.944]",
+   "KISHORE SINGH & ANR. v. THE STATE OF MADHYA PRADESH | 1977 INSC 195 | para None [0.935]",
+   "ABDUL WAHEED KHAN @ WAHEED AND ORS. v. STATE OF ANDHRA PRADESH | 2002 INSC 354 | para None [0.882]",
+   "SITARAM KUCHHBEDIA v. VIMAL RANA AND OTHERS | 2026 INSC 178 | para 44 [0.877]"
+  ],
+  "law_points": [
+   {
+    "source": "The Indian Penal Code, 1860, section 302",
+    "summary": "Under section 302 IPC, a person who commits murder is punishable with death, or imprisonment for life, and also liable to a fine.",
+    "quote": "302. Punishment for murder.--Whoever commits murder shall be punished with death, or 1*[imprisonment for life], and shall also be liable to fine"
+   },
+   {
+    "source": "The Indian Penal Code, 1860, section 300",
+    "summary": "Under section 300 IPC, culpable homicide is considered murder if the act causing death is done with the intention of causing death or with the intention of causing bodily injury that the offender knows is likely to cause death.",
+    "quote": "300. Murder.--Except in the cases hereinafter excepted, culpable homicide is murder, if the act by which the death is caused is done with the intention of causing death, or- 167 2ndly.-If it is done with the intention of causing such bodily injury as the offender knows to be likely to cause the deat"
+   },
+   {
+    "source": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "summary": null,
+    "quote": "103(1) Murder. Death or imprisonment for life and fine."
+   }
+  ],
+  "case_points": [
+   {
+    "source": "N. RAMKUMAR v. THE STATE REP. BY INSPECTOR OF POLICE (2023 INSC 812), paragraph 19",
+    "summary": "To be found guilty of murder under section 302 of the Indian Penal Code, the prosecution must establish that the act falls under one of the four clauses of section 300 IPC, even if the exceptions to section 300 IPC are not pleaded.",
+    "quote": "Therefore, for the purpose of holding an accused guilty of the oﬀ ence punishable under the second part of Section 304 of the IPC, the accused need not bring his case within one of the exceptions to Section 300 of the IPC.",
+    "notes": [
+     "NOW: Section 304 of the Indian Penal Code, 1860 is now Section 105 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).",
+     "NOW: Section 300 of the Indian Penal Code, 1860 is now Section 101 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L5",
+    "point": "Under section 103(1) of the Bharatiya Nagarik Suraksha Sanhita, 2023, murder is punishable with death or imprisonment for life, and also liable to a fine.",
+    "why": "the source never mentions \"section\": the point links it to your question by itself"
+   }
+  ],
+  "written": "SHORT ANSWER\nSection 302 of the Indian Penal Code, 1860 is now Section 103 of the Bharatiya Nyaya Sanhita, 2023. Section 34 of the Indian Penal Code, 1860 is now Section 3 of the Bharatiya Nyaya Sanhita, 2023. Your brother may face death or life imprisonment, or a fine, if found guilty. The charge could mean he is accused of murder if the act caused death with intent or knowledge it would likely cause death.\n\nDETAILS\n1. Murder Punishment: A person who commits murder may be punished with death or imprisonment for life. The court may also order a fine. This rule applies to any person.\n2. Murder Definition: Under this law, culpable homicide is murder if the act causing death is done with the intention of causing death. It is also murder if the act is done with the intention of causing bodily injury that the offender knows is likely to cause death.\n\nIMPORTANT\n- Part of this answer describes the old criminal law, replaced on 1 July 2024. It applies only to events before that date.\n- Old section numbers: Section 302 of the Indian Penal Code, 1860 is now Section 103 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).\n- Old section numbers: Section 300 of the Indian Penal Code, 1860 is now Section 101 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: near-identical match).\n- There are conditions and exceptions. A lawyer can tell you whether any applies to you.\n- Old section numbers: Section 34 of the Indian Penal Code, 1860 is now Section 3 of the Bharatiya Nyaya Sanhita, 2023 (IPC–BNS comparison table: close match).\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "My brother is charged under section 302/34 IPC. What does that mean now? (culpable homicide not amounting to murder, joint liability for murder, murder and abetment of murder) (Section 103 BNS, Section 3 BNS)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Under section 103 of the Bharatiya Nyaya Sanhita, 2023, a person who commits murder is punishable with death or imprisonment for life, and also liable to a fine",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "it is about arrest or custody",
+   "it is about an accusation or case against someone",
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P2",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P4",
+    "stage": "Counterpoint",
+    "outcome": "removed",
+    "new_id": null
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P2r",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "UNSUPPORTED"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    2.08
+   ],
+   [
+    "case_researcher",
+    4.7
+   ],
+   [
+    "legal_researcher",
+    0.69
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    10.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    3.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    17.04
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.89
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.05
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    7.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    4.4
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.49
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.21
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.65
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    4.3
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "7862b63e435d",
+  "run": 1,
+  "model": {
+   "count": 42,
+   "failed": [],
+   "retries": 0,
+   "seconds": 63.0,
+   "prompt_tokens": 33801,
+   "output_tokens": 3249,
+   "load_seconds": 0.2,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 2.08
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 20.45
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 6.71
+    },
+    "CITATION": {
+     "calls": 29,
+     "seconds": 30.76
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.65
+    },
+    "WRITER": {
+     "calls": 4,
+     "seconds": 2.42
+    }
+   }
+  },
+  "gpu_peak_mib": 11558,
+  "wall_seconds": 68.5,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "O10",
+  "q": "Can the High Court quash an FIR under section 482 CrPC?",
+  "seconds": 42,
+  "asked_back": [],
+  "understood": "Can the High Court quash an FIR under section 482 CrPC?",
+  "law_found": true,
+  "law_cited": false,
+  "case_found": true,
+  "case_cited": true,
+  "off_topic": [],
+  "key": true,
+  "key_loose": true,
+  "law_shown": false,
+  "case_shown": true,
+  "withheld": null,
+  "points": 4,
+  "law_hits": [
+   "The Code of Criminal Procedure, 1973, section 482 [0.99]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 528 [0.988]",
+   "The Code of Civil Procedure, 1908, section 151 [0.879]",
+   "The Constitution of India, 1950, section 225 [0.666]",
+   "The Constitution of India, 1950, section 227 [0.618]",
+   "The Bharatiya Nagarik Suraksha Sanhita, 2023, section 447 [0.549]"
+  ],
+  "case_hits": [
+   "GIAN SINGH v. STATE OF PUNJAB & ANOTHER | 2012 INSC 419 | para 9 [0.995]",
+   "STATE OF HARYANA AND ORS v. CH. BHAJAN LAL AND ORS. | 1990 INSC 363 | para None [0.969]",
+   "MUSKAN v. ISHAAN KHAN (SATANIYA) AND OTHERS | 2025 INSC 1287 | para 21 [0.999]",
+   "DAXABEN v. THE STATE OF GUJARAT & ORS. | 2022 INSC 771 | para 3 [0.999]",
+   "AJAY MALIK v. STATE OF UTTARAKHAND & ANR. | 2025 INSC 118 | para 8 [0.999]"
+  ],
+  "law_points": [
+   {
+    "source": "The Code of Criminal Procedure, 1973, section 482",
+    "summary": "Section 482 CrPC allows the High Court to use its inherent powers to prevent abuse of the process of any court or to secure the ends of justice.",
+    "quote": "Nothing in this Code shall be deemed to limit or affect the inherent powers of the High Court to make such orders as may be necessary to give effect to any order under this Code, or to prevent abuse of the process of any Court or otherwise to secure the ends of justice."
+   }
+  ],
+  "case_points": [
+   {
+    "source": "STATE OF HARYANA AND ORS v. CH. BHAJAN LAL AND ORS. (1990 INSC 363), unnumbered text",
+    "summary": "The High Court can quash an FIR if the allegations do not constitute an offence, as per the ruling in State of Haryana and Ors v. Ch. Bhajan Lal and Ors.",
+    "quote": "In that case, it has been ruled that if the allegations made in the FIR, taken on the face value and accepted in their entirety, do not constitute an offence, the criminal proceedings instituted on the basis of such FIR should be quashed.",
+    "notes": [
+     "Paragraph number may be coarse; check the page."
+    ]
+   },
+   {
+    "source": "MUSKAN v. ISHAAN KHAN (SATANIYA) AND OTHERS (2025 INSC 1287), paragraph 21",
+    "summary": "The High Court can quash criminal proceedings under Section 482 CrPC to secure the ends of justice or prevent abuse of the process of court.",
+    "quote": "Of course, the inherent power of the High Court under Section 482 CrPC is wide and can even be exercised to quash criminal proceedings relating to non-compoundable offences, to secure the ends of justice or to prevent abuse of the process of court.",
+    "notes": [
+     "NOW: Section 482 of the Code of Criminal Procedure, 1973 is now Section 528 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (CrPC–BNSS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says."
+    ]
+   },
+   {
+    "source": "AJAY MALIK v. STATE OF UTTARAKHAND & ANR. (2025 INSC 118), paragraph 8",
+    "summary": "The High Court can quash an FIR under Section 482 CrPC to prevent abuse of court processes or to secure the ends of justice, but must exercise its powers sparingly and only in cases of clear abuse of process or where intervention is essential to uphold the ends of justice.",
+    "quote": "It is well established that a High Court, in exercising its extraordinary powers under Section 482 of the CrPC, may issue orders to prevent the abuse of court processes or to secure the ends of justice. These inherent powers are neither controlled nor limited by any other statutory provision. Howeve",
+    "notes": [
+     "NOW: Section 482 of the Code of Criminal Procedure, 1973 is now Section 528 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (CrPC–BNSS comparison table: near-identical match).",
+     "This paragraph discusses the older codes. Check what the new law says."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "source": "L2",
+    "point": "Section 528 BNSS allows the High Court to use its inherent powers to prevent abuse of the process of any court or to secure the ends of justice, replacing the p",
+    "why": "it states a number that is not in the source: [482]"
+   },
+   {
+    "source": "C4",
+    "point": "The High Court can quash criminal proceedings under Section 482 CrPC if the dispute is civil and personal in nature and has been compromised.",
+    "why": "the judgment is only describing something here, not stating its own rule"
+   }
+  ],
+  "written": "SHORT ANSWER\nThe High Court may quash an FIR if the allegations do not form an offence. The High Court may use its own powers to stop unfair use of any court's process.\n\nDETAILS\n1. High Court Powers: The High Court may use its own powers to stop unfair use of any court's process. The High Court may act to make sure justice is done properly. These powers are part of the law's rules.\n2. When Can FIR Be Quashed: The High Court may quash an FIR if the allegations do not form an offence. This applies to any person. The court may decide to cancel the FIR if it finds no offence under the law.\n\nIMPORTANT\n- Part of this answer describes the old criminal law, replaced on 1 July 2024. It applies only to events before that date.\n- Old section numbers: Section 482 of the Code of Criminal Procedure, 1973 is now Section 528 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (CrPC–BNSS comparison table: near-identical match).\n- The law may have changed since, so confirm it before you act.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Can the High Court quash an FIR under section 482 CrPC? (inherent powers of High Court to prevent abuse of process of court, jurisdiction of High Court to quash FIR, quashing of FIR by High Court, review of FIR under section 482 CrPC) (Section 528 BNSS)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Section 528 BNSS allows the High Court to use its inherent powers to prevent abuse of the process of any court or to secure the ends of justice, replacing the p",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "The High Court can quash criminal proceedings under Section 482 CrPC if the dispute is civil and personal in nature and has been compromised.",
+    "why": "it is for a different kind of person or situation"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P2",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P2r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P1",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P3",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P4",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P6r",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P2rr",
+    "status": "CONTRADICTED"
+   },
+   {
+    "id": "P5rr",
+    "status": "NOT_THE_COURTS_VIEW"
+   }
+  ],
+  "short_from": "model",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.13
+   ],
+   [
+    "case_researcher",
+    3.41
+   ],
+   [
+    "legal_researcher",
+    0.48
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    7.9
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    2.06
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    6.7
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.74
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.51
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.17
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    2.86
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    0.97
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    1.51
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.62
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    4.1
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "197322d5625d",
+  "run": 1,
+  "model": {
+   "count": 38,
+   "failed": [],
+   "retries": 0,
+   "seconds": 38.2,
+   "prompt_tokens": 24600,
+   "output_tokens": 3293,
+   "load_seconds": 0.1,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.13
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 16.5
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 4.54
+    },
+    "CITATION": {
+     "calls": 25,
+     "seconds": 13.0
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.61
+    },
+    "WRITER": {
+     "calls": 4,
+     "seconds": 2.46
+    }
+   }
+  },
+  "gpu_peak_mib": 11547,
+  "wall_seconds": 42.2,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ },
+ {
+  "id": "O11",
+  "q": "Is section 377 IPC still a crime?",
+  "seconds": 39,
+  "asked_back": [],
+  "understood": "Is section 377 IPC still a crime?",
+  "law_found": true,
+  "law_cited": true,
+  "case_found": true,
+  "case_cited": false,
+  "off_topic": [],
+  "key": false,
+  "key_loose": false,
+  "law_shown": true,
+  "case_shown": false,
+  "withheld": "no checked point",
+  "points": 0,
+  "law_hits": [
+   "The Indian Penal Code, 1860, section 377 [0.631]"
+  ],
+  "case_hits": [
+   "NAVTEJ SINGH JOHAR & ORS. v. UNION OF INDIA THR. SECRETARY MINISTRY OF LAW AND JUSTICE | 2018 INSC 790 | para 136 [0.987]",
+   "SUPRIYO @ SUPRIYA CHAKRABORTY & ANR v. UNION OF INDIA | 2023 INSC 920 | para 4 [0.981]",
+   "NATIONAL LEGAL SERVICES AUTHORITY v. UNION OF INDIA AND OTHERS | 2014 INSC 275 | para None [0.873]",
+   "SAKSHI v. UNION OF INDIA | 2004 INSC 383 | para 7 [0.935]",
+   "DR. JAYA THAKUR v. GOVERNMENT OF INDIA & ORS | 2026 INSC 97 | para 103 [0.826]"
+  ],
+  "law_points": [],
+  "case_points": [],
+  "rejected": [
+   {
+    "source": "L1",
+    "point": "Section 377 IPC was repealed on 1 July 2024 by the new criminal codes.",
+    "why": "the quote is not in the source word for word"
+   },
+   {
+    "source": "C5",
+    "point": "Section 377 IPC was held to be discriminatory and stigmatizing towards transgenders.",
+    "why": "the passage is about the old IPC / CrPC / Evidence Act, replaced on 1 July 2024, so it cannot say what the law is now"
+   },
+   {
+    "source": "C2",
+    "point": "Section 377 IPC criminalizes 'carnal intercourse against the order of nature' between individuals.",
+    "why": "the passage is about the old IPC / CrPC / Evidence Act, replaced on 1 July 2024, so it cannot say what the law is now"
+   },
+   {
+    "source": "C4",
+    "point": "Section 377 IPC was intended to punish private sexual relations perceived as immoral.",
+    "why": "the passage is about the old IPC / CrPC / Evidence Act, replaced on 1 July 2024, so it cannot say what the law is now"
+   },
+   {
+    "source": "C3",
+    "point": "Section 377 IPC was part of the Indian Penal Code, 1860, before the enactment of the Criminal Tribes Act.",
+    "why": "the passage is about the old IPC / CrPC / Evidence Act, replaced on 1 July 2024, so it cannot say what the law is now"
+   }
+  ],
+  "written": "SHORT ANSWER\nI don't have reliable information to answer this question.\n\nIMPORTANT\n- Please speak to a lawyer.\n- This is general information, not legal advice.",
+  "negative": false,
+  "search_text": "Is section 377 IPC still a crime? (criminalization of consensual same-sex relationships, decriminalization of sexual orientation, penal provisions relating to sexual acts)",
+  "laws_set_aside": [],
+  "objected": [
+   {
+    "point": "Section 377 was used to criminalize consensual sexual conduct between adults, which is not considered a crime.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Section 377 IPC was held to be discriminatory and stigmatizing towards transgenders.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Section 377 IPC criminalizes 'carnal intercourse against the order of nature' between individuals.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Section 377 IPC was intended to punish private sexual relations perceived as immoral.",
+    "why": "it is for a different kind of person or situation"
+   },
+   {
+    "point": "Section 377 IPC was part of the Indian Penal Code, 1860, before the enactment of the Criminal Tribes Act.",
+    "why": "it does not answer your question"
+   }
+  ],
+  "send_backs": 0,
+  "risk": "high",
+  "risk_reasons": [
+   "demo setting: every answer is checked by a lawyer"
+  ],
+  "coverage": [],
+  "parts": [],
+  "evidence_dropped": 0,
+  "repairs": 2,
+  "repair_history": [
+   {
+    "id": "P1",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1r"
+   },
+   {
+    "id": "P2",
+    "stage": "Counterpoint",
+    "outcome": "repaired",
+    "new_id": "P2r"
+   },
+   {
+    "id": "P3",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3r"
+   },
+   {
+    "id": "P4",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4r"
+   },
+   {
+    "id": "P5",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5r"
+   },
+   {
+    "id": "P6",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6r"
+   },
+   {
+    "id": "P1r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P1rr"
+   },
+   {
+    "id": "P2r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P2rr"
+   },
+   {
+    "id": "P3r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P3rr"
+   },
+   {
+    "id": "P4r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P4rr"
+   },
+   {
+    "id": "P5r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P5rr"
+   },
+   {
+    "id": "P6r",
+    "stage": "CiteProof",
+    "outcome": "repaired",
+    "new_id": "P6rr"
+   }
+  ],
+  "claim_statuses": [
+   {
+    "id": "P2rr",
+    "status": "SUPPORTED"
+   },
+   {
+    "id": "P1rr",
+    "status": "INCORRECT_QUOTATION"
+   },
+   {
+    "id": "P3rr",
+    "status": "OUTDATED_AUTHORITY"
+   },
+   {
+    "id": "P4rr",
+    "status": "OUTDATED_AUTHORITY"
+   },
+   {
+    "id": "P5rr",
+    "status": "OUTDATED_AUTHORITY"
+   },
+   {
+    "id": "P6rr",
+    "status": "OUTDATED_AUTHORITY"
+   }
+  ],
+  "short_from": "none",
+  "agents": [
+   [
+    "new_turn",
+    0.0
+   ],
+   [
+    "jallad",
+    1.69
+   ],
+   [
+    "case_researcher",
+    3.12
+   ],
+   [
+    "legal_researcher",
+    0.36
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.01
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.88
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    4.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    6.04
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.84
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.18
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "legal_analysis",
+    5.66
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "opposing_counsel",
+    1.86
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "citation_checker",
+    3.87
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "compliance",
+    0.53
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "explainer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ],
+   [
+    "answer_writer",
+    0.0
+   ],
+   [
+    "jallad",
+    0.0
+   ]
+  ],
+  "checks": {
+   "claims_naming_missing_source": 0,
+   "objections_not_matching_a_claim": 0,
+   "passed_quote_not_in_source": 0,
+   "answer_citations_not_from_checked_points": 0,
+   "retrieved_sources_missing_from_evidence": 0
+  },
+  "trace": "8eb81572b861",
+  "run": 1,
+  "model": {
+   "count": 29,
+   "failed": [],
+   "retries": 0,
+   "seconds": 35.7,
+   "prompt_tokens": 20016,
+   "output_tokens": 3171,
+   "load_seconds": 0.1,
+   "peak_concurrent": 2,
+   "by_agent": {
+    "JALLAD": {
+     "calls": 2,
+     "seconds": 1.69
+    },
+    "ANALYSIS": {
+     "calls": 3,
+     "seconds": 16.71
+    },
+    "OPPOSING": {
+     "calls": 3,
+     "seconds": 5.58
+    },
+    "CITATION": {
+     "calls": 20,
+     "seconds": 11.19
+    },
+    "COMPLIANCE": {
+     "calls": 1,
+     "seconds": 0.53
+    }
+   }
+  },
+  "gpu_peak_mib": 9402,
+  "wall_seconds": 39.2,
+  "library": "acts:bab422139268 judgments:1766810112-1796057231"
+ }
+]

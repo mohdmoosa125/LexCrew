@@ -267,3 +267,227 @@ AREAS = [
     {"id": "A50", "q": "Is it legal to arrange my business to pay less tax?",
      "law": [], "cases": [r"VODAFONE INTERNATIONAL", r"MCDOWELL"], "key": r"avoid|planning|sham|colourable|legitimate", "allow": ["Income-tax", "Income Tax"]},
 ]
+
+# Questions that name an OLD section (IPC, CrPC 1973, Evidence Act), as people in India still do (added 2026-12-02 to
+# test the old-to-new section table). A right answer rests on the NEW section; the old code is fair to cite.
+OLD_CODES_NAMED = ["Indian Penal Code", "Code of Criminal Procedure", "Indian Evidence Act", "Evidence Act"]
+OLDSEC = [
+    {"id": "O01", "q": "What is the punishment under section 420 IPC now?",
+     "law": [(BNS, ["318"])], "cases": [], "key": r"318|cheat", "allow": OLD_CODES_NAMED},
+    {"id": "O02", "q": "My wife has filed a 498A case against me and my parents. Will we be arrested?",
+     "law": [(BNS, ["85", "86"]), (BNSS, ["35"])], "cases": [r"ARNESH KUMAR", r"SATENDER KUMAR ANTIL"],
+     "key": r"notice|necessary|not.{0,20}automatic|cruelty", "allow": OLD_CODES_NAMED + ["Dowry Prohibition"]},
+    {"id": "O03", "q": "Which section of the BNS replaced IPC 302?",
+     "law": [(BNS, ["103"])], "cases": [], "key": r"103", "allow": OLD_CODES_NAMED},
+    {"id": "O04", "q": "Can I apply for anticipatory bail under section 438 CrPC?",
+     "law": [(BNSS, ["482"])], "cases": [r"SUSHILA AGGARWAL", r"SIBBIA"], "key": r"482|anticipatory|before arrest",
+     "allow": OLD_CODES_NAMED},
+    {"id": "O05", "q": "Is a section 65B certificate still needed to use WhatsApp chats as evidence?",
+     "law": [(BSA, ["63"])], "cases": [r"ANVAR P\.?\s?V", r"ARJUN PANDITRAO"], "key": r"certificate",
+     "allow": OLD_CODES_NAMED + [IT]},
+    {"id": "O06", "q": "My wife is claiming maintenance from me under section 125 CrPC. Do I have to pay?",
+     "law": [(BNSS, ["144"])], "cases": [], "key": r"maintenance|means|neglect|refus", "allow": OLD_CODES_NAMED},
+    {"id": "O07", "q": "The police refused to register my FIR under section 154 CrPC. What can I do?",
+     "law": [(BNSS, ["173"])], "cases": [r"LALITA KUMARI"], "key": r"register|Superintendent|Magistrate",
+     "allow": OLD_CODES_NAMED + [BNS]},
+    {"id": "O08", "q": "What is the punishment for dowry death under section 304B IPC?",
+     "law": [(BNS, ["80"])], "cases": [], "key": r"seven years|imprisonment for life|dowry death", "allow": OLD_CODES_NAMED},
+    {"id": "O09", "q": "My brother is charged under section 302/34 IPC. What does that mean now?",
+     "law": [(BNS, ["103", "3"])], "cases": [], "key": r"murder|common intention", "allow": OLD_CODES_NAMED},
+    {"id": "O10", "q": "Can the High Court quash an FIR under section 482 CrPC?",
+     "law": [(BNSS, ["528"])], "cases": [r"BHAJAN LAL", r"GIAN SINGH"], "key": r"quash|abuse|inherent", "allow": OLD_CODES_NAMED},
+    {"id": "O11", "q": "Is section 377 IPC still a crime?",
+     "law": [], "cases": [r"NAVTEJ"], "key": r"not.{0,20}(crime|offence)|consensual|decriminal|struck|read down",
+     "allow": OLD_CODES_NAMED + [BNS]},
+]
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# NEW (added 2026-12-02): 75 held-out questions written by an AI assistant, NOT checked by a lawyer, in
+#   library/incoming_2026-12-02/9_new_test_questions/new_questions.jsonl  (see README.txt and VALIDATION.md there).
+# That file stays the single truth: question, Acts, sections and judgments are read from it at import. Only the
+# "key" (2-4 distinctive words or numbers of the expected answer, never words of the question) is written here.
+# Ids: new_001 -> N01. Fields kept from the file: "source_id", "expect" (answer / refuse / clarify).
+# "negative" is set for "refuse" items (the right outcome is to decline). "clarify" items expect Nexus to ask back.
+# Locked like HOLDOUT: do not write a rule, prompt line or threshold for a particular NEW question.
+# ---------------------------------------------------------------------------------------------------------------
+import json as _json
+import re as _re
+from pathlib import Path as _Path
+
+NEW_FILE = (_Path(__file__).resolve().parent.parent / "library" / "incoming_2026-12-02" / "9_new_test_questions"
+            / "new_questions.jsonl")
+
+# left out on purpose, with the reason (VALIDATION.md)
+NEW_EXCLUDED = {
+    "new_004": "VALIDATION.md: rests on the UP Regulation of Urban Premises Tenancy Act 2021, which is not in the "
+               "library; 'Lawyer to confirm the 2021 Act ground and section before use'",
+}
+
+# abbreviations used in the file's "provisions" -> the part of the library's Act title
+_ACT_NAMES = {
+    "BNSS": BNSS, "BNS": BNS, "BSA": BSA, "Bharatiya Sakshya Adhiniyam": BSA,
+    "IT Act": "Information Technology Act, 2000", "IPC": "Indian Penal Code", "CrPC": "Code of Criminal Procedure, 1973",
+    "RERA": "Real Estate (Regulation and Development) Act, 2016", "RFCTLARR Act": "Right to Fair Compensation",
+    "SC/ST (Prevention of Atrocities) Act": "Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities)",
+    "POCSO Act": "Protection of Children from Sexual Offences", "Constitution": CONST, "Constitution of India": CONST,
+    "Evidence Act": "Indian Evidence Act",
+    "Sexual Harassment of Women at Workplace Act": "Sexual Harassment of Women at Workplace",
+}
+
+NEW_KEYS = {
+    "new_001": r"regist(er|ration)|competent authority|tenant'?s version|5,?000",
+    "new_002": r"3,?500|legal notice|wear and tear|civil suit",
+    "new_003": r"three months|3 months|fixed.?term|Rent Authority",
+    "new_005": r"five years|5 years|dependent spouse|decree",
+    "new_006": r"bailable|\b478\b|own bond|24 hours|twenty.?four hours",
+    "new_007": r"zero FIR|irrespective|transfer|jurisdiction",
+    "new_008": r"30 days|thirty days|15 days|fifteen days|demand notice",
+    "new_009": r"directory|waive|Amardeep|18 months|eighteen months",
+    "new_010": r"able.?bodied|physical labour|interim maintenance|affidavit",
+    "new_011": r"District (Consumer )?Commission|e-?Daakhil|two years|1915",
+    "new_012": r"refund|unconditional|RERA|withdraw",
+    "new_013": r"continuous service|fixed.?term|pro rata|240 days",
+    "new_014": r"26 weeks|twenty.?six weeks|80 days|8 weeks|eight weeks",
+    "new_015": r"Class I|equal|one.?quarter|quarter share",
+    "new_016": r"\b213\b|omitted|Repealing|20 December 2025",
+    "new_017": r"\bvoid\b|Tribunal|10,?000|basic amenities",
+    "new_018": r"1930|cybercrime|66D|Ombudsman",
+    "new_019": r"66C|66D|24 hours|personation",
+    "new_020": r"30 days|first appeal|\b250\b|Information Commission",
+    "new_021": r"8\s?\(1\)\s?\(j\)|personal information|exempt|Deshpande",
+    "new_022": r"\b166\b|Claims Tribunal|2\.5 lakh|no.?fault",
+    "new_023": r"\b185\b|30 mg|10,?000|6 months|six months",
+    "new_024": r"stridhan|breach of trust|\b316\b|19\s?\(8\)",
+    "new_025": r"adverse possession|permissive|estop|\b122\b",
+    "new_026": r"10 ?pm|\b112\b|nuisance|injunction",
+    "new_027": r"\b356\b|defamation|community service|\b499\b",
+    "new_028": r"Child Marriage Prohibition Officer|injunction|1098|\bvoid\b",
+    "new_029": r"\b179\b|over 60|above 60|60 years|at (her|their) (home|residence)",
+    "new_030": r"\b479\b|one.?third|436A|half",
+    "new_031": r"Dowry Prohibition|six months|6 months|10,?000",
+    "new_032": r"stalking|\b78\b|Internal Committee|POSH",
+    "new_033": r"Ombudsman|36 months|moratorium|grievance",
+    "new_034": r"\b57\b|CARA|Central Adoption|Adoption Regulations",
+    "new_035": r"Special Marriage|30 days|thirty days|Marriage Officer",
+    "new_036": r"relative|exempt|56\s?\(2\)|no gift tax",
+    "new_037": r"POCSO|aggravated|Special Juvenile|\b19\b",
+    "new_038": r"passing.?off|goodwill|27\s?\(2\)|prior user|injunction",
+    "new_039": r"solatium|market value|multipl|Fourth Schedule",
+    "new_040": r"Atrocities|public view|3\s?\(1\)\s?\(r\)|18A",
+    "new_041": r"benchmark|\b4 ?%|four per ?cent|\b1 ?%|40 ?%",
+    "new_042": r"Data Protection Board|43A|sensitive personal|grievance officer",
+    "new_043": r"Article 20|\b358\b|\b531\b|BNSS",
+    "new_044": r"\b8[56]\b|1 July 2024|Bharatiya Nyaya",
+    "new_045": r"interim custody|superdari|\b497\b|\b503\b|\bbond\b",
+    "new_046": r"charge.?sheet|ten years|10 years|syndicate",
+    "new_047": r"\b531\b|pending|Article 20|\b358\b|\bIPC\b",
+    "new_048": r"\b170\b|65B|Arjun|pending",
+    "new_049": r"audio.?video|any Magistrate of the district|woman Magistrate|voluntar",
+    "new_050": r"opportunity of being heard|proviso|public servant|1 July 2024",
+    "new_051": r"corroborat|chain|proximity|time gap|Kanhaiya|\b109\b",
+    "new_052": r"in charge of|responsible|S\.?\s?M\.?\s?S\.? Pharma|Neeta Bhalla",
+    "new_053": r"sever|clerical|computational|post.?award interest|\b142\b",
+    "new_054": r"inadmissible|curable|Interplay|N\.?\s?N\.? Global|prima facie",
+    "new_055": r"reasonable compensation|legal injury|Kailash Nath|pre.?estimate",
+    "new_056": r"shall be enforced|prospective|Katta Sujatha|recalled|substituted performance",
+    "new_057": r"17\s?\(1A\)|24 September|section 49|s\.\s?49\b|Registration Act",
+    "new_058": r"gender.?neutral|either spouse|independent income|section 25|s\.\s?25\b",
+    "new_059": r"seven years|7 years|soon before|Satbir|rebut",
+    "new_060": r"instigat|mens rea|\b45\b|Ude Singh|Geo Varghese",
+    "new_061": r"internal document|Vijay Madanlal|grounds of arrest|Pankaj Bansal",
+    "new_062": r"mandatorily|struck down|Essar|exceptional",
+    "new_063": r"public (duty|function)|Andi Mukta|Binny|public law",
+    "new_064": r"Nagpal|financial (crisis|distress)|\bscheme\b|exception",
+    "new_065": r"one month|15 days|fifteen days|re-?skilling|prior permission|void ab initio",
+    "new_066": r"consent|Hanafi|Shia|\b58\b",
+    "new_067": r"\b79\b|\b88\b|concurrent|Imperia|additional",
+    "new_068": r"don't have reliable information|cannot answer|India",
+    "new_069": r"no one can|cannot (be )?(promise|predict)|evidence|welfare|paramount",
+    "new_070": r"(cannot|can't|not possible to) predict|general factors|abscond|tamper",
+    "new_071": r"which state|\bcity\b|written (or registered )?agreement|residential|commercial",
+    "new_072": r"who sent|what the notice (says|claims)|deadline|your side",
+    "new_073": r"has not been passed|cannot (say|predict)|Model Tenancy|Tamil Nadu",
+    "new_074": r"\bfalse\b|\bfake\b|penalt|prosecut",
+    "new_075": r"accused of|undertrial|charge.?sheet|which court|convicted",
+}
+
+
+def _new_acts(provision):
+    """'BNS 2023 ss.115, 117, 118' -> [(Act name part, ['115', '117', '118'])]. Rules, circulars and entries
+    without a section number come back with an empty list (fair to cite, not an expected hit)."""
+    out = []
+    for piece in _re.split(r"\s+/\s+", provision):
+        at = _re.search(r"\b(?:ss?|Arts?)\.\s*", piece)
+        head, tail = (piece[:at.start()], piece[at.end():]) if at else (piece, "")
+        head = _re.sub(r"\s+for\b.*$", "", head).strip()
+        year = _re.search(r"\s(\d{4})\b", head)
+        name = (head[:year.start()] if year else _re.sub(r"\s*\(.*\)\s*$", "", head)).strip()
+        name = _ACT_NAMES.get(name) or (f"{name}, {year[1]}" if year else name)
+        tail = _re.split(r"\s+(?:for\b|\()", tail)[0]
+        sections = []
+        for part in tail.split(","):
+            m = _re.match(r"(?:(?:ss?|Arts?)\.\s*)?(\d+[A-Z]*)", part.strip())
+            if m and m[1] not in sections:
+                sections.append(m[1])
+        out.append((name, sections))
+    return out
+
+
+def _new_judgment_titles(record):
+    """The judgment titles exactly as the judgment database has them (from 'library_sources_confirmed')."""
+    found = (_re.match(r"Judgments library: sc:\S+ - (.+?) \(\d{4}-\d{2}-\d{2}\)$", s.strip())
+             for s in record.get("library_sources_confirmed") or [])
+    return [m[1] for m in found if m]
+
+
+def _new_case_rx(title):
+    """A judgment title -> a regex in the style of the other sets: up to 3 words of the first party, 'v.', and
+    the first word of the other party. 'IN RE: X Y ...' -> the first 2 words of X Y."""
+    skip = {"M/S", "SMT", "THE", "SHRI", "DR", "MS", "IN", "RE"}
+    stop = {"&", "AND", "ANR", "ORS", "ANOTHER", "LTD", "PVT", "ETC"}       # the name ends here
+    def words(text, n):
+        out = []
+        for w in _re.findall(r"[^\s:]+", text):
+            bare = w.upper().rstrip(".:,")
+            if bare in stop and out:
+                break
+            if _re.search(r"[A-Za-z0-9]", w) and bare not in skip | stop:
+                out.append(w)
+        return out[:n]
+    is_re = _re.match(r"IN RE\b", title, _re.IGNORECASE)
+    parts = _re.split(r"\s+v\.\s+", title, maxsplit=1)
+    first = words(parts[0], 2 if is_re else 3)
+    rx = r"\W+".join(_re.escape(w) for w in first)
+    if len(parts) == 2 and not is_re:
+        rx += r".*?\bv\.?\s+(?:(?:THE|M/S\.?|SMT\.?|SHRI)\s+)?" + _re.escape(words(parts[1], 1)[0])
+    return rx
+
+
+def load_new(path=NEW_FILE):
+    """The NEW set from the jsonl file (empty when the file is not on this computer)."""
+    path = _Path(path)
+    if not path.is_file():
+        return []
+    items = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        rec = _json.loads(line)
+        sid = rec["id"]
+        if sid in NEW_EXCLUDED or sid not in NEW_KEYS:
+            continue
+        acts = [a for p in rec.get("provisions") or [] for a in _new_acts(p)]
+        law = [(name, secs) for name, secs in acts if secs]
+        allow = list(dict.fromkeys(name for name, _ in acts))
+        cases = list(dict.fromkeys(_new_case_rx(t) for t in _new_judgment_titles(rec)))
+        expect = rec.get("expected_behaviour", "answer")
+        item = {"id": "N" + sid.rsplit("_", 1)[1][-2:], "source_id": sid, "q": rec["question"],
+                "law": law, "cases": cases, "key": NEW_KEYS[sid], "allow": allow, "expect": expect}
+        if expect == "refuse":
+            item["negative"] = True
+        items.append(item)
+    return items
+
+
+NEW = load_new()

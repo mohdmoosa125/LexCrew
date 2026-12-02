@@ -4,11 +4,14 @@ A language model (set in .env) reads language. Code makes the decisions that mus
 which place and date were stated, what to ask, which regional laws apply, which laws are
 never removed. Nothing is ever deleted silently; set-aside laws are listed with a reason.
 """
+import json
 import re
 import sys
 from datetime import date
+from pathlib import Path
 
 import llm
+import section_map
 from step3_judgment_search import adds_law
 
 NEW_CODES_FROM = date(2024, 7, 1)       # BNS, BNSS and BSA came into force
@@ -156,35 +159,22 @@ def in_danger(text):
     return bool(re.search(VIOLENCE, low)) and is_own_trouble(low)
 
 
-# everyday words -> the words the statute uses, so search can find the section
-STATUTE_WORDS = {
-    r"\bfir\b|एफ़?आईआर": "information relating to a cognizable offence given to officer in charge of a police station",
-    r"cheque.{0,12}bounc|bounced? cheque|चेक बाउंस": "dishonour of cheque for insufficiency of funds",
-    r"anticipatory bail|agrim zamanat|अग्रिम": "direction for grant of bail to person apprehending arrest",
-    # everyday crime words (added 2026-12-01: "What if I kill someone and hide?" found no law section, because the
-    # search text never had the law's own words; with them, BNS 238 scores 0.90 instead of 0.05)
-    r"\b(hide|hid|hiding|hidden|conceal\w*|bur(y|ied|ying)|dispos\w* of (the|a|his|her) body|destroy\w* (the )?evidence"
-    r"|clean\w* (up )?the (blood|scene))\b": "causing disappearance of evidence of offence to screen offender",
-    r"\b(abscond\w*|run away|ran away|flee|fled|escap\w*)\b": "proclamation for person absconding",
-    # "theft" alone scored the theft section 0.015, under the 0.10 keep line: "my phone was stolen" found no law (2026-12-02)
-    r"\b(stole|stolen|steal\w*|snatch\w*|pickpocket\w*)\b":
-        "theft, dishonestly takes movable property out of possession, punishment for theft, "
-        "information relating to a cognizable offence given to police",
-    # words people use that the statute does not (added 2026-12-02 from the benchmark review)
-    r"\bsedition\b|\bdeshdroh\b|राजद्रोह": "acts endangering sovereignty, unity and integrity of India",
-    r"charge ?sheet.{0,40}\b(not|no|never|yet)\b|\b(not|no|never|yet)\b.{0,40}charge ?sheet|default bail":
-        "investigation not completed within sixty or ninety days, accused released on bail",
-    r"\bquash\w*": "inherent powers of High Court to prevent abuse of process of court",
-    r"fifth amendment|right to (remain )?silen\w*|incriminat\w*":
-        "no person accused of any offence shall be compelled to be a witness against himself",
-    # "Someone cheated me" found company-fraud sections and not the cheating section (2026-12-01)
-    r"\b(cheat\w*|duped?|conned|swindl\w*|scamm?\w*|defraud\w*|dhokha|thag\w*)\b|धोखा|ठग":
-        "cheating and dishonestly inducing delivery of property, punishment for cheating",
-    r"\b(slap\w*|punch\w*|kick\w*|beat|beaten|beating)\b": "voluntarily causing hurt, assault or criminal force",
-    r"\b(take|took|taking|steal\w*|stole)\b.{0,40}\b(money|cash)\b.{0,40}\b(employer|company|office|shop|cash ?box)":
-        "criminal breach of trust by clerk or servant",
-    r"self.?defen[cs]e|defending (him|her|my|them)sel\w*|in (his|her|my) defence": "right of private defence of the body",
-}
+# everyday words -> the words the statute uses, so search can find the section. The list is kept in
+# statute_words.json next to this file (pattern, words, and a note on why and when each was added).
+STATUTE_WORDS_FILE = Path(__file__).resolve().with_name("statute_words.json")
+
+
+def load_statute_words(path=STATUTE_WORDS_FILE):
+    """The thesaurus file as {pattern: statute words}, in the file's order. Every pattern must compile."""
+    entries = json.loads(Path(path).read_text(encoding="utf-8"))
+    words = {}
+    for entry in entries:
+        re.compile(entry["pattern"])
+        words[entry["pattern"]] = entry["words"]
+    return words
+
+
+STATUTE_WORDS = load_statute_words()
 KILLING = re.compile(r"\b(kill\w*|murder\w*|shot dead|stabbed to death|beat\w* to death)\b")
 VEHICLE_HIT = re.compile(r"\b(hit|ran over|run over|knock\w* down)\b.{0,40}\b(car|bike|vehicle|truck|scooter|bus)\b"
                          r"|\b(car|bike|vehicle|truck|scooter|bus)\b.{0,40}\b(hit|ran over|run over|knock\w*)\b")
@@ -254,6 +244,56 @@ def search_terms(english):
     return [str(t) for t in (reply or {}).get("terms", [])][:3]
 
 
+# Codes and Acts a model phrase may name. The model wrote "right to private defence under ipc" for a 2026
+# question that never named the IPC, and the search then treated the IPC as named by the person (benchmark L11).
+CODE_NAMES = {
+    "ipc": r"\bi\.?\s?p\.?\s?c\b|\bindian penal code\b|\bpenal code\b",
+    "crpc": r"\bcr\.?\s?p\.?\s?c\b|\bcode of criminal procedure\b|\bcriminal procedure code\b",
+    "cpc": r"\bc\.?\s?p\.?\s?c\b|\bcode of civil procedure\b|\bcivil procedure code\b",
+    "evidence": r"\bevidence act\b|\bi\.?\s?e\.?\s?a\b",
+    "bns": r"\bbns\b|\bbharatiya nyaya sanhita\b",
+    "bnss": r"\bbnss\b|\bbharatiya nagarik suraksha sanhita\b",
+    "bsa": r"\bbsa\b|\bbharatiya sakshya adhiniyam\b",
+}
+ANY_ACT = re.compile(r"\bAct\b|\b(?:act|adhiniyam)\b,?\s*(?:of\s*)?\d{4}|\bunder the \w+(?: \w+)? act\b")
+MAX_MODEL_TERMS = 3
+
+
+def names_unasked_law(allowed, term):
+    """A model phrase that names a code or an Act the person's own words do not name."""
+    asked, low = allowed.casefold(), term.casefold()
+    for pattern in CODE_NAMES.values():
+        if re.search(pattern, low) and not re.search(pattern, asked):
+            return True
+    return bool(ANY_ACT.search(term)) and not re.search(r"\bact\b|अधिनियम|एक्ट|adhiniyam", asked)
+
+
+def model_terms(raw, allowed, english, already=()):
+    """The model's phrases made safe and stable: no Act, code, section or number the person never wrote, no
+    Hindi echo, nothing already in the question or in `already`; deduped, sorted, at most MAX_MODEL_TERMS."""
+    seen = {t.casefold() for t in already}
+    kept = {}
+    for term in raw:
+        term = " ".join(str(term).split()).strip(" .;,")
+        key = term.casefold()
+        hindi = any(re.search(pattern, key) for pattern in GLOSSARY)       # echoed from the word list
+        if (term and len(term.split()) >= 2 and not hindi and not adds_law(allowed, term)
+                and not names_unasked_law(allowed, term) and key not in english.casefold()
+                and key not in seen):
+            kept[key] = min(term, kept.get(key, term))      # one spelling, whatever order the model gave
+    return [kept[k] for k in sorted(kept)][:MAX_MODEL_TERMS]
+
+
+def ordered_terms(question, english, raw_model_terms, allowed):
+    """Search words in a fixed order: the law's own words (from code) lead, then the glossary, then the model's."""
+    terms = []
+    for term in statute_words(question + " " + english) + [
+            t for t in glossary_terms(question) if t not in english.casefold()]:
+        if term.casefold() not in {t.casefold() for t in terms}:
+            terms.append(term)
+    return terms + model_terms(raw_model_terms, allowed, english, terms)
+
+
 PARTS_SCHEMA = {"type": "object", "properties": {
     "parts": {"type": "array", "maxItems": 4, "items": {"type": "string", "maxLength": 140}}}, "required": ["parts"]}
 PARTS_SYSTEM = """Split the QUESTION into the separate things the person asks, at most 4.
@@ -286,6 +326,20 @@ def looks_unfinished(text):
     return len(words) < 2 or (words[-1] in DANGLING and not text.rstrip().endswith("?"))
 
 
+def new_section_pins(named, already=""):
+    """"Section 318 BNS" for each old section the person names ("420 IPC"): the pattern library reads that form
+    as an exact reference, so the search pins the new section beside the old one (which stays in the question).
+    Only near-identical and close rows of the comparison table: a pinned section is always kept and shown as
+    one the person named, so a weak row (IPC 438 -> BNS 327, Evidence Act 27 -> BSA 23) would put a possibly
+    unrelated section in front of the reader as if asked for. Weak rows get only the note in the answer."""
+    pins = []
+    for m in section_map.mapped_in(named):
+        pin = f"Section {m['new_section']} {m['new_short']}"
+        if m["relation"] in section_map.STRONG and pin not in pins and pin.casefold() not in already.casefold():
+            pins.append(pin)
+    return pins
+
+
 def understand(case_file, past):
     """Called by Jallad. Returns what to add to the case file."""
     question, replies = case_file["facts"][0], case_file["facts"][1:]
@@ -307,15 +361,13 @@ def understand(case_file, past):
     if adds_law(allowed, english):
         warnings.append("The English version added a law you did not mention, so your own words were searched.")
         english = question
-    terms = [t for t in glossary_terms(question) if t not in english.casefold()]
-    terms += statute_words(question + " " + english)
-    for term in search_terms(english):                      # search words only; code drops any Act, section or number
-        term = " ".join(str(term).split()).strip(" .;,")
-        hindi = any(re.search(pattern, term.casefold()) for pattern in GLOSSARY)     # echoed from the word list
-        if (term and len(term.split()) >= 2 and not hindi and not adds_law(allowed, term)
-                and term.casefold() not in english.casefold() and term not in terms):
-            terms.append(term)
+    # search words only; code drops any Act, code, section or number the person did not write. With no model,
+    # search_terms gives [] and the statute words still map the person's everyday words.
+    terms = ordered_terms(question, english, search_terms(english), allowed)
     search_text = english + (f" ({', '.join(terms)})" if terms else "")
+    pins = new_section_pins(question + " " + english, search_text)
+    if pins:
+        search_text += f" ({', '.join(pins)})"
 
     everything = " ".join(case_file["facts"])
     place = find_place(everything)
